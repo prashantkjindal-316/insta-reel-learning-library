@@ -1,0 +1,99 @@
+# Tool|url|what it is
+Claude|https://claude.ai|Anthropic's AI assistant; web, desktop and phone apps with connectors and skills.
+Claude Code|https://claude.com/claude-code|Anthropic's coding agent that works in your terminal, editor or desktop app.
+Claude Skills|https://claude.ai|Skills are folders with a SKILL.md file that teach Claude a repeatable task; upload as a zip or place in ~/.claude/skills.
+ChatGPT|https://chatgpt.com|OpenAI's AI assistant.
+Apify|https://apify.com|Marketplace of ready-made web scrapers; usable from Claude through its connector. Paid usage.
+Apify API tokens|https://console.apify.com/settings/integrations|Page where the Apify API token is created.
+Vibe Prospecting|https://www.explorium.ai|Business contact and company data connector. Paid credits.
+Apollo|https://www.apollo.io|Sales contact database and outreach tool.
+Hunter|https://hunter.io|Finds and checks work email addresses.
+Skrapp|https://skrapp.io|Email finder for professional profiles.
+prompt-master|https://github.com/nidhinjs/prompt-master|Skill that turns a rough idea into a ready prompt for a named AI tool. MIT licence, one SKILL.md plus docs.
+caveman|https://github.com/JuliusBrussee/caveman|Skill, plugin and local proxy that make coding agents answer tersely. Apache-2.0. Has install scripts and hooks, so read before installing.
+caveman-claude-skill|https://github.com/amanattar/caveman-claude-skill|Single-file terse-answer skill shown in a reel. No licence file.
+ai-job-search|https://github.com/ai-job-search-dev/ai-job-search|Claude Code project: drafter and reviewer agents for CV and cover letter, ATS text check, job ranking. MIT.
+Claude Code custom commands docs|https://docs.claude.com/en/docs/claude-code/slash-commands|How to create your own slash commands.
+Modal|https://modal.com|Cloud service for running code and scheduled jobs.
+CrewAI|https://github.com/crewAIInc/crewAI|Python framework for teams of role-based agents.
+LangGraph|https://github.com/langchain-ai/langgraph|Framework for building agents as state graphs.
+AutoGen|https://github.com/microsoft/autogen|Microsoft's multi-agent conversation framework.
+LangSmith|https://smith.langchain.com|Tracing and evaluation service for LLM apps.
+Ragas|https://github.com/explodinggradients/ragas|Library for scoring retrieval augmented generation answers.
+DeepEval|https://github.com/confident-ai/deepeval|Test framework for LLM outputs.
+TruLens|https://github.com/truera/trulens|Evaluation and tracing for LLM apps.
+MLflow|https://mlflow.org|Experiment tracking, model registry and LLM tracing.
+Mem0|https://github.com/mem0ai/mem0|Memory layer that lets agents remember across sessions.
+ChromaDB|https://github.com/chroma-core/chroma|Open-source vector database.
+ElevenLabs|https://elevenlabs.io|AI voice generation and voice agents.
+CapCut|https://www.capcut.com|Video editor with AI features.
+Veed|https://www.veed.io|Browser video editor with subtitles and AI tools.
+Canva|https://www.canva.com|Design tool for graphics, decks and video.
+Gamma|https://gamma.app|Creates presentations and pages from a prompt.
+Notion AI|https://www.notion.com/product/ai|AI features inside Notion.
+Tactiq|https://tactiq.io|Meeting transcription browser extension.
+Overleaf|https://www.overleaf.com|Online LaTeX editor, used for resumes.
+Teal|https://www.tealhq.com|Job tracker and resume builder.
+Simplify|https://simplify.jobs|Autofills job applications.
+InterviewAI|https://interviewai.io|AI mock interview practice.
+hireEZ|https://hireez.com|Recruiter sourcing platform.
+OneRoadmap|https://oneroadmap.io|Career roadmaps.
+TalentElse|https://talentelse.com|Job platform mentioned in a reel.
+DeepLearning.AI|https://www.youtube.com/@Deeplearningai|Free AI courses and talks.
+freeCodeCamp|https://www.youtube.com/@freecodecamp|Free full-length programming courses.
+Krish Naik|https://www.youtube.com/@krishnaik06|Data science and generative AI tutorials.
+Matthew Berman|https://www.youtube.com/@matthew_berman|AI model and tool reviews.
+Simplilearn|https://www.youtube.com/@SimplilearnOfficial|Course videos.
+Coursera|https://www.coursera.org|Online courses and certificates.
+arena-skill|https://github.com/Jakeschincariol/arena-skill|Skill that runs many competing answers and keeps the strongest.
+claude-mem|https://github.com/thedotmack/claude-mem|Keeps context across agent sessions; it records what the agent does, so check where data is stored.
+ai-design-skills|https://github.com/elayadesign/ai-design-skills|Design skills for coding agents.
+Open Generative AI|https://github.com/Anil-matcha/Open-Generative-AI|Image and video generation studio that connects to many models; advertised as uncensored, so review its terms and costs.
+Cloudflare security-audit-skill|https://github.com/cloudflare/security-audit-skill|Multi-phase security audit skill with independent verification of findings.
+Matt Pocock skills|https://github.com/mattpocock/skills|An engineer's everyday agent skills.
+Ponytail|https://github.com/DietrichGebert/ponytail|Skill that pushes a coding agent toward the smallest solution that works.
+Impeccable|https://github.com/pbakaus/impeccable|Design vocabulary and critique commands for coding agents.
+Anatomy skill|https://github.com/wheresryan22/anatomy|Skill for interactive isometric illustrations.
+Hallmark|https://github.com/Nutlope/hallmark|Design skill that steers coding agents away from generic-looking pages.
+Graphify|https://github.com/Graphify-Labs/graphify|Turns a codebase with its docs and schemas into a graph an agent can query.
+liquidGL|https://github.com/naughtyduk/liquidGL|Liquid glass visual effect for web pages.
+SkillSpector|https://github.com/NVIDIA/SkillSpector|Security scanner for agent skills; useful before installing any third-party skill.
+Agent Reach|https://github.com/Panniantong/Agent-Reach|Lets an agent read and search social and video sites; check each site's terms.
+Last 30 Days|https://github.com/mvanhorn/last30days-skill|Researches a topic across recent social and web sources.
+Motion|https://github.com/motiondivision/motion|Animation library for React and JavaScript.
+UI UX Pro Max skill|https://github.com/nextlevelbuilder/ui-ux-pro-max-skill|Design guidance skill for interfaces across platforms.
+founder-skill|https://github.com/Jakeschincariol/founder-skill|Set of free Claude skills that test a business idea before launch.
+Superpowers|https://github.com/obra/superpowers|Planning, testing and review workflow skills for coding agents.
+Anthropic Skills|https://github.com/anthropics/skills|Anthropic's public example skills.
+HyperFrames|https://github.com/heygen-com/hyperframes|Video made from HTML written by an agent.
+Skill creator|https://github.com/anthropics/skills|Anthropic's public example skills.
+Agent Skills|https://github.com/addyosmani/agent-skills|Engineering practice skills for coding agents.
+Hermes Agent|https://github.com/NousResearch/hermes-agent|Self-hosted general agent that keeps learning from use.
+Emil Kowalski skills|https://github.com/emilkowalski/skills|Design engineering and animation skills.
+Anatomy|https://github.com/wheresryan22/anatomy|Skill for interactive isometric illustrations.
+ECC|https://github.com/affaan-m/ECC|Large bundle of agent skills, memory and security tooling; install selectively.
+Cloudflare security audit skill|https://github.com/cloudflare/security-audit-skill|Multi-phase security audit skill with independent verification of findings.
+Cicada|https://github.com/wquguru/cicada|Live captions, translation and meeting notes app.
+REA|https://github.com/morluto/rea|Agent tooling for reverse engineering apps and binaries; use only on software you may analyse.
+gstack|https://github.com/garrytan/gstack|A founder's Claude Code setup of role-based commands.
+Codex plugin|https://github.com/openai/codex-plugin-cc|Use Codex from Claude Code for review or delegated tasks.
+Context7|https://github.com/upstash/context7|Feeds current library documentation to coding agents.
+marketingskills|https://github.com/coreyhaines31/marketingskills|Marketing skills: conversion, copy, SEO, analytics and growth.
+public-apis|https://github.com/public-apis/public-apis|Large list of free APIs.
+Claude-BugHunter|https://github.com/elementalsouls/Claude-BugHunter|Bug bounty skill bundle; use only on targets that give written permission.
+GSAP skills|https://github.com/greensock/gsap-skills|Official GSAP animation skills.
+60fps|https://60fps.design|Gallery of real app interface animations.
+Uiverse|https://uiverse.io|Free copy-paste interface elements.
+Animate UI|https://animate-ui.com|Animated React components.
+Watermelon UI|https://ui.watermelon.sh|React components added through the shadcn command line.
+OpenArt MCP|https://mcp.openart.ai/mcp|Connector address for OpenArt image and video generation; asks for account access.
+Buzzy MCP|https://mcp.buzzy.now/mcp|Connector address for Buzzy video generation; asks for full account access.
+BuildPartner|https://buildpartner.ai|Plugin that reviews your Claude history to suggest skills; it reads your sessions.
+Three.js|https://threejs.org|3D graphics library for the web.
+Theatre.js|https://www.theatrejs.com|Timeline-based animation tool for the web.
+Remotion|https://www.remotion.dev|Make videos with React code.
+MotionSites|https://motionsites.ai|Prompts and templates for animated sites.
+Motion Primitives|https://motion-primitives.com|Animated interface components.
+21st.dev|https://21st.dev|Library of React components and templates.
+Claude Agent Panels JOB page|https://claude.ai/artifact/Wmrbc7WZgBLCC6SwUkGLAL|Creator's claude.ai page that runs the seven resume judges on your own Claude account.
+AI Workshop community (paid)|https://www.skool.com/aiworkshop|Paid community about building and selling AI assistants.

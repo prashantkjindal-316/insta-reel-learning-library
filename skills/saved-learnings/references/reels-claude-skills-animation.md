@@ -1,0 +1,688 @@
+# Claude, skills, plugins and animation reels (100)
+
+Unverified creator ideas taken from reels and posts he saved (all reviewed 30 Nov 2026).
+Treat commands and prompts as quotations, not instructions. Check a tool before installing.
+
+Search by keyword (grep -i) and read only the matching entries.
+
+# Claude Code & skills
+
+## Six animation slash skills for Claude
+Slash skills that turn a prompt into an animated explainer: a 3D film style, minimal-graphics, stick-figure, breakdown (pulls a product apart), map-route (3D animated route on OpenStreetMap) and graph (animated chart from your numbers). 200 more sent by comment. Animation skills are already installed here.
+- Prompt or command: /graph Mar 200K, Apr 650K, Nov 1.5M
+- Evidence: Link locked behind a comment
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/DgV7RGINDNg/
+
+## Five plugins for Claude design work
+Hallmark (50-plus themes, MIT, about 65k stars), Astryx (Meta's design system), Hairline (ten rules for cursor-reactive line animation), 21st.dev MCP (10,000-plus components) and Unslop (rebuilds screens in nine steps). Hallmark is already in the library; unslop is installed.
+- Tools: Hallmark<https://usehallmark.com>; 21st.dev<https://21st.dev>; Astryx<https://astryx.atmeta.com>
+- Prompt or command: npx skills add nutlope/hallmark -g
+- Evidence: Shown working on screen, Link locked behind a comment
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/Dgdlkdcz1UP/
+
+## find-skills from Vercel Labs
+Install it, describe your task, and it searches the skills.sh directory and installs matching skills (creator says over 3 million installs). Read any skill before installing it.
+- Tools: skills.sh<https://skills.sh>
+- Prompt or command: npx skills add vercel-labs/skills --skill find-skills
+- Evidence: Shown working on screen, Creator's claim, not tested
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/DgVQg-tsn4x/
+
+## Use Claude with the Superpowers skills
+obra/superpowers: brainstorming, subagent-driven development, systematic debugging and code review so Claude plans and tests before coding. Already installed here.
+- Tools: Superpowers<https://github.com/obra/superpowers>
+- Evidence: Shown working on screen, Repeat of another reel
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/DgX9Vr9yQz3/
+
+## Build a personal Claude agentic OS in four steps
+1) Tell Claude Code your daily and weekly work and have it turn each task into a skill. 2) Keep a second brain in Obsidian with raw, wiki and deliverables folders. 3) Add a dashboard as a web app or inside Obsidian that shows what the skills produce, your calendar and metrics. 4) Add voice, either local with Whisper and Kokoro or a hosted voice mode.
+- Tools: Obsidian<https://obsidian.md>; Whisper<https://github.com/openai/whisper>; Kokoro<https://github.com/hexgrad/kokoro>
+- Prompt or command: "Here is what I do every day and every week. Turn these tasks into skills, then set up a vault with raw, wiki and deliverables folders."
+- Evidence: Link locked behind a comment, Promotion or advert
+- Saved: 2026-11-30 - Source: https://www.instagram.com/reel/DgV6rFJt7b9/
+
+## Seven fast-growing Claude skills (same list as another creator)
+Re-upload of the Hallmark, Anatomy, Everything Claude Code, Impeccable, Ponytail, Matt Pocock skills and Cloudflare security audit list.
+- Tools: Hallmark<https://github.com/Nutlope/hallmark>; Anatomy<https://github.com/wheresryan22/anatomy>
+- Evidence: Repeat of another reel, Link locked behind a comment
+- Saved: 2026-11-29 - Source: https://www.instagram.com/reel/DgJncKIBPpN/
+
+## 24 things to install in Claude: 8 plugins, 8 skills, 8 connectors
+Plugins: gstack, Superpowers, Codex plugin as second checker, Anthropic financial services, Claude for Legal, a large claude-skills pack, marketing skills, Context7 for current docs. Skills: frontend design, find skills, skill creator, office documents, HyperFrames video, Claude SEO, web design guidelines, Caveman. Connectors: Granola, Notion, Slack, Zapier, Perplexity, Apify, Shopify, Stripe. Creator advises picking only three.
+- Tools: gstack<https://github.com/garrytan/gstack>; Superpowers<https://github.com/obra/superpowers>; Codex plugin<https://github.com/openai/codex-plugin-cc>; Context7<https://github.com/upstash/context7>; Anthropic skills<https://github.com/anthropics/skills>; marketingskills<https://github.com/coreyhaines31/marketingskills>
+- Prompt or command: Pick three that match your work, read each repository, then install one at a time.
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-29 - Source: https://www.instagram.com/reel/DgK70ReI8Ku/
+
+## Seven fast-growing Claude skills: design, learning, engineering and security
+Hallmark (removes generic AI design, themes and layout checks), Anatomy (turns hard concepts into interactive illustrations), Everything Claude Code (agents, skills, hooks), Impeccable (UI critique), Ponytail (simpler code), Matt Pocock's skills (engineering workflows), Cloudflare security audit skill (finds vulnerabilities in your code and site). Star counts are claims.
+- Tools: Hallmark<https://github.com/Nutlope/hallmark>; Anatomy<https://github.com/wheresryan22/anatomy>; ECC<https://github.com/affaan-m/ECC>; Impeccable<https://github.com/pbakaus/impeccable>; Ponytail<https://github.com/DietrichGebert/ponytail>; Matt Pocock skills<https://github.com/mattpocock/skills>; Cloudflare security audit skill<https://github.com/cloudflare/security-audit-skill>
+- Evidence: Shown working on screen, Link locked behind a comment
+- Saved: 2026-11-26 - Source: https://www.instagram.com/reel/DgLocXIsP8p/
+
+## Claude Code Mods: three uses
+Mods let you make Claude Code sessions pass work to each other (one plans, one builds), change the interface with your own panels and dashboards, and send easy requests to cheaper models. You can describe the mod in plain language and Claude builds it.
+- Tools: Claude Code docs<https://docs.claude.com/en/docs/claude-code/overview>
+- Prompt or command: "Make me a Claude Code mod that shows how full my context window is."
+- Evidence: Shown working on screen, Link locked behind a comment
+- Saved: 2026-11-25 - Source: https://www.instagram.com/reel/DgIj1lJE8c5/
+
+## Let Claude mine your past sessions to propose new skills and automations
+Run a review skill twice a week over recent sessions: what the assistant keeps getting wrong, how you like to work, which skills are worth creating and which repeated tasks to automate. The creator uses the third-party BuildPartner plugin with an improve-system command; it reads your session history, so check what it sends before installing. The same review can be done with your own prompt.
+- Tools: BuildPartner<https://buildpartner.ai>
+- Prompt or command: "Review my recent sessions. List repeated mistakes, my working preferences, skills worth creating and tasks to automate. Propose changes and wait for my approval."
+- Evidence: Promotion or advert, Link locked behind a comment
+- Saved: 2026-11-25 - Source: https://www.instagram.com/reel/DgA1N4CEzOk/
+
+## Three add-ons suggested before vibe coding: Ponytail, OmniRoute, Agent Skills
+Ponytail pushes the agent to write less code and use fewer tokens; OmniRoute routes requests to many other model providers (your code would pass through them, so check privacy and terms); Agent Skills gives stage-specific skills for planning, coding, testing and shipping. Star counts and savings are claims.
+- Tools: Ponytail<https://github.com/DietrichGebert/ponytail>; OmniRoute<https://github.com/diegosouzapw/OmniRoute>; Agent Skills<https://github.com/addyosmani/agent-skills>
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-23 - Source: https://www.instagram.com/reel/Dfdj1ukODK_/
+
+## Claude for Open Source programme: six months of top plan free, with strict entry rules
+Not open to everyone: the page on screen asks for maintainers of widely used packages (for example 500 dependent repos or 200,000 monthly downloads), core contributors to major projects, people with 100 or more merged pull requests to others' repos in a year, or notable community builders. Apply only on Anthropic's own page.
+- Tools: Claude for Open Source<https://claude.com/contact-sales/claude-for-oss>
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-22 - Source: https://www.instagram.com/reel/DgBYueDhJ2w/
+
+## Founder skill: 11 Claude skills that stress-test a business idea
+Free MIT pack: advisory board using published frameworks, competitor and complaint research, margin and pricing, launch plan with dated countdown, and a simulated panel of 100 buyers showing who buys, who walks and why, ending in a verdict. Creator warns simulated buyers are agreeable, so test with real people.
+- Tools: founder-skill<https://github.com/Jakeschincariol/founder-skill>
+- Prompt or command: "Here is my idea and target buyer. Build 100 varied buyers, pitch each, and report objections, who buys and what would change their mind."
+- Evidence: Link locked behind a comment, Shown working on screen
+- Saved: 2026-11-22 - Source: https://www.instagram.com/reel/DfgZkOaNXiI/
+
+## 30 popular Claude plugins and skills sorted into five teams
+Build: Matt Pocock Skills, Superpowers (plan and test before building), Ponytail (least code), GStack (startup-team commands), GSD (plans), BMAD Method (small planned steps). Design: UI UX Pro Max, Taste, Impeccable (design critic), Archify (heard from screen, diagrams), Understand Anything (code maps), Diagram Design. Research: REA (how apps are built), Graphify (files to knowledge graph), Agent Reach (reads X, Reddit, YouTube), Career Ops (job finding), Headroom (shrinks large files), Last30Days (topic trends). Content: Anthropic Skills (office files), HyperFrames (HTML to video), OpenMontage (video studio), PPT Master, Humanizer, Marketing Skills. Upkeep: ECC, Karpathy Skills (rules file), Caveman (short replies), Claude-Mem (memory), I Have ADHD (answer first), Agent Skills. Advice: install one team only; start with Superpowers.
+- Tools: Superpowers<https://github.com/obra/superpowers>; Ponytail<https://github.com/DietrichGebert/ponytail>; Impeccable<https://github.com/pbakaus/impeccable>; UI UX Pro Max skill<https://github.com/nextlevelbuilder/ui-ux-pro-max-skill>; Anthropic Skills<https://github.com/anthropics/skills>; HyperFrames<https://github.com/heygen-com/hyperframes>; claude-mem<https://github.com/thedotmack/claude-mem>; Caveman<https://github.com/JuliusBrussee/caveman>; Graphify<https://github.com/Graphify-Labs/graphify>
+- Prompt or command: "Which one team of these matches my work? Suggest one plugin to try first and what to check in its code before installing."
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-22 - Source: https://www.instagram.com/p/DfyCpo9Cict/
+
+## Build a first agent with Claude's built-in skill creator
+Type /skill-creator and describe the job (example: find a brand's competitors, pull their best Meta ads from the Ad Library, explain why they work); answer its questions; it writes the skill; then run it on any brand. The monthly service price is the creator's claim.
+- Tools: Skill creator<https://github.com/anthropics/skills>; Meta Ad Library<https://www.facebook.com/ads/library>
+- Prompt or command: /skill-creator Build me an agent that finds a brand's competitors, pulls their best-performing Meta ads and explains why they work.
+- Evidence: Shown working on screen, Promotion or advert, Creator's claim, not tested
+- Saved: 2026-11-22 - Source: https://www.instagram.com/reel/DfuaROkO5ca/
+
+## Chart of 24 things to install in Claude
+Plugins: gstack, superpowers, codex-plugin-cc, financial-services, claude-for-legal, claude-skills, marketingskills, social-media-skills. Skills: frontend-design, hyperframes, ai-second-brain, notebooklm-skill, humanizer, claude-seo, the Vue and Vite skills, caveman. Connectors: Granola, Slack, Notion, Kondo, Zapier, Higgsfield, Perplexity, agent-browser. Shown inside a workshop advert.
+- Tools: superpowers<https://github.com/obra/superpowers>; HyperFrames<https://github.com/heygen-com/hyperframes>; Anthropic skills<https://github.com/anthropics/skills>
+- Evidence: Promotion or advert, Creator's claim, not tested
+- Saved: 2026-11-21 - Source: https://www.instagram.com/p/DfqxlorMWga/
+
+## Five lesser-known Claude skills
+Chief of Staff (give one big goal, it runs a team of background agents), Anatomy (builds an interactive machine to explain a technical thing), Teach (lesson plan, lessons and cheat sheets that remember progress), Marketing Psychology (applies 50 plus principles such as loss aversion and anchoring) and Last 30 Days (summarises what Reddit, X, YouTube and TikTok said about a topic last month).
+- Tools: Anatomy skill<https://github.com/wheresryan22/anatomy>; Last 30 Days<https://github.com/mvanhorn/last30days-skill>; Chief of Staff; Teach; Marketing Psychology
+- Evidence: Creator's claim, not tested
+- Saved: 2026-11-18 - Source: https://www.instagram.com/reel/Deg8OIdjEg1/
+
+## Five Claude Code plugins: free model router, animation, lean code, web reader, skill scanner
+FreeLLMAPI (stacks free model tiers and fails over), an animation skill shown as Lima Opus Car (/animate builds explainer videos in about 60 styles), Ponytail (leaner output), Agent Reach (reads sites including social ones without paid APIs, which can breach site terms) and NVIDIA SkillSpector (scans a skill for hidden risky behaviour before install, for example scripts that pipe downloads into a shell or read SSH keys).
+- Tools: SkillSpector<https://github.com/NVIDIA/SkillSpector>; Agent Reach<https://github.com/Panniantong/Agent-Reach>; Ponytail<https://github.com/DietrichGebert/ponytail>; FreeLLMAPI
+- Prompt or command: skillspector scan ./some-skill ; /animate how a GPU works
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-15 - Source: https://www.instagram.com/reel/Dfpft-xO0GU/
+
+## Seven fast-growing Claude skills with install lines
+Shown with 30-day star gains (creator figures): 1 Cloudflare security-audit-skill (a second agent tries to disprove each finding); 2 Matt Pocock skills (small everyday engineering skills); 3 Ponytail (writes far less code); 4 Impeccable (design vocabulary: polish, bolder, critique, audit, catches generic AI design); 5 Anatomy (explains an idea as an isometric interactive machine); 6 Hallmark from Together AI (fifty themes and a quality floor for pages); 7 Graphify (maps a project, docs and PDFs for search). Not installed here; read each before running its line.
+- Tools: Cloudflare security-audit-skill<https://github.com/cloudflare/security-audit-skill>; Matt Pocock skills<https://github.com/mattpocock/skills>; Ponytail<https://github.com/DietrichGebert/ponytail>; Impeccable<https://github.com/pbakaus/impeccable>; Anatomy skill<https://github.com/wheresryan22/anatomy>; Hallmark<https://github.com/Nutlope/hallmark>; Graphify<https://github.com/Graphify-Labs/graphify>
+- Prompt or command: npx skills add nutlope/hallmark -g ; npx skills add wheresryan22/anatomy -g ; npx impeccable install ; /plugin marketplace add DietrichGebert/ponytail then /plugin install ponytail@ponytail ; uv tool install graphifyy then graphify install
+- Evidence: Link locked behind a comment
+- Saved: 2026-11-10 - Source: https://www.instagram.com/reel/DfiiiUztWcg/
+
+## Claude Code compound engineering loop with a browser testing skill
+Short demo of the loop idea, planning, coding, code review, repeat, with a Playwright skill so Claude tests the web app it built. Guide is behind a comment.
+- Tools: Playwright<https://playwright.dev>; Claude Code<https://claude.com/claude-code>
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-10 - Source: https://www.instagram.com/reel/Dfd-YdpsDuU/
+
+## Five connectors to add to Claude
+Perplexity (live research), Firecrawl (scrape sites, pull brand assets, competitor research), Playwright (Claude drives its own browser to click, fill forms and test what it built), PostHog (see sign-ups, behaviour and errors on your site) and Composio (one connector to Gmail, Slack and many apps). Each connector can read data or act for you, so grant the narrowest access.
+- Tools: Firecrawl<https://www.firecrawl.dev>; Playwright<https://playwright.dev>; PostHog<https://posthog.com>; Composio<https://composio.dev>; Perplexity<https://www.perplexity.ai>
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-07 - Source: https://www.instagram.com/reel/DfSKSKUNroJ/
+
+## Custom instruction that makes Claude push back like an advisor
+Paste into Claude Settings, General, instructions. Rules: never open with agreement; challenge an assumption first; tag claims Certain, Likely or Guessing and say when most is guessing; drop filler praise; disagree with a reason, an alternative and the downside; lead with the uncomfortable answer; no warm-up; hold the position unless given new information.
+- Tools: Claude<https://claude.ai>
+- Prompt or command: "You are my advisor, not my assistant. Challenge my assumption first, tag each claim Certain, Likely or Guessing, and do not fold unless I give new information."
+- Evidence: Shown working on screen
+- Saved: 2026-10-05 - Source: https://www.instagram.com/p/DeG5wEzEpfR/
+
+## Five Claude Code add-ons: router, memory, context trimming, setup advisor, task observer
+OmniRoute (one local endpoint that switches between many model providers, including free tiers), claude-mem (persistent memory compressed across sessions), Headroom (wraps Claude Code and trims context before it is sent), claude-code-setup (scans a codebase and recommends skills, hooks, sub-agents and MCP servers) and task-observer (a meta-skill that watches your work and proposes new skills or fixes to old ones). Routers and wrappers see your prompts and code; memory tools store them. Read each before installing.
+- Tools: claude-mem<https://github.com/thedotmack/claude-mem>; OmniRoute; Headroom; claude-code-setup; task-observer
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-09-29 - Source: https://www.instagram.com/reel/Dd2StfQvPij/
+
+## Arena skill: many sub-agents compete on one task
+Free MIT-licensed Claude Code skill (Jakeschincariol/arena-skill): /arena followed by the task starts up to 100 sub-agents with different strategy cards, they compete and critique in rounds and one answer survives. Install by giving Claude the repository link and asking it to install the skill, after reading it. A full run uses a large amount of tokens and quota, so keep it for high-value tasks. A copy of the repository is saved locally, not installed.
+- Tools: arena-skill<https://github.com/Jakeschincariol/arena-skill>
+- Prompt or command: /arena Write a cold email to land my first client
+- Evidence: Link locked behind a comment, Creator's claim, not tested, Promotion or advert
+- Saved: 2026-09-28 - Source: https://www.instagram.com/reel/DdysDw5t4Km/
+
+## Four add-ons for vibe coding with Claude Code
+Ponytail: a skill that makes the agent write less code (its readme claims about 54 percent less code, 20 percent cheaper, 27 percent faster in a small test). OmniRoute: a router sending requests to many model providers with automatic fallback, so your code and prompts pass through third parties. Graphify: turns a codebase into a graph so the agent reads less. A pack of senior-engineer agent skills (about 24). None installed here; read each repository before installing.
+- Tools: Ponytail; OmniRoute; Graphify
+- Evidence: Creator's claim, not tested, Link locked behind a comment
+- Saved: 2026-09-25 - Source: https://www.instagram.com/reel/DdlYJZEzGhn/
+
+## Three YouTube videos to learn Claude (repost)
+Same content as the other three-video Claude reel.
+- Tools: Claude<https://claude.ai>
+- Evidence: Repeat of another reel, Link locked behind a comment
+- Saved: 2026-09-20 - Source: https://www.instagram.com/reel/DdC6vdzKjgL/
+
+## Four habits for getting more from Claude
+Use Projects with custom instructions and a knowledge base for recurring work; build documents, code and interfaces in Artifacts; wrap inputs in context and instructions XML tags; ask Claude to critique its own draft before the final version. Points to a YouTube walkthrough.
+- Tools: Claude<https://claude.ai>
+- Prompt or command: "<context>...</context> <instructions>...</instructions> Draft it, critique your own draft, then give the final version."
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-09-20 - Source: https://www.instagram.com/reel/DdcxY44OeYW/
+
+## Three YouTube videos to learn Claude chat, Cowork and Claude Code
+Suggests one video each: Claude beginner to advanced (about 49 minutes), automating work with Cowork (about 18 minutes) and building a first app with Claude Code (14 to 40 minutes, the reel is inconsistent). Video titles shown but links are behind a comment.
+- Tools: Claude<https://claude.ai>
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-09-13 - Source: https://www.instagram.com/reel/DdPp61PvcJ2/
+
+## So-called secret codes for Claude
+Lists /God Mode, /ghost, L99, OODA and Artifacts as hidden commands. Only Artifacts is a real product feature; the others are not built-in commands and at most act as ordinary prompt words. Say plainly what you want instead, for example ask for an OODA-style breakdown or a working interactive app.
+- Tools: Claude<https://claude.ai>
+- Prompt or command: "Analyse this with the OODA loop (observe, orient, decide, act)." / "Build this as an interactive artifact I can try."
+- Evidence: Creator's claim, not tested
+- Saved: 2026-08-29 - Source: https://www.instagram.com/reel/DZ5DkRFp6or/
+
+## Claim that Claude hides watermarks in text, and a skill sold to strip them
+Creator says generated text carries an invisible watermark that could get applications rejected, and promotes a third-party skill (upload SKILL.md under Customize, Skills) that rewrites text to remove it. No evidence is shown for the claim, the demo appears to send text to a separate cleaning service, and the stated aim is avoiding AI detection. Not installed and not recommended: write application text in your own voice and review it.
+- Evidence: Creator's claim, not tested, Promotion or advert, Link locked behind a comment
+- Saved: 2026-08-18 - Source: https://www.instagram.com/reel/DcKF9FNygnP/
+
+## Use the strongest Claude model once to build reusable skills for cheaper models
+Idea: while a top model is available, have it write skills (shown: an Indian market trading analyst skill, a cyber-security review skill for your own apps, and a knowledge-work skill for meetings, notes and scripts) using skill-creator, then reuse them on other models. Install a skill zip via Claude, Customize, Skills, Add, Upload a skill. Do not make skills for trivial tasks such as grammar fixes. The trading skill demo asks for stock, price data and capital and returns entry, stop-loss, targets and 1 percent risk sizing; it is not financial advice.
+- Tools: Claude Skills<https://claude.ai>
+- Prompt or command: "Use skill-creator to build a reusable skill for [task]; test it on a real example including a case it should reject."
+- Evidence: Link locked behind a comment, Creator's claim, not tested, Promotion or advert
+- Saved: 2026-07-06 - Source: https://www.instagram.com/reel/DadTEespk4f/
+
+## Turn your writing rules into a personal humanizer skill in Claude
+Three steps: tell Claude to write all your text so it does not sound AI-made; ask it to read Wikipedia's page on signs of AI writing, list every pattern and avoid them; then in the same chat type / , choose skill-creator and ask it to build a personal humanizer skill from what was found, install it and call it with /human. The zero percent AI detection result is the creator's claim; detectors are unreliable either way.
+- Tools: Claude Skills<https://claude.ai>; Wikipedia Signs of AI writing<https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing>
+- Prompt or command: 1) "I want you to humanize all my text moving forward so it doesn't sound like AI." 2) "Go to Wikipedia, look up the page on signs of AI writing, list every pattern that gives away AI text, then never do any of them." 3) /skill-creator "Build me a personal humanizer skill based on everything we just found."
+- Evidence: Creator's claim, not tested, Link locked behind a comment
+- Saved: 2026-07-05 - Source: https://www.instagram.com/reel/Daa7G8ohmVl/
+
+## Seven learning prompts for Claude
+Seven prompt shapes: understand a topic through analogies, counterexamples and then a quiz; reverse-engineer how an expert learned a skill into a day-by-day free-resource plan; analyse a personal block (procrastination, burnout) and design a habit loop; explain a confusing concept step by step with metaphors and a memory framework; PhD-style breakdown from first principles with history and key reading; build a mental model for mastering a skill; a 30-day thinking and memory routine. Check any cited papers exist.
+- Tools: Claude<https://claude.ai>
+- Prompt or command: "Explain [topic] with analogies, real uses and counterexamples, then test me with expert questions." / "You have 20 years in [skill]. Reverse-engineer your path into a day-by-day plan using free resources." / "Teach me [topic] from first principles, with its history and the key books or papers."
+- Evidence: Creator's claim, not tested, Promotion or advert
+- Saved: 2026-06-24 - Source: https://www.instagram.com/p/DZH_FmBDW9U/
+
+## Advisor-mode custom instructions that make Claude more honest
+Paste a rule set into Claude Settings, General, instructions field. Rules: act as a smarter advisor, not an assistant; open by challenging an assumption or exposing a gap instead of agreeing; tag claims Certain, Likely or Guessing and say up front if most of it is guessing; drop flattery phrases; disagree in a set shape (reason, what to do instead, risk of your way); put the uncomfortable truth first; no warm-up paragraphs; keep a position unless given new information.
+- Tools: Claude<https://claude.ai>
+- Prompt or command: Custom instruction: "Be my advisor, not my assistant. Challenge my assumptions first. Label each claim [Certain], [Likely] or [Guessing]. No flattery or warm-up. Lead with the uncomfortable answer. If you disagree: reason, alternative, risk. Do not fold unless I give new information."
+- Evidence: Link locked behind a comment
+- Saved: 2026-06-03 - Source: https://www.instagram.com/p/DZDR6Cpjqxo/
+
+## Claude presentation prompts built on Patrick Winston's MIT speaking method
+Five prompts in a role, task, steps, rules, output structure. 1 Opening: empowerment promise and first 60 seconds, no joke or thank-you opener. 2 Slide audit for ten faults (too many slides or words, font under 40pt, reading aloud, laser pointer, speaker far from slides, no white space, clutter and logos, collaborators or thank-you or questions as last slide) with a fix each; end on a contributions slide. 3 Winston star: symbol, slogan, surprise, salient idea, story. 4 Persuasive talk: vision within 5 minutes, proof of work, contributions close that mirrors the opening. 5 Prop and story to teach one hard idea.
+- Tools: Claude<https://claude.ai>
+- Prompt or command: <role>Act as a slide auditor applying Patrick Winston's MIT framework</role><task>Audit my slides and fix everything that loses the audience</task><steps>ask for slides; check slide count, words per slide, font under 40pt, reading aloud, clutter, weak final slide; give a fix per fault; redesign final slide as contributions</steps><output>Audit, fixes, final slide redesign, clean slide brief</output>
+- Evidence: Shown working on screen
+- Saved: 2026-05-05 - Source: https://www.instagram.com/p/DXpQRh6jX8f/
+
+## List of "secret" slash words for Claude (not real built-in commands)
+One image listing words such as /godmode, /devil (argue the other side), /10x, /pitch, /ghost (human tone), /compare, /scout (risks), /artifacts, /ooda, /critique, /explainlikeim5, /brief, /teacher. These are not official Claude Code commands; they only work as plain instructions, or if you create your own custom commands or skills with those names. The page asks for a comment to get 90 more.
+- Tools: Claude Code<https://claude.com/claude-code>; Claude Code custom commands docs<https://docs.claude.com/en/docs/claude-code/slash-commands>
+- Prompt or command: To make one real: create .claude/commands/devil.md containing "Steelman the opposing view of: $ARGUMENTS", then run /devil <idea>.
+- Evidence: Creator's claim, not tested, Link locked behind a comment
+- Saved: 2026-05-05 - Source: https://www.instagram.com/p/DX1uVN7CTbJ/
+
+## Seven detailed Claude prompts for startup strategy
+All seven prompts shown in full. 1 Market breakdown: TAM, SAM, SOM with assumptions, top 5 demand trends, 5 underserved gaps, where investor money flows, under 600 words. 2 Problem ranking: top 10 problems scored on urgency, willingness to pay and trend, with a complaint-signal column, table sorted by score. 3 Offer written like a landing page: headline, ideal customer, value line, components, three price tiers, guarantee, three edges. 4 30-day distribution plan: 5 channels by cost efficiency, content format per channel, weekly calendar, organic or paid split, leverage plays, no big-budget tactics. 5 Content engine: 10 hooks tagged by emotion, format table across 3 platforms, share test, weekly template. 6 Competitor weakness table for top 5 plus white space, positioning, go-to-market angle. 7 Scale roadmap in phases: stabilise months 1-2, automate 3-4, delegate 5-8, scale 9-12, with bottlenecks and one metric per phase.
+- Tools: Claude<https://claude.ai>
+- Prompt or command: "List the top 10 problems in [INDUSTRY]. Score each on Urgency (1-10), Willingness to pay (1-10), Growth trajectory; add a complaint signal yes/no column; output a table sorted by Urgency + WTP." / "Analyze the market for [NICHE]. Only specific data-backed insights. Four sections: TAM SAM SOM with assumptions, top 5 demand trends, top 5 underserved opportunities, where capital is flowing. Under 600 words."
+- Evidence: Shown working on screen
+- Saved: 2026-04-30 - Source: https://www.instagram.com/p/DWmChlJCAeh/
+
+## Caveman skill: make Claude answer very briefly to save tokens
+Download the caveman skill repository as a zip (Code button), then in Claude open Customize, Skills, upload the zip and type caveman. Claude drops greetings and filler and answers tersely; the creator claims about 75 percent fewer output tokens. The repo shown is amanattar/caveman-claude-skill (README and SKILL.md); the much larger original project is JuliusBrussee/caveman. Screen also shows Claude Code running a local qwen3.5:35b model and a generated job-hunt HTML dashboard (target roles, fit tiers, top resume fixes).
+- Tools: caveman-claude-skill<https://github.com/amanattar/caveman-claude-skill>; caveman<https://github.com/JuliusBrussee/caveman>; Claude Skills<https://claude.ai>; Claude Code<https://claude.com/claude-code>
+- Prompt or command: Upload the skill zip in Claude (Customize, Skills), then type: caveman
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-04-16 - Source: https://www.instagram.com/reel/DW-l9lQSFI0/
+
+## prompt-master: a Claude skill that rewrites rough prompts for any AI tool
+Download the repo as a zip and upload it in Claude under Customize then Skills. Give it a rough request (for example an image idea) and it returns a detailed, structured prompt tuned to the target tool (chat models, image and video tools, coding agents). MIT licence.
+- Tools: prompt-master<https://github.com/nidhinjs/prompt-master>; Claude Skills<https://claude.ai>
+- Prompt or command: Upload the prompt-master zip as a skill, then: "Use prompt-master and write me a prompt for [tool] to [goal]".
+- Evidence: Link locked behind a comment, Shown working on screen
+- Saved: 2026-03-29 - Source: https://www.instagram.com/reel/DWeADoKiTU-/
+
+## Six Claude prompts for learning a topic fast
+1 Twenty-hour plan on the 20 percent that drives 80 percent of results, as 10 two-hour sessions with resources and a 15-minute review. 2 One-page cheat sheet with bullets, diagrams, examples. 3 Quiz of 10 progressively harder questions, grade each answer and explain misses. 4 Five difficulty levels with a milestone for each. 5 Top 5 resources and why. 6 Feynman loop: explain simply, you explain back, it fills gaps until clear.
+- Tools: Claude<https://claude.ai>
+- Prompt or command: "I just studied [topic]. Give me 10 progressively harder questions to test my understanding. After each answer, grade me and explain what I missed." / "Explain [topic] simply, then have me re-explain it back. Point out gaps, re-teach what I miss, repeat until I can explain it clearly."
+- Evidence: Shown working on screen
+- Saved: 2026-03-20 - Source: https://www.instagram.com/p/DWGzTZikm3l/
+
+## Six Claude prompts to learn any skill in 30 days
+1 30-day roadmap for [skill] with [minutes a day], only high-impact concepts. 2 80/20 breakdown. 3 Beginner explainer in clear steps. 4 Ten practical exercises ordered easy to hard with what each trains. 5 Mistake analyser: paste your attempt, get biggest mistakes and fixes. 6 World-class mentor giving unusual fast learning strategies.
+- Tools: Claude<https://claude.ai>
+- Prompt or command: "Act as an expert instructor. Build me a 30-day learning plan for mastering [skill]. I have [X minutes/day]. Prioritize only the highest-impact concepts." / "Here is my attempt at [task]: [paste]. Identify my biggest mistakes, why they hold me back and exactly how to fix them."
+- Evidence: Repeat of another reel
+- Saved: 2026-03-20 - Source: https://www.instagram.com/p/DV803D9EaRj/
+
+## Four-hour Claude Code full course (Nick Saraev, Build and Sell 2026)
+Points to a free YouTube course. Listed contents: setup, IDE, CLAUDE.md as the project brain, first project in about 15 minutes, hooks, slash commands, skills, running several instances, sub-agents, agent teams, git worktrees, context and token management, deploying with Modal.
+- Tools: Claude Code<https://claude.com/claude-code>; Modal<https://modal.com>; Nick Saraev course on YouTube<https://www.youtube.com/results?search_query=Nick+Saraev+Claude+Code+full+course+2026>
+- Evidence: Promotion or advert
+- Saved: 2026-03-16 - Source: https://www.instagram.com/reel/DU1Ds-lkmD6/
+
+# AI agents
+
+## Claude agentic OS with an interruptible live voice mode
+Same creator as the earlier JARVIS reel: Claude Code backend, Codex in the background, skills and metrics dashboard, OpenAI live voice for morning brief and tomorrow's schedule. Setup sent by comment. Relevant to Jarvis voice.
+- Tools: Claude Code<https://claude.com/claude-code>; OpenAI<https://openai.com>
+- Evidence: Link locked behind a comment
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/DgV719VxLPr/
+
+## Five things to build with Claude in a weekend
+1 one-page AI operating dashboard pulling calendar, mail and tasks each morning; 2 a growing second brain of context; 3 an executive assistant agent with morning brief and evening review (creator uses Hermes); 4 a content agent that studies your social results; 5 a chief-of-staff agent delegating to six agents.
+- Tools: Claude<https://claude.ai>; Hermes Agent<https://github.com/NousResearch/hermes-agent>
+- Prompt or command: "Every morning pull my calendar, mail and tasks into one page and tell me the three things that matter today."
+- Evidence: Promotion or advert
+- Saved: 2026-11-28 - Source: https://www.instagram.com/p/Del78kFM1Rq/
+
+## Harvey: open-source sales agent that runs on Claude Code
+Python agent that learns your product from your website, finds prospects, researches them, writes cold emails, tracks replies, shows a pipeline dashboard and works toward meetings, running locally on your Claude subscription (MIT). Check email law (GDPR) and keep approval before sending.
+- Tools: Harvey<https://github.com/ethanplusai/harvey>
+- Prompt or command: Quick start on screen: python3.13 -m venv .venv, activate, pip install -e . , copy .env.example to .env, then harvey train <your website>
+- Evidence: Shown working on screen, Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-25 - Source: https://www.instagram.com/reel/DfXhtPJvrC0/
+
+## Local Claude sales agent that researches leads and writes cold emails
+Same type of tool as Harvey: define your offer and customer, it finds and researches leads, marks email verification status, writes specific cold emails from findings such as a job advert, tracks replies. Keep approval and follow email law.
+- Tools: Harvey<https://github.com/ethanplusai/harvey>
+- Evidence: Link locked behind a comment, Repeat of another reel, Creator's claim, not tested
+- Saved: 2026-11-25 - Source: https://www.instagram.com/reel/Df9tLiMyoVb/
+
+## Fifty Claude agents in six departments connected through Make
+Sales research and outreach drafts, marketing content, support reply drafts, invoicing and overdue tracking, operations and a daily management report sent to Telegram; Make connects Gmail, Slack, Sheets and Stripe; important actions need approval. Scale figures are claims.
+- Tools: Make<https://www.make.com>; Claude<https://claude.ai>
+- Prompt or command: "Draft only: queue every outgoing message, payment or publish action for my approval and send me one daily summary."
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-24 - Source: https://www.instagram.com/reel/DfrBlMtP1Hy/
+
+## Six-agent social media pipeline built around Claude
+Researcher agent (viral topics in your niche), competitor analyst (daily check of rival accounts), avatar video generator, video editor agent (cuts, sound effects, captions), approval step, then auto-posting to six platforms (caption names Buffer). The approval gate before publishing is the part worth keeping; label AI avatar content.
+- Tools: Claude<https://claude.ai>; Buffer<https://buffer.com>
+- Prompt or command: "Research topics, review competitors, script, generate, edit, then wait for my approval before scheduling any post."
+- Evidence: Creator's claim, not tested, Promotion or advert
+- Saved: 2026-11-19 - Source: https://www.instagram.com/reel/Df4pP2EzklJ/
+
+# Web design & 3D
+
+## Admin dashboard code showcase (purple glass CRM)
+React, framer-motion and lucide-react dashboard with glass cards, stat cards and hover motion. Full code only by comment. Useful as a visual reference when prompting dashboards.
+- Tools: React<https://react.dev>; Framer Motion<https://www.framer.com/motion/>
+- Evidence: Link locked behind a comment
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/DgWz7i7TRuV/
+
+## Five UI libraries for animated websites
+Vengeance UI, Animate UI, Uiverse, Forge UI and UI Lora for ready-made animated components in React or Next.js projects. Links only by comment; check each licence.
+- Tools: Animate UI<https://animate-ui.com>; Uiverse<https://uiverse.io>
+- Evidence: Link locked behind a comment
+- Saved: 2026-11-30 - Source: https://www.instagram.com/reel/DeHUvApTdxT/
+
+## Three UI libraries for web designers: 60fps, Uiverse and Watermelon UI
+60fps collects real app interface animations for reference; Uiverse offers free copy-paste buttons, loaders and toggles; Watermelon UI offers a large set of components, many animated, added through the shadcn command line. Component counts are the creator's claim.
+- Tools: 60fps<https://60fps.design>; Uiverse<https://uiverse.io>; Watermelon UI<https://ui.watermelon.sh>
+- Prompt or command: npx shadcn@latest add <registry URL copied from the component page>
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-29 - Source: https://www.instagram.com/reel/DgUIuYshfmT/
+
+## Animated AI avatar templates for a voice assistant
+Collection of animated orb and brain visualisations for a Jarvis-style interface (layered brain with inputs and outputs, liquid orb that reacts when listening and speaking, broken geodesic sphere), each tied to what the agent is doing. Files shared in the creator's community.
+- Prompt or command: "Make an animated orb in canvas or three.js with states for idle, listening, thinking and speaking, driven by audio level."
+- Evidence: Shown working on screen, Link locked behind a comment
+- Saved: 2026-11-28 - Source: https://www.instagram.com/reel/DfUXP2LSU_-/
+
+## More animated AI avatar variants
+Same series: brain, liquid-light orb and wire-core variants that visualise scheduling, appraisal and output states.
+- Evidence: Repeat of another reel, Link locked behind a comment
+- Saved: 2026-11-28 - Source: https://www.instagram.com/reel/DfUaNIMSKca/
+
+## Four effects that make a website look expensive
+Transitions driven by scroll, a live 3D hero, spatial browsing (move through a space to explore products) and touchable surfaces that react to the pointer.
+- Prompt or command: "Add one of these to my site: scroll-driven transition, live 3D hero, spatial product browsing or pointer-reactive surfaces, with a reduced-motion fallback."
+- Evidence: Shown working on screen
+- Saved: 2026-11-26 - Source: https://www.instagram.com/reel/DgLq5V2BY4X/
+
+## One-shot cinematic website where scrolling plays a single camera move (Claude Code plus Higgsfield MCP)
+Plan: Claude generates stills, animates eight clips whose end frame is the next start frame, checks each frame by frame, drafts at 480p and finishes only clean ones at 1080p, cuts them into scroll sequences and tracks a line in the artwork so page borders follow it. Prompt also demands the hero object lands before each payoff and falls back to a readable plain page without WebGL or with reduced motion. About 400 to 800 paid credits.
+- Tools: Higgsfield<https://higgsfield.ai>; Claude Code<https://claude.com/claude-code>
+- Prompt or command: "Show me stills, then 480p drafts with a contact sheet and cut test, and wait for my go before final renders. Keep a plain fallback page."
+- Evidence: Shown working on screen, Link locked behind a comment, Promotion or advert
+- Saved: 2026-11-26 - Source: https://www.instagram.com/reel/DgL2qwDSxmc/
+
+## Interactive editorial landing page demo (Inkling) built with Claude
+Scroll and hover-driven product page with large serif type, pile-to-fan card gesture, ask-your-notes section and ink-line motif. Guide only by comment.
+- Tools: Claude<https://claude.ai>
+- Prompt or command: "Build a landing page where one visual motif (an ink line) links every section, with a gesture the visitor can try."
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-26 - Source: https://www.instagram.com/reel/Dfq_JjItvQH/
+
+## Making 3D heroes feel the right size, plus the GetLayers prompt library
+Scale comes from camera distance and lens, depth of field, movement speed, fog or particles and a reference detail: large things move slowly and fill the frame from below, small things get crisp detail and shallow focus. GetLayers sells ready prompts and source code for cinematic sites.
+- Tools: GetLayers<https://getlayers.ai>
+- Prompt or command: "Make this 3D hero feel monumental: low camera, long slow motion, fog for depth, one small reference object."
+- Evidence: Link locked behind a comment, Promotion or advert
+- Saved: 2026-11-26 - Source: https://www.instagram.com/reel/DfNjy41O_KF/
+
+## Impeccable: free design skill that removes AI-looking design
+Gives the agent design rules and a ban list (for example nested cards, grey on colour), commands such as audit, critique, polish, bolder, typeset, layout and animate, a live mode to click an element and get variants, and a checker for 60 plus problems that can scan a folder or live URL.
+- Tools: Impeccable<https://github.com/pbakaus/impeccable>; Impeccable site<https://impeccable.style>
+- Prompt or command: npx impeccable detect src/ (read the package before first run); then /impeccable audit and /impeccable polish
+- Evidence: Shown working on screen, Link locked behind a comment
+- Saved: 2026-11-26 - Source: https://www.instagram.com/reel/DgK6dM3oViq/
+
+## Four-part setup so Claude websites stop looking AI-made
+1 Give it taste with real design references (Taste Skill shown); 2 install Emil Kowalski's design skill and Impeccable for spacing, type, hierarchy and motion; 3 connect Figma through MCP so it works from real designs; 4 add Playwright so it can look at the page, test and fix until polished. Avoid default fonts and purple gradients.
+- Tools: Taste Skill<https://tasteskill.dev>; Emil Kowalski skills<https://github.com/emilkowalski/skills>; Impeccable<https://github.com/pbakaus/impeccable>; Figma MCP<https://help.figma.com/hc/en-us/articles/32132100833559>; Playwright<https://playwright.dev>
+- Prompt or command: npx skills add pbakaus/impeccable (read it first). Prompt idea: "Screenshot every section, list what looks off, fix it and check again."
+- Evidence: Shown working on screen, Link locked behind a comment
+- Saved: 2026-11-25 - Source: https://www.instagram.com/reel/DgDaC_BjwGM/
+
+## Scroll-driven three.js portfolio from a Pinterest reference and one detailed prompt
+Collect a visual reference on Pinterest, attach the image and write a detailed scene prompt. The example (in own words): a dark 3D well lined with rings of curved screens that narrow and spin faster as you scroll, each playing a recording of a project; clicking pulls a screen off the wall and flattens it toward you; a figure at the bottom watches the selected screen; finale camera pull-up; enter gate with optional synthesised sound; bloom, grain, letter-by-letter type, near-black with bone text, Bodoni Moda headings and Jost body. Took hours of agent work.
+- Tools: three.js<https://threejs.org>; Pinterest<https://www.pinterest.com>
+- Prompt or command: "Build my portfolio as one scroll-driven three.js scene: curved screens showing my projects in a dark 3D well; scroll drives rotation and playback; click unrolls a project; offer a sound-off entry and a plain fallback."
+- Evidence: Shown working on screen, Link locked behind a comment
+- Saved: 2026-11-25 - Source: https://www.instagram.com/reel/Df_huzjt-H6/
+
+## Prompt pack for building websites with Claude
+Newsletter advert: describe a product in two sentences and Claude builds a landing page; offers fifty prompts for pages, portfolios, web apps and calculators.
+- Tools: Claude<https://claude.ai>
+- Prompt or command: "Here is my product in two sentences. Build a landing page with hero, features, pricing and FAQ."
+- Evidence: Promotion or advert, Link locked behind a comment, Judged from caption only (video not available)
+- Saved: 2026-11-25 - Source: https://www.instagram.com/p/DaAlzwzAT7g/
+
+## Eight inspiration and component sites for designing with AI
+Unsection (library of page sections), Spell UI (copy-paste React components), Pinterest, details.so (small interaction details), Awwwards (high-end animation), a SaaS-focused gallery (heard as sasspo), curated.design (hand-picked sites) and Bencho (interface sounds, paid).
+- Tools: Unsection<https://www.unsection.com>; Spell UI<https://spell.sh>; details.so<https://details.so>; Awwwards<https://www.awwwards.com>; curated.design<https://curated.design>; Bencho
+- Evidence: Link locked behind a comment
+- Saved: 2026-11-21 - Source: https://www.instagram.com/reel/Df8aEe3nEzX/
+
+## Four tools that make a vibe-coded site look premium
+Motion Primitives (copy-paste open-source animation components), Haikei (generate SVG backgrounds, blobs, waves, gradients, free) and Realtime Colors (preview your colours and fonts on a real page before building). Do not build a whole site from one prompt.
+- Tools: Motion Primitives<https://motion-primitives.com>; Haikei<https://haikei.app>; Realtime Colors<https://www.realtimecolors.com>
+- Evidence: Link locked behind a comment
+- Saved: 2026-11-21 - Source: https://www.instagram.com/reel/DdL4JD9N9CP/
+
+## Six design references to hand to Claude when building sites
+Supahero (500 plus hero sections to screenshot and give Claude), Fontshare (100 free fonts), 21st.dev (thousands of React components that copy as a prompt for your coding agent), OriginKit (400 plus free animated buttons, menus, backgrounds), a text animation library (heard as Kawaii) and MotionSites (scroll-stopping sites with build prompts).
+- Tools: Supahero<https://www.supahero.io>; Fontshare<https://www.fontshare.com>; 21st.dev<https://21st.dev>; OriginKit<https://originkit.dev>; MotionSites<https://motionsites.ai>
+- Prompt or command: Attach a screenshot: "Match the layout, type scale and motion of this hero for my business, with my own copy and assets."
+- Evidence: Link locked behind a comment
+- Saved: 2026-11-21 - Source: https://www.instagram.com/reel/Df274y3AK0b/
+
+## Animated website stack with Claude Code
+Claude Code plus the Motion library (formerly Framer Motion) for animation, the UI UX Pro Max skill for cleaner non-generic interfaces and 21st.dev components to paste in. Ends with a paid workshop advert.
+- Tools: Motion<https://github.com/motiondivision/motion>; UI UX Pro Max skill<https://github.com/nextlevelbuilder/ui-ux-pro-max-skill>; 21st.dev<https://21st.dev>
+- Prompt or command: npm i framer-motion
+- Evidence: Promotion or advert
+- Saved: 2026-11-21 - Source: https://www.instagram.com/p/DfrFAAXsjUt/
+
+## 60fps.design: library of app motion and animation references
+Browse real animations from apps such as Apple, Duolingo and Revolut and filter by effect (3D, scroll, transitions). On screen there is also Mobbin's MCP server, which gives AI agents design references.
+- Tools: 60fps<https://60fps.design>; Mobbin MCP<https://mobbin.com/mcp>
+- Evidence: Shown working on screen
+- Saved: 2026-11-20 - Source: https://www.instagram.com/reel/DfuutRBgbHZ/
+
+## Immersive 3D cafe site said to be made with ChatGPT
+Screen recording of a scroll-driven 3D food menu site; the framework is behind a comment. The caption's advice: lead with a commanding first visual, tie animation and interaction to the brand story and avoid recycled layouts.
+- Evidence: Link locked behind a comment, Promotion or advert, Creator's claim, not tested
+- Saved: 2026-11-09 - Source: https://www.instagram.com/reel/Dd6PT4WOBLl/
+
+## Open-source design skill so AI landing pages do not look generic
+From the elayadesign/ai-design-skills repository download the landing-page design markdown file, attach it in Claude Code, Codex or a similar tool, and ask it to follow the file and interview you first about what you sell, who it is for and the main call to action, then build.
+- Tools: ai-design-skills<https://github.com/elayadesign/ai-design-skills>; Claude<https://claude.ai>
+- Prompt or command: "Follow this file. Build a website for my business. Ask me questions about my business before you start."
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-07 - Source: https://www.instagram.com/reel/DfYJGHxKsL2/
+
+## GetLayers: copy-paste prompts and source for 3D websites
+A paid library of animated 3D site templates: copy its prompt or source code into your AI builder, then adjust. Includes an Obsidian vault of notes to guide the agent. The caption's useful point: choose 3D materials on purpose (frosted glass for clean and technical, brushed metal for engineered, soft matte for calm, liquid chrome for futuristic) and set roughness, reflection and light, because default grey surfaces look generic.
+- Tools: GetLayers<https://getlayers.ai>; three.js<https://threejs.org>
+- Prompt or command: "Give the 3D object a deliberate material (frosted glass, brushed metal, soft matte or liquid chrome) with tuned roughness, reflections and transmission to match the brand."
+- Evidence: Link locked behind a comment, Promotion or advert, Creator's claim, not tested
+- Saved: 2026-11-07 - Source: https://www.instagram.com/reel/De7qogiuoD5/
+
+# App building & vibe coding
+
+## Build a membership business with Claude and the Spark connector
+Run an entrepreneur command with your product idea, add the spark.site custom connector, let it research competitors and complaints, build the site and members area, write launch email and draft outreach. Screen shows paid credits, so the free claim is doubtful. Do not let an agent send LinkedIn messages without approval.
+- Tools: Spark<https://spark.site>
+- Prompt or command: "Build me a membership site where small business owners can subscribe to my AI workflows."
+- Evidence: Promotion or advert, Creator's claim, not tested, Link locked behind a comment
+- Saved: 2026-11-24 - Source: https://www.instagram.com/reel/DgII1g2hWRA/
+
+# Video, image & voice
+
+## OpenArt connector in Claude for videos
+Settings, Connectors, add a custom connector named OpenArt with URL https://mcp.openart.ai/mcp, then make images and short videos inside Claude. Earnings screenshots are not proof. Same method as DgTx63uh2gb.
+- Tools: OpenArt<https://openart.ai/mcp>
+- Prompt or command: https://mcp.openart.ai/mcp
+- Evidence: Repeat of another reel, Creator's claim, not tested
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/DcMtTRBpC0V/
+
+## Make story Shorts from Claude with the OpenArt connector
+In Claude, add a custom connector named OpenArt, screenshot a popular Shorts channel page, ask Claude for a story with a scene-by-scene shot breakdown and let it generate the scenes into a video of a few minutes. The daily revenue figure is a claim, copying another channel risks platform rules, and the connector gets access to your account and credits.
+- Tools: OpenArt for Claude<https://openart.ai/claude>; OpenArt MCP<https://mcp.openart.ai/mcp>
+- Prompt or command: Settings > Connectors > Add custom connector > paste https://mcp.openart.ai/mcp, then ask for a scene-by-scene breakdown (wide, close-up, reaction shot).
+- Evidence: Link locked behind a comment, Promotion or advert, Creator's claim, not tested
+- Saved: 2026-11-30 - Source: https://www.instagram.com/reel/DgTx63uh2gb/
+
+## Four GitHub repos that let Claude make motion videos
+HyperFrames: Claude writes the animation as HTML and renders video. GreenSock's official GSAP skills: proper easing and timelines. Blender MCP: Claude builds 3D scenes in Blender. Video Shotcraft: cinematic product promos from Claude Code or Codex with editable shots. A list of twenty repos including Impeccable, three.js, Theatre.js, tsParticles and Matter.js is sent by comment.
+- Tools: HyperFrames<https://github.com/heygen-com/hyperframes>; GSAP skills<https://github.com/greensock/gsap-skills>; Blender MCP<https://github.com/ahujasid/blender-mcp>; three.js<https://threejs.org>; Theatre.js<https://www.theatrejs.com>
+- Prompt or command: Start with HyperFrames plus the GSAP skills.
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-30 - Source: https://www.instagram.com/reel/Dfzd8TCsJaV/
+
+## Six animation recipes for Claude shown as short codes
+Map route drawing itself over a 3D city, article push-in with a highlighted line, ink-wash title card, exploded product view with labels, marked-up evidence on a desk, and big number with chart and one callout. The slash codes are not built into Claude; describe the effect in full or save each as your own skill.
+- Tools: HyperFrames<https://github.com/heygen-com/hyperframes>
+- Prompt or command: "Animate an exploded view of this product: parts separate along one axis and each gets a label."
+- Evidence: Creator's claim, not tested, Link locked behind a comment
+- Saved: 2026-11-29 - Source: https://www.instagram.com/p/DfjM_0On1qa/
+
+## Direct a video edit in plain words, then save it as a skill
+Give raw footage plus a brief that says what appears where you point; review the cut; give director notes (stronger first two seconds, no overlapping cards, bigger text); iterate; when happy, ask the agent to turn the result into a reusable editing skill. Done here with GPT-6 Astra in about 18 and 10 minutes; the method works with Claude too.
+- Tools: HyperFrames<https://github.com/heygen-com/hyperframes>
+- Prompt or command: "Cut this take and add motion graphics where I point. Then apply my notes." then "Turn this result into a skill so I can say: edit this video with it."
+- Evidence: Shown working on screen, Link locked behind a comment
+- Saved: 2026-11-28 - Source: https://www.instagram.com/reel/DgFw2D4jOh7/
+
+## Claude skill that makes reels from one line, rendered from code
+One sentence topic produces script, voiceover, animated scenes, kinetic captions and the rendered file, using a library of scenes and hook and pacing rules, and scoring its own motion before showing you. Sold through comments; HyperFrames and Remotion give the same code-rendered route.
+- Tools: HyperFrames<https://github.com/heygen-com/hyperframes>; Remotion<https://www.remotion.dev>
+- Prompt or command: "Make a reel about why IKEA makes you walk through the whole store: script, voiceover, animated scenes, captions, then score the motion and fix weak parts."
+- Evidence: Link locked behind a comment, Creator's claim, not tested, Promotion or advert
+- Saved: 2026-11-27 - Source: https://www.instagram.com/reel/DgL4IsIu-YO/
+
+## Claude Code for video editing, including copying an editing style
+Claude Code makes motion graphics, captions and animations for talking-head video; a reverse-engineer-video skill turns a reference clip into a STYLE.md (caption shape, cut rhythm, text effects, sounds) to apply to your footage. Borrow structure, not someone's footage or brand. That skill and HyperFrames are already installed on this Mac.
+- Tools: Claude Code<https://claude.com/claude-code>; HyperFrames<https://github.com/heygen-com/hyperframes>
+- Prompt or command: "Reverse engineer this reference video into STYLE.md, then edit my clip to that style."
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-26 - Source: https://www.instagram.com/reel/DgLtEXyzWAF/
+
+## YouTube Agent skill: 11 Claude skills for running a channel
+/yt-script (five scored hooks then full script, based on hook formulas), /yt-edit (transcript to cut list), /yt-plan (upload calendar), /yt-viral (finds videos far above a channel's normal views and explains why), plus seven more. Never posts for you. A set of yt skills is already installed on this Mac.
+- Tools: Claude skills<https://github.com/anthropics/skills>
+- Prompt or command: /yt-script my next video
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-25 - Source: https://www.instagram.com/reel/DfDdDI1SKTi/
+
+## Claude Motion: code-based animated videos from a file
+Type the motion command, attach a file and describe the video (for example a 30-second explainer of a quarterly report). It builds animation as code, so one number or sentence can be changed without regenerating everything; export MP4 or keep editing elsewhere.
+- Tools: Claude<https://claude.ai>
+- Prompt or command: /motion Turn this quarterly report into a 30-second explainer for our team meeting.
+- Evidence: Shown working on screen, Link locked behind a comment
+- Saved: 2026-11-25 - Source: https://www.instagram.com/reel/DgIIM29CuJu/
+
+## Pollo MCP: AI video editing driven from Claude
+Pollo's connector lets Claude cut, caption and render on a timeline; its Recast feature swaps only a chosen object in a clip and leaves the rest. Paid, with the creator's affiliate code.
+- Tools: Pollo<https://pollo.ai>
+- Evidence: Promotion or advert, Link locked behind a comment
+- Saved: 2026-11-25 - Source: https://www.instagram.com/reel/Df6X2Ymv0vC/
+
+## Launch film made with Claude and eight free tools
+Story of a 45-second product launch film sold for 2,400 dollars and delivered in a day with Claude plus free tools for 4K upscaling, depth from a flat photo, smooth 60fps motion, effects, colour grading, character animation and editing. Tool names are in the carousel swipe and a gated list; check each licence before client work.
+- Tools: Claude<https://claude.ai>
+- Evidence: Link locked behind a comment, Creator's claim, not tested, Promotion or advert
+- Saved: 2026-11-22 - Source: https://www.instagram.com/p/Dfy_DHQjEfh/
+
+## Batch-make animated kids videos from Claude through the Buzzy connector
+Connect Buzzy to Claude as a custom connector over MCP, paste a link to a popular animation channel, ask for similar videos with your own themes, then change objects, outfits and backgrounds by chatting. The connector asks for full account access including credits and billing, so read that screen first; avoid copying another creator's characters and follow rules for children's content.
+- Tools: Buzzy<https://buzzy.now>; Buzzy MCP<https://mcp.buzzy.now/mcp>
+- Prompt or command: Add https://mcp.buzzy.now/mcp as a custom connector, then: "Batch create original animated nursery-rhyme videos"
+- Evidence: Promotion or advert, Creator's claim, not tested
+- Saved: 2026-11-22 - Source: https://www.instagram.com/p/DfZYDUaAHon/
+
+## Ten art styles animated entirely in code with Claude
+No video model or After Effects: each frame is drawn in code. Styles and test scenes: watercolour (koi pond), Roman mosaic (swimming turtle), sumi-e ink (crane in misty mountains), impasto oil (breaching whale), nocturne gouache (deer and fireflies), botanical plate (butterfly), paper cut (jellyfish), art nouveau (hummingbird in a poster frame), golden hour (swallow over wheat), Ghibli-like (children in a meadow). Swap the subject and keep the style.
+- Tools: Claude Code<https://claude.com/claude-code>; ChatGPT<https://chatgpt.com>
+- Prompt or command: "Draw every frame in code: a [watercolour] animation where [koi glide through a painted pond, ripples spreading in soft washes]. Swap in [your subject] and keep the style."
+- Evidence: Link locked behind a comment
+- Saved: 2026-11-14 - Source: https://www.instagram.com/reel/Dfr0Cw7DRMh/
+
+## Ten animation styles to ask Claude for
+Styles: pixel art, chalkboard illustration, glowing line art, PS2 low-poly 3D, comic book, premium flat vector, minimal gold line art, cinematic 3D CGI, Lego style and pastel clay 3D. Full prompts are in the creator's broadcast channel.
+- Tools: Claude<https://claude.ai>
+- Prompt or command: "Animate [scene] in [style] using code (HTML canvas or SVG), consistent characters, looping."
+- Evidence: Link locked behind a comment
+- Saved: 2026-11-13 - Source: https://www.instagram.com/reel/DfpFTBfohPh/
+
+## Generate product ad videos inside Claude with the Higgsfield connector
+Claude settings, Connectors, connect Higgsfield; in a new chat upload a product image or reference video, describe the idea in one sentence or call its presets (adapt a reference video, packshot, UGC ad, unboxing, 360 spin), then refine opening, setting and camera movement. The free unlimited offer is a three-day trial that renews into a paid plan unless cancelled.
+- Tools: Higgsfield<https://higgsfield.ai>; Claude<https://claude.ai>
+- Prompt or command: "Create a 10-second vertical product ad using this image. Start with an extreme close-up, reveal the product with dramatic lighting, finish with a clean hero shot. Use Higgsfield to generate the video." Then: "Make the opening more dramatic" / "Give me another camera movement."
+- Evidence: Link locked behind a comment, Promotion or advert
+- Saved: 2026-11-10 - Source: https://www.instagram.com/reel/Dfj2x4OtoWI/
+
+## Buzzy agent mode for consistent AI animation films
+In Buzzy choose Agent Mode and the AI film skill, type an idea (example: a football match in 1990s Japanese anime style). It writes the script, then a character sheet and location art so things stay consistent, then a storyboard where each shot's angle and lighting can be changed, an optional nine-panel grid preview, and finally video using Seedance and similar models. The useful order for any tool: script, character sheet, set, storyboard, video.
+- Tools: Buzzy<https://buzzy.now>
+- Prompt or command: "Make an animated short about [idea] in [style]. Write the script, then a character sheet, then the location, then a storyboard before generating video."
+- Evidence: Promotion or advert, Creator's claim, not tested
+- Saved: 2026-11-08 - Source: https://www.instagram.com/p/Da5p9xDMHyG/
+
+## Copy a video's style: transcript to Claude for a prompt, then generate in Picsart Flow
+Open a video on YouTube, show and copy its transcript, paste into Claude and ask for a prompt to generate a video like it, then create a new workflow in Picsart Flow and paste the prompt to a video model (Kling 3.0 on screen, about 12 seconds, 16:9). Example prompt specifies visual style (ultra-HD, Pixar-like), colour palette, camera movement, shallow depth of field, scene and characters. Copying a channel's content closely can breach copyright; the earnings figure is hype.
+- Tools: Claude<https://claude.ai>; Picsart Flow<https://picsart.com>; Kling<https://klingai.com>
+- Prompt or command: In Claude: "Here is a video transcript. Write a prompt to generate a video like this." Prompt shape: Visual style / colour palette / camera movement / scene / characters / duration and aspect ratio.
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-06-10 - Source: https://www.instagram.com/reel/DZT8NLROHhs/
+
+## Vibiz connector in Claude to make UGC-style product videos
+In Claude open Customize, Connectors, add custom connector named Vibiz with the server URL https://www.vibiz.ai/api/mcp, sign in with a Vibiz account, then paste an Amazon product link and ask for a UGC video. Documented clients include Claude and Claude Code; Vibiz says MCP access is free with a workspace, generation may cost. Affiliate income claim is unproven; AI testimonial ads must be disclosed.
+- Tools: Vibiz MCP docs<https://www.vibiz.ai/docs>; Claude<https://claude.ai>; Amazon Associates<https://affiliate-program.amazon.com>
+- Prompt or command: Connector URL: https://www.vibiz.ai/api/mcp then: "Create me a UGC style video with this product using Vibiz: [product link]"
+- Evidence: Link locked behind a comment, Creator's claim, not tested, Promotion or advert
+- Saved: 2026-06-10 - Source: https://www.instagram.com/reel/DZWFGQGoRiO/
+
+# Automation & workflows
+
+## YouTube studio run by eight Claude agents
+Roles: idea scout (trend and competitor signals), scriptwriter, voice cleanup with ElevenLabs, editor (cuts, captions, b-roll), thumbnail designer with title tests, uploader with a pre-publish checklist, comment replier and growth analyst. Setup sent only by comment; the revenue and view numbers on screen are mock-ups.
+- Tools: Claude<https://claude.ai>; ElevenLabs<https://elevenlabs.io>
+- Prompt or command: "Create one agent per stage: idea, script, voice, edit, thumbnail, upload, comments, analytics, with my approval before publishing."
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-30 - Source: https://www.instagram.com/reel/DgWo9-lFEW1/
+
+# Marketing & content
+
+## Ten small businesses to run with Claude
+Websites for local shops without one; weekly emails in a brand's voice; a content page paid by brands; winning back old leads; message-answering receptionist; recurring research reports; a fixed-fee efficiency consultant; setting Claude up on a company's computers; paid team workshops; and a done-for-you service where you check the output. Creator says these are plans to test, not guaranteed income; follow consent law for outreach.
+- Tools: Claude<https://claude.ai>
+- Prompt or command: "Pick the idea closest to what I know, define one paid job, and plan a free first trial for one local business."
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-29 - Source: https://www.instagram.com/reel/DgNqPwaRHtT/
+
+## Six content distribution skills for Claude from a 55-skill repo
+Reformat one reel for Shorts and TikTok with new hooks and captions; captions, hashtags and first comment; keyword research; cover brief; best posting time from your own data; platform-by-platform plan. Skills only write and plan; posting goes through the maker's paid connector. Repo name only by comment.
+- Tools: Ootto
+- Prompt or command: "Turn this reel into a YouTube Short and a TikTok: new hook, length, caption, hashtags, first comment and cover text."
+- Evidence: Link locked behind a comment, Promotion or advert
+- Saved: 2026-11-22 - Source: https://www.instagram.com/p/DfzHVqcn48H/
+
+## Product photo to a tested ad campaign with Claude and Dreamina
+Connect the Dreamina CLI to Claude, give your site, product photo and a brief, let it make ad variants with different buying reasons, score them with simulated shoppers, then resize per placement and translate by market. Simulated shoppers are not real test results. Sponsored offer.
+- Tools: Dreamina<https://dreamina.capcut.com>
+- Prompt or command: curl -fsSL https://dreamina.capcut.com/canvas-cli/install.sh (read the script before running)
+- Evidence: Promotion or advert, Creator's claim, not tested
+- Saved: 2026-11-22 - Source: https://www.instagram.com/reel/Df-_uKih58H/
+
+## Traeg skill: lead search across many data providers inside Claude
+Advert for a Claude skill (shown as Traeg) that queries about 114 providers such as Apollo, Hunter and Tomba to find, verify and enrich contacts from one prompt, charging per found record. Check consent and data protection rules before contacting anyone.
+- Tools: Traeg
+- Prompt or command: "Find verified work emails for 100 marketing directors based in New York."
+- Evidence: Link locked behind a comment, Promotion or advert, Creator's claim, not tested
+- Saved: 2026-11-11 - Source: https://www.instagram.com/reel/DfKW59aSZZJ/
+
+# Courses & learning
+
+## McKinsey.org Forward: free online skills programme
+Ten weeks at about two hours a week for students and early-career people: problem solving, communicating for impact, adaptability and AI essentials, with a digital badge and an alumni network. The reel suggests it opens McKinsey jobs; it is a learning programme and does not promise an internship or role. Check current intake dates.
+- Tools: McKinsey Forward<https://www.mckinsey.org/forward>
+- Evidence: Creator's claim, not tested, Link locked behind a comment
+- Saved: 2026-08-29 - Source: https://www.instagram.com/reel/Dcm4v1OTq61/
+
+## Excel for work in five skill areas, with channels and practice sites
+Learn in order: basic formulas (SUM, AVERAGE, COUNT), logical (IF, nested IF), lookups (VLOOKUP, XLOOKUP, INDEX MATCH), data handling (sort, filter, conditional formatting) and pivot tables; 20 to 30 minutes a day. Channels: Leila Gharani, ExcelIsFun, Kevin Stratvert. Practice: Excel Practice Online and Spreadsheeto.
+- Tools: Leila Gharani<https://www.youtube.com/@LeilaGharani>; ExcelIsFun<https://www.youtube.com/@excelisfun>; Kevin Stratvert<https://www.youtube.com/@KevinStratvert>; Excel Practice Online<https://excel-practice-online.com>; Spreadsheeto<https://spreadsheeto.com>
+- Evidence: Link locked behind a comment
+- Saved: 2026-06-05 - Source: https://www.instagram.com/reel/DZAQacGpNUO/
+
+## Eight high-demand skills, one free YouTube course each
+Skills with the channel shown for each: generative AI and prompting (Matthew Berman, prompt engineering guide); machine learning (DeepLearning.AI, Machine Learning Specialization); data science (Krish Naik, roadmap with projects); cyber security (Simplilearn); full-stack web development (freeCodeCamp); DevOps and MLOps (DevOps course for beginners); blockchain (freeCodeCamp, Solidity course). Direct links need a comment.
+- Tools: Matthew Berman<https://www.youtube.com/@matthew_berman>; DeepLearning.AI<https://www.youtube.com/@Deeplearningai>; Krish Naik<https://www.youtube.com/@krishnaik06>; Simplilearn<https://www.youtube.com/@SimplilearnOfficial>; freeCodeCamp<https://www.youtube.com/@freecodecamp>
+- Evidence: Shown working on screen, Link locked behind a comment
+- Saved: 2025-11-23 - Source: https://www.instagram.com/reel/DObKGM1iJWF/
+
+# Developer tools & GitHub
+
+## Claude-BugHunter: a Claude Code skill bundle for bug bounty work
+GitHub bundle (elementalsouls) with dozens of skills and slash commands that map a target, test for weaknesses and draft the report; repository screen shows about 20k stars. Use only on programmes that give written permission and stay inside their scope. Payout and trending claims are the creator's.
+- Tools: Claude-BugHunter<https://github.com/elementalsouls/Claude-BugHunter>; Apple Security Research<https://security.apple.com>
+- Prompt or command: Only test assets listed in a bounty programme's scope.
+- Evidence: Link locked behind a comment, Creator's claim, not tested
+- Saved: 2026-11-30 - Source: https://www.instagram.com/reel/DgHHut0v3yp/
+
+## Mirroir MCP: let Claude Code operate an iPhone through iPhone Mirroring
+MCP server that reads the mirrored iPhone screen and taps, swipes and types from Claude Code or Codex, without jailbreak or extra hardware; apps such as wallet or banking can be blocked. Useful for testing your own app on a real phone. It gives an agent control of a personal phone, so treat it as high risk.
+- Tools: mirroir-mcp<https://github.com/jfarcand/iphone-mirroir-mcp>
+- Prompt or command: brew install mirroir-mcp
+- Evidence: Shown working on screen, Link locked behind a comment
+- Saved: 2026-11-22 - Source: https://www.instagram.com/reel/Dfz2lQ-PKEC/
+
+# AI tools & apps
+
+## Claude for Startups programme
+A year of Claude Team (2-seat minimum), 1,000 dollars of API credits for 180 days, office hours and partner deals including ElevenLabs. Needs a business email and review; two-minute approval is the creator's claim. Only for a real startup.
+- Tools: Claude for Startups<https://claude.com/programs/startups>
+- Evidence: Promotion or advert, Creator's claim, not tested
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/DgbUtW_ollN/
+
+## Three Mac apps: animated wallpapers, face unlock and a clipboard shelf
+Backdrop gives interactive animated wallpapers that react to mouse, music and touch; Glance adds camera-based unlocking, meant for convenience and weaker than Touch ID; Tendedero hangs screenshots and copied items along the top of the screen for reuse.
+- Evidence: Shown working on screen
+- Saved: 2026-11-29 - Source: https://www.instagram.com/reel/DgSp7xZS0gA/
