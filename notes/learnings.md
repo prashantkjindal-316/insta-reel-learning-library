@@ -116,3 +116,7 @@ Careful with
 - Local AI video on your own PC: needs a strong graphics card; check model licences.
 - 80/20 AI newsletter: free daily AI news.
 - Careful: Heretic removes safety refusals from local models; Maker School is a paid community with seller claims.
+
+## Update 14 Dec 2026 (second read)
+
+6 more items in your self-chat: two AI Action Letter job-search posts, two free tools by link (Reanimate skill, Phone Harness; not reviewed or installed), a Watering prompt-pack PDF (Three.js film written by Claude), and a paid GTA 6 clipping PDF advert. None was the design, front-end and back-end post; still waiting for it.

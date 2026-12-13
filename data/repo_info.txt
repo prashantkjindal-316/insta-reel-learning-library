@@ -63,3 +63,5 @@ jonnyoo/glance|Face unlock for Mac; stores the Mac password and types it.|
 deepbeepmeep/Wan2GP|Runs open video models on your own computer with an NVIDIA GPU.|
 h4ckf0r0day/obscura|Headless browser written in Rust for AI agents and scraping; runs Playwright and Puppeteer code. Scrape only where allowed.|
 debpalash/voicestudio|Local voice studio (formerly OmniVoice Studio): voice cloning, design, dubbing, dictation and transcription; AGPL-3.0, so check terms before shipping a product. Probable repo of reel DgUkOGfSGMN; its name was only given by comment.|
+NiazMorshed2007/reanimate|Free Claude skill that rebuilds any animation (link given by Nick Saraev reply); not yet reviewed or installed.|
+phone-harness/phone-harness|Free open-source tool that lets Claude Code control a phone (link given by Nick Saraev reply); not yet reviewed or installed.|
