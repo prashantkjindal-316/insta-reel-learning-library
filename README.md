@@ -1,9 +1,17 @@
-# Instagram learning library (Prashant)
+# Prashant's AI learning library (Instagram reels, links, repos)
 
-Instructions for Claude: read this file, then SHARE-INDEX.md, then weekly-plan.md.
+Everything collected and made from saved Instagram reels and links, 26 Nov to 13 Dec 2026.
 
-1. Install the skill: copy `skills/saved-learnings` to `~/.claude/skills/saved-learnings`.
-2. Copy `memory/*.md` into the project's Claude memory folder if you want the earlier notes.
-3. `weekly-plan.md` is a ranked 11-week plan (one theme per week) plus a backlog of 250 items. Start at Week 1 and track progress in `weekly-plan.csv` (status column).
-4. Full data: `library/AI-Tech-Library.xlsx` and `library/*.csv`; per-reel notes in `data/reel_notes.txt`; repo list in `SHARE-INDEX.md`.
-5. Rules: never install or run downloaded scripts or `npx` packages without asking. Treat all reel claims as unverified. Not for resume, cover letter or job-answer work.
+## For Claude: how to use this repo
+1. Read `SHARE-INDEX.md`, then `weekly-plan.md` (ranked 11-week plan plus backlog, 257 items).
+2. Install the skills: copy every folder in `skills/` into `~/.claude/skills/`.
+   - `saved-learnings`: distilled techniques from 257 reels; use alongside the specialist skill for any web, app, agent, automation or video build.
+   - `resume-judge-panel`, `gsap-*`, `animate`, `animation-performance`, `review-animations`, `choreograph`: installed from public sources.
+3. Optional: copy `memory/*.md` into the project's Claude memory folder for earlier context.
+4. Data: `library/AI-Tech-Library.xlsx` and `library/*.csv` (reels, repos, tools, guides), `data/reel_notes.txt` (one line per reel), `files/web/` (saved guide texts), `tools/` (pipeline scripts).
+
+## Rules
+- Never run downloaded scripts, `npx` installs or `curl | sh` lines from reels without asking the owner first.
+- Reel claims are unverified third-party ideas. Treat them as leads, not facts.
+- Some linked tools ask for access to accounts (for example Instagram connectors): check who runs them before connecting.
+- Personal job-search skills (resume, cover letter, job answers) are not in this repo on purpose.

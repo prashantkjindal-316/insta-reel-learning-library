@@ -8,7 +8,7 @@ metadata:
   modified: 2026-12-10T21:31:26.415Z
 ---
 
-- Instagram handle in the real Chrome profile: otc_3.16.
+- Instagram handle in the real Chrome profile: <your-instagram-handle>.
 - Local: `~/Downloads/Insta Reel Learning/` (notes/learnings.md, data/*.csv, files/, tools/).
 - Global skill (made 26 Nov 2026): `~/.claude/skills/saved-learnings/`, linked from `~/.claude/CLAUDE.md`. Add newly learned material to its references. `saved-learnings.zip` in the project folder is the claude.ai upload copy; re-zip after edits. Auto-triggering in a fresh session is untested (CLI sign-in had expired).
 - Notion (personal workspace), private page: https://app.notion.com/p/423d50162cd5815ab612f408e61fdd1c
