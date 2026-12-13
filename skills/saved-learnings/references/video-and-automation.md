@@ -1,0 +1,44 @@
+# Video, voice and automation
+
+## Video and animation
+
+- HyperFrames: free, open-source, HTML to video with an agent. Installed skills:
+  `hyperframes`, `media-use`, `reverse-any-video`, `style-sampling`.
+- OrionEdits: paid desktop editor that Claude can drive (cuts, captions, grade, mix).
+- Higgsfield: hosted AI video. Open-Generative-AI: third-party, paid key for hosted
+  models, advertises no content filters.
+- Shorts, Reels and scripts: use the `yt-*` and `ig-*` skills.
+
+- Installed for web animation: `gsap-*` skills, `animate`, `choreograph`,
+  `animation-performance`, `review-animations`. Animation styles and recipes from reels:
+  search `reels-claude-skills-animation.md`.
+
+## Cartoon channel and motion graphics (siddhantt.ai guide, saved 30 Nov 2026)
+
+- Wan2GP (github.com/deepbeepmeep/Wan2GP, via Pinokio or manual) runs open video models
+  locally; the guide expects an NVIDIA GPU, so a Mac needs a rented GPU. Not installed.
+- Keep one character consistent with a fixed style sentence plus the same seed. Ask
+  Claude once for a series bible, then weekly for five episodes of three 8 second scenes.
+- Motion graphics: script and hook first, text-to-speech voice, word timings, describe each
+  scene in plain words, add sound, render. Income figures in the guide are unproven.
+- Content for children must be marked "Made for kids", which lowers earnings.
+
+## Build ideas (Fable 5.2 letter). Prototype small, local tools only, no spend unasked
+
+1. Animated app screens: one HTML file, 15 to 20 interface cards on a light canvas, one
+   accent colour, real-looking example data, each card loops a use. Easiest first try;
+   a job-tracker theme makes a portfolio piece.
+2. Blender short entirely from code: scene, shot list, test frames, fix, render, title.
+   Quote any cloud GPU cost before renting.
+3. Browser game: one finished level with objective, win and lose screens, self play-test.
+4. History film drawn in code with its own score: check dates, label the future as
+   speculation.
+
+## Assistants and automation
+
+- Voice assistant, route A: OpenJarvis (github.com/open-jarvis/OpenJarvis) set up by
+  Claude Code, ElevenLabs voice, mail and calendar briefing. Route B: a Python and Gemini
+  repo. Both touch personal data or run third-party code: review first, require approval
+  before send, delete, buy or post, and never paste keys into chat.
+- Job pipeline in n8n (scrape, tailor, PDF, email): check site terms; a person reads and
+  sends every application.

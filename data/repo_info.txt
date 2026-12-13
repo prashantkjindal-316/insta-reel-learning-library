@@ -1,0 +1,65 @@
+# repo|what it is (own words)|on this Mac (blank = detect)
+Anil-matcha/Open-Generative-AI|Image and video generation studio that connects to many models; advertised as uncensored, so review its terms and costs.|
+DietrichGebert/ponytail|Skill that pushes a coding agent toward the smallest solution that works.|
+Graphify-Labs/graphify|Turns a codebase with its docs and schemas into a graph an agent can query.|
+Jakeschincariol/arena-skill|Skill that runs many competing answers and keeps the strongest.|Skill already available in Claude Code
+Jakeschincariol/founder-skill|Set of free Claude skills that test a business idea before launch.|
+Jakeschincariol/linkedin-agent-skill|LinkedIn content agent skill.|
+Jakeschincariol/youtube-agent-skill|Set of YouTube production skills.|Related yt skills already available
+JuliusBrussee/caveman|Makes coding agents answer tersely to save tokens; skill plus local proxy.|
+amanattar/caveman-claude-skill|Single-file terse-answer skill.|
+NVIDIA/SkillSpector|Security scanner for agent skills; useful before installing any third-party skill.|
+NousResearch/hermes-agent|Self-hosted general agent that keeps learning from use.|
+Nutlope/hallmark|Design skill that steers coding agents away from generic-looking pages.|
+Panniantong/Agent-Reach|Lets an agent read and search social and video sites; check each site's terms.|
+addyosmani/agent-skills|Engineering practice skills for coding agents.|
+affaan-m/ECC|Large bundle of agent skills, memory and security tooling; install selectively.|
+ahujasid/mcp-for-blender|Community connector that lets a model control Blender (formerly blender-mcp).|
+ai-job-search-dev/ai-job-search|Claude Code project with drafter and reviewer agents for CVs and cover letters, ATS check and job ranking.|
+anthropics/skills|Anthropic's public example skills.|
+cheaper-inference/OmniRoute|Gateway that routes one endpoint to many model providers; your prompts pass through whatever it connects to.|
+cloudflare/security-audit-skill|Multi-phase security audit skill with independent verification of findings.|
+coreyhaines31/marketingskills|Marketing skills: conversion, copy, SEO, analytics and growth.|
+elayadesign/ai-design-skills|Design skills for coding agents.|
+elementalsouls/Claude-BugHunter|Bug bounty skill bundle; use only on targets that give written permission.|
+emilkowalski/skills|Design engineering and animation skills.|animate, animation-performance, review-animations, choreograph installed 30 Nov 2026
+ethanplusai/sellbird|Open-source outreach platform run by your own agent (formerly Harvey); follow consent law.|
+garrytan/gstack|A founder's Claude Code setup of role-based commands.|
+greensock/gsap-skills|Official GSAP animation skills.|All 8 skills installed 30 Nov 2026
+heydamir/unslop|Skill that removes machine-sounding phrasing.|unslop skill already available
+heygen-com/hyperframes|Video made from HTML written by an agent.|hyperframes skills already available
+jfarcand/mirroir-mcp|Lets an agent operate a real iPhone; high risk, since it can act in any app.|
+mattpocock/skills|An engineer's everyday agent skills.|
+microsoft/autogen|Multi-agent framework; repository is archived.|
+morluto/rea|Agent tooling for reverse engineering apps and binaries; use only on software you may analyse.|
+motiondivision/motion|Animation library for React and JavaScript.|
+mvanhorn/last30days-skill|Researches a topic across recent social and web sources.|
+naughtyduk/liquidGL|Liquid glass visual effect for web pages.|
+nextlevelbuilder/ui-ux-pro-max-skill|Design guidance skill for interfaces across platforms.|
+nidhinjs/prompt-master|Skill that turns a rough idea into a ready prompt for a chosen AI tool.|
+nishant-Tiwari24/cracked|Skill collection including a three-pass resume critique.|
+obra/superpowers|Planning, testing and review workflow skills for coding agents.|Plugin already installed
+openai/codex-plugin-cc|Use Codex from Claude Code for review or delegated tasks.|
+pbakaus/impeccable|Design vocabulary and critique commands for coding agents.|
+public-apis/public-apis|Large list of free APIs.|
+sergebulaev/linkedin-skills|LinkedIn writing skills.|
+thedotmack/claude-mem|Keeps context across agent sessions; it records what the agent does, so check where data is stored.|
+upstash/context7|Feeds current library documentation to coding agents.|
+webadderallorg/Recordly|Screen recorder that makes polished demo videos.|
+wheresryan22/anatomy|Skill for interactive isometric illustrations.|
+wquguru/cicada|Live captions, translation and meeting notes app.|
+adewaskar/jarvis|Voice assistant project.|
+chroma-core/chroma|Open-source vector database.|
+confident-ai/deepeval|Test framework for language-model outputs.|
+crewAIInc/crewAI|Framework for teams of role-based agents.|
+hexgrad/kokoro|Small open text-to-speech model.|
+langchain-ai/langgraph|Framework for building agents as state graphs.|
+mem0ai/mem0|Memory layer for agents.|
+microsoft/generative-ai-for-beginners|Free course of lessons on building with generative AI.|
+openai/whisper|Open speech-to-text model.|
+truera/trulens|Evaluation and tracing for language-model apps.|
+vibrantlabsai/ragas|Scoring library for retrieval-augmented answers (formerly explodinggradients/ragas).|
+jonnyoo/glance|Face unlock for Mac; stores the Mac password and types it.|
+deepbeepmeep/Wan2GP|Runs open video models on your own computer with an NVIDIA GPU.|
+h4ckf0r0day/obscura|Headless browser written in Rust for AI agents and scraping; runs Playwright and Puppeteer code. Scrape only where allowed.|
+debpalash/voicestudio|Local voice studio (formerly OmniVoice Studio): voice cloning, design, dubbing, dictation and transcription; AGPL-3.0, so check terms before shipping a product. Probable repo of reel DgUkOGfSGMN; its name was only given by comment.|

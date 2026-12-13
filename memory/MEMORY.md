@@ -1,0 +1,3 @@
+- [Reel learning outputs](reel-learning-outputs.md) — where the 26 and 30 Nov 2026 Instagram results and library live
+- [Portfolio redesign published](portfolio-redesign-published.md) — live since 1 Dec 2026 (c24bf74); apply.py no longer runs on the live repo
+- [Portfolio page split](portfolio-page-split.md) — home + Work, IE projects, Certifications pages; edit via split_pages.py (published 12 Dec 2026, 9d53395)
