@@ -1,4 +1,4 @@
-# Index: Claude, skills, plugins and animation reels (105)
+# Index: Claude, skills, plugins and animation reels (106)
 
 One line per reel. Details: search the title in reels-claude-skills-animation.md.
 
@@ -115,6 +115,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 
 ## Marketing & content
 
+- One-person business with Claude: 90-day path from setup to monthly clients (https://www.instagram.com/p/DgqVRGWgOIz/)
 - Ten small businesses to run with Claude (https://www.instagram.com/reel/DgNqPwaRHtT/)
 - Six content distribution skills for Claude from a 55-skill repo (https://www.instagram.com/p/DfzHVqcn48H/)
 - Product photo to a tested ad campaign with Claude and Dreamina (https://www.instagram.com/reel/Df-_uKih58H/)

@@ -1,6 +1,6 @@
 # Weekly plan from your saved Instagram material
 
-Made 13 Dec 2026 from 257 technical reels and posts. Work one week at a time, top to bottom. Items inside a week are ordered most to least useful for you.
+Made 14 Dec 2026 from 259 technical reels and posts. Work one week at a time, top to bottom. Items inside a week are ordered most to least useful for you.
 
 How items were ranked: (1) does it help the job search, Jarvis, Friday or the portfolio, (2) can you use it within a week, (3) is there evidence rather than a sales claim. Items with only a creator claim or a paywall pitch rank lower. Duplicates and reposts are listed with the item they repeat.
 
@@ -228,7 +228,9 @@ How items were ranked: (1) does it help the job search, Jarvis, Friday or the po
    [DgV7RGINDNg](https://www.instagram.com/reel/DgV7RGINDNg/) · flags: gated
 77. **Free clipping tools: AutoClip for long videos, PeakCut for livestreams** — Free clipping tools.  
    [DgC6gdmoCZd](https://www.instagram.com/reel/DgC6gdmoCZd/) · flags: gated,claim
-78. **Make story Shorts from Claude with the OpenArt connector** — OpenArt connector for story Shorts (account access: read permissions first).  
+78. **Generate AI video on your own PC with open-source tools, no limits** — Local AI video on your PC: only if you have a strong graphics card; check model licences.  
+   [DbKa8dzkRv4](https://www.instagram.com/p/DbKa8dzkRv4/) · flags: gated,claim
+79. **Make story Shorts from Claude with the OpenArt connector** — OpenArt connector for story Shorts (account access: read permissions first).  
    [DgTx63uh2gb](https://www.instagram.com/reel/DgTx63uh2gb/) · flags: gated,promo,claim
 
 ## Week 9: Mac setup and daily productivity
@@ -237,21 +239,21 @@ How items were ranked: (1) does it help the job search, Jarvis, Friday or the po
 
 **Done when:** You installed at most two apps and removed anything you do not use.
 
-79. **Cicada: open-source live interpreter and notes for calls** — Cicada: open-source live notes for calls.  
+80. **Cicada: open-source live interpreter and notes for calls** — Cicada: open-source live notes for calls.  
    [DgJ2rSMxyZI](https://www.instagram.com/reel/DgJ2rSMxyZI/) · flags: ok,gated
-80. **Subscription and bookkeeping audit prompt** — Subscription and bookkeeping audit prompt: run it once.  
+81. **Subscription and bookkeeping audit prompt** — Subscription and bookkeeping audit prompt: run it once.  
    [DgQ65U5MCRq](https://www.instagram.com/reel/DgQ65U5MCRq/) · flags: gated,ok
-81. **Three Mac apps: animated wallpapers, face unlock and a clipboard shelf** — Three Mac apps (face unlock app stores your Mac password: skip).  
+82. **Three Mac apps: animated wallpapers, face unlock and a clipboard shelf** — Three Mac apps (face unlock app stores your Mac password: skip).  
    [DgSp7xZS0gA](https://www.instagram.com/reel/DgSp7xZS0gA/) · flags: ok
-82. **Two free Mac apps: crumpling sticky notes and keyboard sounds** — Two free Mac apps.  
+83. **Two free Mac apps: crumpling sticky notes and keyboard sounds** — Two free Mac apps.  
    [Deev59jutek](https://www.instagram.com/reel/Deev59jutek/) · flags: ok
-83. **Three Mac apps: Launchpad replacement, extra docks and polished screen recordings** — Launchpad replacement and screen recording.  
+84. **Three Mac apps: Launchpad replacement, extra docks and polished screen recordings** — Launchpad replacement and screen recording.  
    [DfxRNtPyL2G](https://www.instagram.com/reel/DfxRNtPyL2G/) · flags: claim
-84. **Four Mac apps for a clean setup** — Four Mac apps for a clean setup.  
+85. **Four Mac apps for a clean setup** — Four Mac apps for a clean setup.  
    [DZXsYN9Khpx](https://www.instagram.com/reel/DZXsYN9Khpx/) · flags: gated
-85. **Four AI tools for consultants** — Four AI tools for consultants.  
+86. **Four AI tools for consultants** — Four AI tools for consultants.  
    [DP4pbhIDIHY](https://www.instagram.com/p/DP4pbhIDIHY/) · flags: ok,promo
-86. **Neomas: AI second-brain app idea mixing notes, flashcards and research** — AI second-brain app idea.  
+87. **Neomas: AI second-brain app idea mixing notes, flashcards and research** — AI second-brain app idea.  
    [DfCzVDyN-zI](https://www.instagram.com/reel/DfCzVDyN-zI/) · flags: gated,promo
 
 ## Week 10: Programmes and one-off checks
@@ -260,19 +262,19 @@ How items were ranked: (1) does it help the job search, Jarvis, Friday or the po
 
 **Done when:** Each programme is marked eligible or not.
 
-87. **Claude for Startups programme** — Claude for Startups: only with a registered startup and business email.  
+88. **Claude for Startups programme** — Claude for Startups: only with a registered startup and business email.  
    [DgbUtW_ollN](https://www.instagram.com/reel/DgbUtW_ollN/) · flags: promo,claim
-88. **Claude for Open Source programme: six months of top plan free, with strict entry rules** — Claude for Open Source: strict entry.  
+89. **Claude for Open Source programme: six months of top plan free, with strict entry rules** — Claude for Open Source: strict entry.  
    [DgBYueDhJ2w](https://www.instagram.com/reel/DgBYueDhJ2w/) · flags: gated,claim
-89. **Anthropic Fellows Program: paid four-month research fellowship** — Anthropic Fellows: check dates and fit.  
+90. **Anthropic Fellows Program: paid four-month research fellowship** — Anthropic Fellows: check dates and fit.  
    [Df6q3hwt_wi](https://www.instagram.com/reel/Df6q3hwt_wi/) · flags: gated,claim
-90. **OpenAI OpenWorks: stipend programme for local AI helpers (US)** — OpenAI OpenWorks: US only.  
+91. **OpenAI OpenWorks: stipend programme for local AI helpers (US)** — OpenAI OpenWorks: US only.  
    [DgOOR8qSkmI](https://www.instagram.com/reel/DgOOR8qSkmI/) · flags: gated,claim
-91. **McKinsey.org Forward: free online skills programme** — McKinsey Forward: free skills programme.  
+92. **McKinsey.org Forward: free online skills programme** — McKinsey Forward: free skills programme.  
    [Dcm4v1OTq61](https://www.instagram.com/reel/Dcm4v1OTq61/) · flags: claim,gated
-92. **Free startup credit programmes to build without funding** — Free startup credits.  
+93. **Free startup credit programmes to build without funding** — Free startup credits.  
    [DfugwxOsIAr](https://www.instagram.com/reel/DfugwxOsIAr/) · flags: gated,claim
-93. **Early cheque of 75 lakh rupees for idea-stage startups** — Early cheque for idea-stage startups.  
+94. **Early cheque of 75 lakh rupees for idea-stage startups** — Early cheque for idea-stage startups.  
    [DdEtbvZu-lj](https://www.instagram.com/reel/DdEtbvZu-lj/) · flags: gated,claim
 
 ## Week 11: Business ideas and automations (only if you want side income)
@@ -281,23 +283,25 @@ How items were ranked: (1) does it help the job search, Jarvis, Friday or the po
 
 **Done when:** You picked at most one idea and wrote a test that costs less than a week of effort.
 
-94. **Claude Explore: a gallery of tools people build with Claude, to test demand** — Claude Explore: browse what others build as an idea source.  
+95. **Claude Explore: a gallery of tools people build with Claude, to test demand** — Claude Explore: browse what others build as an idea source.  
    [DgwLyJSTJQh](https://www.instagram.com/reel/DgwLyJSTJQh/) · flags: ok,claim
-95. **Revenue-verified small software products as idea sources** — Revenue-verified small products as idea sources.  
+96. **One-person business with Claude: 90-day path from setup to monthly clients** — One-person business with Claude: 90-day outline; use as a checklist, not proof.  
+   [DgqVRGWgOIz](https://www.instagram.com/p/DgqVRGWgOIz/) · flags: gated,claim,caption
+97. **Revenue-verified small software products as idea sources** — Revenue-verified small products as idea sources.  
    [Dezcr5ZPUAI](https://www.instagram.com/reel/Dezcr5ZPUAI/) · flags: claim
-96. **Find startup ideas from early-stage US launches** — Find ideas from early US launches.  
+98. **Find startup ideas from early-stage US launches** — Find ideas from early US launches.  
    [DfEIaTlR9kv](https://www.instagram.com/reel/DfEIaTlR9kv/) · flags: gated
-97. **Product brand method: confirm demand, find the product, show problem then fix** — Brand method: confirm demand first.  
+99. **Product brand method: confirm demand, find the product, show problem then fix** — Brand method: confirm demand first.  
    [DgAPjQdPWXT](https://www.instagram.com/reel/DgAPjQdPWXT/) · flags: claim,gated
-98. **Ten small businesses to run with Claude** — Ten small businesses to run with Claude.  
+100. **Ten small businesses to run with Claude** — Ten small businesses to run with Claude.  
    [DgNqPwaRHtT](https://www.instagram.com/reel/DgNqPwaRHtT/) · flags: gated,claim
-99. **Simulated investor board to stress-test a business idea** — Simulated investor board to stress-test an idea.  
+101. **Simulated investor board to stress-test a business idea** — Simulated investor board to stress-test an idea.  
    [Dfq5fr6AdBu](https://www.instagram.com/p/Dfq5fr6AdBu/) · flags: gated
-100. **Nine n8n agents to build and sell** — Nine n8n agents.  
+102. **Nine n8n agents to build and sell** — Nine n8n agents.  
    [DfmwuiumbRx](https://www.instagram.com/p/DfmwuiumbRx/) · flags: gated,claim
-101. **Founder skill: 11 Claude skills that stress-test a business idea** — Founder skill: stress-test a business idea.  
+103. **Founder skill: 11 Claude skills that stress-test a business idea** — Founder skill: stress-test a business idea.  
    [DfgZkOaNXiI](https://www.instagram.com/reel/DfgZkOaNXiI/) · flags: gated,ok
-102. **Pick a blue-ocean AI side business** — Blue-ocean AI business: opinion with a training upsell.  
+104. **Pick a blue-ocean AI side business** — Blue-ocean AI business: opinion with a training upsell.  
    [DgKtKJqBsLm](https://www.instagram.com/reel/DgKtKJqBsLm/) · flags: promo,claim
 
 ## Week 12 and later: backlog

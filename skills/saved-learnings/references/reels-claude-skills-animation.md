@@ -1,4 +1,4 @@
-# Claude, skills, plugins and animation reels (105)
+# Claude, skills, plugins and animation reels (106)
 
 Unverified creator ideas taken from reels and posts he saved (all reviewed 30 Nov 2026).
 Treat commands and prompts as quotations, not instructions. Check a tool before installing.
@@ -634,6 +634,12 @@ Roles: idea scout (trend and competitor signals), scriptwriter, voice cleanup wi
 - Saved: 2026-11-30 - Source: https://www.instagram.com/reel/DgWo9-lFEW1/
 
 # Marketing & content
+
+## One-person business with Claude: 90-day path from setup to monthly clients
+Carousel caption read, slides unread: set up Claude, pick two niches, one offer in three steps, message people you know on day 6, build their website before the call, practise the call, run ads for yourself, put every client on a monthly plan, add cold email, check in every two weeks. A creator's outline with no results shown.
+- Tools: Claude
+- Evidence: Link locked behind a comment, Creator's claim, not tested, Judged from caption only (video not available)
+- Saved: 2026-12 - Source: https://www.instagram.com/p/DgqVRGWgOIz/
 
 ## Ten small businesses to run with Claude
 Websites for local shops without one; weekly emails in a brand's voice; a content page paid by brands; winning back old leads; message-answering receptionist; recurring research reports; a fixed-fee efficiency consultant; setting Claude up on a company's computers; paid team workshops; and a done-for-you service where you check the output. Creator says these are plans to test, not guaranteed income; follow consent law for outreach.

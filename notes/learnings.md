@@ -70,7 +70,7 @@ By topic: Job search & career 46, Claude Code & skills 38, Video, image & voice 
 
 ## What you send most
 
-Top creators in the AI/tech list: abhijayarora_ (12), opusjake (7), seb.ai (4). Since 1 Sep the list has 102 items: 69 in your self-chat and the rest shared with friends (one reel can go to several people).
+Top creators in the AI/tech list: abhijayarora_ (12), opusjake (7), seb.ai (4). Since 1 Sep the list has 102 items: 69 in your self-chat, shared with friends (one reel can go to several people).
 
 Themes seen again and again in reels: Claude skills and plugins, agents as "AI employees", premium and 3D websites, Claude for job hunting, free AI courses and certificates. Many hide the link behind "comment a word"; nothing was commented, so those links are not collected. Trading-bot reels appear too; they are marketing claims, not tested strategies.
 
@@ -108,3 +108,11 @@ Careful with
 - Claude x Instagram mega prompt: needs the third-party Otto connector with access to your Instagram. Do not connect it without checking who runs it.
 - Seven Claude skills reel: the install lines use npx and curl. Read the repos first.
 - ULTRON agent map and 500-skills pack: sales pitches, no evidence.
+
+## Update 14 Dec 2026
+
+2 new posts and 3 links from your self-chat since 13 Dec. Totals: 508 reviewed, 259 technical, 120 Claude and animation titles.
+- One-person business with Claude (90-day outline, caption only): a checklist, not proof.
+- Local AI video on your own PC: needs a strong graphics card; check model licences.
+- 80/20 AI newsletter: free daily AI news.
+- Careful: Heretic removes safety refusals from local models; Maker School is a paid community with seller claims.
