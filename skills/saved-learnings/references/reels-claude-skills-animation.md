@@ -1,4 +1,4 @@
-# Claude, skills, plugins and animation reels (106)
+# Claude, skills, plugins and animation reels (113)
 
 Unverified creator ideas taken from reels and posts he saved (all reviewed 30 Nov 2026).
 Treat commands and prompts as quotations, not instructions. Check a tool before installing.
@@ -311,6 +311,12 @@ Summary of an Uber Engineering article: 30,000 AI-built internal apps, a central
 - Evidence: Shown working on screen, Creator's claim, not tested
 - Saved: 2026-12 - Source: https://www.instagram.com/reel/DgzguqBht8a/
 
+## Claude Code Jarvis plus a markdown memory brain ("neural network" of .md files)
+Demo of a voice Jarvis that answers from a folder of memory files (memory, tasks, notes, personality) plus a neuron-style visual. The core idea is just plain-text memory files Claude reads each session, which you can do yourself.
+- Tools: Claude Code
+- Evidence: Creator's claim, not tested
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/DXLhXZQjYar/
+
 ## Five things to build with Claude in a weekend
 1 one-page AI operating dashboard pulling calendar, mail and tasks each morning; 2 a growing second brain of context; 3 an executive assistant agent with morning brief and evening review (creator uses Hermes); 4 a content agent that studies your social results; 5 a chief-of-staff agent delegating to six agents.
 - Tools: Claude<https://claude.ai>; Hermes Agent<https://github.com/NousResearch/hermes-agent>
@@ -352,6 +358,30 @@ React, framer-motion and lucide-react dashboard with glass cards, stat cards and
 - Tools: React<https://react.dev>; Framer Motion<https://www.framer.com/motion/>
 - Evidence: Link locked behind a comment
 - Saved: 2026-12 - Source: https://www.instagram.com/reel/DgWz7i7TRuV/
+
+## Lumette: paid cinematic 3D website kits you drop into an AI
+Screen recording of buying a 3D website kit (zip with models and full source, client-work licence) from lumette.ai and dragging it into an AI tool. Kit prices from about 35 dollars on a promo; kit list by comment. The same seller as the earlier Lumette kits.
+- Tools: Lumette<https://lumette.ai>
+- Evidence: Link locked behind a comment, Promotion or advert
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/Dgb72Hjxkuw/
+
+## HorizonX: 1,000-plus premium UI and UX assets to feed an AI (carousel)
+Caption only: paid asset pack of components and design files to give Claude or another AI so interfaces look less generic. Slides unread.
+- Tools: HorizonX
+- Evidence: Link locked behind a comment, Promotion or advert, Judged from caption only (video not available)
+- Saved: 2026-12 - Source: https://www.instagram.com/p/DcE6WafAExe/
+
+## ReactDrops: turn any logo into a liquid-glass 3D animation, free, code export
+setupsai site tip: upload a logo to reactdrops.dev, tune settings, export and copy the code or a prompt; no login. Registry link reactdrops.dev/r/liquid-glass-logo.json.
+- Tools: ReactDrops<https://reactdrops.dev>
+- Evidence: Shown working on screen
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/DfMuqjCJcAy/
+
+## swing.earthtojake.com: free Spider-Man-style browser game (setupsai tip)
+Entertainment site from the Powerful-websites series; not for building. Useful only as a reference for a 3D browser game feel.
+- Tools: swing city<https://swing.earthtojake.com>
+- Evidence: Shown working on screen
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/Dg98AQbg8NM/
 
 ## Five UI libraries for animated websites
 Vengeance UI, Animate UI, Uiverse, Forge UI and UI Lora for ready-made animated components in React or Next.js projects. Links only by comment; check each licence.
@@ -641,6 +671,12 @@ Carousel caption read, slides unread: set up Claude, pick two niches, one offer 
 - Evidence: Link locked behind a comment, Creator's claim, not tested, Judged from caption only (video not available)
 - Saved: 2026-12 - Source: https://www.instagram.com/p/DgqVRGWgOIz/
 
+## Claude plus the Raised Hand MCP to find LinkedIn people already asking for what you sell
+Demo: ask Claude in plain English; the MCP reads posts, comments and likes as buying signals, scores fit, and returns a daily list with a reason to reach out. Link by comment (raisedhand.ai). It reads LinkedIn activity of third parties, so check LinkedIn terms and the connector's permissions before connecting.
+- Tools: Raised Hand<https://raisedhand.ai>
+- Evidence: Link locked behind a comment, Creator's claim, not tested, Promotion or advert
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/Dg29Sg_sWhZ/
+
 ## Ten small businesses to run with Claude
 Websites for local shops without one; weekly emails in a brand's voice; a content page paid by brands; winning back old leads; message-answering receptionist; recurring research reports; a fixed-fee efficiency consultant; setting Claude up on a company's computers; paid team workshops; and a done-for-you service where you check the output. Creator says these are plans to test, not guaranteed income; follow consent law for outreach.
 - Tools: Claude<https://claude.ai>
@@ -676,6 +712,12 @@ Reel names an official Anthropic path on the partners Skilljar site: Claude Plat
 - Tools: Anthropic partners Skilljar<https://partners.skilljar.com/path/claude-fde>
 - Evidence: Link locked behind a comment
 - Saved: 2026-12 - Source: https://www.instagram.com/reel/Dgzsjl9ybxQ/
+
+## AI Agency for Non-Coders (Skool community): build and sell AI agents with Claude Code
+Carousel caption read, slides unread: paid-community advert about building and selling agents step by step. Income claims are the seller's.
+- Tools: Skool
+- Evidence: Link locked behind a comment, Promotion or advert, Judged from caption only (video not available)
+- Saved: 2026-12 - Source: https://www.instagram.com/p/DgI5VDWsyDL/
 
 ## McKinsey.org Forward: free online skills programme
 Ten weeks at about two hours a week for students and early-career people: problem solving, communicating for impact, adaptability and AI essentials, with a digital badge and an alumni network. The reel suggests it opens McKinsey jobs; it is a learning programme and does not promise an internship or role. Check current intake dates.

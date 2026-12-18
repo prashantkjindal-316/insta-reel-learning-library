@@ -8,7 +8,7 @@
     xma: (m.xt || '').replace('SlideMessage', ''), text: m.text || '', title: m.title || '',
     buttons: m.btn || [], links: m.links,
   });
-  const self = threads.find((t) => t.title === 'YOUR NAME');
+  const self = threads.find((t) => t.title === 'Prashant Jindal');
   const keys = new Set(window.__c.map((x) => x.t.key));
   const others = threads
     .filter((t) => t !== self && (keys.has(t.key) || t.msgs.some((m) => m.from !== ME && m.links.some(window.__ext))))

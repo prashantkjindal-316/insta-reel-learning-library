@@ -1,4 +1,4 @@
-# Index: Claude, skills, plugins and animation reels (106)
+# Index: Claude, skills, plugins and animation reels (113)
 
 One line per reel. Details: search the title in reels-claude-skills-animation.md.
 
@@ -53,6 +53,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 - Claude agentic OS with an interruptible live voice mode (https://www.instagram.com/reel/DgV719VxLPr/)
 - ULTRON: one coordinator and 12 specialised agents in six departments on Claude Code (https://www.instagram.com/p/DgzApr1GPX-/)
 - Uber Vibe: AI forward-deployed engineer with a central MCP gateway (https://www.instagram.com/reel/DgzguqBht8a/)
+- Claude Code Jarvis plus a markdown memory brain ("neural network" of .md files) (https://www.instagram.com/reel/DXLhXZQjYar/)
 - Five things to build with Claude in a weekend (https://www.instagram.com/p/Del78kFM1Rq/)
 - Harvey: open-source sales agent that runs on Claude Code (https://www.instagram.com/reel/DfXhtPJvrC0/)
 - Local Claude sales agent that researches leads and writes cold emails (https://www.instagram.com/reel/Df9tLiMyoVb/)
@@ -62,6 +63,10 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 ## Web design & 3D
 
 - Admin dashboard code showcase (purple glass CRM) (https://www.instagram.com/reel/DgWz7i7TRuV/)
+- Lumette: paid cinematic 3D website kits you drop into an AI (https://www.instagram.com/reel/Dgb72Hjxkuw/)
+- HorizonX: 1,000-plus premium UI and UX assets to feed an AI (carousel) (https://www.instagram.com/p/DcE6WafAExe/)
+- ReactDrops: turn any logo into a liquid-glass 3D animation, free, code export (https://www.instagram.com/reel/DfMuqjCJcAy/)
+- swing.earthtojake.com: free Spider-Man-style browser game (setupsai tip) (https://www.instagram.com/reel/Dg98AQbg8NM/)
 - Five UI libraries for animated websites (https://www.instagram.com/reel/DeHUvApTdxT/)
 - Three UI libraries for web designers: 60fps, Uiverse and Watermelon UI (https://www.instagram.com/reel/DgUIuYshfmT/)
 - Animated AI avatar templates for a voice assistant (https://www.instagram.com/reel/DfUXP2LSU_-/)
@@ -116,6 +121,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 ## Marketing & content
 
 - One-person business with Claude: 90-day path from setup to monthly clients (https://www.instagram.com/p/DgqVRGWgOIz/)
+- Claude plus the Raised Hand MCP to find LinkedIn people already asking for what you sell (https://www.instagram.com/reel/Dg29Sg_sWhZ/)
 - Ten small businesses to run with Claude (https://www.instagram.com/reel/DgNqPwaRHtT/)
 - Six content distribution skills for Claude from a 55-skill repo (https://www.instagram.com/p/DfzHVqcn48H/)
 - Product photo to a tested ad campaign with Claude and Dreamina (https://www.instagram.com/reel/Df-_uKih58H/)
@@ -124,6 +130,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 ## Courses & learning
 
 - Anthropic Claude learning path for Forward Deployed Engineers (about 9.5 hours, free) (https://www.instagram.com/reel/Dgzsjl9ybxQ/)
+- AI Agency for Non-Coders (Skool community): build and sell AI agents with Claude Code (https://www.instagram.com/p/DgI5VDWsyDL/)
 - McKinsey.org Forward: free online skills programme (https://www.instagram.com/reel/Dcm4v1OTq61/)
 - Excel for work in five skill areas, with channels and practice sites (https://www.instagram.com/reel/DZAQacGpNUO/)
 - Eight high-demand skills, one free YouTube course each (https://www.instagram.com/reel/DObKGM1iJWF/)

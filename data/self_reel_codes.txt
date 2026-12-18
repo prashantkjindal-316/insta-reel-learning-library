@@ -315,7 +315,7 @@ DgA1N4CEzOk r 2026-11-25 me
 DgJygUBPSmS r 2026-11-25 me
 Df_huzjt-H6 r 2026-11-25 me
 DftcMwYOE1B r 2026-11-25 me
-Df9tLiMyoVb r 2026-11-25 me
+Df9tLiMyoVb r 2026-11-25 chat
 Df6X2Ymv0vC r 2026-11-25 me
 Df8YHq0tVYc r 2026-11-25 me
 DaAlzwzAT7g p 2026-11-25 me
@@ -324,7 +324,7 @@ DgLocXIsP8p r 2026-11-26 me
 DgLq_eEB8gM r 2026-11-26 me
 DgLtD5zBakh r 2026-11-26 me
 DfDY7tnJugF r 2026-11-26 me
-DgJ2rSMxyZI r 2026-11-26 me
+DgJ2rSMxyZI r 2026-11-26 chat
 DgLq5V2BY4X r 2026-11-26 me
 DgL2qwDSxmc r 2026-11-26 me
 DgFmaSWCdC9 r 2026-11-26 me
@@ -333,27 +333,27 @@ DfNjy41O_KF r 2026-11-26 me
 Df3j4nqj4JS p 2026-11-26 me
 DgC6gdmoCZd r 2026-11-26 me
 DeT_W00s5dm r 2026-11-26 me
-Dcby6TBM5ee p 2026-11-26 me
+Dcby6TBM5ee p 2026-11-26 chat
 Dfq5fr6AdBu p 2026-11-26 me
 Del5BF3s_uj p 2026-11-26 me
 DgK6dM3oViq r 2026-11-26 me
 DgHJEnslIvE p 2026-11-26 me
 DftKkuIjiJn p 2026-11-26 me
 DgLxUhNBGy2 r 2026-11-26 me
-DgOOR8qSkmI r 2026-11-26 me
+DgOOR8qSkmI r 2026-11-26 chat
 DehZdxYgN0Q p 2026-11-27 me
 DgL4IsIu-YO r 2026-11-27 me
 DfvOQXrovRZ r 2026-11-27 me
-De9aLi3gwV5 p 2026-11-27 me
+De9aLi3gwV5 p 2026-11-27 chat
 DgM13K7kg-Y p 2026-11-27 me
-DgJ1dfDBnPE r 2026-11-28 me
+DgJ1dfDBnPE r 2026-11-28 chat
 Df-H_4zpuKL p 2026-11-28 me
 Dfh-N3KxSI1 r 2026-11-28 me
 DfUXP2LSU_- r 2026-11-28 me
 DgPYT2VNMOn r 2026-11-28 me
 DfUaNIMSKca r 2026-11-28 me
 DgFw2D4jOh7 r 2026-11-28 me
-DgP1lwuzrhp r 2026-11-28 me
+DgP1lwuzrhp r 2026-11-28 chat
 DgQ65U5MCRq r 2026-11-28 me
 DfudzZazJK7 r 2026-11-28 me
 DfNolUTODxo r 2026-11-28 me
@@ -361,7 +361,7 @@ Dezcr5ZPUAI r 2026-11-28 me
 DgJncKIBPpN r 2026-11-29 me
 DetXbRjPCpF r 2026-11-29 me
 DeCZn6JMmYf r 2026-11-29 me
-DgSp7xZS0gA r 2026-11-29 me
+DgSp7xZS0gA r 2026-11-29 chat
 De2lbGjTqLK r 2026-11-29 me
 DgUkOGfSGMN r 2026-11-29 me
 DdEtbvZu-lj r 2026-11-29 me
@@ -495,14 +495,27 @@ Dgt8NKhNQbR r 2026-12 chat
 DgvDGNCtjow r 2026-12 chat
 DgsCbGBBMfP r 2026-12 chat
 DgpWOo2vn7O r 2026-12 chat
-DgwLyJSTJQh r  chat
-Deg6uabsulG r  chat
-DgzApr1GPX- p  chat
-DgzguqBht8a r  chat
-DgxNgjYE0lJ p  chat
-DfmTAIFR2lH r  chat
-DfTOf10Dtn0 r  chat
-DgmEWAkPyEp r  chat
-Dgzsjl9ybxQ r  chat
-DgqVRGWgOIz p  chat
-DbKa8dzkRv4 p  chat
+DgwLyJSTJQh r  2026-12 me
+Deg6uabsulG r  2026-12 me
+DgzApr1GPX- p  2026-12 me
+DgzguqBht8a r  2026-12 me
+DgxNgjYE0lJ p  2026-12 me
+DfmTAIFR2lH r  2026-12 me
+DfTOf10Dtn0 r  2026-12 me
+DgmEWAkPyEp r  2026-12 me
+Dgzsjl9ybxQ r  2026-12 me
+DgqVRGWgOIz p  2026-12 me
+DbKa8dzkRv4 p  2026-12 me
+Dgb72Hjxkuw r  2026-12 me
+DcE6WafAExe p  2026-12 me
+Dg29Sg_sWhZ r  2026-12 me
+DeMM_2eBHXW r  2026-12 me
+DcGMYa7tBqx r  2026-12 me
+DfMuqjCJcAy r  2026-12 me
+DgI5VDWsyDL p  2026-12 me
+DXLhXZQjYar r  2026-12 me
+Dg98AQbg8NM r  2026-12 me
+Dg7Kd3TMusv p  2026-12 me
+Dg_LJI0BEjR r  2026-12 me
+DeuvobuTfM4 r  2026-12 me
+DhBMDIGoGTL r  2026-12 me

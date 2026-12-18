@@ -2,7 +2,7 @@
 name: saved-learnings
 description: >-
   Prashant's own library of techniques distilled from the reels, guides, files and
-  repositories he saved (collected 26 Nov to 14 Dec 2026). Use this whenever he asks to build,
+  repositories he saved (collected 26 Nov to 19 Dec 2026). Use this whenever he asks to build,
   design, fix or review a website, landing page, portfolio, UI, 3D or animated page,
   app, SaaS prototype, dashboard, CRM, AI agent, RAG or eval system, automation,
   voice assistant, video or animation, or to set up Claude Code skills, plugins or
@@ -54,14 +54,14 @@ visitor should take, real proof available and a reference screenshot. Propose he
 and section order, wait for approval, build, test at 390 px and desktop, report checks
 as passed, failing or not tested. Offer 3D only if there is an object worth showing.
 
-## Reel notes (all 259 technical reels and posts, reviewed 30 Nov, 10 Dec, 13 Dec and 14 Dec 2026)
+## Reel notes (all 269 technical reels and posts, reviewed 30 Nov, 10 Dec, 13 Dec, 14 Dec and 19 Dec 2026)
 
 These are the one exception to reading a single reference: after the topic reference, search
 them by keyword and read only the matching entries.
 
 | Looking for | File in `references/` |
 |---|---|
-| Which Claude, skill, plugin, connector or animation reel exists | `reels-claude-animation-index.md` (120 titles) |
+| Which Claude, skill, plugin, connector or animation reel exists | `reels-claude-animation-index.md` (127 titles) |
 | Its steps, tools, links, prompts and evidence | `reels-claude-skills-animation.md` (search, never load whole) |
 | Any other technical reel (agents, LLMs, apps, web, media, hardware) | `reels-other-tech.md` (search) |
 | What he saved about job search (never for resume or application work) | `reels-job-search.md` |

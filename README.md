@@ -15,3 +15,5 @@ Everything collected and made from saved Instagram reels and links, 26 Nov to 13
 - Reel claims are unverified third-party ideas. Treat them as leads, not facts.
 - Some linked tools ask for access to accounts (for example Instagram connectors): check who runs them before connecting.
 - Personal job-search skills (resume, cover letter, job answers) are not in this repo on purpose.
+
+Full list of the 60 skills with descriptions: SKILLS.md

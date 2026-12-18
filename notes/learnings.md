@@ -120,3 +120,17 @@ Careful with
 ## Update 14 Dec 2026 (second read)
 
 6 more items in your self-chat: two AI Action Letter job-search posts, two free tools by link (Reanimate skill, Phone Harness; not reviewed or installed), a Watering prompt-pack PDF (Three.js film written by Claude), and a paid GTA 6 clipping PDF advert. None was the design, front-end and back-end post; still waiting for it.
+
+## Update 19 Dec 2026
+
+10 new reels and posts and 2 links from your self-chat (13 to 17 Dec). Totals: 521 reviewed, 269 technical, 127 Claude and animation titles.
+
+Useful
+- Sumit Pathak 7-day startup validation guide and the Starter Story sheet of 52 AI apps with revenue and tech stacks (saved in files/web).
+- ReactDrops: free logo animation with code export (setupsai tip).
+- A plain markdown memory folder is the real core of the Claude Code Jarvis memory demos.
+
+Careful with
+- Raised Hand MCP reads other people's LinkedIn activity: check terms and permissions first.
+- BabyLoveGrowth posts brand mentions on Reddit: risk of bans.
+- Lumette, HorizonX and Skool community are paid adverts.

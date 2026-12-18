@@ -15,6 +15,7 @@ Made 13 Dec 2026. Open weekly-plan.md first.
 | data/repo_info.txt, tool_info.txt | Repo and tool descriptions |
 | tools/*.py | Pipeline scripts (download, transcribe, notes, library build) |
 | google-recruiter-format.md, resume-judge-agent.md | Resume ideas from earlier work |
+| SKILLS.md | List of all 60 skills in skills/ |
 | skills/saved-learnings/ | The saved-learnings skill (copy into ~/.claude/skills) |
 | memory/ | Memory notes (copy into the project memory folder) |
 

@@ -1,6 +1,6 @@
 # Weekly plan from your saved Instagram material
 
-Made 14 Dec 2026 from 259 technical reels and posts. Work one week at a time, top to bottom. Items inside a week are ordered most to least useful for you.
+Made 19 Dec 2026 from 269 technical reels and posts. Work one week at a time, top to bottom. Items inside a week are ordered most to least useful for you.
 
 How items were ranked: (1) does it help the job search, Jarvis, Friday or the portfolio, (2) can you use it within a week, (3) is there evidence rather than a sales claim. Items with only a creator claim or a paywall pitch rank lower. Duplicates and reposts are listed with the item they repeat.
 
@@ -80,7 +80,9 @@ How items were ranked: (1) does it help the job search, Jarvis, Friday or the po
    [DgzguqBht8a](https://www.instagram.com/reel/DgzguqBht8a/) · flags: ok,claim
 24. **ULTRON: one coordinator and 12 specialised agents in six departments on Claude Code** — ULTRON coordinator map: compare with the one-agent playbook method; skip the trader role.  
    [DgzApr1GPX-](https://www.instagram.com/p/DgzApr1GPX-/) · flags: gated,claim,caption
-25. **Jarvis setup offered by comment** — Setup only by comment. Low priority.  
+25. **Claude Code Jarvis plus a markdown memory brain ("neural network" of .md files)** — Plain-text memory folder for Jarvis: memory, tasks, notes, personality files; copy the idea, skip the visuals.  
+   [DXLhXZQjYar](https://www.instagram.com/reel/DXLhXZQjYar/) · flags: claim
+26. **Jarvis setup offered by comment** — Setup only by comment. Low priority.  
    [DgS7qTbo0RE](https://www.instagram.com/p/DgS7qTbo0RE/) · flags: gated
 
 ## Week 3: Claude Code tune-up
@@ -89,29 +91,29 @@ How items were ranked: (1) does it help the job search, Jarvis, Friday or the po
 
 **Done when:** You have one new skill mined from your own sessions and know which three add-ons you keep.
 
-26. **Let Claude mine your past sessions to propose new skills and automations** — Ask Claude to mine your past sessions and propose skills and automations. Keep the top two.  
+27. **Let Claude mine your past sessions to propose new skills and automations** — Ask Claude to mine your past sessions and propose skills and automations. Keep the top two.  
    [DgA1N4CEzOk](https://www.instagram.com/reel/DgA1N4CEzOk/) · flags: promo,gated
-27. **Build a first agent with Claude's built-in skill creator** — Build one small agent or skill with the built-in skill creator.  
+28. **Build a first agent with Claude's built-in skill creator** — Build one small agent or skill with the built-in skill creator.  
    [DfuaROkO5ca](https://www.instagram.com/reel/DfuaROkO5ca/) · flags: ok,promo,claim
-28. **Seven open-source Claude skills said to replace a team** — Seven open-source Claude skills: read the repos; never run the npx or curl lines without checking.  
+29. **Seven open-source Claude skills said to replace a team** — Seven open-source Claude skills: read the repos; never run the npx or curl lines without checking.  
    [DgxNgjYE0lJ](https://www.instagram.com/p/DgxNgjYE0lJ/) · flags: gated,claim,promo
-29. **find-skills from Vercel Labs** — Try find-skills on a real task; read each skill before it installs.  
+30. **find-skills from Vercel Labs** — Try find-skills on a real task; read each skill before it installs.  
    [DgVQg-tsn4x](https://www.instagram.com/reel/DgVQg-tsn4x/) · flags: ok,claim
-30. **Use the strongest Claude model once to build reusable skills for cheaper models** — Use the strongest model once to write a reusable skill for cheaper models.  
+31. **Use the strongest Claude model once to build reusable skills for cheaper models** — Use the strongest model once to write a reusable skill for cheaper models.  
    [DadTEespk4f](https://www.instagram.com/reel/DadTEespk4f/) · flags: gated,claim,promo
-31. **Custom instruction that makes Claude push back like an advisor** — Add the push-back advisor instruction to a project and see if answers improve.  
+32. **Custom instruction that makes Claude push back like an advisor** — Add the push-back advisor instruction to a project and see if answers improve.  
    [DeG5wEzEpfR](https://www.instagram.com/p/DeG5wEzEpfR/) · flags: ok
-32. **prompt-master: a Claude skill that rewrites rough prompts for any AI tool** — prompt-master (zip saved): try on one messy prompt.  
+33. **prompt-master: a Claude skill that rewrites rough prompts for any AI tool** — prompt-master (zip saved): try on one messy prompt.  
    [DWeADoKiTU-](https://www.instagram.com/reel/DWeADoKiTU-/) · flags: gated,ok
-33. **Caveman skill: make Claude answer very briefly to save tokens** — Caveman: terse answers to save tokens. Try for one day.  
+34. **Caveman skill: make Claude answer very briefly to save tokens** — Caveman: terse answers to save tokens. Try for one day.  
    [DW-l9lQSFI0](https://www.instagram.com/reel/DW-l9lQSFI0/) · flags: gated,claim
-34. **Use Claude with the Superpowers skills** — Superpowers is installed: use brainstorming then plan on your next build.  
+35. **Use Claude with the Superpowers skills** — Superpowers is installed: use brainstorming then plan on your next build.  
    [DgX9Vr9yQz3](https://www.instagram.com/reel/DgX9Vr9yQz3/) · flags: ok,duplicate
-35. **Claude Code compound engineering loop with a browser testing skill** — Compound engineering loop with browser testing.  
+36. **Claude Code compound engineering loop with a browser testing skill** — Compound engineering loop with browser testing.  
    [Dfd-YdpsDuU](https://www.instagram.com/reel/Dfd-YdpsDuU/) · flags: gated,claim
-36. **Four-hour Claude Code full course (Nick Saraev, Build and Sell 2026)** — Four-hour Claude Code course: watch one hour a week.  
+37. **Four-hour Claude Code full course (Nick Saraev, Build and Sell 2026)** — Four-hour Claude Code course: watch one hour a week.  
    [DU1Ds-lkmD6](https://www.instagram.com/reel/DU1Ds-lkmD6/) · flags: promo
-37. **Obscura: headless browser for AI agents** — Obscura browser: only if a scraping task needs it.  
+38. **Obscura: headless browser for AI agents** — Obscura browser: only if a scraping task needs it.  
    [Dgok7DETe-C](https://www.instagram.com/reel/Dgok7DETe-C/) · flags: ok,claim
 
 ## Week 4: Portfolio and web polish
@@ -120,25 +122,27 @@ How items were ranked: (1) does it help the job search, Jarvis, Friday or the po
 
 **Done when:** One visible improvement is live and one new project case study is added.
 
-38. **Four-part setup so Claude websites stop looking AI-made** — Four-part setup so Claude sites stop looking AI-made. Apply to the portfolio.  
+39. **ReactDrops: turn any logo into a liquid-glass 3D animation, free, code export** — ReactDrops: turn a logo into a liquid-glass animation and copy the code for a page hero.  
+   [DfMuqjCJcAy](https://www.instagram.com/reel/DfMuqjCJcAy/) · flags: ok
+40. **Four-part setup so Claude websites stop looking AI-made** — Four-part setup so Claude sites stop looking AI-made. Apply to the portfolio.  
    [DgDaC_BjwGM](https://www.instagram.com/reel/DgDaC_BjwGM/) · flags: ok,gated
-39. **Five plugins for Claude design work** — Five design plugins. Try Hallmark or Impeccable on one page.  
+41. **Five plugins for Claude design work** — Five design plugins. Try Hallmark or Impeccable on one page.  
    [Dgdlkdcz1UP](https://www.instagram.com/reel/Dgdlkdcz1UP/) · flags: ok,gated
-40. **Impeccable: free design skill that removes AI-looking design** — Impeccable: design critique commands.  
+42. **Impeccable: free design skill that removes AI-looking design** — Impeccable: design critique commands.  
    [DgK6dM3oViq](https://www.instagram.com/reel/DgK6dM3oViq/) · flags: ok,gated
-41. **Four effects that make a website look expensive** — Four effects that make a site look expensive. Pick one.  
+43. **Four effects that make a website look expensive** — Four effects that make a site look expensive. Pick one.  
    [DgLq5V2BY4X](https://www.instagram.com/reel/DgLq5V2BY4X/) · flags: ok
-42. **Ten website effects AI will not add unless asked** — Ten effect names to use as prompt vocabulary.  
+44. **Ten website effects AI will not add unless asked** — Ten effect names to use as prompt vocabulary.  
    [DgWvb2buAua](https://www.instagram.com/reel/DgWvb2buAua/) · flags: gated
-43. **Scroll-driven three.js portfolio from a Pinterest reference and one detailed prompt** — Scroll-driven three.js portfolio from one detailed prompt. Study, do not copy.  
+45. **Scroll-driven three.js portfolio from a Pinterest reference and one detailed prompt** — Scroll-driven three.js portfolio from one detailed prompt. Study, do not copy.  
    [Df_huzjt-H6](https://www.instagram.com/reel/Df_huzjt-H6/) · flags: ok,gated
-44. **Five AI portfolio projects with tech stacks** — Five AI portfolio projects: choose one to build and add.  
+46. **Five AI portfolio projects with tech stacks** — Five AI portfolio projects: choose one to build and add.  
    [Df8oe2UEd4e](https://www.instagram.com/p/Df8oe2UEd4e/) · flags: claim,gated
-45. **Six portfolio projects with real datasets** — Six data portfolio projects: choose one.  
+47. **Six portfolio projects with real datasets** — Six data portfolio projects: choose one.  
    [Dfj9kN6js39](https://www.instagram.com/p/Dfj9kN6js39/) · flags: ok,gated
-46. **60fps.design: library of app motion and animation references** — 60fps.design motion references.  
+48. **60fps.design: library of app motion and animation references** — 60fps.design motion references.  
    [DfuutRBgbHZ](https://www.instagram.com/reel/DfuutRBgbHZ/) · flags: ok
-47. **Open-source design skill so AI landing pages do not look generic** — Open-source design skill for non-generic landing pages.  
+49. **Open-source design skill so AI landing pages do not look generic** — Open-source design skill for non-generic landing pages.  
    [DfYJGHxKsL2](https://www.instagram.com/reel/DfYJGHxKsL2/) · flags: gated,claim
 
 ## Week 5: Learn agentic AI and evals (steady, one hour a day)
@@ -147,23 +151,23 @@ How items were ranked: (1) does it help the job search, Jarvis, Friday or the po
 
 **Done when:** You finished the first CampusX lecture block and can explain RAG evals in two minutes.
 
-48. **Anthropic Claude learning path for Forward Deployed Engineers (about 9.5 hours, free)** — Anthropic free Forward Deployed Engineer path (about 9.5 hours): a good proof for AI roles.  
+50. **Anthropic Claude learning path for Forward Deployed Engineers (about 9.5 hours, free)** — Anthropic free Forward Deployed Engineer path (about 9.5 hours): a good proof for AI roles.  
    [Dgzsjl9ybxQ](https://www.instagram.com/reel/Dgzsjl9ybxQ/) · flags: gated
-49. **CampusX free YouTube channel for agentic AI** — CampusX: one lecture each night.  
+51. **CampusX free YouTube channel for agentic AI** — CampusX: one lecture each night.  
    [DgSy7Z0vHoE](https://www.instagram.com/reel/DgSy7Z0vHoE/) · flags: ok
-50. **Free AI agent learning roadmap from Anthropic material** — Free agent roadmap from Anthropic material.  
+52. **Free AI agent learning roadmap from Anthropic material** — Free agent roadmap from Anthropic material.  
    [DgM13K7kg-Y](https://www.instagram.com/p/DgM13K7kg-Y/) · flags: gated,claim
-51. **Three talks to get much better at building with AI** — Watch the three talks on building with AI.  
+53. **Three talks to get much better at building with AI** — Watch the three talks on building with AI.  
    [DeCZn6JMmYf](https://www.instagram.com/reel/DeCZn6JMmYf/) · flags: gated,ok
-52. **Ten free AI courses** — Pick two of the ten free AI courses.  
+54. **Ten free AI courses** — Pick two of the ten free AI courses.  
    [Dfsg1TLCRT0](https://www.instagram.com/p/Dfsg1TLCRT0/) · flags: ok,gated
-53. **Seven YouTube creators for learning practical AI** — Follow two of the seven creators.  
+55. **Seven YouTube creators for learning practical AI** — Follow two of the seven creators.  
    [DXyDnzeDJhN](https://www.instagram.com/p/DXyDnzeDJhN/) · flags: ok
-54. **AlphaSignal daily AI newsletter** — AlphaSignal: subscribe only if you will read it.  
+56. **AlphaSignal daily AI newsletter** — AlphaSignal: subscribe only if you will read it.  
    [Dfhzn-2Aaye](https://www.instagram.com/p/Dfhzn-2Aaye/) · flags: promo
-55. **AI certifications ranked by value for jobs** — Check which certification is worth it for your target roles.  
+57. **AI certifications ranked by value for jobs** — Check which certification is worth it for your target roles.  
    [DbbtHEiyFIA](https://www.instagram.com/reel/DbbtHEiyFIA/) · flags: claim,gated
-56. **Eight high-demand skills, one free YouTube course each** — One free course per skill: pick one skill.  
+58. **Eight high-demand skills, one free YouTube course each** — One free course per skill: pick one skill.  
    [DObKGM1iJWF](https://www.instagram.com/reel/DObKGM1iJWF/) · flags: ok,gated
 
 ## Week 6: Interviews, speaking and thinking
@@ -172,19 +176,19 @@ How items were ranked: (1) does it help the job search, Jarvis, Friday or the po
 
 **Done when:** You have three STAR answers written and one practice run recorded.
 
-57. **Five interview prompts built from the job description** — Five interview prompts built from the job description.  
+59. **Five interview prompts built from the job description** — Five interview prompts built from the job description.  
    [DW9NZ1_AgXn](https://www.instagram.com/p/DW9NZ1_AgXn/) · flags: claim,gated
-58. **Preparing for consulting case interviews** — Consulting case practice: only for consulting targets.  
+60. **Preparing for consulting case interviews** — Consulting case practice: only for consulting targets.  
    [DZfC3BhJZ4Z](https://www.instagram.com/reel/DZfC3BhJZ4Z/) · flags: gated
-59. **Claude presentation prompts built on Patrick Winston's MIT speaking method** — Presentation prompts (MIT speaking method).  
+61. **Claude presentation prompts built on Patrick Winston's MIT speaking method** — Presentation prompts (MIT speaking method).  
    [DXpQRh6jX8f](https://www.instagram.com/p/DXpQRh6jX8f/) · flags: ok
-60. **Study techniques tier list** — Study tier list: use the Feynman technique and question-answer notes.  
+62. **Study techniques tier list** — Study tier list: use the Feynman technique and question-answer notes.  
    [DfPd5znsd2t](https://www.instagram.com/p/DfPd5znsd2t/) · flags: promo
-61. **Three thinking habits from Jack Reacher** — Three thinking habits.  
+63. **Three thinking habits from Jack Reacher** — Three thinking habits.  
    [DfAy_x1sTX8](https://www.instagram.com/reel/DfAy_x1sTX8/) · flags: ok
-62. **Four prompt prefixes: devil's advocate, autopsy, red team, expose** — Devil's advocate and red-team prefixes for your own plans.  
+64. **Four prompt prefixes: devil's advocate, autopsy, red team, expose** — Devil's advocate and red-team prefixes for your own plans.  
    [DfNolUTODxo](https://www.instagram.com/reel/DfNolUTODxo/) · flags: claim,gated
-63. **Six Claude prompts for learning a topic fast** — Six prompts for learning a topic fast.  
+65. **Six Claude prompts for learning a topic fast** — Six prompts for learning a topic fast.  
    [DWGzTZikm3l](https://www.instagram.com/p/DWGzTZikm3l/) · flags: ok
 
 ## Week 7: Outreach and sales (matches your role family)
@@ -193,19 +197,19 @@ How items were ranked: (1) does it help the job search, Jarvis, Friday or the po
 
 **Done when:** You sent five personal messages using one new idea.
 
-64. **Collection of real cold emails that got replies** — Study real cold emails that got replies.  
+66. **Collection of real cold emails that got replies** — Study real cold emails that got replies.  
    [De1L-SHNbET](https://www.instagram.com/reel/De1L-SHNbET/) · flags: gated,claim
-65. **Outreach by rebuilding a local business's old website first** — Outreach by showing a rebuilt version of a business's weak page.  
+67. **Outreach by rebuilding a local business's old website first** — Outreach by showing a rebuilt version of a business's weak page.  
    [DgF_NQ3DlKu](https://www.instagram.com/reel/DgF_NQ3DlKu/) · flags: gated,claim
-66. **Sales objection handling for "I'll check with my team"** — Objection handling: I'll check with my team.  
+68. **Sales objection handling for "I'll check with my team"** — Objection handling: I'll check with my team.  
    [DgP1lwuzrhp](https://www.instagram.com/reel/DgP1lwuzrhp/) · flags: promo
-67. **Harvey: open-source sales agent that runs on Claude Code** — Open-source sales agent on Claude Code: read the design.  
+69. **Harvey: open-source sales agent that runs on Claude Code** — Open-source sales agent on Claude Code: read the design.  
    [DfXhtPJvrC0](https://www.instagram.com/reel/DfXhtPJvrC0/) · flags: ok,gated,claim
-68. **Local Claude sales agent that researches leads and writes cold emails** — Local sales agent that researches leads.  
+70. **Local Claude sales agent that researches leads and writes cold emails** — Local sales agent that researches leads.  
    [Df9tLiMyoVb](https://www.instagram.com/reel/Df9tLiMyoVb/) · flags: gated,duplicate,claim
-69. **Claude plus Vibe Prospecting connector to list HR contacts who are hiring** — Vibe Prospecting connector for HR contacts.  
+71. **Claude plus Vibe Prospecting connector to list HR contacts who are hiring** — Vibe Prospecting connector for HR contacts.  
    [DWyMRmqkfQ0](https://www.instagram.com/reel/DWyMRmqkfQ0/) · flags: gated,claim
-70. **Find a hiring manager's email from a LinkedIn job link** — Hiring-manager email finder: tool name unclear; check first.  
+72. **Find a hiring manager's email from a LinkedIn job link** — Hiring-manager email finder: tool name unclear; check first.  
    [DgZSXBjSu6v](https://www.instagram.com/reel/DgZSXBjSu6v/) · flags: claim
 
 ## Week 8: Content and video with Claude
@@ -214,23 +218,23 @@ How items were ranked: (1) does it help the job search, Jarvis, Friday or the po
 
 **Done when:** One short video or animation made end to end.
 
-71. **Free open-source agentic YouTube studio** — Free open-source YouTube studio pipeline: read the design.  
+73. **Free open-source agentic YouTube studio** — Free open-source YouTube studio pipeline: read the design.  
    [DeToMLxtdSV](https://www.instagram.com/reel/DeToMLxtdSV/) · flags: ok,claim
-72. **YouTube studio run by eight Claude agents** — Eight-agent studio: role split to borrow.  
+74. **YouTube studio run by eight Claude agents** — Eight-agent studio: role split to borrow.  
    [DgWo9-lFEW1](https://www.instagram.com/reel/DgWo9-lFEW1/) · flags: gated,claim
-73. **YouTube Agent skill: 11 Claude skills for running a channel** — YouTube agent skill (related skills already installed).  
+75. **YouTube Agent skill: 11 Claude skills for running a channel** — YouTube agent skill (related skills already installed).  
    [DfDdDI1SKTi](https://www.instagram.com/reel/DfDdDI1SKTi/) · flags: gated,claim
-74. **Claude Motion: code-based animated videos from a file** — Claude Motion: code-based animated video.  
+76. **Claude Motion: code-based animated videos from a file** — Claude Motion: code-based animated video.  
    [DgIIM29CuJu](https://www.instagram.com/reel/DgIIM29CuJu/) · flags: ok,gated
-75. **Direct a video edit in plain words, then save it as a skill** — Direct an edit in plain words, then save it as a skill.  
+77. **Direct a video edit in plain words, then save it as a skill** — Direct an edit in plain words, then save it as a skill.  
    [DgFw2D4jOh7](https://www.instagram.com/reel/DgFw2D4jOh7/) · flags: ok,gated
-76. **Six animation slash skills for Claude** — Six animation slash skills.  
+78. **Six animation slash skills for Claude** — Six animation slash skills.  
    [DgV7RGINDNg](https://www.instagram.com/reel/DgV7RGINDNg/) · flags: gated
-77. **Free clipping tools: AutoClip for long videos, PeakCut for livestreams** — Free clipping tools.  
+79. **Free clipping tools: AutoClip for long videos, PeakCut for livestreams** — Free clipping tools.  
    [DgC6gdmoCZd](https://www.instagram.com/reel/DgC6gdmoCZd/) · flags: gated,claim
-78. **Generate AI video on your own PC with open-source tools, no limits** — Local AI video on your PC: only if you have a strong graphics card; check model licences.  
+80. **Generate AI video on your own PC with open-source tools, no limits** — Local AI video on your PC: only if you have a strong graphics card; check model licences.  
    [DbKa8dzkRv4](https://www.instagram.com/p/DbKa8dzkRv4/) · flags: gated,claim
-79. **Make story Shorts from Claude with the OpenArt connector** — OpenArt connector for story Shorts (account access: read permissions first).  
+81. **Make story Shorts from Claude with the OpenArt connector** — OpenArt connector for story Shorts (account access: read permissions first).  
    [DgTx63uh2gb](https://www.instagram.com/reel/DgTx63uh2gb/) · flags: gated,promo,claim
 
 ## Week 9: Mac setup and daily productivity
@@ -239,21 +243,21 @@ How items were ranked: (1) does it help the job search, Jarvis, Friday or the po
 
 **Done when:** You installed at most two apps and removed anything you do not use.
 
-80. **Cicada: open-source live interpreter and notes for calls** — Cicada: open-source live notes for calls.  
+82. **Cicada: open-source live interpreter and notes for calls** — Cicada: open-source live notes for calls.  
    [DgJ2rSMxyZI](https://www.instagram.com/reel/DgJ2rSMxyZI/) · flags: ok,gated
-81. **Subscription and bookkeeping audit prompt** — Subscription and bookkeeping audit prompt: run it once.  
+83. **Subscription and bookkeeping audit prompt** — Subscription and bookkeeping audit prompt: run it once.  
    [DgQ65U5MCRq](https://www.instagram.com/reel/DgQ65U5MCRq/) · flags: gated,ok
-82. **Three Mac apps: animated wallpapers, face unlock and a clipboard shelf** — Three Mac apps (face unlock app stores your Mac password: skip).  
+84. **Three Mac apps: animated wallpapers, face unlock and a clipboard shelf** — Three Mac apps (face unlock app stores your Mac password: skip).  
    [DgSp7xZS0gA](https://www.instagram.com/reel/DgSp7xZS0gA/) · flags: ok
-83. **Two free Mac apps: crumpling sticky notes and keyboard sounds** — Two free Mac apps.  
+85. **Two free Mac apps: crumpling sticky notes and keyboard sounds** — Two free Mac apps.  
    [Deev59jutek](https://www.instagram.com/reel/Deev59jutek/) · flags: ok
-84. **Three Mac apps: Launchpad replacement, extra docks and polished screen recordings** — Launchpad replacement and screen recording.  
+86. **Three Mac apps: Launchpad replacement, extra docks and polished screen recordings** — Launchpad replacement and screen recording.  
    [DfxRNtPyL2G](https://www.instagram.com/reel/DfxRNtPyL2G/) · flags: claim
-85. **Four Mac apps for a clean setup** — Four Mac apps for a clean setup.  
+87. **Four Mac apps for a clean setup** — Four Mac apps for a clean setup.  
    [DZXsYN9Khpx](https://www.instagram.com/reel/DZXsYN9Khpx/) · flags: gated
-86. **Four AI tools for consultants** — Four AI tools for consultants.  
+88. **Four AI tools for consultants** — Four AI tools for consultants.  
    [DP4pbhIDIHY](https://www.instagram.com/p/DP4pbhIDIHY/) · flags: ok,promo
-87. **Neomas: AI second-brain app idea mixing notes, flashcards and research** — AI second-brain app idea.  
+89. **Neomas: AI second-brain app idea mixing notes, flashcards and research** — AI second-brain app idea.  
    [DfCzVDyN-zI](https://www.instagram.com/reel/DfCzVDyN-zI/) · flags: gated,promo
 
 ## Week 10: Programmes and one-off checks
@@ -262,19 +266,19 @@ How items were ranked: (1) does it help the job search, Jarvis, Friday or the po
 
 **Done when:** Each programme is marked eligible or not.
 
-88. **Claude for Startups programme** — Claude for Startups: only with a registered startup and business email.  
+90. **Claude for Startups programme** — Claude for Startups: only with a registered startup and business email.  
    [DgbUtW_ollN](https://www.instagram.com/reel/DgbUtW_ollN/) · flags: promo,claim
-89. **Claude for Open Source programme: six months of top plan free, with strict entry rules** — Claude for Open Source: strict entry.  
+91. **Claude for Open Source programme: six months of top plan free, with strict entry rules** — Claude for Open Source: strict entry.  
    [DgBYueDhJ2w](https://www.instagram.com/reel/DgBYueDhJ2w/) · flags: gated,claim
-90. **Anthropic Fellows Program: paid four-month research fellowship** — Anthropic Fellows: check dates and fit.  
+92. **Anthropic Fellows Program: paid four-month research fellowship** — Anthropic Fellows: check dates and fit.  
    [Df6q3hwt_wi](https://www.instagram.com/reel/Df6q3hwt_wi/) · flags: gated,claim
-91. **OpenAI OpenWorks: stipend programme for local AI helpers (US)** — OpenAI OpenWorks: US only.  
+93. **OpenAI OpenWorks: stipend programme for local AI helpers (US)** — OpenAI OpenWorks: US only.  
    [DgOOR8qSkmI](https://www.instagram.com/reel/DgOOR8qSkmI/) · flags: gated,claim
-92. **McKinsey.org Forward: free online skills programme** — McKinsey Forward: free skills programme.  
+94. **McKinsey.org Forward: free online skills programme** — McKinsey Forward: free skills programme.  
    [Dcm4v1OTq61](https://www.instagram.com/reel/Dcm4v1OTq61/) · flags: claim,gated
-93. **Free startup credit programmes to build without funding** — Free startup credits.  
+95. **Free startup credit programmes to build without funding** — Free startup credits.  
    [DfugwxOsIAr](https://www.instagram.com/reel/DfugwxOsIAr/) · flags: gated,claim
-94. **Early cheque of 75 lakh rupees for idea-stage startups** — Early cheque for idea-stage startups.  
+96. **Early cheque of 75 lakh rupees for idea-stage startups** — Early cheque for idea-stage startups.  
    [DdEtbvZu-lj](https://www.instagram.com/reel/DdEtbvZu-lj/) · flags: gated,claim
 
 ## Week 11: Business ideas and automations (only if you want side income)
@@ -283,25 +287,25 @@ How items were ranked: (1) does it help the job search, Jarvis, Friday or the po
 
 **Done when:** You picked at most one idea and wrote a test that costs less than a week of effort.
 
-95. **Claude Explore: a gallery of tools people build with Claude, to test demand** — Claude Explore: browse what others build as an idea source.  
+97. **Claude Explore: a gallery of tools people build with Claude, to test demand** — Claude Explore: browse what others build as an idea source.  
    [DgwLyJSTJQh](https://www.instagram.com/reel/DgwLyJSTJQh/) · flags: ok,claim
-96. **One-person business with Claude: 90-day path from setup to monthly clients** — One-person business with Claude: 90-day outline; use as a checklist, not proof.  
+98. **One-person business with Claude: 90-day path from setup to monthly clients** — One-person business with Claude: 90-day outline; use as a checklist, not proof.  
    [DgqVRGWgOIz](https://www.instagram.com/p/DgqVRGWgOIz/) · flags: gated,claim,caption
-97. **Revenue-verified small software products as idea sources** — Revenue-verified small products as idea sources.  
+99. **Revenue-verified small software products as idea sources** — Revenue-verified small products as idea sources.  
    [Dezcr5ZPUAI](https://www.instagram.com/reel/Dezcr5ZPUAI/) · flags: claim
-98. **Find startup ideas from early-stage US launches** — Find ideas from early US launches.  
+100. **Find startup ideas from early-stage US launches** — Find ideas from early US launches.  
    [DfEIaTlR9kv](https://www.instagram.com/reel/DfEIaTlR9kv/) · flags: gated
-99. **Product brand method: confirm demand, find the product, show problem then fix** — Brand method: confirm demand first.  
+101. **Product brand method: confirm demand, find the product, show problem then fix** — Brand method: confirm demand first.  
    [DgAPjQdPWXT](https://www.instagram.com/reel/DgAPjQdPWXT/) · flags: claim,gated
-100. **Ten small businesses to run with Claude** — Ten small businesses to run with Claude.  
+102. **Ten small businesses to run with Claude** — Ten small businesses to run with Claude.  
    [DgNqPwaRHtT](https://www.instagram.com/reel/DgNqPwaRHtT/) · flags: gated,claim
-101. **Simulated investor board to stress-test a business idea** — Simulated investor board to stress-test an idea.  
+103. **Simulated investor board to stress-test a business idea** — Simulated investor board to stress-test an idea.  
    [Dfq5fr6AdBu](https://www.instagram.com/p/Dfq5fr6AdBu/) · flags: gated
-102. **Nine n8n agents to build and sell** — Nine n8n agents.  
+104. **Nine n8n agents to build and sell** — Nine n8n agents.  
    [DfmwuiumbRx](https://www.instagram.com/p/DfmwuiumbRx/) · flags: gated,claim
-103. **Founder skill: 11 Claude skills that stress-test a business idea** — Founder skill: stress-test a business idea.  
+105. **Founder skill: 11 Claude skills that stress-test a business idea** — Founder skill: stress-test a business idea.  
    [DfgZkOaNXiI](https://www.instagram.com/reel/DfgZkOaNXiI/) · flags: gated,ok
-104. **Pick a blue-ocean AI side business** — Blue-ocean AI business: opinion with a training upsell.  
+106. **Pick a blue-ocean AI side business** — Blue-ocean AI business: opinion with a training upsell.  
    [DgKtKJqBsLm](https://www.instagram.com/reel/DgKtKJqBsLm/) · flags: promo,claim
 
 ## Week 12 and later: backlog
@@ -373,7 +377,7 @@ Not scheduled. Pick from here when a week is light. Duplicates are marked.
 - [Three YouTube videos to learn Claude (repost)](https://www.instagram.com/reel/DdC6vdzKjgL/) `DdC6vdzKjgL` (duplicate,gated)
 - [Seven fast-growing Claude skills (same list as another creator)](https://www.instagram.com/reel/DgJncKIBPpN/) `DgJncKIBPpN` (duplicate,gated)
 
-### Agents (13)
+### Agents (14)
 
 - [Codex with computer use fills job applications in your browser](https://www.instagram.com/reel/DYztSgQsRNO/) `DYztSgQsRNO` (claim,gated)
 - [Six-agent social media pipeline built around Claude](https://www.instagram.com/reel/Df4pP2EzklJ/) `Df4pP2EzklJ` (claim,promo)
@@ -388,8 +392,9 @@ Not scheduled. Pick from here when a week is light. Duplicates are marked.
 - [A founder's day run with a team of role bots](https://www.instagram.com/p/Dcby6TBM5ee/) `Dcby6TBM5ee` (promo)
 - [Three bots for conference speaking](https://www.instagram.com/p/DehZdxYgN0Q/) `DehZdxYgN0Q` (promo,gated)
 - [Avengers-themed command centre with 37 agents](https://www.instagram.com/reel/DfvOQXrovRZ/) `DfvOQXrovRZ` (gated,claim)
+- [K.A.R.A: a personal Jarvis-style AI system built in a weekend with Fable and Opus](https://www.instagram.com/reel/DeMM_2eBHXW/) `DeMM_2eBHXW` (claim)
 
-### Web design (16)
+### Web design (19)
 
 - [liquidGL: Apple-style liquid glass effect for web pages](https://www.instagram.com/reel/DeRqhMhz7WV/) `DeRqhMhz7WV` (gated)
 - [Eight inspiration and component sites for designing with AI](https://www.instagram.com/reel/Df8aEe3nEzX/) `Df8aEe3nEzX` (gated)
@@ -397,6 +402,7 @@ Not scheduled. Pick from here when a week is light. Duplicates are marked.
 - [Six design references to hand to Claude when building sites](https://www.instagram.com/reel/Df274y3AK0b/) `Df274y3AK0b` (gated)
 - [Five UI libraries for animated websites](https://www.instagram.com/reel/DeHUvApTdxT/) `DeHUvApTdxT` (gated)
 - [Admin dashboard code showcase (purple glass CRM)](https://www.instagram.com/reel/DgWz7i7TRuV/) `DgWz7i7TRuV` (gated)
+- [swing.earthtojake.com: free Spider-Man-style browser game (setupsai tip)](https://www.instagram.com/reel/Dg98AQbg8NM/) `Dg98AQbg8NM` (ok)
 - [GetLayers: copy-paste prompts and source for 3D websites](https://www.instagram.com/reel/De7qogiuoD5/) `De7qogiuoD5` (gated,promo,claim)
 - [Immersive 3D cafe site said to be made with ChatGPT](https://www.instagram.com/reel/Dd6PT4WOBLl/) `Dd6PT4WOBLl` (gated,promo,claim)
 - [Animated website stack with Claude Code](https://www.instagram.com/p/DfrFAAXsjUt/) `DfrFAAXsjUt` (promo)
@@ -406,14 +412,18 @@ Not scheduled. Pick from here when a week is light. Duplicates are marked.
 - [Making 3D heroes feel the right size, plus the GetLayers prompt library](https://www.instagram.com/reel/DfNjy41O_KF/) `DfNjy41O_KF` (gated,promo)
 - [Prompt pack for building websites with Claude](https://www.instagram.com/p/DaAlzwzAT7g/) `DaAlzwzAT7g` (promo,gated,caption)
 - [Three UI libraries for web designers: 60fps, Uiverse and Watermelon UI](https://www.instagram.com/reel/DgUIuYshfmT/) `DgUIuYshfmT` (gated,claim)
+- [Lumette: paid cinematic 3D website kits you drop into an AI](https://www.instagram.com/reel/Dgb72Hjxkuw/) `Dgb72Hjxkuw` (gated,promo)
+- [HorizonX: 1,000-plus premium UI and UX assets to feed an AI (carousel)](https://www.instagram.com/p/DcE6WafAExe/) `DcE6WafAExe` (gated,promo,caption)
 - [More animated AI avatar variants](https://www.instagram.com/reel/DfUaNIMSKca/) `DfUaNIMSKca` (duplicate,gated)
 
-### Learning (4)
+### Learning (6)
 
 - [Excel for work in five skill areas, with channels and practice sites](https://www.instagram.com/reel/DZAQacGpNUO/) `DZAQacGpNUO` (gated)
+- [How to become dangerously educated: brain games, long reads, AI tools, good company](https://www.instagram.com/reel/DcGMYa7tBqx/) `DcGMYa7tBqx` (ok)
 - [Advert for a refundable generative AI course](https://www.instagram.com/p/DaxbksRgPnE/) `DaxbksRgPnE` (promo,claim)
 - [Five AI certifications said to help get hired](https://www.instagram.com/reel/DfN8bAGvU9m/) `DfN8bAGvU9m` (gated,claim)
 - [Fifteen business books said to be recommended by well-known founders](https://www.instagram.com/reel/DgEdjwPxCv7/) `DgEdjwPxCv7` (claim)
+- [AI Agency for Non-Coders (Skool community): build and sell AI agents with Claude Code](https://www.instagram.com/p/DgI5VDWsyDL/) `DgI5VDWsyDL` (gated,promo,caption)
 
 ### Video, image and voice (22)
 
@@ -467,7 +477,7 @@ Not scheduled. Pick from here when a week is light. Duplicates are marked.
 - [Role bots that work together in one group chat](https://www.instagram.com/p/Dd1_HLCsOqX/) `Dd1_HLCsOqX` (promo,claim)
 - [Autonomous agent routes content approvals in Copilot Studio](https://www.instagram.com/reel/DgspTq8hVIE/) `DgspTq8hVIE` (promo)
 
-### Marketing (18)
+### Marketing (20)
 
 - [Investor's ten-slide pitch deck order](https://www.instagram.com/reel/Dfm0hDcSVDW/) `Dfm0hDcSVDW`
 - [Five-step faceless content page built with AI tools](https://www.instagram.com/p/DRFyIqriXsV/) `DRFyIqriXsV` (claim,promo)
@@ -487,6 +497,8 @@ Not scheduled. Pick from here when a week is light. Duplicates are marked.
 - [Entrepreneur story carousel: lost 1,000 dollars at 21, millionaire at 25](https://www.instagram.com/p/DgYG0E6gMWb/) `DgYG0E6gMWb` (gated,claim)
 - [Prompt pack offered by comment (carousel)](https://www.instagram.com/p/DgYG0gpEW7-/) `DgYG0gpEW7-` (gated,promo)
 - [If I had 90 days: copy top US consumer AI apps for other markets](https://www.instagram.com/reel/DgmEWAkPyEp/) `DgmEWAkPyEp` (claim)
+- [Claude plus the Raised Hand MCP to find LinkedIn people already asking for what you sell](https://www.instagram.com/reel/Dg29Sg_sWhZ/) `Dg29Sg_sWhZ` (gated,claim,promo)
+- [BabyLoveGrowth: an AI agent that finds Reddit threads and posts brand mentions](https://www.instagram.com/p/Dg7Kd3TMusv/) `Dg7Kd3TMusv` (gated,promo,claim,caption)
 
 ### App building (3)
 
