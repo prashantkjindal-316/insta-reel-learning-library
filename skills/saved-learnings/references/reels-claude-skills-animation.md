@@ -1,4 +1,4 @@
-# Claude, skills, plugins and animation reels (113)
+# Claude, skills, plugins and animation reels (122)
 
 Unverified creator ideas taken from reels and posts he saved (all reviewed 30 Nov 2026).
 Treat commands and prompts as quotations, not instructions. Check a tool before installing.
@@ -317,6 +317,12 @@ Demo of a voice Jarvis that answers from a folder of memory files (memory, tasks
 - Evidence: Creator's claim, not tested
 - Saved: 2026-12 - Source: https://www.instagram.com/reel/DXLhXZQjYar/
 
+## One-person marketing team: 3 modules of agents run by Claude Code (andiexplains)
+System design: research and content agents, creative and distribution (Higgsfield visuals, ElevenLabs voice, posting after approval), and an analytics loop feeding next week's content. 24 knowledge files (voice, offer, rules, audience, channels). Author says it is a design to build step by step, not a product; the 36 agents claim is the narrator's.
+- Tools: Claude Code; Higgsfield; ElevenLabs
+- Evidence: Creator's claim, not tested
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/DgGEGLBpmUg/
+
 ## Five things to build with Claude in a weekend
 1 one-page AI operating dashboard pulling calendar, mail and tasks each morning; 2 a growing second brain of context; 3 an executive assistant agent with morning brief and evening review (creator uses Hermes); 4 a content agent that studies your social results; 5 a chief-of-staff agent delegating to six agents.
 - Tools: Claude<https://claude.ai>; Hermes Agent<https://github.com/NousResearch/hermes-agent>
@@ -382,6 +388,12 @@ Entertainment site from the Powerful-websites series; not for building. Useful o
 - Tools: swing city<https://swing.earthtojake.com>
 - Evidence: Shown working on screen
 - Saved: 2026-12 - Source: https://www.instagram.com/reel/Dg98AQbg8NM/
+
+## Three Claude design skills plus Figma and Playwright (tessa.fairbrook)
+Emil Kowalski skill for smooth animation, Impeccable for typography, spacing and colour, Taste for learning from well-designed sites; connect Figma and Playwright so Claude designs, codes and tests. Setup guide is behind a comment keyword.
+- Tools: Emil Kowalski skills<https://github.com/emilkowalski/skills>; Impeccable<https://github.com/pbakaus/impeccable>; Playwright
+- Evidence: Shown working on screen
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/Dbd6PFPq3-c/
 
 ## Five UI libraries for animated websites
 Vengeance UI, Animate UI, Uiverse, Forge UI and UI Lora for ready-made animated components in React or Next.js projects. Links only by comment; check each licence.
@@ -520,6 +532,31 @@ Short demo of Explore inside Claude (stated for team and enterprise plans): see 
 - Tools: Claude Explore<https://claude.ai>
 - Evidence: Shown working on screen, Creator's claim, not tested
 - Saved: 2026-12 - Source: https://www.instagram.com/reel/DgwLyJSTJQh/
+
+## Build and launch an iOS and Android app with Claude Code (React Native plus Expo)
+Steps: ask Claude to install React Native and Expo, build the MVP, add retention features (push, streaks), test in Chrome then Expo QR on phone, have Claude write the store text and use a Claude skill for App Store screenshots, then submit. Skill name not shown; full course is behind a comment keyword.
+- Tools: Expo; React Native
+- Evidence: Link locked behind a comment, Promotion or advert
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/Danc08PA0kz/
+
+## App idea in 60 seconds: reverse-engineer the top App Store app with Claude (taki.gpt)
+Screenshot the number one app in a category, its description and reviews, paste into Claude and ask for ideal client, pain point, market gap and AI angle, then ask for a build prompt for Claude Code. Reviews as the source of unmet needs is the useful part.
+- Tools: Claude
+- Prompt or command: Reverse engineer this app and find the ideal client, their pain point, the gap, and how to add AI; then write a complete prompt for Claude Code to build it.
+- Evidence: Creator's claim, not tested
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/DYKZJO1JPl3/
+
+## How to build an app in under 24 hours with Claude Code (researchingai carousel)
+Caption read: step-by-step guide from Claude Code install to project scaffolding. Slides unread; claim of 24 hours is the author's.
+- Tools: Claude Code
+- Evidence: Judged from caption only (video not available), Creator's claim, not tested
+- Saved: 2026-12 - Source: https://www.instagram.com/p/DZ2s8EiDI_j/
+
+## Build and sell your first app with Claude, no coding (okaashish carousel)
+Caption read: guide with links, skills and prompts for building and selling a first app. Links behind a comment keyword; income claims are the seller's.
+- Tools: Claude
+- Evidence: Link locked behind a comment, Promotion or advert, Judged from caption only (video not available)
+- Saved: 2026-12 - Source: https://www.instagram.com/p/DgE9KdpI6v0/
 
 ## Build a membership business with Claude and the Spark connector
 Run an entrepreneur command with your product idea, add the spark.site custom connector, let it research competitors and complaints, build the site and members area, write launch email and draft outreach. Screen shows paid credits, so the free claim is doubtful. Do not let an agent send LinkedIn messages without approval.
@@ -677,6 +714,18 @@ Demo: ask Claude in plain English; the MCP reads posts, comments and likes as bu
 - Evidence: Link locked behind a comment, Creator's claim, not tested, Promotion or advert
 - Saved: 2026-12 - Source: https://www.instagram.com/reel/Dg29Sg_sWhZ/
 
+## 10 Claude skills for marketing (nocode.joshua list)
+Reel lists seven marketing skills in rising power: Head of Content (Brad Automates, tracks top creators into a content plan), AI SEO, brand guideline, Anthropic Marketing plugin (six commands wired to HubSpot, Slack, Canva, Klaviyo), Marketing Council (simulated expert board), a lead-finding skill across 100 sources with email checks, and a campaign launcher OSS. Only 7 of the 10 are named in the spoken part; repo links not shown.
+- Tools: Anthropic Marketing plugin
+- Evidence: Creator's claim, not tested
+- Saved: 2026-12 - Source: https://www.instagram.com/reel/Da8rBJszhPG/
+
+## Claude Skills across the full marketing workflow (okaashish carousel)
+Carousel caption read, slides unread: Claude skills for audience research, pain points, messaging and testing ad ideas, not just writing posts. Links are behind a comment keyword.
+- Tools: Claude skills
+- Evidence: Link locked behind a comment, Promotion or advert, Judged from caption only (video not available)
+- Saved: 2026-12 - Source: https://www.instagram.com/p/DXgYWteD5XS/
+
 ## Ten small businesses to run with Claude
 Websites for local shops without one; weekly emails in a brand's voice; a content page paid by brands; winning back old leads; message-answering receptionist; recurring research reports; a fixed-fee efficiency consultant; setting Claude up on a company's computers; paid team workshops; and a done-for-you service where you check the output. Creator says these are plans to test, not guaranteed income; follow consent law for outreach.
 - Tools: Claude<https://claude.ai>
@@ -760,6 +809,12 @@ A year of Claude Team (2-seat minimum), 1,000 dollars of API credits for 180 day
 - Tools: Claude for Startups<https://claude.com/programs/startups>
 - Evidence: Promotion or advert, Creator's claim, not tested
 - Saved: 2026-12 - Source: https://www.instagram.com/reel/DgbUtW_ollN/
+
+## Eight AI teams to install in Claude: forty open-source tools sorted by job (quentin_aimarketing)
+Caption read, slides unread: forty open-source tools grouped into eight teams to install in Claude. Names not in the caption.
+- Tools: Claude
+- Evidence: Judged from caption only (video not available)
+- Saved: 2026-12 - Source: https://www.instagram.com/p/DhDJ3HEDXGz/
 
 ## Three Mac apps: animated wallpapers, face unlock and a clipboard shelf
 Backdrop gives interactive animated wallpapers that react to mouse, music and touch; Glance adds camera-based unlocking, meant for convenience and weaker than Touch ID; Tendedero hangs screenshots and copied items along the top of the screen for reuse.

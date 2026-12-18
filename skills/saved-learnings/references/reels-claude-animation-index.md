@@ -1,4 +1,4 @@
-# Index: Claude, skills, plugins and animation reels (113)
+# Index: Claude, skills, plugins and animation reels (122)
 
 One line per reel. Details: search the title in reels-claude-skills-animation.md.
 
@@ -54,6 +54,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 - ULTRON: one coordinator and 12 specialised agents in six departments on Claude Code (https://www.instagram.com/p/DgzApr1GPX-/)
 - Uber Vibe: AI forward-deployed engineer with a central MCP gateway (https://www.instagram.com/reel/DgzguqBht8a/)
 - Claude Code Jarvis plus a markdown memory brain ("neural network" of .md files) (https://www.instagram.com/reel/DXLhXZQjYar/)
+- One-person marketing team: 3 modules of agents run by Claude Code (andiexplains) (https://www.instagram.com/reel/DgGEGLBpmUg/)
 - Five things to build with Claude in a weekend (https://www.instagram.com/p/Del78kFM1Rq/)
 - Harvey: open-source sales agent that runs on Claude Code (https://www.instagram.com/reel/DfXhtPJvrC0/)
 - Local Claude sales agent that researches leads and writes cold emails (https://www.instagram.com/reel/Df9tLiMyoVb/)
@@ -67,6 +68,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 - HorizonX: 1,000-plus premium UI and UX assets to feed an AI (carousel) (https://www.instagram.com/p/DcE6WafAExe/)
 - ReactDrops: turn any logo into a liquid-glass 3D animation, free, code export (https://www.instagram.com/reel/DfMuqjCJcAy/)
 - swing.earthtojake.com: free Spider-Man-style browser game (setupsai tip) (https://www.instagram.com/reel/Dg98AQbg8NM/)
+- Three Claude design skills plus Figma and Playwright (tessa.fairbrook) (https://www.instagram.com/reel/Dbd6PFPq3-c/)
 - Five UI libraries for animated websites (https://www.instagram.com/reel/DeHUvApTdxT/)
 - Three UI libraries for web designers: 60fps, Uiverse and Watermelon UI (https://www.instagram.com/reel/DgUIuYshfmT/)
 - Animated AI avatar templates for a voice assistant (https://www.instagram.com/reel/DfUXP2LSU_-/)
@@ -91,6 +93,10 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 ## App building & vibe coding
 
 - Claude Explore: a gallery of tools people build with Claude, to test demand (https://www.instagram.com/reel/DgwLyJSTJQh/)
+- Build and launch an iOS and Android app with Claude Code (React Native plus Expo) (https://www.instagram.com/reel/Danc08PA0kz/)
+- App idea in 60 seconds: reverse-engineer the top App Store app with Claude (taki.gpt) (https://www.instagram.com/reel/DYKZJO1JPl3/)
+- How to build an app in under 24 hours with Claude Code (researchingai carousel) (https://www.instagram.com/p/DZ2s8EiDI_j/)
+- Build and sell your first app with Claude, no coding (okaashish carousel) (https://www.instagram.com/p/DgE9KdpI6v0/)
 - Build a membership business with Claude and the Spark connector (https://www.instagram.com/reel/DgII1g2hWRA/)
 
 ## Video, image & voice
@@ -122,6 +128,8 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 
 - One-person business with Claude: 90-day path from setup to monthly clients (https://www.instagram.com/p/DgqVRGWgOIz/)
 - Claude plus the Raised Hand MCP to find LinkedIn people already asking for what you sell (https://www.instagram.com/reel/Dg29Sg_sWhZ/)
+- 10 Claude skills for marketing (nocode.joshua list) (https://www.instagram.com/reel/Da8rBJszhPG/)
+- Claude Skills across the full marketing workflow (okaashish carousel) (https://www.instagram.com/p/DXgYWteD5XS/)
 - Ten small businesses to run with Claude (https://www.instagram.com/reel/DgNqPwaRHtT/)
 - Six content distribution skills for Claude from a 55-skill repo (https://www.instagram.com/p/DfzHVqcn48H/)
 - Product photo to a tested ad campaign with Claude and Dreamina (https://www.instagram.com/reel/Df-_uKih58H/)
@@ -143,4 +151,5 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 ## AI tools & apps
 
 - Claude for Startups programme (https://www.instagram.com/reel/DgbUtW_ollN/)
+- Eight AI teams to install in Claude: forty open-source tools sorted by job (quentin_aimarketing) (https://www.instagram.com/p/DhDJ3HEDXGz/)
 - Three Mac apps: animated wallpapers, face unlock and a clipboard shelf (https://www.instagram.com/reel/DgSp7xZS0gA/)

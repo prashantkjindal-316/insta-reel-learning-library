@@ -1,16 +1,16 @@
 Tool,Link,What it is,Times seen,Topics,Link check,Page title when checked,Reel links
-Claude,https://claude.ai,"Anthropic's AI assistant; web, desktop and phone apps with connectors and skills.",39,"Marketing & content, Automation & workflows, Job search & career, AI agents, Web design & 3D, Video, image & voice, Claude Code & skills",Site blocks automatic checks,Just a moment...,"https://www.instagram.com/p/DgqVRGWgOIz/
+Claude,https://claude.ai,"Anthropic's AI assistant; web, desktop and phone apps with connectors and skills.",42,"Marketing & content, App building & vibe coding, AI tools & apps, Automation & workflows, Job search & career, AI agents, Web design & 3D, Video, image & voice, Claude Code & skills",Site blocks automatic checks,Just a moment...,"https://www.instagram.com/p/DgqVRGWgOIz/
+https://www.instagram.com/reel/DYKZJO1JPl3/
+https://www.instagram.com/p/DgE9KdpI6v0/
+https://www.instagram.com/p/DhDJ3HEDXGz/
 https://www.instagram.com/reel/DgWo9-lFEW1/
-https://www.instagram.com/reel/DgSGrVtM6ht/
-https://www.instagram.com/reel/Db_vqLaSGb1/
-https://www.instagram.com/reel/DgNqPwaRHtT/
-https://www.instagram.com/p/Del78kFM1Rq/"
-Claude Code,https://claude.com/claude-code,"Anthropic's coding agent that works in your terminal, editor or desktop app.",11,"AI agents, Video, image & voice, Web design & 3D, Marketing & content, Claude Code & skills",Opens,Claude Code by Anthropic | AI coding agent and assistant,"https://www.instagram.com/reel/DgV719VxLPr/
+https://www.instagram.com/reel/DgSGrVtM6ht/"
+Claude Code,https://claude.com/claude-code,"Anthropic's coding agent that works in your terminal, editor or desktop app.",13,"AI agents, App building & vibe coding, Video, image & voice, Web design & 3D, Marketing & content, Claude Code & skills",Opens,Claude Code by Anthropic | AI coding agent and assistant,"https://www.instagram.com/reel/DgV719VxLPr/
 https://www.instagram.com/p/DgzApr1GPX-/
 https://www.instagram.com/reel/DXLhXZQjYar/
-https://www.instagram.com/reel/DgLtEXyzWAF/
-https://www.instagram.com/reel/DgL2qwDSxmc/
-https://www.instagram.com/reel/DgF_NQ3DlKu/"
+https://www.instagram.com/reel/DgGEGLBpmUg/
+https://www.instagram.com/p/DZ2s8EiDI_j/
+https://www.instagram.com/reel/DgLtEXyzWAF/"
 ChatGPT,https://chatgpt.com,OpenAI's AI assistant.,8,"Video, image & voice, Job search & career, LLM engineering, RAG & evals, Marketing & content, AI tools & apps",Opens,ChatGPT,"https://www.instagram.com/reel/Dfr0Cw7DRMh/
 https://www.instagram.com/reel/DaptFjjveza/
 https://www.instagram.com/reel/DUpXIlADTc2/
@@ -23,34 +23,41 @@ https://www.instagram.com/reel/DgFw2D4jOh7/
 https://www.instagram.com/reel/DgL4IsIu-YO/
 https://www.instagram.com/reel/DgLtEXyzWAF/
 https://www.instagram.com/p/DfyCpo9Cict/"
+Claude Skills,https://claude.ai,Skills are folders with a SKILL.md file that teach Claude a repeatable task; upload as a zip or place in ~/.claude/skills.,6,"Marketing & content, Video, image & voice, Claude Code & skills",Site blocks automatic checks,Just a moment...,"https://www.instagram.com/p/DXgYWteD5XS/
+https://www.instagram.com/reel/DfDdDI1SKTi/
+https://www.instagram.com/reel/DadTEespk4f/
+https://www.instagram.com/reel/Daa7G8ohmVl/
+https://www.instagram.com/reel/DW-l9lQSFI0/
+https://www.instagram.com/reel/DWeADoKiTU-/"
+Impeccable,https://github.com/pbakaus/impeccable,Design vocabulary and critique commands for coding agents.,6,"Web design & 3D, Claude Code & skills",Opens,,"https://www.instagram.com/reel/Dbd6PFPq3-c/
+https://www.instagram.com/reel/DgLocXIsP8p/
+https://www.instagram.com/reel/DgK6dM3oViq/
+https://www.instagram.com/reel/DgDaC_BjwGM/
+https://www.instagram.com/p/DfyCpo9Cict/
+https://www.instagram.com/reel/DfiiiUztWcg/"
 Ponytail,https://github.com/DietrichGebert/ponytail,Skill that pushes a coding agent toward the smallest solution that works.,6,Claude Code & skills,Opens,,"https://www.instagram.com/reel/DgLocXIsP8p/
 https://www.instagram.com/reel/Dfdj1ukODK_/
 https://www.instagram.com/p/DfyCpo9Cict/
 https://www.instagram.com/reel/Dfpft-xO0GU/
 https://www.instagram.com/reel/DfiiiUztWcg/
 https://www.instagram.com/reel/DdlYJZEzGhn/"
-Claude Skills,https://claude.ai,Skills are folders with a SKILL.md file that teach Claude a repeatable task; upload as a zip or place in ~/.claude/skills.,5,"Video, image & voice, Claude Code & skills",Site blocks automatic checks,Just a moment...,"https://www.instagram.com/reel/DfDdDI1SKTi/
-https://www.instagram.com/reel/DadTEespk4f/
-https://www.instagram.com/reel/Daa7G8ohmVl/
-https://www.instagram.com/reel/DW-l9lQSFI0/
-https://www.instagram.com/reel/DWeADoKiTU-/"
-Impeccable,https://github.com/pbakaus/impeccable,Design vocabulary and critique commands for coding agents.,5,"Claude Code & skills, Web design & 3D",Opens,,"https://www.instagram.com/reel/DgLocXIsP8p/
-https://www.instagram.com/reel/DgK6dM3oViq/
-https://www.instagram.com/reel/DgDaC_BjwGM/
-https://www.instagram.com/p/DfyCpo9Cict/
-https://www.instagram.com/reel/DfiiiUztWcg/"
+ElevenLabs,https://elevenlabs.io,AI voice generation and voice agents.,5,"AI agents, Automation & workflows, Video, image & voice, Marketing & content",Opens,Free AI Voice Generator & Voice Agents Platform | ElevenLabs,"https://www.instagram.com/reel/DgGEGLBpmUg/
+https://www.instagram.com/reel/DgWo9-lFEW1/
+https://www.instagram.com/p/DgHJEnslIvE/
+https://www.instagram.com/p/Ddt1mpMsjXz/
+https://www.instagram.com/p/DRFyIqriXsV/"
 Apify,https://apify.com,Marketplace of ready-made web scrapers; usable from Claude through its connector. Paid usage.,4,"Marketing & content, Job search & career",Opens,Apify: Marketplace of ready-to-run tools for AI,"https://www.instagram.com/reel/DZtSFvsuyRb/
 https://www.instagram.com/p/DVuArztCUKE/
 https://www.instagram.com/reel/DVKaFjCjSos/
 https://www.instagram.com/reel/DVqV0aCEg1n/"
-ElevenLabs,https://elevenlabs.io,AI voice generation and voice agents.,4,"Automation & workflows, Video, image & voice, Marketing & content",Opens,Free AI Voice Generator & Voice Agents Platform | ElevenLabs,"https://www.instagram.com/reel/DgWo9-lFEW1/
-https://www.instagram.com/p/DgHJEnslIvE/
-https://www.instagram.com/p/Ddt1mpMsjXz/
-https://www.instagram.com/p/DRFyIqriXsV/"
 Hallmark,https://github.com/Nutlope/hallmark,Design skill that steers coding agents away from generic-looking pages.,4,Claude Code & skills,Opens,,"https://www.instagram.com/reel/Dgdlkdcz1UP/
 https://www.instagram.com/reel/DgJncKIBPpN/
 https://www.instagram.com/reel/DgLocXIsP8p/
 https://www.instagram.com/reel/DfiiiUztWcg/"
+Playwright,https://playwright.dev,,4,"Web design & 3D, Claude Code & skills",Opens,Fast and reliable end-to-end testing for modern web apps | Playwright,"https://www.instagram.com/reel/Dbd6PFPq3-c/
+https://www.instagram.com/reel/DgDaC_BjwGM/
+https://www.instagram.com/reel/Dfd-YdpsDuU/
+https://www.instagram.com/reel/DfSKSKUNroJ/"
 Superpowers,https://github.com/obra/superpowers,"Planning, testing and review workflow skills for coding agents.",4,Claude Code & skills,Opens,,"https://www.instagram.com/reel/DgX9Vr9yQz3/
 https://www.instagram.com/reel/DgK70ReI8Ku/
 https://www.instagram.com/p/DfyCpo9Cict/
@@ -67,6 +74,9 @@ https://www.instagram.com/p/Ddq9hQIgO4T/"
 Graphify,https://github.com/Graphify-Labs/graphify,Turns a codebase with its docs and schemas into a graph an agent can query.,3,Claude Code & skills,Opens,,"https://www.instagram.com/p/DfyCpo9Cict/
 https://www.instagram.com/reel/DfiiiUztWcg/
 https://www.instagram.com/reel/DdlYJZEzGhn/"
+Higgsfield,https://higgsfield.ai,,3,"AI agents, Web design & 3D, Video, image & voice",Opens,Higgsfield AI — AI-native creative suite,"https://www.instagram.com/reel/DgGEGLBpmUg/
+https://www.instagram.com/reel/DgL2qwDSxmc/
+https://www.instagram.com/reel/Dfj2x4OtoWI/"
 LinkedIn,https://www.linkedin.com/jobs/,,3,Job search & career,Site blocks automatic checks,,"https://www.instagram.com/p/DeAyc1PCV8Z/
 https://www.instagram.com/reel/DYCvu95NZMd/
 https://www.instagram.com/reel/DR9KXQ-kWMW/"
@@ -79,9 +89,6 @@ https://www.instagram.com/reel/DfiiiUztWcg/"
 OmniRoute,https://github.com/diegosouzapw/OmniRoute,,3,Claude Code & skills,Opens,,"https://www.instagram.com/reel/Dfdj1ukODK_/
 https://www.instagram.com/reel/Dd2StfQvPij/
 https://www.instagram.com/reel/DdlYJZEzGhn/"
-Playwright,https://playwright.dev,,3,"Web design & 3D, Claude Code & skills",Opens,Fast and reliable end-to-end testing for modern web apps | Playwright,"https://www.instagram.com/reel/DgDaC_BjwGM/
-https://www.instagram.com/reel/Dfd-YdpsDuU/
-https://www.instagram.com/reel/DfSKSKUNroJ/"
 Randstad,https://www.randstad.com,,3,Job search & career,Opens,The global leader in the HR services industry | Randstad,"https://www.instagram.com/reel/DXYt-ZpiC_U/
 https://www.instagram.com/reel/DXHYEcNk0La/
 https://www.instagram.com/reel/DXEaxOEDwhs/"
@@ -108,6 +115,8 @@ caveman,https://github.com/JuliusBrussee/caveman,"Skill, plugin and local proxy 
 https://www.instagram.com/reel/DW-l9lQSFI0/"
 claude-mem,https://github.com/thedotmack/claude-mem,"Keeps context across agent sessions; it records what the agent does, so check where data is stored.",2,Claude Code & skills,Opens,,"https://www.instagram.com/p/DfyCpo9Cict/
 https://www.instagram.com/reel/Dd2StfQvPij/"
+Emil Kowalski skills,https://github.com/emilkowalski/skills,Design engineering and animation skills.,2,Web design & 3D,Opens,,"https://www.instagram.com/reel/Dbd6PFPq3-c/
+https://www.instagram.com/reel/DgDaC_BjwGM/"
 Gamma,https://gamma.app,Creates presentations and pages from a prompt.,2,AI tools & apps,Site blocks automatic checks,,"https://www.instagram.com/reel/DdkIWyVSy0_/
 https://www.instagram.com/p/DP4pbhIDIHY/"
 GetLayers,https://getlayers.ai,,2,Web design & 3D,Opens,"GetLayers AI — Cinematic AI sites, made easy","https://www.instagram.com/reel/DfNjy41O_KF/
@@ -126,8 +135,6 @@ Harvey,https://github.com/ethanplusai/harvey,,2,AI agents,Opens,,"https://www.in
 https://www.instagram.com/reel/Df9tLiMyoVb/"
 Hermes Agent,https://github.com/NousResearch/hermes-agent,Self-hosted general agent that keeps learning from use.,2,AI agents,Opens,,"https://www.instagram.com/p/Del78kFM1Rq/
 https://www.instagram.com/p/Del5BF3s_uj/"
-Higgsfield,https://higgsfield.ai,,2,"Web design & 3D, Video, image & voice",Opens,Higgsfield AI — AI-native creative suite,"https://www.instagram.com/reel/DgL2qwDSxmc/
-https://www.instagram.com/reel/Dfj2x4OtoWI/"
 Himalayas,https://himalayas.app,,2,Job search & career,Opens,Remote Job Board and Free AI Job Search Tools | Himalayas,"https://www.instagram.com/reel/DdHlRnHtPtA/
 https://www.instagram.com/reel/DdHxCieSBZJ/"
 Hiring Cafe,https://hiring.cafe,,2,Job search & career,Site blocks automatic checks,Just a moment...,"https://www.instagram.com/reel/DdHlRnHtPtA/
@@ -179,6 +186,7 @@ Amazon Associates,https://affiliate-program.amazon.com,,1,"Video, image & voice"
 Animate UI,https://animate-ui.com,Animated React components.,1,Web design & 3D,Opens,Animate UI - Animated primitives for React,https://www.instagram.com/reel/DeHUvApTdxT/
 Anki,https://apps.ankiweb.net,,1,AI tools & apps,Opens,"Anki - powerful, intelligent flashcards",https://www.instagram.com/reel/DfCzVDyN-zI/
 Anthropic careers,https://www.anthropic.com/careers,,1,Courses & learning,Opens,Careers \ Anthropic,https://www.instagram.com/reel/Df6q3hwt_wi/
+Anthropic Marketing plugin,,,1,Marketing & content,No link shown,,https://www.instagram.com/reel/Da8rBJszhPG/
 Anthropic partners Skilljar,https://partners.skilljar.com/path/claude-fde,,1,Courses & learning,,,https://www.instagram.com/reel/Dgzsjl9ybxQ/
 Apify API tokens,https://console.apify.com/settings/integrations,Page where the Apify API token is created.,1,Job search & career,Opens,Apify Console,https://www.instagram.com/reel/DVqV0aCEg1n/
 Apollo,https://www.apollo.io,Sales contact database and outreach tool.,1,Job search & career,Opens,The AI GTM System for Go-to-Market Teams | Apollo,https://www.instagram.com/reel/DVKaFjCjSos/
@@ -258,7 +266,6 @@ Dubai Careers,https://dubaicareers.ae,,1,Job search & career,Opens,الرئيس�
 ECC,https://github.com/affaan-m/ECC,"Large bundle of agent skills, memory and security tooling; install selectively.",1,Claude Code & skills,Opens,,https://www.instagram.com/reel/DgLocXIsP8p/
 Elements of AI,https://www.elementsofai.com,,1,Courses & learning,Opens,A free online introduction to artificial intelligence for non-experts,https://www.instagram.com/p/Dfsg1TLCRT0/
 Emergent,https://emergent.sh,,1,AI tools & apps,Opens,Emergent | Vibe Code Web & Mobile Apps in Minutes with AI,https://www.instagram.com/reel/DdkIWyVSy0_/
-Emil Kowalski skills,https://github.com/emilkowalski/skills,Design engineering and animation skills.,1,Web design & 3D,Opens,,https://www.instagram.com/reel/DgDaC_BjwGM/
 Eney,https://eney.ai,,1,AI tools & apps,Opens,A proactive AI assistant for Mac and iPhone — Eney,https://www.instagram.com/reel/DgIxcG1HDvo/
 English Jobs in France,https://englishjobs.fr,,1,Job search & career,Opens,English-speaking jobs in France,https://www.instagram.com/reel/DYCvu95NZMd/
 ESM careers,https://www.esm.europa.eu/careers,,1,Job search & career,Opens,Work with us | European Stability Mechanism,https://www.instagram.com/reel/DboNz-LNXFa/
@@ -267,6 +274,7 @@ Etsy,https://www.etsy.com,,1,Marketing & content,,,https://www.instagram.com/ree
 Europe Remotely,https://europeremotely.com,,1,Job search & career,Site blocks automatic checks,,https://www.instagram.com/reel/DV_KxfeEbsS/
 Excel Practice Online,https://excel-practice-online.com,,1,Courses & learning,Opens,Excel Practice Online | Free Excel Exercises,https://www.instagram.com/reel/DZAQacGpNUO/
 ExcelIsFun,https://www.youtube.com/@excelisfun,,1,Courses & learning,Opens,excelisfun - YouTube,https://www.instagram.com/reel/DZAQacGpNUO/
+Expo,,,1,App building & vibe coding,No link shown,,https://www.instagram.com/reel/Danc08PA0kz/
 ExtraDoc,,,1,AI tools & apps,No link shown,,https://www.instagram.com/reel/DfxRNtPyL2G/
 Figma MCP,https://help.figma.com/hc/en-us/articles/32132100833559,,1,Web design & 3D,Opens,Guide to the Figma MCP server – Figma Learn - Help Center,https://www.instagram.com/reel/DgDaC_BjwGM/
 Find a job,https://findajob.dwp.gov.uk,,1,Job search & career,Did not open,,https://www.instagram.com/reel/DcEkQtrx-yN/
@@ -411,6 +419,7 @@ Raised Hand,https://raisedhand.ai,,1,Marketing & content,,,https://www.instagram
 Randstad India,https://www.randstad.in,,1,Job search & career,Opens,Randstad India | Leading Specialist Recruitment Agency,https://www.instagram.com/reel/Dcnccv4JyYz/
 REA,https://github.com/morluto/rea,Agent tooling for reverse engineering apps and binaries; use only on software you may analyse.,1,Developer tools & GitHub,Opens,,https://www.instagram.com/reel/DgLxUhNBGy2/
 React,https://react.dev,,1,Web design & 3D,,,https://www.instagram.com/reel/DgWz7i7TRuV/
+React Native,,,1,App building & vibe coding,No link shown,,https://www.instagram.com/reel/Danc08PA0kz/
 ReactDrops,https://reactdrops.dev,,1,Web design & 3D,,,https://www.instagram.com/reel/DfMuqjCJcAy/
 Realtime Colors,https://www.realtimecolors.com,,1,Web design & 3D,Opens,Realtime Colors,https://www.instagram.com/reel/DdL4JD9N9CP/
 Recordly,https://github.com/webadderall/Recordly,,1,AI tools & apps,Opens,,https://www.instagram.com/reel/DfxRNtPyL2G/
