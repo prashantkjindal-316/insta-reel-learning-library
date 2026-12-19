@@ -1,6 +1,6 @@
 # Sales guide, the Saad Khaja way
 
-Notes in our own words from 126 videos on Instagram @saadsells (51 watched 19 Dec 2026, 75 more added later, many of them recorded cold calls). About 40 videos are limited to signed-in audiences and are not included. Not affiliated with or endorsed by him.
+Notes in our own words from 167 videos on Instagram @saadsells (all but one of the 168 on the list; that one is not a video), many of them recorded cold calls. Not affiliated with or endorsed by him.
 
 ## 1. What sales is
 - Sales done well leaves the buyer happier: what you give is worth far more than the money. The bigger that gap, the easier the sale, until people ask to buy.
@@ -23,7 +23,7 @@ Most businesses fail on one of the three, and two strong ones do not rescue the 
 6. **Disqualify without fear.** Weak prospects wreck a pipeline. Check budget, authority, need, timeline, budget first. Right person with money but no urgency: build the relationship. Money, authority and need: it is your job to push for the close.
 7. **Objections are missing clarity.** Do not defend the offer. Diagnose.
 
-He says there are 13; laws 8 to 13 were not in the videos available.
+He says there are 13; laws 8 to 13 were not in any of the videos watched.
 
 ## 4. The numbers
 100 dials, about 40 conversations, about 4 meetings booked, about 2 show up. Treat these as his rough example and replace them with your own. "Starting small" at 10 calls a day loses to a competitor making 100.
@@ -67,6 +67,17 @@ Opener, one line of value, ask if it is relevant, handle the pushback with one q
 - **Personal touch:** he asks a small personal question (favourite chocolate or food), puts it in the invite title and brings it when they start. It makes the follow-up memorable.
 - **Wrong person or they have left:** stay friendly; they will work somewhere else one day.
 
+### More from his calls
+- **Never hang up first.** He calls it his first rule of cold calling: once he nearly ended a call, the person was about to invite him to an event.
+- **Referral:** say who sent you, then ask for a short call so that whatever you send is relevant.
+- **"Send details":** say you cannot write a useful proposal before knowing what they need, then offer the 15 minutes.
+- **Already with an agency:** agree it is going well, then find one gap next to it (are they paying to boost posts, is engagement where they want it) and book a date to check back.
+- **Budget already allocated:** accept it and agree the month to revisit.
+- **Offer outside your craft:** say you do not do it and point them to someone who does.
+- **A missed call they return:** say plainly it was a cold call and ask for the same 30 seconds.
+- **Before dialling:** have the name and company in front of you, and check local holidays and days off.
+- **Inbound lead who says ads bring leads that do not buy:** first separate lead quality from sales skill, then ask what changes for the business if it works.
+
 ### Two styles
 Soft: protect the relationship, fewer meetings, better attendance. Hard: push for the meeting, more bookings, more no-shows, because people agree just to end the call. Choose on purpose.
 
@@ -104,13 +115,17 @@ Soft: protect the relationship, fewer meetings, better attendance. Hard: push fo
 5. If they answer, restart the conversation.
 The aim is to get people out of the pipeline fast, one way or the other.
 
+**Long silence.** For someone who nearly bought, call now and then without attacking: say you missed them and ask whether they solved the problem. He mentions every two weeks for about three months; stop at once if asked.
+
+**Stuck on WhatsApp.** He sends a view-once photo so the message gets opened. It can read as pushy, so use it sparingly.
+
 ## 8. Urgency
 Enthusiasm and a real deadline move people (his real-estate example: a small expression-of-interest fee for limited allocation). **Use only scarcity that is true.**
 
 ## 9. System
 - One place for every call, meeting and chat note, so no promise is lost.
 - A simple CRM: stages (new, proposal, deposit, follow-up), daily activity per person, projections.
-- Good contact data saves hours. His videos on FullEnrich, Wispr Flow, Emergent and others are paid adverts.
+- Good contact data saves hours. His videos on FullEnrich, Wispr Flow, Emergent, OpenArt and others are paid adverts.
 
 ## 10. Careful
 - On some calls he jokes that he found the number by searching for "the most amazing marketing manager". Do not copy it: say truthfully where you got the number.
