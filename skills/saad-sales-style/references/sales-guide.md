@@ -1,6 +1,6 @@
 # Sales guide, the Saad Khaja way
 
-Notes in our own words from 51 public videos on Instagram @saadsells (watched 19 Dec 2026). 10 more videos were restricted and are not included. Not affiliated with or endorsed by him.
+Notes in our own words from 126 videos on Instagram @saadsells (51 watched 19 Dec 2026, 75 more added later, many of them recorded cold calls). About 40 videos are limited to signed-in audiences and are not included. Not affiliated with or endorsed by him.
 
 ## 1. What sales is
 - Sales done well leaves the buyer happier: what you give is worth far more than the money. The bigger that gap, the easier the sale, until people ask to buy.
@@ -50,6 +50,30 @@ Delivery: fast, warm, enthusiastic, a bit of humour, specific. Slow pace makes t
 | How did you get my number? | Answer truthfully and offer to remove them. |
 | Hard no | Stay kind, end well, dial the next one. One bad moment is not about you. |
 
+### His call skeleton (no script, a shape)
+Opener, one line of value, ask if it is relevant, handle the pushback with one question, then ask for one of four outcomes: **a meeting, a referral, permission to send details, or a date to call back**. Never try to sell on the first cold call. Reading a full script sounds like a script.
+
+### Openers heard on his calls (write your own version)
+- "This is a cold call. Do you have 30 seconds?"
+- "This is a cold call. Can I get 30 seconds, or do you already want to throw your phone out of the window?"
+- "Did I catch you on your day off?" or "Are you still stuck in traffic?" then straight into who you are.
+- Returning an inbound lead: "You reached out on our website."
+
+### Fallbacks when the answer is no
+- **"Can I ask you one last question before you hop off?"** Then ask whether they are happy with what they have, or whether the no is about the need or about the random call.
+- **Offer proof, not a portfolio.** Portfolios get lost, so he offers to make one free sample on their product: worst case they never use it, best case they see the difference. Only offer what you can afford to deliver.
+- **In-house or existing agency:** offer to train or support their team, or a second view, not a replacement. For a price mismatch (their market is much cheaper), switch the offer to consulting or training.
+- **Gatekeeper:** be warm, use their name, ask for the right person, another channel, or to pass on a 30-second message. If they cannot share a number, accept it.
+- **Personal touch:** he asks a small personal question (favourite chocolate or food), puts it in the invite title and brings it when they start. It makes the follow-up memorable.
+- **Wrong person or they have left:** stay friendly; they will work somewhere else one day.
+
+### Two styles
+Soft: protect the relationship, fewer meetings, better attendance. Hard: push for the meeting, more bookings, more no-shows, because people agree just to end the call. Choose on purpose.
+
+### Practice
+- **Collect ten noes in a row.** The target is rejection, not a yes; the pressure goes and you sound less needy.
+- **Role-play with an AI:** "You are John, head of marketing at [company]. I will cold call you. Afterwards tell me what I did right and wrong."
+
 ## 6. Objections
 1. **Agree** ("I completely understand"). Never argue.
 2. **Ask** ("Is that the only thing?" "Why does it feel expensive?").
@@ -61,6 +85,16 @@ Delivery: fast, warm, enthusiastic, a bit of humour, specific. Slow pace makes t
 **"It's too expensive" / budget.** Ask what they have invested so far, what quotes they have had, what they plan to spend. Then ask: do you not want to spend it, or do you not have it? If they do not have it, say so kindly, give them something useful, invite them back when ready.
 
 **"Let me think about it."** "From 1 to 10, where are you?" Then "What would make it a 10?" It usually means one thing is still unclear. If they truly need time, offer a small **refundable** deposit and agree a decision date.
+
+**"I want to start later."** Ask why that date. Ask what will be different then. If they have thought about it for months, say honestly that waiting tends to become never, and give them one action to take now, even without you.
+
+**"I need to talk to my partner / boss / father."** Ask early: "Do you decide alone or together?" Get everyone into one meeting, so you are not relying on someone to repeat your pitch. Fix that date before hanging up.
+
+**Comparing you with others.** Do not attack competitors. He encourages them to look, even names good ones, then books a call for the next day to hear how it went.
+
+**Diagnose before promising.** If only a few of many leads turn up, it is probably lead quality or qualification, not closing. Ask for recordings of each call stage and say openly that you might not be able to help.
+
+**Entering a new market (advice he gives founders):** test with a landing page and content first; invest only if traffic answers.
 
 ## 7. Follow-up when they go quiet
 1. Always book the next call before ending, as a decision call. Then ask straight: "are we doing this?"
@@ -79,5 +113,7 @@ Enthusiasm and a real deadline move people (his real-estate example: a small exp
 - Good contact data saves hours. His videos on FullEnrich, Wispr Flow, Emergent and others are paid adverts.
 
 ## 10. Careful
+- On some calls he jokes that he found the number by searching for "the most amazing marketing manager". Do not copy it: say truthfully where you got the number.
+- Do not record calls without consent, and check the recording law of the country.
 - Spain and the EU restrict unsolicited calls, especially to private individuals. Check the rules for the country called before dialling, keep a do-not-call list and remove anyone who asks.
 - Numbers and results are his own claims.
