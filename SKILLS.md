@@ -1,4 +1,4 @@
-# Skills in this repo (79)
+# Skills in this repo (95)
 
 Copy any folder from `skills/` into `~/.claude/skills/`. Skills other than saved-learnings and the gsap/animation set come from public plugin or marketplace packs; each belongs to its original author. Personal skills (resumes, cover letters, writing-voice, outreach, finance) are deliberately not included.
 
@@ -83,3 +83,20 @@ Copy any folder from `skills/` into `~/.claude/skills/`. Skills other than saved
 | remove-animations | Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration w | MIT, by Emil Kowalski (github.com/emilkowalski/skills) |
 | ui-research | Research a UI question before building — open the products, open-source components, and docs that solve it best, measure what they do (states, keyboar | MIT, by Emil Kowalski (github.com/emilkowalski/skills) |
 | write-swift | How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, | MIT, by Emil Kowalski (github.com/emilkowalski/skills) |
+| brand-review | Review content against your brand voice, style guide, and messaging pillars, flagging deviations by severity with specific before/after fixes. Use whe | Apache-2.0, github.com/anthropics/knowledge-work-plugins |
+| campaign-plan | Generate a full campaign brief with objectives, audience, messaging, channel strategy, content calendar, and success metrics. Use when planning a prod | Apache-2.0, github.com/anthropics/knowledge-work-plugins |
+| competitive-brief | Research competitors and generate a positioning and messaging comparison with content gaps, opportunities, and threats. Use when building sales battle | Apache-2.0, github.com/anthropics/knowledge-work-plugins |
+| content-creation | Draft marketing content across channels — blog posts, social media, email newsletters, landing pages, press releases, and case studies. Use when writi | Apache-2.0, github.com/anthropics/knowledge-work-plugins |
+| content-planner | Orchestrate comprehensive content research across X, Instagram, YouTube, and TikTok platforms. Runs all research skills in parallel via subagents, the | MIT, github.com/bradautomates/head-of-content |
+| draft-content | Draft blog posts, social media, email newsletters, landing pages, press releases, and case studies with channel-specific formatting and SEO recommenda | Apache-2.0, github.com/anthropics/knowledge-work-plugins |
+| email-sequence | Design and draft multi-email sequences with full copy, timing, branching logic, exit conditions, and performance benchmarks. Use when building onboard | Apache-2.0, github.com/anthropics/knowledge-work-plugins |
+| impeccable | "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android s | Apache-2.0, github.com/pbakaus/impeccable |
+| instagram-research | Research high-performing Instagram content (posts and reels) from tracked accounts using Apify's Instagram Scraper. Identifies outlier content, analyz | MIT, github.com/bradautomates/head-of-content |
+| performance-report | Build a marketing performance report with key metrics, trend analysis, wins and misses, and prioritized optimization recommendations. Use when wrappin | Apache-2.0, github.com/anthropics/knowledge-work-plugins |
+| seo-audit | Run a comprehensive SEO audit — keyword research, on-page analysis, content gaps, technical checks, and competitor comparison. Use when assessing a si | Apache-2.0, github.com/anthropics/knowledge-work-plugins |
+| taste-copywriting | Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, er | MIT, github.com/Leonxlnx/taste-skill |
+| tiktok-research | Research high-performing TikTok videos from tracked accounts using Apify's TikTok Scraper. Identifies outlier content, analyzes top 5 videos with AI,  | MIT, github.com/bradautomates/head-of-content |
+| video-content-analyzer | Analyze short-form videos with Gemini AI to extract hooks, content structure, and replicable patterns. Supports Instagram Reels, TikTok, and YouTube S | MIT, github.com/bradautomates/head-of-content |
+| x-research | Research high-performing X/Twitter content from tracked accounts using Apify's Tweet Scraper V2. Identifies outlier tweets, trending topics, and conte | MIT, github.com/bradautomates/head-of-content |
+| youtube-research | Research high-performing YouTube videos in a niche using TubeLab's outlier detection API. Identifies outlier videos, analyzes top 3 relevant videos wi | MIT, github.com/bradautomates/head-of-content |
+| design-taste-frontend (link only, 120 MB) | Taste Skill: art direction and design checks for websites | MIT, github.com/Leonxlnx/taste-skill |
