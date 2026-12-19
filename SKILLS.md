@@ -100,3 +100,4 @@ Copy any folder from `skills/` into `~/.claude/skills/`. Skills other than saved
 | x-research | Research high-performing X/Twitter content from tracked accounts using Apify's Tweet Scraper V2. Identifies outlier tweets, trending topics, and conte | MIT, github.com/bradautomates/head-of-content |
 | youtube-research | Research high-performing YouTube videos in a niche using TubeLab's outlier detection API. Identifies outlier videos, analyzes top 3 relevant videos wi | MIT, github.com/bradautomates/head-of-content |
 | design-taste-frontend (link only, 120 MB) | Taste Skill: art direction and design checks for websites | MIT, github.com/Leonxlnx/taste-skill |
+| saad-sales-style | Sales coaching in a blunt, question-led style, from our own notes on public videos by Saad Khaja (@saadsells). Not affiliated with him. | our notes |
