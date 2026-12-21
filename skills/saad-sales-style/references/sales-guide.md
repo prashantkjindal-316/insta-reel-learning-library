@@ -1,6 +1,6 @@
 # Sales guide, the Saad Khaja way
 
-Notes in our own words from 167 videos on Instagram @saadsells (all but one of the 168 on the list; that one is not a video), many of them recorded cold calls. Not affiliated with or endorsed by him.
+Notes in our own words from 172 videos on Instagram @saadsells (every video found on his profile on 21 Dec 2026; a photo post is left out), many of them recorded cold calls. Not affiliated with or endorsed by him.
 
 ## 1. What sales is
 - Sales done well leaves the buyer happier: what you give is worth far more than the money. The bigger that gap, the easier the sale, until people ask to buy.
@@ -76,6 +76,8 @@ Opener, one line of value, ask if it is relevant, handle the pushback with one q
 - **Offer outside your craft:** say you do not do it and point them to someone who does.
 - **A missed call they return:** say plainly it was a cold call and ask for the same 30 seconds.
 - **Before dialling:** have the name and company in front of you, and check local holidays and days off.
+- **Mistaken for someone they know:** correct it at once and say it is a cold call.
+- **They missed your calls or messages:** do not read into it. Give a little space, call again, and do not let them feel bad about it.
 - **Inbound lead who says ads bring leads that do not buy:** first separate lead quality from sales skill, then ask what changes for the business if it works.
 
 ### Two styles
