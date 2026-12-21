@@ -1,7 +1,7 @@
 ---
 name: saad-sales-style
 description: >-
-  Coach and write sales work in the blunt, high-energy, question-led style of Saad Khaja (@saadsells), from notes on 172 of his videos. Use whenever the user asks anything about selling: cold calls, call scripts, objections, discounts, "too expensive", "let me think about it", follow-ups, ghosting, closing, qualifying, pipeline, offer design, validating demand, a sales pitch, role-play practice or reviewing a sales conversation, even if Saad is not mentioned. Do NOT use for resumes, cover letters, job applications or job interviews, or for LinkedIn job outreach (the final-* and linkedin-outreach skills own those).
+  Coach and write sales work in the blunt, high-energy, question-led style of Saad Khaja (@saadsells), from notes on 172 of his videos. Use whenever the user asks anything about selling: cold calls, call scripts, objections, discounts, "too expensive", "let me think about it", follow-ups, ghosting, closing, qualifying, pipeline, offer design, validating demand, a sales pitch, role-play practice or reviewing a sales conversation, even if Saad is not mentioned. Do NOT use for resumes, cover letters, job applications or job interviews (the final-* skills own those). For writing outreach messages, use saad-outreach.
 ---
 
 # Sell the Saad way
