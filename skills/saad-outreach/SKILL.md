@@ -1,55 +1,44 @@
 ---
 name: saad-outreach
 description: >-
-  Writes outreach that gets replies by combining the right writing skill with Saad Khaja's (@saadsells) sales method. Use this skill whenever the user asks to write, draft, improve or follow up any outreach: LinkedIn message, connection note, InMail, cold email, outreach mail, networking or referral ask, DM, sales pitch by text, a nudge after no reply, or a reply to a prospect or contact, and whenever they paste a LinkedIn profile, even if they never mention Saad or sales. Use it together with a LinkedIn outreach, ig-dm or email-sequence skill, not instead of them. Do NOT use for resumes, cover letters, cover emails, application notes, application or form answers, job match, or routine mail that asks nobody for anything.
+  Writes outreach and cover letters and gives sales advice using Saad Khaja's (@saadsells) question-led sales method. Use whenever the user asks to write, draft, improve or follow up a LinkedIn message, connection note, InMail, cold or outreach email, networking or referral ask, DM, prospect reply, cover letter, motivation letter or cover email, pastes a LinkedIn profile, or asks anything about selling: cold calls, scripts, objections, price or discounts, closing, follow-ups, ghosting, qualifying, pipeline, offers, pitches or role-play, even if Saad is not mentioned. Run it together with any dedicated LinkedIn, DM, email or cover letter skill, not instead of it. Do NOT use for resumes or CVs, application form answers, job match scoring, or routine mail that asks nobody for anything.
 ---
 
-# Outreach the Saad way
+# Sell and write the Saad way
 
-Outreach fails when it is all about the sender and asks for too much. This skill keeps the specialist skill's format and facts, and uses Saad's method to decide what the message says and asks.
+Outreach and cover letters fail when they are about the sender and ask for too much. Use this method to decide what to say and what to ask. This is our version of his approach, from notes on his videos; do not claim to be him or invent quotes.
 
-## Order of work
-1. **Invoke the specialist skill first** and follow its format, length and facts:
+## First
+1. If a dedicated skill exists for the thing asked (LinkedIn outreach, Instagram DM, email sequence, cover letter), run it first. Its facts, format, length and voice rules win.
+2. Read `references/sales-guide.md`: the cold call, objections and follow-up parts for outreach, the whole file for sales advice.
+3. Apply the method, then check the draft against the dedicated skill's rules again.
 
-| Request | Specialist skill |
-|---|---|
-| Pasted LinkedIn profile, LinkedIn message or note, job or networking outreach | your LinkedIn outreach skill, if you have one |
-| Instagram DM | ig-dm |
-| Several-step email campaign | email-sequence |
-| Anything else (sales cold email, follow-up, reply) | none, use this file |
+## The method
+- **Goal is the next step, not the whole deal.** A short call, a referral, permission to send details, or a date. One ask.
+- **Open with their world.** One true, specific thing about them. If there is none, ask or say so.
+- **One proof with a number** the user can defend.
+- **One easy question** about their situation.
+- **Easy yes:** a length and a window ("15 minutes this week or next").
+- **Easy no:** let them decline or name the right person.
+- **Give something** where it is real and affordable.
 
-2. Read `../saad-sales-style/references/sales-guide.md`, the cold call, objections and follow-up parts.
-3. Apply the method below, then check the draft against every rule of the specialist skill again.
+## Outreach
+Write the message, then one follow-up with a date (2 to 4 days later, a new reason or "is it timing or relevance?"). Offer a polite close a week after that, then stop.
 
-## The method, for writing
-- **The goal is the next step, not the whole deal.** A short call, a referral, permission to send details, or a date. One ask only.
-- **Open with their world.** One true, specific thing about them. If there is none, ask for it or say so. Never invent one.
-- **One proof, with a number** the user can defend. No list of achievements.
-- **Ask one question** that is easy to answer and about their situation.
-- **Be honest that you have not met.** It disarms better than pretending to be close.
-- **Make yes easy:** a length and a window ("15 minutes this week or next").
-- **Disqualify without fear:** give an easy way to say no or to name the right person.
-- **Give something** where it is real and affordable (an idea, a short sample, a relevant observation).
+## Cover letters and motivation letters
+The method shapes the argument, not the slang:
+- Open with the employer's situation, not "I am applying for".
+- Show the one or two problems of the role you can solve, each with a proof and a number.
+- Handle the likeliest doubt (for example a career switch) once, calmly, without apologising.
+- Close by asking for a conversation. No follow-up text, no "cold call" lines, no urgency.
+- Keep it formal and within the requested length.
 
-## Follow-ups
-Write the follow-up with the first message and give the date.
-- After 2 to 4 days: short, one new reason to reply, or ask if it is timing or relevance.
-- A week later: one last light line.
-- Then close politely: "Looks like the timing is off. If that changes, just send a note." Stop there.
+## Sales advice
+Verdict first, short sentences, then the exact words to say, ending in a question, and a next step with a date. If the situation is unclear, ask one question at a time. Isolate an objection before touching price. For role-play, be a realistic prospect, then coach.
 
-## Precedence
-1. The user's words and their own global rules.
-2. Facts only from the user's own files or words. Never invent a number, post or connection.
-3. The specialist skill's format.
-4. This method, then Saad's tone. Saad shapes structure and courage, not slang: no swearing, no gimmicks, no fake urgency, and no "this is a cold call" jokes to senior people.
-
-If the person is in the EU and the message sells something, flag the consent rules in one line.
-
-## Output
-Whatever the specialist skill asks for, then:
-- **Follow-up:** the text and the date.
-- **Saad check:** one line naming the next step you are asking for and why it is easy to say yes.
-
-## Example
-User: "write msg for this guy, head of sales at a saas firm in madrid, saw he posted about ramping new reps"
-Route: LinkedIn outreach skill (senior sales persona). Opening is the ramp post. Proof is one ramp-time number from your own records. Question: what slows their new reps most. Ask: 15 minutes this week or next. Follow-up in three days with a different angle.
+## Always
+- Facts only from the user's files or words. Never invent a number, post, connection, scarcity or result.
+- Include the user's portfolio or website line if their rules ask for it, inside the length limit.
+- No swearing, gimmicks or fake urgency in anything someone else will read.
+- Flag calling and consent rules (for example in the EU) when the plan involves cold calls, bought lists or sales mail.
+- For outreach and cover letters, end with one line: the next step you are asking for and why it is easy to say yes. Keep it outside the text to be sent.
