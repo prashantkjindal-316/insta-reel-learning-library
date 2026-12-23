@@ -68,8 +68,10 @@ that would clutter the chat goes to a subagent; sharing all of it with a team is
 
 - `reanimate` (NiazMorshed2007, MIT): a Claude Code skill that records an animation from a
   live site, video, gif or Lottie, rebuilds it in your stack, records the copy and compares
-  until they match (2 to 5 rounds). Install is `npx skills add ... -g`; needs Bun 1.1+ and
-  downloads about 250 MB (ffmpeg, Playwright Chromium). NOT installed: ask first.
+  until they match (2 to 5 rounds). INSTALLED 24 Dec 2026 at `~/.claude/skills/reanimate`
+  (files read first; scripts only run the bundled ffmpeg). Bun 1.5 via npm, Chromium headless
+  shell and ffmpeg fetched by `scripts/setup.sh`. Durations are in milliseconds
+  (`--duration 3000`); captures start blank for about a second while the page loads.
 - `phone-harness` (MIT): lets an agent drive a real phone (Android over adb, iPhone through
   iPhone Mirroring with Accessibility and Screen Recording permission) or paid cloud phones.
   Full control of a personal phone: NOT installed, ask first and prefer a spare device.
