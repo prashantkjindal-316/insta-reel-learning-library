@@ -37,3 +37,5 @@ A company facing a declining core product generates three real options: optimize
 - Presenting only one seriously developed option alongside two token alternatives included to create the appearance of choice.
 - Setting criteria weights after seeing preliminary scores, which lets the weighting be reverse-engineered to justify a predetermined answer.
 - Failing to test how sensitive the final ranking is to the most contested weights, presenting a single ranking as more certain than the underlying judgment calls actually support.
+
+Optional book lens: when it would change the advice, read `../book-lessons/references/business.md` (Zero to One and The Idea Factory, for strategic bets). Use its "Watch out" notes too.

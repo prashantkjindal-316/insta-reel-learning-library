@@ -124,3 +124,5 @@ Pre-commitment is the entire point. Strategies fail in the gap between "we saw i
 ## Deliverable
 
 A competitive landscape one-pager (Five Forces + ring map), a force-ranked capability matrix, behavioral theses for top 3 competitors, and a pre-committed response playbook for the top 5 predicted moves.
+
+Optional book lens: when it would change the advice, read `../book-lessons/references/power-society.md` (The End of Power, for which barriers protect an incumbent). Use its "Watch out" notes too.

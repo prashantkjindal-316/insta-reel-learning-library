@@ -1,4 +1,4 @@
-# Skills in this repo (95)
+# Skills in this repo (98)
 
 Copy any folder from `skills/` into `~/.claude/skills/`. Skills other than saved-learnings and the gsap/animation set come from public plugin or marketplace packs; each belongs to its original author. Personal skills (resumes, cover letters, writing-voice, outreach, finance) are deliberately not included.
 
@@ -100,4 +100,5 @@ Copy any folder from `skills/` into `~/.claude/skills/`. Skills other than saved
 | x-research | Research high-performing X/Twitter content from tracked accounts using Apify's Tweet Scraper V2. Identifies outlier tweets, trending topics, and conte | MIT, github.com/bradautomates/head-of-content |
 | youtube-research | Research high-performing YouTube videos in a niche using TubeLab's outlier detection API. Identifies outlier videos, analyzes top 3 relevant videos wi | MIT, github.com/bradautomates/head-of-content |
 | design-taste-frontend (link only, 120 MB) | Taste Skill: art direction and design checks for websites | MIT, github.com/Leonxlnx/taste-skill |
+| book-lessons | Lessons from 29 books on startups, management, science, power and society, sorted by the decision they help with, each with its main criticism. Original notes, no book text. | our notes |
 | saad-sales-style | Sales coaching in a blunt, question-led style, from our own notes on public videos by Saad Khaja (@saadsells). Not affiliated with him. | our notes |
