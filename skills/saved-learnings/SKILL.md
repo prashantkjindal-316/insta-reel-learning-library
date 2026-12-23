@@ -42,6 +42,7 @@ price, command or limit.
 | AI agent, RAG, evals, AI portfolio project, CRM | `references/ai-agents.md` | ai-workflow-architect, claude-api |
 | Claude Code setup, skills, plugins, connectors | `references/claude-tooling.md` | write-a-skill, update-config |
 | Video, animation, reels, voice, automation | `references/video-and-automation.md` | hyperframes, yt-*, ig-* |
+| Big, overnight or unattended run; asking for more ambitious work | `references/long-runs.md` | superpowers skills |
 | Job-search routines, prototype to impress an employer | `references/job-search-systems.md` | final-* skills (they take priority) |
 | "What did I save about X?" or the original file | `references/sources.md` | |
 
