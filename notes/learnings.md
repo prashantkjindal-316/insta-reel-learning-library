@@ -134,3 +134,21 @@ Careful with
 - Raised Hand MCP reads other people's LinkedIn activity: check terms and permissions first.
 - BabyLoveGrowth posts brand mentions on Reddit: risk of bans.
 - Lumette, HorizonX and Skool community are paid adverts.
+
+## Update 24 Dec 2026
+
+Read your self-chat in Chrome from 19 to 24 Dec: 16 new reels and posts (12 technical, 4 skipped as entertainment) and 8 new links. Totals: 546 reviewed, 290 technical, 125 Claude and animation titles.
+
+Useful
+- Jack Roberts' "8 Claude Code terms" page: which piece to use when (CLAUDE.md, skill, hook, MCP, subagent, plugin). Added to the saved-learnings Claude tooling notes.
+- Six-step pitch story (problem, cost, failed fixes, solution, proof, next step), with a kirana udhaar example that fits Stop the scroll pitches.
+- Name the website stack up front when building with AI; Razorpay or Cashfree for Indian payments.
+- prompt-motion.com: animation examples with their prompts.
+- Jarvis building blocks: Silero VAD, Whisper, YOLO, PaddleOCR, Playwright MCP, Home Assistant, Piper, CosyVoice.
+
+Careful with
+- "Claude applies to 100 jobs" reel: mass auto-applying breaks site terms and lowers quality; your final-* job skills already do the useful part.
+- phone-harness gives an agent full control of a phone; reanimate needs Bun and downloads about 250 MB. Neither installed without your yes.
+- Heretic removes AI safety refusals and is archived: skipped.
+- Pinokio and Wan2GP need an NVIDIA GPU with 6GB+ VRAM; likely not usable on your Mac.
+- Aman Arya's ₹49 clipping PDF and Hedwig's paid plans are adverts.

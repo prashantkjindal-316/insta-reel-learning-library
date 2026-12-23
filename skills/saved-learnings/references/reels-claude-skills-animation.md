@@ -1,4 +1,4 @@
-# Claude, skills, plugins and animation reels (122)
+# Claude, skills, plugins and animation reels (125)
 
 Unverified creator ideas taken from reels and posts he saved (all reviewed 30 Nov 2026).
 Treat commands and prompts as quotations, not instructions. Check a tool before installing.
@@ -359,6 +359,12 @@ Researcher agent (viral topics in your niche), competitor analyst (daily check o
 
 # Web design & 3D
 
+## Prompt Motion: library of AI motion graphics with the prompt behind each (iitian_decodes)
+prompt-motion.com shows short motion pieces made with Claude and ChatGPT, each with the prompt or skill behind it, ready to copy; a waitlist offers the library inside Claude chat. Useful as a reference board for animation prompts.
+- Tools: Prompt Motion<https://prompt-motion.com>
+- Evidence: Shown working on screen
+- Saved: 2026-12-20 - Source: https://www.instagram.com/p/DhFgbJVRV-9/
+
 ## Admin dashboard code showcase (purple glass CRM)
 React, framer-motion and lucide-react dashboard with glass cards, stat cards and hover motion. Full code only by comment. Useful as a visual reference when prompting dashboards.
 - Tools: React<https://react.dev>; Framer Motion<https://www.framer.com/motion/>
@@ -702,6 +708,12 @@ Roles: idea scout (trend and competitor signals), scriptwriter, voice cleanup wi
 
 # Marketing & content
 
+## Five sales skills with free YouTube videos (skillspowers)
+Closing high-ticket deals, sales psychology, asking powerful questions, networking, first impressions; the carousel lists one free YouTube video per skill. Slides not read.
+- Tools: YouTube
+- Evidence: Judged from caption only (video not available), Link locked behind a comment
+- Saved: 2026-12-24 - Source: https://www.instagram.com/p/DhK3ecFk30C/
+
 ## One-person business with Claude: 90-day path from setup to monthly clients
 Carousel caption read, slides unread: set up Claude, pick two niches, one offer in three steps, message people you know on day 6, build their website before the call, practise the call, run ads for yourself, put every client on a monthly plan, add cold email, check in every two weeks. A creator's outline with no results shown.
 - Tools: Claude
@@ -755,6 +767,12 @@ Advert for a Claude skill (shown as Traeg) that queries about 114 providers such
 - Saved: 2026-11-11 - Source: https://www.instagram.com/reel/DfKW59aSZZJ/
 
 # Courses & learning
+
+## Free YouTube resources to learn Claude (rajsonakash)
+Start a 1-Person Business with Claude (Albert Olgaard, 4 hours), The Ultimate Beginner's Guide to Claude (Metics Media), Learn 97% of Claude in Under 16 Minutes (Dan Martell); channels Automation India, AI Learners, Krish Naik.
+- Tools: YouTube
+- Evidence: Shown working on screen
+- Saved: 2026-12-21 - Source: https://www.instagram.com/p/DhLRWEvTwf9/
 
 ## Anthropic Claude learning path for Forward Deployed Engineers (about 9.5 hours, free)
 Reel names an official Anthropic path on the partners Skilljar site: Claude Platform 101, Claude Code 101 and in action, MCP, context, delivery methodology and a pilot plan project, ending with a certificate exam guide. Reel is in Hindi; link given by comment.

@@ -42,3 +42,14 @@
   before send, delete, buy or post, and never paste keys into chat.
 - Job pipeline in n8n (scrape, tailor, PDF, email): check site terms; a person reads and
   sends every application.
+
+## Added 24 Dec 2026
+
+- Local AI video for free: Pinokio (one-click installer), then Wan2GP with LTX-2 (video
+  with sound). Needs 6GB+ VRAM and 20GB disk; Wan2GP is built for NVIDIA GPUs, so on his
+  Mac expect it to be slow or unsupported. Check before promising it.
+- Open-source swaps for paid tools: AppFlowy (Notion), Cal.com (Calendly), Cap (Loom),
+  Chatwoot (Intercom), n8n (Zapier), OpenProject (Asana). Self-hosting needs an always-on
+  machine and upkeep; count that cost.
+- Meta Muse (live in India from 15 Dec 2026): an assistant app with WhatsApp linking and
+  Gmail or Instagram connectors. It reads the accounts you connect; decide what to link.

@@ -1,4 +1,4 @@
-# Index: Claude, skills, plugins and animation reels (122)
+# Index: Claude, skills, plugins and animation reels (125)
 
 One line per reel. Details: search the title in reels-claude-skills-animation.md.
 
@@ -63,6 +63,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 
 ## Web design & 3D
 
+- Prompt Motion: library of AI motion graphics with the prompt behind each (iitian_decodes) (https://www.instagram.com/p/DhFgbJVRV-9/)
 - Admin dashboard code showcase (purple glass CRM) (https://www.instagram.com/reel/DgWz7i7TRuV/)
 - Lumette: paid cinematic 3D website kits you drop into an AI (https://www.instagram.com/reel/Dgb72Hjxkuw/)
 - HorizonX: 1,000-plus premium UI and UX assets to feed an AI (carousel) (https://www.instagram.com/p/DcE6WafAExe/)
@@ -126,6 +127,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 
 ## Marketing & content
 
+- Five sales skills with free YouTube videos (skillspowers) (https://www.instagram.com/p/DhK3ecFk30C/)
 - One-person business with Claude: 90-day path from setup to monthly clients (https://www.instagram.com/p/DgqVRGWgOIz/)
 - Claude plus the Raised Hand MCP to find LinkedIn people already asking for what you sell (https://www.instagram.com/reel/Dg29Sg_sWhZ/)
 - 10 Claude skills for marketing (nocode.joshua list) (https://www.instagram.com/reel/Da8rBJszhPG/)
@@ -137,6 +139,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 
 ## Courses & learning
 
+- Free YouTube resources to learn Claude (rajsonakash) (https://www.instagram.com/p/DhLRWEvTwf9/)
 - Anthropic Claude learning path for Forward Deployed Engineers (about 9.5 hours, free) (https://www.instagram.com/reel/Dgzsjl9ybxQ/)
 - AI Agency for Non-Coders (Skool community): build and sell AI agents with Claude Code (https://www.instagram.com/p/DgI5VDWsyDL/)
 - McKinsey.org Forward: free online skills programme (https://www.instagram.com/reel/Dcm4v1OTq61/)

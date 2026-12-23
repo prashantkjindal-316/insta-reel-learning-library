@@ -58,3 +58,19 @@ Headroom and OmniRoute both set `ANTHROPIC_BASE_URL`; chaining them needs delibe
 
 The description decides when a skill loads: say what it does, when to use it, near misses
 to skip. Keep SKILL.md short, move detail to references, explain reasons.
+
+## Added 24 Dec 2026
+
+Which Claude Code piece to reach for (Jack Roberts guide, saved in `files/web`):
+same instruction every session goes in CLAUDE.md; a job you repeat becomes a skill;
+something that must always happen is a hook; outside data is an MCP server; a big task
+that would clutter the chat goes to a subagent; sharing all of it with a team is a plugin.
+
+- `reanimate` (NiazMorshed2007, MIT): a Claude Code skill that records an animation from a
+  live site, video, gif or Lottie, rebuilds it in your stack, records the copy and compares
+  until they match (2 to 5 rounds). Install is `npx skills add ... -g`; needs Bun 1.1+ and
+  downloads about 250 MB (ffmpeg, Playwright Chromium). NOT installed: ask first.
+- `phone-harness` (MIT): lets an agent drive a real phone (Android over adb, iPhone through
+  iPhone Mirroring with Accessibility and Screen Recording permission) or paid cloud phones.
+  Full control of a personal phone: NOT installed, ask first and prefer a spare device.
+- Heretic (p-e-w, archived): strips refusals from open models. Not recommended; skip.

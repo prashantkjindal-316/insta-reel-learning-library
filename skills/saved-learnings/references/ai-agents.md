@@ -44,3 +44,11 @@ README: problem, approach, architecture diagram, eval numbers, one design decisi
 - Tenant isolation on every query, audit log, rate limits on costly AI actions.
 - Start with synthetic data labelled DEMO; connect real accounts only after tests pass.
 - No scraping private data, bulk unsolicited mail or guessed contact details.
+
+## Added 24 Dec 2026: Jarvis building blocks (syntaix.ai)
+
+Open-source parts for a home assistant like Friday or Jarvis: Silero VAD (hears when you
+start talking), Whisper (speech to text), YOLO (camera vision), PaddleOCR (text in
+images), Playwright MCP (browser tasks), Home Assistant (smart home), Piper or CosyVoice
+(speech out, Piper runs offline). They are parts, not a product: add one at a time to a
+working loop, keep approval before anything that sends, buys or deletes.

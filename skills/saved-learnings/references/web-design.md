@@ -114,3 +114,15 @@ Companion). Rebuilt in plain JS and CSS; nothing from the posts was installed.
 One feature the target company lacks, two screens with working navigation, realistic mock
 data labelled as such, a named design direction (palette plus two reference products),
 React, Tailwind and Recharts.
+
+## Added 24 Dec 2026
+
+- Name the stack up front instead of letting the AI choose (ai.with.etqad reel). For an
+  Indian business site: Next.js, Tailwind and shadcn/ui; Supabase (database, auth,
+  storage) or Firebase; Razorpay or Cashfree for payments; Cloudflare Pages or Vercel.
+  A plain static site (like Stop the scroll on GitHub Pages) needs none of this; match the
+  stack to what the site must do.
+- prompt-motion.com: gallery of AI-made motion pieces, each with the prompt or skill behind
+  it. Use it as a reference board before writing an animation prompt.
+- To copy an animation you admire, the `reanimate` skill (see claude-tooling.md) measures
+  the original and the copy frame by frame instead of guessing. Ask before installing.
