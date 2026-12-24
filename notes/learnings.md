@@ -152,3 +152,10 @@ Careful with
 - Heretic removes AI safety refusals and is archived: skipped.
 - Pinokio and Wan2GP need an NVIDIA GPU with 6GB+ VRAM; likely not usable on your Mac.
 - Aman Arya's ₹49 clipping PDF and Hedwig's paid plans are adverts.
+
+## Second pass, 24 Dec 2026
+
+- The 40-tool carousel was read slide by slide; its skill packs are in the skill library (446 skills, 42 active).
+- Installed and tested locally: Silero VAD, Piper (English and Hindi), PaddleOCR, YOLO, Playwright MCP. One command runs the first four.
+- Saved only: CosyVoice, Home Assistant, muse-inference.
+- Before selling a product built on them: YOLO is AGPL-3.0 and Piper is GPL-3.0.
