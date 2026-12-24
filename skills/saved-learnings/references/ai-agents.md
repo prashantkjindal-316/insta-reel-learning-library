@@ -52,3 +52,6 @@ start talking), Whisper (speech to text), YOLO (camera vision), PaddleOCR (text 
 images), Playwright MCP (browser tasks), Home Assistant (smart home), Piper or CosyVoice
 (speech out, Piper runs offline). They are parts, not a product: add one at a time to a
 working loop, keep approval before anything that sends, buys or deletes.
+
+The user's forks of these repositories are on their GitHub, with copies in `~/Downloads/AI Repos/`.
+What is installed and how to call it: `~/ai-tools/README.md`.

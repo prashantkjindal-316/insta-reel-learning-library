@@ -553,15 +553,16 @@ Screenshot the number one app in a category, its description and reviews, paste 
 - Saved: 2026-12 - Source: https://www.instagram.com/reel/DYKZJO1JPl3/
 
 ## How to build an app in under 24 hours with Claude Code (researchingai carousel)
-Caption read: step-by-step guide from Claude Code install to project scaffolding. Slides unread; claim of 24 hours is the author's.
+Slides 3 to 6 of 12 read 24 Dec 2026: install Claude Code, describe the app in plain words, give context (what it does, who it is for, style, key features, tech), let it scaffold. Basic. The 24-hour claim is the author's.
 - Tools: Claude Code
-- Evidence: Judged from caption only (video not available), Creator's claim, not tested
+- Evidence: Creator's claim, not tested, Shown working on screen
 - Saved: 2026-12 - Source: https://www.instagram.com/p/DZ2s8EiDI_j/
 
 ## Build and sell your first app with Claude, no coding (okaashish carousel)
-Caption read: guide with links, skills and prompts for building and selling a first app. Links behind a comment keyword; income claims are the seller's.
-- Tools: Claude
-- Evidence: Link locked behind a comment, Promotion or advert, Judged from caption only (video not available)
+Slides 1 to 6 read 24 Dec 2026; partnered post for Apper. Steps: connect Apper, find an idea in complaints on r/agency, r/hiring, r/CRM, r/SaaS and pick one; prompt with problem, name, data model and screens; build; before publishing load it with hundreds of records and test edge cases, permissions, empty and error states and totals; publish. The stress-test prompt is the useful part.
+- Tools: Apper
+- Prompt or command: Stress test the app before I share it: load hundreds of records, try edge cases, check one user cannot see another's data, check every empty and error state, confirm totals add up, then fix what breaks.
+- Evidence: Promotion or advert, Link locked behind a comment
 - Saved: 2026-12 - Source: https://www.instagram.com/p/DgE9KdpI6v0/
 
 ## Build a membership business with Claude and the Spark connector
@@ -733,9 +734,9 @@ Reel lists seven marketing skills in rising power: Head of Content (Brad Automat
 - Saved: 2026-12 - Source: https://www.instagram.com/reel/Da8rBJszhPG/
 
 ## Claude Skills across the full marketing workflow (okaashish carousel)
-Carousel caption read, slides unread: Claude skills for audience research, pain points, messaging and testing ad ideas, not just writing posts. Links are behind a comment keyword.
-- Tools: Claude skills
-- Evidence: Link locked behind a comment, Promotion or advert, Judged from caption only (video not available)
+Slides 1 to 6 read 24 Dec 2026: ad creative, analytics tracking, community marketing, competitor alternatives and content strategy, each with trigger phrases; they match the coreyhaines31/marketingskills pack, now installed. Later slides not read.
+- Tools: marketingskills<https://github.com/coreyhaines31/marketingskills>
+- Evidence: Link locked behind a comment, Shown working on screen
 - Saved: 2026-12 - Source: https://www.instagram.com/p/DXgYWteD5XS/
 
 ## Ten small businesses to run with Claude
@@ -829,9 +830,9 @@ A year of Claude Team (2-seat minimum), 1,000 dollars of API credits for 180 day
 - Saved: 2026-12 - Source: https://www.instagram.com/reel/DgbUtW_ollN/
 
 ## Eight AI teams to install in Claude: forty open-source tools sorted by job (quentin_aimarketing)
-Caption read, slides unread: forty open-source tools grouped into eight teams to install in Claude. Names not in the caption.
-- Tools: Claude
-- Evidence: Judged from caption only (video not available)
+All slides read 24 Dec 2026. Research: Graphify, Agent-Reach, last30days, Context7, Firecrawl MCP. SEO: Claude SEO, GEO-SEO, Open SEO, Claude Blog, Search Console MCP. Ads: Claude Ads, Google Analytics MCP, Google Ads MCP, Facebook Ads MCP, DataForSEO MCP. Marketing: Humanizer, Marketing Skills, AI Marketing Skills, AI Marketing Suite, Resend MCP. Social: Remotion, HyperFrames, Postiz, Social Media Skills, Content Skills. Automation: Browser Use, Playwright MCP, Activepieces, n8n MCP, n8n Skills. Revenue: Twenty CRM, Knowledge Work Plugins, Wondel Skills, Stripe AI, Hormozi Skills. Advisers: Superpowers, Agency Agents, LLM Council, 100+ Subagents, Council Skill. Most skill packs are now in ~/.claude/skill-library.
+- Tools: Claude SEO<https://github.com/AgriciDaniel/claude-seo>; Claude Ads<https://github.com/AgriciDaniel/claude-ads>; GEO-SEO<https://github.com/zubair-trabzada/geo-seo-claude>; n8n Skills<https://github.com/czlonkowski/n8n-skills>; Wondel Skills<https://github.com/wondelai/skills>; Hormozi Skills<https://github.com/alexsmedile/hormozi-skills>; Remotion skills<https://github.com/remotion-dev/skills>; Stripe AI<https://github.com/stripe/ai>
+- Evidence: Shown working on screen, Link locked behind a comment
 - Saved: 2026-12 - Source: https://www.instagram.com/p/DhDJ3HEDXGz/
 
 ## Three Mac apps: animated wallpapers, face unlock and a clipboard shelf

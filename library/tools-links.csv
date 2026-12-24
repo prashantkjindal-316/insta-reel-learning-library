@@ -1,10 +1,10 @@
 Tool,Link,What it is,Times seen,Topics,Link check,Page title when checked,Reel links
-Claude,https://claude.ai,"Anthropic's AI assistant; web, desktop and phone apps with connectors and skills.",43,"Job search & career, Marketing & content, App building & vibe coding, AI tools & apps, Automation & workflows, AI agents, Web design & 3D, Video, image & voice, Claude Code & skills",Site blocks automatic checks,Just a moment...,"https://www.instagram.com/p/DgeGUxAo6vM/
+Claude,https://claude.ai,"Anthropic's AI assistant; web, desktop and phone apps with connectors and skills.",41,"Job search & career, Marketing & content, App building & vibe coding, Automation & workflows, AI agents, Web design & 3D, Video, image & voice, Claude Code & skills",Site blocks automatic checks,Just a moment...,"https://www.instagram.com/p/DgeGUxAo6vM/
 https://www.instagram.com/p/DgqVRGWgOIz/
 https://www.instagram.com/reel/DYKZJO1JPl3/
-https://www.instagram.com/p/DgE9KdpI6v0/
-https://www.instagram.com/p/DhDJ3HEDXGz/
-https://www.instagram.com/reel/DgWo9-lFEW1/"
+https://www.instagram.com/reel/DgWo9-lFEW1/
+https://www.instagram.com/reel/DgSGrVtM6ht/
+https://www.instagram.com/reel/Db_vqLaSGb1/"
 Claude Code,https://claude.com/claude-code,"Anthropic's coding agent that works in your terminal, editor or desktop app.",13,"AI agents, App building & vibe coding, Video, image & voice, Web design & 3D, Marketing & content, Claude Code & skills",Opens,Claude Code by Anthropic | AI coding agent and assistant,"https://www.instagram.com/reel/DgV719VxLPr/
 https://www.instagram.com/p/DgzApr1GPX-/
 https://www.instagram.com/reel/DXLhXZQjYar/
@@ -23,12 +23,6 @@ https://www.instagram.com/reel/DgFw2D4jOh7/
 https://www.instagram.com/reel/DgL4IsIu-YO/
 https://www.instagram.com/reel/DgLtEXyzWAF/
 https://www.instagram.com/p/DfyCpo9Cict/"
-Claude Skills,https://claude.ai,Skills are folders with a SKILL.md file that teach Claude a repeatable task; upload as a zip or place in ~/.claude/skills.,6,"Marketing & content, Video, image & voice, Claude Code & skills",Site blocks automatic checks,Just a moment...,"https://www.instagram.com/p/DXgYWteD5XS/
-https://www.instagram.com/reel/DfDdDI1SKTi/
-https://www.instagram.com/reel/DadTEespk4f/
-https://www.instagram.com/reel/Daa7G8ohmVl/
-https://www.instagram.com/reel/DW-l9lQSFI0/
-https://www.instagram.com/reel/DWeADoKiTU-/"
 Impeccable,https://github.com/pbakaus/impeccable,Design vocabulary and critique commands for coding agents.,6,"Web design & 3D, Claude Code & skills",Opens,,"https://www.instagram.com/reel/Dbd6PFPq3-c/
 https://www.instagram.com/reel/DgLocXIsP8p/
 https://www.instagram.com/reel/DgK6dM3oViq/
@@ -41,6 +35,11 @@ https://www.instagram.com/p/DfyCpo9Cict/
 https://www.instagram.com/reel/Dfpft-xO0GU/
 https://www.instagram.com/reel/DfiiiUztWcg/
 https://www.instagram.com/reel/DdlYJZEzGhn/"
+Claude Skills,https://claude.ai,Skills are folders with a SKILL.md file that teach Claude a repeatable task; upload as a zip or place in ~/.claude/skills.,5,"Video, image & voice, Claude Code & skills",Site blocks automatic checks,Just a moment...,"https://www.instagram.com/reel/DfDdDI1SKTi/
+https://www.instagram.com/reel/DadTEespk4f/
+https://www.instagram.com/reel/Daa7G8ohmVl/
+https://www.instagram.com/reel/DW-l9lQSFI0/
+https://www.instagram.com/reel/DWeADoKiTU-/"
 ElevenLabs,https://elevenlabs.io,AI voice generation and voice agents.,5,"AI agents, Automation & workflows, Video, image & voice, Marketing & content",Opens,Free AI Voice Generator & Voice Agents Platform | ElevenLabs,"https://www.instagram.com/reel/DgGEGLBpmUg/
 https://www.instagram.com/reel/DgWo9-lFEW1/
 https://www.instagram.com/p/DgHJEnslIvE/
@@ -146,6 +145,8 @@ Kelly Services,https://www.kellyservices.com,,2,Job search & career,Opens,Kelly 
 https://www.instagram.com/reel/DXEaxOEDwhs/"
 Make it in Germany,https://www.make-it-in-germany.com,,2,Job search & career,Opens,Radware Bot Manager Captcha,"https://www.instagram.com/reel/DVynSGbDx9e/
 https://www.instagram.com/reel/DXE_U7hD_yK/"
+marketingskills,https://github.com/coreyhaines31/marketingskills,"Marketing skills: conversion, copy, SEO, analytics and growth.",2,"Marketing & content, Claude Code & skills",Opens,,"https://www.instagram.com/p/DXgYWteD5XS/
+https://www.instagram.com/reel/DgK70ReI8Ku/"
 MiniMax,https://www.minimax.io,,2,"Video, image & voice",Opens,MiniMax,"https://www.instagram.com/reel/DdZSikeJ5Wr/
 https://www.instagram.com/reel/DdX7Zb-ztuC/"
 MyCareersFuture,https://www.mycareersfuture.gov.sg,,2,Job search & career,Opens,MyCareersFuture Singapore,"https://www.instagram.com/reel/DVynSGbDx9e/
@@ -199,6 +200,7 @@ Anthropic Marketing plugin,,,1,Marketing & content,No link shown,,https://www.in
 Anthropic partners Skilljar,https://partners.skilljar.com/path/claude-fde,,1,Courses & learning,,,https://www.instagram.com/reel/Dgzsjl9ybxQ/
 Apify API tokens,https://console.apify.com/settings/integrations,Page where the Apify API token is created.,1,Job search & career,Opens,Apify Console,https://www.instagram.com/reel/DVqV0aCEg1n/
 Apollo,https://www.apollo.io,Sales contact database and outreach tool.,1,Job search & career,Opens,The AI GTM System for Go-to-Market Teams | Apollo,https://www.instagram.com/reel/DVKaFjCjSos/
+Apper,,,1,App building & vibe coding,No link shown,,https://www.instagram.com/p/DgE9KdpI6v0/
 AppFlowy,https://appflowy.io,,1,Developer tools & GitHub,,,https://www.instagram.com/p/DhIU9sLS_ou/
 Apple Developer,https://developer.apple.com/programs/,,1,App building & vibe coding,Opens,Apple Developer Program - Apple Developer,https://www.instagram.com/reel/DetXbRjPCpF/
 Apple Security Research,https://security.apple.com,,1,Developer tools & GitHub,Opens,Apple Security Research,https://www.instagram.com/reel/DgHHut0v3yp/
@@ -242,6 +244,7 @@ Chatwoot,https://www.chatwoot.com,,1,Developer tools & GitHub,,,https://www.inst
 Chief of Staff,,,1,Claude Code & skills,No link shown,,https://www.instagram.com/reel/Deg8OIdjEg1/
 ChromaDB,https://github.com/chroma-core/chroma,Open-source vector database.,1,AI agents,Opens,,https://www.instagram.com/p/Df8oe2UEd4e/
 Cicada,https://github.com/wquguru/cicada,"Live captions, translation and meeting notes app.",1,AI tools & apps,Opens,,https://www.instagram.com/reel/DgJ2rSMxyZI/
+Claude Ads,https://github.com/AgriciDaniel/claude-ads,,1,AI tools & apps,,,https://www.instagram.com/p/DhDJ3HEDXGz/
 Claude Agent Panels JOB page,https://claude.ai/artifact/Wmrbc7WZgBLCC6SwUkGLAL,Creator's claude.ai page that runs the seven resume judges on your own Claude account.,1,Job search & career,Opens,Claude Artifact,https://www.instagram.com/reel/DgSGrVtM6ht/
 Claude Code custom commands docs,https://docs.claude.com/en/docs/claude-code/slash-commands,How to create your own slash commands.,1,Claude Code & skills,Opens,Extend Claude with skills - Claude Code Docs,https://www.instagram.com/p/DX1uVN7CTbJ/
 Claude Code docs,https://docs.claude.com/en/docs/claude-code/overview,,1,Claude Code & skills,Opens,Overview - Claude Code Docs,https://www.instagram.com/reel/DgIj1lJE8c5/
@@ -249,6 +252,7 @@ Claude docs,https://docs.claude.com,,1,Courses & learning,Opens,Documentation - 
 Claude Explore,https://claude.ai,,1,App building & vibe coding,Site blocks automatic checks,Just a moment...,https://www.instagram.com/reel/DgwLyJSTJQh/
 Claude for Open Source,https://claude.com/contact-sales/claude-for-oss,,1,Claude Code & skills,Opens,Claude for Open Source | Claude by Anthropic,https://www.instagram.com/reel/DgBYueDhJ2w/
 Claude for Startups,https://claude.com/programs/startups,,1,AI tools & apps,,,https://www.instagram.com/reel/DgbUtW_ollN/
+Claude SEO,https://github.com/AgriciDaniel/claude-seo,,1,AI tools & apps,,,https://www.instagram.com/p/DhDJ3HEDXGz/
 Claude-BugHunter,https://github.com/elementalsouls/Claude-BugHunter,Bug bounty skill bundle; use only on targets that give written permission.,1,Developer tools & GitHub,Opens,,https://www.instagram.com/reel/DgHHut0v3yp/
 claude-code-setup,,,1,Claude Code & skills,No link shown,,https://www.instagram.com/reel/Dd2StfQvPij/
 Close,https://www.close.com,,1,Marketing & content,Opens,Close CRM | The CRM That Does the Work,https://www.instagram.com/reel/DZwA3a3uH_B/
@@ -309,6 +313,7 @@ freeCodeCamp,https://www.youtube.com/@freecodecamp,Free full-length programming 
 FreeLLMAPI,,,1,Claude Code & skills,No link shown,,https://www.instagram.com/reel/Dfpft-xO0GU/
 Gemini,https://ai.google.dev,,1,"Video, image & voice",,,https://www.instagram.com/reel/DeToMLxtdSV/
 Generative AI with LLMs,https://www.coursera.org/learn/generative-ai-with-llms,,1,Courses & learning,Opens,Generative AI with Large Language Models | Coursera,https://www.instagram.com/reel/DbbtHEiyFIA/
+GEO-SEO,https://github.com/zubair-trabzada/geo-seo-claude,,1,AI tools & apps,,,https://www.instagram.com/p/DhDJ3HEDXGz/
 GermanTechJobs,https://germantechjobs.de,,1,Job search & career,Opens,,https://www.instagram.com/reel/DZCzA24tgE0/
 Get on Board,https://www.getonbrd.com,,1,Job search & career,Opens,Curated tech jobs in Latin America | Get on Board,https://www.instagram.com/reel/DZCzA24tgE0/
 Gi Group,https://www.gigroup.com,,1,Job search & career,Opens,Gi Group | International Staffing Agency in 30 Countries,https://www.instagram.com/reel/DXYt-ZpiC_U/
@@ -338,6 +343,7 @@ HighLevel,https://www.gohighlevel.com,,1,Marketing & content,Opens,GoHighLevel -
 hireEZ,https://hireez.com,Recruiter sourcing platform.,1,Job search & career,Opens,EZ Agent: The AI Recruiter for Enterprise Hiring | hireEZ,https://www.instagram.com/reel/DRclo6NEr_e/
 Home Assistant,,,1,AI agents,No link shown,,https://www.instagram.com/p/DhTCUruGM4Z/
 HorizonX,,,1,Web design & 3D,No link shown,,https://www.instagram.com/p/DcE6WafAExe/
+Hormozi Skills,https://github.com/alexsmedile/hormozi-skills,,1,AI tools & apps,,,https://www.instagram.com/p/DhDJ3HEDXGz/
 HubSpot Academy,https://academy.hubspot.com,,1,Courses & learning,Opens,HubSpot Academy,https://www.instagram.com/reel/DbbtHEiyFIA/
 Hugging Face LLM Course,https://huggingface.co/learn/llm-course,,1,Courses & learning,Opens,Introduction · Hugging Face,https://www.instagram.com/p/Dfsg1TLCRT0/
 Hunter,https://hunter.io,Finds and checks work email addresses.,1,Job search & career,Opens,Find email addresses and send cold emails • Hunter,https://www.instagram.com/reel/DVKaFjCjSos/
@@ -378,7 +384,6 @@ Lumette,https://lumette.ai,,1,Web design & 3D,,,https://www.instagram.com/reel/D
 Machine Learning Specialization,https://www.coursera.org/specializations/machine-learning-introduction,,1,Courses & learning,Opens,Machine Learning | Coursera,https://www.instagram.com/reel/DbbtHEiyFIA/
 Make,https://www.make.com,,1,AI agents,Opens,AI Workflow Automation Software & Tools | Make,https://www.instagram.com/reel/DfrBlMtP1Hy/
 Marketing Psychology,,,1,Claude Code & skills,No link shown,,https://www.instagram.com/reel/Deg8OIdjEg1/
-marketingskills,https://github.com/coreyhaines31/marketingskills,"Marketing skills: conversion, copy, SEO, analytics and growth.",1,Claude Code & skills,Opens,,https://www.instagram.com/reel/DgK70ReI8Ku/
 Matiks,,,1,Courses & learning,No link shown,,https://www.instagram.com/reel/DcGMYa7tBqx/
 Matthew Berman,https://www.youtube.com/@matthew_berman,AI model and tool reviews.,1,Courses & learning,Opens,Matthew Berman - YouTube,https://www.instagram.com/reel/DObKGM1iJWF/
 McKinsey Forward,https://www.mckinsey.org/forward,,1,Courses & learning,Opens,McKinsey.org | McKinsey & Company,https://www.instagram.com/reel/Dcm4v1OTq61/
@@ -402,6 +407,7 @@ MoSPI microdata,https://microdata.gov.in,,1,Data & analytics,Opens,Home,https://
 Motion,https://github.com/motiondivision/motion,Animation library for React and JavaScript.,1,Web design & 3D,Opens,,https://www.instagram.com/p/DfrFAAXsjUt/
 Motion Primitives,https://motion-primitives.com,Animated interface components.,1,Web design & 3D,Opens,"Motion-Primitives - UI kit to make beautiful, animated interfaces, faster.",https://www.instagram.com/reel/DdL4JD9N9CP/
 MotionSites,https://motionsites.ai,Prompts and templates for animated sites.,1,Web design & 3D,Opens,MotionSites: Premium AI Website Prompts & 3D Templates,https://www.instagram.com/reel/Df274y3AK0b/
+n8n Skills,https://github.com/czlonkowski/n8n-skills,,1,AI tools & apps,,,https://www.instagram.com/p/DhDJ3HEDXGz/
 Nationale Vacaturebank,https://www.nationalevacaturebank.nl,,1,Job search & career,Site blocks automatic checks,Access Denied,https://www.instagram.com/reel/DYoJ3gixGd3/
 Neomas,,,1,AI tools & apps,No link shown,,https://www.instagram.com/reel/DfCzVDyN-zI/
 Next.js,,,1,Web design & 3D,No link shown,,https://www.instagram.com/p/DhLK3A0yZFO/
@@ -453,6 +459,7 @@ Realtime Colors,https://www.realtimecolors.com,,1,Web design & 3D,Opens,Realtime
 Recordly,https://github.com/webadderall/Recordly,,1,AI tools & apps,Opens,,https://www.instagram.com/reel/DfxRNtPyL2G/
 Register of licensed sponsors,https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers,,1,Job search & career,Opens,Register of licensed sponsors: workers - GOV.UK,https://www.instagram.com/reel/DcEkQtrx-yN/
 Remotion,https://www.remotion.dev,Make videos with React code.,1,"Video, image & voice",Opens,Remotion | Make videos programmatically,https://www.instagram.com/reel/DgL4IsIu-YO/
+Remotion skills,https://github.com/remotion-dev/skills,,1,AI tools & apps,,,https://www.instagram.com/p/DhDJ3HEDXGz/
 Replacicon,,,1,AI tools & apps,No link shown,,https://www.instagram.com/reel/DZXsYN9Khpx/
 RocketBlocks,https://www.rocketblocks.me,,1,Job search & career,Opens,RocketBlocks: Interview prep for consulting and tech,https://www.instagram.com/reel/DZfC3BhJZ4Z/
 Scorebadge,https://scorebadge.com,,1,Marketing & content,Opens,"scorebadge | Free website score: SEO, speed, security, AI",https://www.instagram.com/reel/DfyuklPvzI5/
@@ -473,6 +480,7 @@ Spreadsheeto,https://spreadsheeto.com,,1,Courses & learning,Opens,"Free Excel Tr
 Sprinto,https://sprinto.com/careers/,,1,Job search & career,Site blocks automatic checks,Error 403 Forbidden,https://www.instagram.com/reel/DasxnHCzo7r/
 StepStone,https://www.stepstone.de,,1,Job search & career,Opens,Jobs sind unser Job: Die Jobbörse mit 150.000+ Jobs | Stepstone,https://www.instagram.com/reel/DYoJ3gixGd3/
 Stimuler,,,1,AI tools & apps,No link shown,,https://www.instagram.com/reel/Deg6uabsulG/
+Stripe AI,https://github.com/stripe/ai,,1,AI tools & apps,,,https://www.instagram.com/p/DhDJ3HEDXGz/
 Substack,,,1,Courses & learning,No link shown,,https://www.instagram.com/reel/DcGMYa7tBqx/
 Supahero,https://www.supahero.io,,1,Web design & 3D,Opens,Supahero - Website hero section library,https://www.instagram.com/reel/Df274y3AK0b/
 swing city,https://swing.earthtojake.com,,1,Web design & 3D,,,https://www.instagram.com/reel/Dg98AQbg8NM/
@@ -517,6 +525,7 @@ Wellfound,https://wellfound.com,,1,Job search & career,Opens,Wellfound | Startup
 Werk.nl,https://www.werk.nl,,1,Job search & career,Opens,,https://www.instagram.com/reel/DXE_U7hD_yK/
 Whop,https://whop.com,,1,Marketing & content,,,https://www.instagram.com/reel/DfbVU__tz9F/
 Wikipedia Signs of AI writing,https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing,,1,Claude Code & skills,Opens,Wikipedia:Signs of AI writing - Wikipedia,https://www.instagram.com/reel/Daa7G8ohmVl/
+Wondel Skills,https://github.com/wondelai/skills,,1,AI tools & apps,,,https://www.instagram.com/p/DhDJ3HEDXGz/
 Work in Denmark,https://www.workindenmark.dk,,1,Job search & career,Opens,Workindenmark,https://www.instagram.com/reel/DXE_U7hD_yK/
 Work in Finland,https://www.workinfinland.com,,1,Job search & career,Opens,Work in Finland,https://www.instagram.com/reel/DXE_U7hD_yK/
 Work in Luxembourg,https://www.work-in-luxembourg.lu,,1,Job search & career,Opens,Your future starts here - Work in Luxembourg,https://www.instagram.com/reel/DT8qBKziOgT/

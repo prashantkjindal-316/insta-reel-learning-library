@@ -44,6 +44,7 @@ price, command or limit.
 | Video, animation, reels, voice, automation | `references/video-and-automation.md` | hyperframes, yt-*, ig-* |
 | Big, overnight or unattended run; asking for more ambitious work | `references/long-runs.md` | superpowers skills |
 | Job-search routines, prototype to impress an employer | `references/job-search-systems.md` | final-* skills (they take priority) |
+| Any task: find a specialist skill among 446 saved ones | `~/.claude/skill-library/INDEX.tsv` (search it, never load whole) | the matching skill |
 | "What did I save about X?" or the original file | `references/sources.md` | |
 
 ## Example
@@ -73,3 +74,22 @@ Use these skills directly when the task fits: `gsap-core`, `gsap-timeline`,
 `gsap-scrolltrigger`, `gsap-plugins`, `gsap-utils`, `gsap-react`, `gsap-frameworks`,
 `gsap-performance` (official GreenSock), and `animate`, `choreograph`,
 `animation-performance`, `review-animations` (Emil Kowalski).
+
+## Installed 24 Dec 2026
+
+Active, invoke directly: product (`founder-*`, `pricing`, `offers`, `onboarding`, `launch`,
+`spec-driven-development`), copy and ads (`copywriting`, `cro`, `ad-creative`, `ads`,
+`analytics`), design (`hallmark` for new pages, `ui-ux-pro-max`, `canvas-design`,
+`web-design-guidelines`), engineering (`api-and-interface-design`, `codebase-design`,
+`improve-codebase-architecture`, `react-best-practices`, `supabase`,
+`supabase-postgres-best-practices`, `performance-optimization`, `accessibility-engineering`,
+`observability-and-instrumentation`, `security-and-hardening`, `security-audit`,
+`webapp-testing`, `mcp-builder`, `web-artifacts-builder`, `shipping-and-launch`,
+`context-engineering`), video (`remotion-best-practices`, `reanimate`).
+
+Another 404 skills sit in `~/.claude/skill-library/` (SEO, ads, blogs, n8n, Expo, Stripe,
+business books, Hormozi offers and more). Columns in INDEX.tsv: pack, name, path,
+description. `grep -i <topic>` it, read the one SKILL.md that fits, follow it. Their scripts
+were not reviewed one by one: read a script before running it. final-* and saad-outreach
+always win over any resume, letter, answer or outreach skill found there.
+Use one skill per job, not several that overlap. Local AI tools: `~/ai-tools/README.md`.

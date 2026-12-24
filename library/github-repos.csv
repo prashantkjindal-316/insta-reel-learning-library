@@ -2,8 +2,11 @@ Repository,Link,What it is,Licence,Stars (30 Nov 2026),Last update,State,On this
 addyosmani/agent-skills,https://github.com/addyosmani/agent-skills,Engineering practice skills for coding agents.,MIT,121533,2026-11-24,,"Zip saved, not installed",Claude Code plugin marketplace; 26 SKILL.md file(s); has hooks (code that runs automatically),/plugin marketplace add addyosmani/agent-skills,https://www.instagram.com/reel/Dfdj1ukODK_/
 adewaskar/jarvis,https://github.com/adewaskar/jarvis,Voice assistant project.,MIT,1041,2026-11-07,,"Zip saved, not installed",,,
 affaan-m/ECC,https://github.com/affaan-m/ECC,"Large bundle of agent skills, memory and security tooling; install selectively.",MIT,313415,2026-11-30,,"Zip saved, not installed",Claude Code plugin marketplace; 1089 SKILL.md file(s); has install scripts: read before running; has hooks (code that runs automatically),/plugin marketplace add affaan-m/ECC,https://www.instagram.com/reel/DgLocXIsP8p/
+AgriciDaniel/claude-ads,https://github.com/AgriciDaniel/claude-ads,,,,,,Not downloaded,,,https://www.instagram.com/p/DhDJ3HEDXGz/
+AgriciDaniel/claude-seo,https://github.com/AgriciDaniel/claude-seo,,,,,,Not downloaded,,,https://www.instagram.com/p/DhDJ3HEDXGz/
 ahujasid/mcp-for-blender,https://github.com/ahujasid/mcp-for-blender,Community connector that lets a model control Blender (formerly blender-mcp).,GPL-3.0,36426,2026-11-29,,"Zip saved, not installed",Claude Code plugin marketplace; has install scripts: read before running,/plugin marketplace add ahujasid/mcp-for-blender,https://www.instagram.com/reel/Dfzd8TCsJaV/
 ai-job-search-dev/ai-job-search,https://github.com/ai-job-search-dev/ai-job-search,"Claude Code project with drafter and reviewer agents for CVs and cover letters, ATS check and job ranking.",MIT,74008,2026-11-30,,"Zip saved, not installed",3 SKILL.md file(s); has install scripts: read before running,,https://www.instagram.com/reel/Df3W45bKPYU/
+alexsmedile/hormozi-skills,https://github.com/alexsmedile/hormozi-skills,,,,,,Not downloaded,,,https://www.instagram.com/p/DhDJ3HEDXGz/
 amanattar/caveman-claude-skill,https://github.com/amanattar/caveman-claude-skill,Single-file terse-answer skill.,None stated,431,2026-04-10,,"Zip saved, not installed",1 SKILL.md file(s),,https://www.instagram.com/reel/DW-l9lQSFI0/
 Anil-matcha/Open-Generative-AI,https://github.com/Anil-matcha/Open-Generative-AI,"Image and video generation studio that connects to many models; advertised as uncensored, so review its terms and costs.",MIT,36980,2026-11-30,,"Zip saved, not installed",,,https://www.instagram.com/reel/DcnOyQsoQaT/
 anthropics/skills,https://github.com/anthropics/skills,Anthropic's public example skills.,None stated,202650,2026-11-16,,"Zip saved, not installed",Claude Code plugin marketplace; 20 SKILL.md file(s),/plugin marketplace add anthropics/skills,"https://www.instagram.com/reel/DgK70ReI8Ku/
@@ -17,9 +20,11 @@ chroma-core/chroma,https://github.com/chroma-core/chroma,Open-source vector data
 cloudflare/security-audit-skill,https://github.com/cloudflare/security-audit-skill,Multi-phase security audit skill with independent verification of findings.,MIT,80418,2026-09-14,,"Zip saved, not installed",1 SKILL.md file(s),,"https://www.instagram.com/reel/DgLocXIsP8p/
 https://www.instagram.com/reel/DfiiiUztWcg/"
 confident-ai/deepeval,https://github.com/confident-ai/deepeval,Test framework for language-model outputs.,Apache-2.0,19738,2026-11-30,,Not downloaded,,,https://www.instagram.com/p/Df8oe2UEd4e/
-coreyhaines31/marketingskills,https://github.com/coreyhaines31/marketingskills,"Marketing skills: conversion, copy, SEO, analytics and growth.",MIT,63558,2026-11-26,,"Zip saved, not installed",Claude Code plugin marketplace; 53 SKILL.md file(s),/plugin marketplace add coreyhaines31/marketingskills,"https://www.instagram.com/p/DgxNgjYE0lJ/
-https://www.instagram.com/reel/DgK70ReI8Ku/"
+coreyhaines31/marketingskills,https://github.com/coreyhaines31/marketingskills,"Marketing skills: conversion, copy, SEO, analytics and growth.",MIT,63558,2026-11-26,,"Zip saved, not installed",Claude Code plugin marketplace; 53 SKILL.md file(s),/plugin marketplace add coreyhaines31/marketingskills,"https://www.instagram.com/p/DXgYWteD5XS/
+https://www.instagram.com/reel/DgK70ReI8Ku/
+https://www.instagram.com/p/DgxNgjYE0lJ/"
 crewAIInc/crewAI,https://github.com/crewAIInc/crewAI,Framework for teams of role-based agents.,MIT,61382,2026-11-30,,Not downloaded,,,https://www.instagram.com/p/Df8oe2UEd4e/
+czlonkowski/n8n-skills,https://github.com/czlonkowski/n8n-skills,,,,,,Not downloaded,,,https://www.instagram.com/p/DhDJ3HEDXGz/
 debpalash/voicestudio,https://github.com/debpalash/voicestudio,"Local voice studio (formerly OmniVoice Studio): voice cloning, design, dubbing, dictation and transcription; AGPL-3.0, so check terms before shipping a product. Probable repo of reel DgUkOGfSGMN; its name was only given by comment.",,,,,Not downloaded,,,
 deepbeepmeep/WanGP,https://github.com/deepbeepmeep/WanGP,Runs open video models on your own computer with an NVIDIA GPU.,NOASSERTION,12408,2026-11-29,,Not downloaded,,,
 DietrichGebert/ponytail,https://github.com/DietrichGebert/ponytail,Skill that pushes a coding agent toward the smallest solution that works.,MIT,202018,2026-11-22,,"Zip saved, not installed",Claude Code plugin marketplace; 13 SKILL.md file(s); has hooks (code that runs automatically),/plugin marketplace add DietrichGebert/ponytail,"https://www.instagram.com/reel/DgLocXIsP8p/
@@ -95,7 +100,9 @@ https://www.instagram.com/p/DfyCpo9Cict/
 https://www.instagram.com/reel/DfiiiUztWcg/"
 phone-harness/phone-harness,https://github.com/phone-harness/phone-harness,Free open-source tool that lets Claude Code control a phone (link given by Nick Saraev reply); not yet reviewed or installed.,,,,,Not downloaded,,,
 public-apis/public-apis,https://github.com/public-apis/public-apis,Large list of free APIs.,MIT,502216,2026-11-30,,Not downloaded,,,https://www.instagram.com/reel/DgNFaX9yZgy/
+remotion-dev/skills,https://github.com/remotion-dev/skills,,,,,,Not downloaded,,,https://www.instagram.com/p/DhDJ3HEDXGz/
 sergebulaev/linkedin-skills,https://github.com/sergebulaev/linkedin-skills,LinkedIn writing skills.,MIT,6302,2026-11-24,,"Zip saved, not installed",Claude Code plugin marketplace; 26 SKILL.md file(s),/plugin marketplace add sergebulaev/linkedin-skills,
+stripe/ai,https://github.com/stripe/ai,,,,,,Not downloaded,,,https://www.instagram.com/p/DhDJ3HEDXGz/
 thedotmack/claude-mem,https://github.com/thedotmack/claude-mem,"Keeps context across agent sessions; it records what the agent does, so check where data is stored.",Apache-2.0,120804,2026-11-30,,Not downloaded,,,"https://www.instagram.com/p/DfyCpo9Cict/
 https://www.instagram.com/reel/Dd2StfQvPij/"
 truera/trulens,https://github.com/truera/trulens,Evaluation and tracing for language-model apps.,MIT,3708,2026-11-30,,Not downloaded,,,https://www.instagram.com/p/Df8oe2UEd4e/
@@ -106,4 +113,6 @@ wheresryan22/anatomy,https://github.com/wheresryan22/anatomy,Skill for interacti
 https://www.instagram.com/reel/DgLocXIsP8p/
 https://www.instagram.com/reel/Deg8OIdjEg1/
 https://www.instagram.com/reel/DfiiiUztWcg/"
+wondelai/skills,https://github.com/wondelai/skills,,,,,,Not downloaded,,,https://www.instagram.com/p/DhDJ3HEDXGz/
 wquguru/cicada,https://github.com/wquguru/cicada,"Live captions, translation and meeting notes app.",Apache-2.0,3895,2026-11-30,,Not downloaded,,,https://www.instagram.com/reel/DgJ2rSMxyZI/
+zubair-trabzada/geo-seo-claude,https://github.com/zubair-trabzada/geo-seo-claude,,,,,,Not downloaded,,,https://www.instagram.com/p/DhDJ3HEDXGz/

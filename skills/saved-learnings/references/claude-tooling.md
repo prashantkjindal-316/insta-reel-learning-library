@@ -76,3 +76,13 @@ that would clutter the chat goes to a subagent; sharing all of it with a team is
   iPhone Mirroring with Accessibility and Screen Recording permission) or paid cloud phones.
   Full control of a personal phone: NOT installed, ask first and prefer a spare device.
 - Heretic (p-e-w, archived): strips refusals from open models. Not recommended; skip.
+
+## Added 24 Dec 2026 (second pass)
+
+- 42 more skills made active and 404 kept in `~/.claude/skill-library/` with a searchable
+  index, because loading every description makes Claude choose worse.
+- `~/.claude/hooks/skill-router.py` (UserPromptSubmit hook) matches each request against that
+  index and names the best fits. Local, no network. Remove its entry from settings.json to stop it.
+- Saved but NOT installed: gstack (own installer and binary), claude-mem and caveman (hooks that
+  store or rewrite every session), Agent-Reach and last30days (use logins or cookies for social
+  sites), Graphify command (skill saved, its package is not), OmniRoute-style routers.
