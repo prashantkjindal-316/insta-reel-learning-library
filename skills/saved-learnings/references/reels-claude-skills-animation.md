@@ -763,9 +763,9 @@ Roles: idea scout (trend and competitor signals), scriptwriter, voice cleanup wi
 # Marketing & content
 
 ## Five sales skills with free YouTube videos (skillspowers)
-Closing high-ticket deals, sales psychology, asking powerful questions, networking, first impressions; the carousel lists one free YouTube video per skill. Slides not read.
+Closing: Alex Hormozi, "After Closing 4000+ Sales, I Discovered a New Method to Close Deals Faster". Sales psychology: The Wolf of Wall Street, "Secret Sales Method (Revealed)". Questions: Jeremy Miner, "4 Sales Questions So Good Prospects Will Close Themselves". Networking: David Burkus TEDx, "How To Hack Networking". First impressions: Vanessa Van Edwards, "A Formula for Introducing Yourself Perfectly Every Time". Search the titles on YouTube.
 - Tools: YouTube
-- Evidence: Judged from caption only (video not available), Link locked behind a comment
+- Evidence: Creator's claim, not tested
 - Saved: 2026-12-24 - Source: https://www.instagram.com/p/DhK3ecFk30C/
 
 ## One-person business with Claude: 90-day path from setup to monthly clients
