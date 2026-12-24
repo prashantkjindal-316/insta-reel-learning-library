@@ -18,4 +18,4 @@ Everything collected and made from saved Instagram reels and links, 26 Nov to 24
 - Some linked tools ask for access to accounts (for example Instagram connectors): check who runs them before connecting.
 - Personal job-search skills (resume, cover letter, job answers) are not in this repo on purpose.
 
-Full list of the 146 skills with descriptions: SKILLS.md
+Full list of the 147 skills with descriptions: SKILLS.md

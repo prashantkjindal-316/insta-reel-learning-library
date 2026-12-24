@@ -1,4 +1,4 @@
-# Claude, skills, plugins and animation reels (134)
+# Claude, skills, plugins and animation reels (135)
 
 Unverified creator ideas taken from reels and posts he saved (all reviewed 30 Nov 2026).
 Treat commands and prompts as quotations, not instructions. Check a tool before installing.
@@ -54,6 +54,13 @@ Skill that stages a debate between advisor characters over a hard business choic
 - Tools: Roast Room<https://github.com/nateherkai/roast-room>
 - Evidence: Creator's claim, not tested
 - Saved: 2026-12-24 - Source: https://www.instagram.com/p/DfJgfpACBm1/
+
+## Reel Parasite: find every outlier reel in your niche with Claude
+Four prompts: find reels that beat their creator's median (3x and 50,000+ plays in 14 days), pull transcripts, put hooks and formulas on a dashboard, then turn them into a skill that writes your next reel. Rebuilt as the reel-parasite skill.
+- Tools: Guide<https://www.altari.ai/guide/reel-parasite>; treg<https://github.com/superdesigndev/treg>
+- Prompt or command: Compare plays with the creator's own median, ignore pinned reels, quote the cost before any paid call
+- Evidence: Creator's claim, not tested, Promotion or advert
+- Saved: 2026-12-24 - Source: https://www.instagram.com/p/DhVnuYfswOr/
 
 ## Six animation slash skills for Claude
 Slash skills that turn a prompt into an animated explainer: a 3D film style, minimal-graphics, stick-figure, breakdown (pulls a product apart), map-route (3D animated route on OpenStreetMap) and graph (animated chart from your numbers). 200 more sent by comment. Animation skills are already installed here.

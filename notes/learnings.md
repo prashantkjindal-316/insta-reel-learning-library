@@ -159,3 +159,10 @@ Careful with
 - Installed and tested locally: Silero VAD, Piper (English and Hindi), PaddleOCR, YOLO, Playwright MCP. One command runs the first four.
 - Saved only: CosyVoice, Home Assistant, muse-inference.
 - Before selling a product built on them: YOLO is AGPL-3.0 and Piper is GPL-3.0.
+
+## Added 24 Dec 2026: Reel Parasite
+
+- One new share: a reel by Ahmed Alassafi and its guide. 566 reels and posts now noted.
+- Saved as the `reel-parasite` skill, in our own words with credit. Idea: a reel matters when it beats its own creator's usual views by 3x or more; take the hook formula, never the words.
+- It uses the vidIQ connector, with a local script for the maths. The guide's paid tool, treg, is not installed.
+- His cost figure (200 creators for about $1.09) is his own claim and was not tested.

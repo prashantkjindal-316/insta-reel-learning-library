@@ -3,7 +3,7 @@
 import json, math, os, re, sys
 H = os.path.expanduser('~/.claude')
 JOB = re.compile(r'\b(resume|cv|cover letter|motivation letter|anschreiben|job (link|match|description|application)|should i apply|screening question)', re.I)
-WORK = re.compile(r'\b(build|make|creat|design|redesign|fix|improv|review|audit|test|launch|ship|deploy|publish|writ|plan|pric|market|sell|sales|ads?|seo|landing|website|site|page|app|saas|product|startup|business|agent|automat|workflow|n8n|mcp|api|database|supabase|stripe|react|expo|mobile|video|anim|dashboard|prototype|onboard|growth|content|blog|brand|voice|ocr|vision|security|performance)\w*', re.I)
+WORK = re.compile(r'\b(build|make|creat|design|redesign|fix|improv|review|audit|test|launch|ship|deploy|publish|writ|plan|pric|market|sell|sales|ads?|seo|landing|website|site|page|app|saas|product|startup|business|agent|automat|workflow|n8n|mcp|api|database|supabase|stripe|react|expo|mobile|video|anim|dashboard|prototype|onboard|growth|content|blog|brand|voice|ocr|vision|security|performance|reel|hook|script|viral|outlier)\w*', re.I)
 STOP = set('the a an and or of to in on for with my me i you it this that is are be do can please from all how what use using as at by want need make new your our we so them they have has will if not when any more into just like also go get create build design help user users skill skills asks wants'.split())
 TOOLS = [
  (r'\b(ocr|scan(ned)?|text (from|in) (an? )?(image|photo|picture)|receipt)', 'PaddleOCR (read text in images)'),

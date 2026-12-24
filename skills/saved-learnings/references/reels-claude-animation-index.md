@@ -1,4 +1,4 @@
-# Index: Claude, skills, plugins and animation reels (134)
+# Index: Claude, skills, plugins and animation reels (135)
 
 One line per reel. Details: search the title in reels-claude-skills-animation.md.
 
@@ -12,6 +12,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 - 7 newer Claude features: meetings, whiteboards, sheets, data and advisor (https://www.instagram.com/p/DgEQswEH_Co/)
 - Claude for Small Business plugin: 31 ready-made skills (https://www.instagram.com/p/Db3gfMzkbgX/)
 - Roast Room: simulated advisors argue about a decision (https://www.instagram.com/p/DfJgfpACBm1/)
+- Reel Parasite: find every outlier reel in your niche with Claude (https://www.instagram.com/p/DhVnuYfswOr/)
 - Six animation slash skills for Claude (https://www.instagram.com/reel/DgV7RGINDNg/)
 - Five plugins for Claude design work (https://www.instagram.com/reel/Dgdlkdcz1UP/)
 - find-skills from Vercel Labs (https://www.instagram.com/reel/DgVQg-tsn4x/)

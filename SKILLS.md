@@ -1,4 +1,4 @@
-# Skills in this repo (146)
+# Skills in this repo (147)
 
 Copy any folder from `skills/` into `~/.claude/skills/`. Skills other than saved-learnings and the gsap/animation set come from public plugin or marketplace packs; each belongs to its original author. Personal skills (resumes, cover letters, writing-voice, outreach, finance) are deliberately not included.
 
@@ -102,6 +102,7 @@ Copy any folder from `skills/` into `~/.claude/skills/`. Skills other than saved
 | design-taste-frontend (link only, 120 MB) | Taste Skill: art direction and design checks for websites | MIT, github.com/Leonxlnx/taste-skill |
 | book-lessons | Lessons from 29 books on startups, management, science, power and society, sorted by the decision they help with, each with its main criticism. Original notes, no book text. | our notes |
 | reanimate | Clone an animation, widget or section from a live site, video, gif or Lottie frame by frame, then record the copy and compare until timing and easing match. Needs Bun; first run downloads ffmpeg and Chromium (about 250 MB). By NiazMorshed2007. | MIT |
+| reel-parasite | Find reels that beat their own creator's usual views, extract the hook formula, and write original scripts from it. Uses vidIQ or Apify; treg optional. | Own wording; method by Ahmed Alassafi, altari.ai/guide/reel-parasite |
 | saad-sales-style | Sales coaching in a blunt, question-led style, from our own notes on public videos by Saad Khaja (@saadsells). Not affiliated with him. | our notes |
 | accessibility-engineering | Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations | MIT, github.com/addyosmani/agent-skills |
 | ad-creative | When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google, Meta, LinkedIn, and TikTok, fresh angles when cr | MIT, github.com/coreyhaines31/marketingskills |

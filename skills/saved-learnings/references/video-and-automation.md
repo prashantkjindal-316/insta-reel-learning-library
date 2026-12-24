@@ -60,3 +60,9 @@
   version with sound early, then fix the first frame, last frame and every join (`make-the-film`).
 - Five shots to film alone: by the alarm, inside a wardrobe, facing you while scrolling, inside the
   fridge, overhead. Ordinary action plus an odd fixed camera makes a strong opener.
+
+## Added 24 Dec 2026: find what works before writing a reel
+
+- Compare a reel with its own creator's median views, leaving out pinned reels. 3x or more is a
+  signal; raw views are not. Reuse the hook formula with your own topic and proof.
+- Full workflow: the `reel-parasite` skill.
