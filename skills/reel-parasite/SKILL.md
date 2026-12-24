@@ -41,6 +41,11 @@ Use the first route that is available:
 | Apify | the `instagram-research` skill | Apify usage |
 | treg | paid marketplace used in the original guide, https://github.com/superdesigndev/treg | per call |
 
+One search returns up to 100 reels for the same 5 credits, with on-screen hook, format and
+structure, so ask for 30 and use that before paying for transcripts (5 credits each). Save the
+raw reply to `~/.claude/instagram/reel-parasite/<date>/` (used 24 Dec 2026). Huge multiples
+usually mean a tiny account with near-zero normal views, or a boosted post: say so.
+
 Check `vidiq_balance` first. treg is NOT installed: it needs an account, a sign-in and
 paid credit, so only set it up if the user asks.
 
