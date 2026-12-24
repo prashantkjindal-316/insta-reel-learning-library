@@ -53,3 +53,10 @@
   machine and upkeep; count that cost.
 - Meta Muse (live in India from 15 Dec 2026): an assistant app with WhatsApp linking and
   Gmail or Instagram connectors. It reads the accounts you connect; decide what to link.
+
+## Added 24 Dec 2026
+
+- Film method: say what happens in two sentences, test the riskiest shot first, make a rough full
+  version with sound early, then fix the first frame, last frame and every join (`make-the-film`).
+- Five shots to film alone: by the alarm, inside a wardrobe, facing you while scrolling, inside the
+  fridge, overhead. Ordinary action plus an odd fixed camera makes a strong opener.

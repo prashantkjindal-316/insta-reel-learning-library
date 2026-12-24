@@ -27,7 +27,7 @@ metadata:
 - GitHub backup was not pushed in this run.
 
 2026-12-10 run: 93 new items since 30 Nov (47 self-chat, 46 other chats), 33 technical (after reading carousel captions via fetch of post pages). Total reviewed 497, technical 250, claude/animation 114. Notion page counts and repo rows updated; the Notion file attachments are still the 30 Nov versions. saved-learnings references regenerated and re-zipped. Voice repo for Jarvis and Friday: debpalash/voicestudio (probable, AGPL-3.0) or kokoro + whisper; not installed.
-- How to read chats now: Claude in Chrome (needs the extension signed in; it was disconnected until the user fixed it), open /direct/t/102412961159278/, find the Relay env via React fiber, then `__build()` (see transcript 4abec4ae, lines ~2523 and ~6967). Scroll pane `left>100,width>400` (column-reverse) to load older messages. Print links with query strings stripped, or the tool blocks the output.
+- How to read chats now: Claude in Chrome (needs the extension signed in; it was disconnected until the user fixed it), open /direct/t/<your-self-chat-id>/, find the Relay env via React fiber, then `__build()` (see transcript 4abec4ae, lines ~2523 and ~6967). Scroll pane `left>100,width>400` (column-reverse) to load older messages. Print links with query strings stripped, or the tool blocks the output.
 - Other chats are read through the store only (unread chats stay closed). New codes are appended to data/self_reel_codes.txt with sent_to `chat`.
 - Next time: start from the last message date (12-09T22 UTC, Dgtc8HdEodQ).
 - Unread personal chats are left closed (opening one can show "Seen").

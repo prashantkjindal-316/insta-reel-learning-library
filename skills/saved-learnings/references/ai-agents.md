@@ -55,3 +55,16 @@ working loop, keep approval before anything that sends, buys or deletes.
 
 The user's forks of these repositories are on their GitHub, with copies in `~/Downloads/AI Repos/`.
 What is installed and how to call it: `~/ai-tools/README.md`.
+
+## Added 24 Dec 2026: agents for a small business, and proving they work
+
+- Define every agent by four lines: what starts it, what it can reach, what it produces, what it
+  must never do alone. Common first ones: inbox triage, receptionist, review replies, invoice
+  chasing, research. Build one, prove it, then add another.
+- First eval in an hour: four test cases (a normal one, a messy one, one it should refuse or pass to
+  a person, one that failed before). Write the expected result first, score pass or fail, re-run
+  after every prompt or model change.
+- Selling it: a paid audit is the easiest first sale and shows the later work. Creator price ranges
+  are in the reel notes (search "7 AI services"); they are US claims, so check local prices.
+- Open-source outreach tool that holds every email for approval: Sellbird (downloaded, not
+  installed). Cold email rules in the EU and UK still apply, and saad-outreach writes the words.

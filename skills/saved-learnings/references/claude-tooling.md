@@ -86,3 +86,15 @@ that would clutter the chat goes to a subagent; sharing all of it with a team is
 - Saved but NOT installed: gstack (own installer and binary), claude-mem and caveman (hooks that
   store or rewrite every session), Agent-Reach and last30days (use logins or cookies for social
   sites), Graphify command (skill saved, its package is not), OmniRoute-style routers.
+
+## Added 24 Dec 2026: turn a repeated task into a skill (from a newsletter he saved)
+
+1. Do the task once with Claude, by hand, correcting as you go.
+2. Ask Claude to interview you about the steps, choices and mistakes to avoid.
+3. Have it write the playbook as a SKILL.md with one good and one bad example.
+4. Run it on a fresh case, note what you had to fix, and put each fix back into the file.
+Worth it only for a job done at least monthly. Pair with `write-a-skill`.
+
+Self-improving loop (idea from a guide to an agent harness, not installed): keep a log of runs,
+turn each repeated failure into one rule, re-run the old test cases after every rule change, and
+undo the rule if any old case gets worse. The tool itself runs agents without a sandbox: skipped.

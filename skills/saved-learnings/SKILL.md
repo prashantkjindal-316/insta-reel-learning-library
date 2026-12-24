@@ -44,7 +44,7 @@ price, command or limit.
 | Video, animation, reels, voice, automation | `references/video-and-automation.md` | hyperframes, yt-*, ig-* |
 | Big, overnight or unattended run; asking for more ambitious work | `references/long-runs.md` | superpowers skills |
 | Job-search routines, prototype to impress an employer | `references/job-search-systems.md` | final-* skills (they take priority) |
-| Any task: find a specialist skill among 446 saved ones | `~/.claude/skill-library/INDEX.tsv` (search it, never load whole) | the matching skill |
+| Any task: find a specialist skill among 491 saved ones | `~/.claude/skill-library/INDEX.tsv` (search it, never load whole) | the matching skill |
 | "What did I save about X?" or the original file | `references/sources.md` | |
 
 ## Example
@@ -56,14 +56,14 @@ visitor should take, real proof available and a reference screenshot. Propose he
 and section order, wait for approval, build, test at 390 px and desktop, report checks
 as passed, failing or not tested. Offer 3D only if there is an object worth showing.
 
-## Reel notes (all 290 technical reels and posts, reviewed 30 Nov to 24 Dec 2026)
+## Reel notes (all 308 technical reels and posts, reviewed 30 Nov to 24 Dec 2026)
 
 These are the one exception to reading a single reference: after the topic reference, search
 them by keyword and read only the matching entries.
 
 | Looking for | File in `references/` |
 |---|---|
-| Which Claude, skill, plugin, connector or animation reel exists | `reels-claude-animation-index.md` (125 titles) |
+| Which Claude, skill, plugin, connector or animation reel exists | `reels-claude-animation-index.md` (134 titles) |
 | Its steps, tools, links, prompts and evidence | `reels-claude-skills-animation.md` (search, never load whole) |
 | Any other technical reel (agents, LLMs, apps, web, media, hardware) | `reels-other-tech.md` (search) |
 | What he saved about job search (never for resume or application work) | `reels-job-search.md` |
@@ -87,9 +87,22 @@ Active, invoke directly: product (`founder-*`, `pricing`, `offers`, `onboarding`
 `webapp-testing`, `mcp-builder`, `web-artifacts-builder`, `shipping-and-launch`,
 `context-engineering`), video (`remotion-best-practices`, `reanimate`).
 
-Another 404 skills sit in `~/.claude/skill-library/` (SEO, ads, blogs, n8n, Expo, Stripe,
+Another 449 skills sit in `~/.claude/skill-library/` (SEO, ads, blogs, n8n, Expo, Stripe,
 business books, Hormozi offers and more). Columns in INDEX.tsv: pack, name, path,
 description. `grep -i <topic>` it, read the one SKILL.md that fits, follow it. Their scripts
 were not reviewed one by one: read a script before running it. final-* and saad-outreach
 always win over any resume, letter, answer or outreach skill found there.
 Use one skill per job, not several that overlap. Local AI tools: `~/ai-tools/README.md`.
+
+## Added 24 Dec 2026 (third pass, from his new shares and email)
+
+Active: `antialgorithm` (use before any open creative choice), `diagram-design` (branded
+diagrams), `icon-design`, `make-the-film` (short film from one line), `copy-video-style` (one
+reference video to a style card and a 20 second example), `book-to-skill`, `wifi-optimizer`
+(diagnosis only; ask before any change).
+
+In the library, best new ones: `scrolltide-ai-studio` (scroll websites), `threejs-cinematic-scenes`,
+`visualize`, `archify`, `ffmpeg-skill`, `modern-web-guidance`, `wrap-anything`, `lemo-opuscar`,
+`roast-room`, and `VoltAgent_awesome-design-md` (style references by brand). `last30days` and
+`caveman` are library copies without their hooks: do not switch the hooks on without his yes.
+Full downloads, including four apps that are NOT installed: `~/Downloads/New Finds 24 Dec 2026/README.md`.

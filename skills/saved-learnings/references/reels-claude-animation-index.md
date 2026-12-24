@@ -1,9 +1,17 @@
-# Index: Claude, skills, plugins and animation reels (125)
+# Index: Claude, skills, plugins and animation reels (134)
 
 One line per reel. Details: search the title in reels-claude-skills-animation.md.
 
 ## Claude Code & skills
 
+- 30 trending Claude skills in five crews (https://www.instagram.com/p/DhQjhsYGDNr/)
+- 42 Claude Code add-ons sorted by department (https://www.instagram.com/p/DfWR5BWiGct/)
+- 10 free Claude skill repos with install lines (https://www.instagram.com/p/Dfw8XovDWZf/)
+- 10 new Claude skills: Wrapped videos, films, pixel art, icons and Wi-Fi (https://www.instagram.com/p/Dg3jve_Dftn/)
+- 5 Claude skills for less generic creative work (https://www.instagram.com/reel/DhDWw-ug55E/)
+- 7 newer Claude features: meetings, whiteboards, sheets, data and advisor (https://www.instagram.com/p/DgEQswEH_Co/)
+- Claude for Small Business plugin: 31 ready-made skills (https://www.instagram.com/p/Db3gfMzkbgX/)
+- Roast Room: simulated advisors argue about a decision (https://www.instagram.com/p/DfJgfpACBm1/)
 - Six animation slash skills for Claude (https://www.instagram.com/reel/DgV7RGINDNg/)
 - Five plugins for Claude design work (https://www.instagram.com/reel/Dgdlkdcz1UP/)
 - find-skills from Vercel Labs (https://www.instagram.com/reel/DgVQg-tsn4x/)
@@ -50,6 +58,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 
 ## AI agents
 
+- Build an agent with Claude in 10 steps (https://www.instagram.com/p/Ddq9kIgIk2x/)
 - Claude agentic OS with an interruptible live voice mode (https://www.instagram.com/reel/DgV719VxLPr/)
 - ULTRON: one coordinator and 12 specialised agents in six departments on Claude Code (https://www.instagram.com/p/DgzApr1GPX-/)
 - Uber Vibe: AI forward-deployed engineer with a central MCP gateway (https://www.instagram.com/reel/DgzguqBht8a/)

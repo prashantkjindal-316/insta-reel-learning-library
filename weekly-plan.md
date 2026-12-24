@@ -19,6 +19,15 @@ How items were ranked: (1) does it help the job search, Jarvis, Friday or the po
 | 11 | Business ideas and automations (only if you want side income) |
 | 12 | Backlog (everything else, lowest first by theme) |
 
+## New on 24 Dec 2026: do these first
+
+1. **Use antialgorithm on the next design.** Ask for three ideas with it on, and compare with the usual first idea.
+2. **Define one paid AI audit offer.** One page: who it is for, what they get, price, how long. Source: [7 AI services](https://www.instagram.com/p/DeUch85mXeA/). Check local prices first.
+3. **Write one real agent card.** What starts it, what it can reach, what it makes, what it must never do alone. Source: [10 business agents](https://www.instagram.com/p/DfLNnJgFYRB/).
+4. **Make four test cases for that agent** before showing it to anyone: normal, messy, should refuse, failed before.
+5. **Copy one video style** with copy-video-style and one reel you admire.
+6. **Decide on two apps:** Freefall (voice control for the Mac) and Sellbird (outreach that waits for approval). Both are downloaded, neither is installed.
+
 ## Week 1: Job search engine (Friday, resume, outreach)
 
 **Why now:** Direct route to an offer and the biggest payoff for your time. Most items improve tools you already run every day.

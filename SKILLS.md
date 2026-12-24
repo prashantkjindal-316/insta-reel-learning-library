@@ -1,4 +1,4 @@
-# Skills in this repo (139)
+# Skills in this repo (146)
 
 Copy any folder from `skills/` into `~/.claude/skills/`. Skills other than saved-learnings and the gsap/animation set come from public plugin or marketplace packs; each belongs to its original author. Personal skills (resumes, cover letters, writing-voice, outreach, finance) are deliberately not included.
 
@@ -145,3 +145,10 @@ Copy any folder from `skills/` into `~/.claude/skills/`. Skills other than saved
 | web-artifacts-builder | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state manag | Apache-2.0, github.com/anthropics/skills |
 | web-design-guidelines (link only, no licence stated) | Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit design", "review UX", or "check my site against best practices". | github.com/vercel-labs/agent-skills |
 | webapp-testing | Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser l | Apache-2.0, github.com/anthropics/skills |
+| antialgorithm | Stops the safe, average, comfortable pick that AI reaches for first. Use when a creative choice is left open to the agent: ideas, names, story, game mechanics, visual style, color, | MIT |
+| diagram-design | Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider,  | MIT |
+| icon-design | Work with existing icon systems or create and deliver a custom family. Use for requests like “add a custom icon matching Lucide,” “fix misaligned toolbar icons,” “audit inconsisten | MIT |
+| make-the-film | How to work when making a short film or motion piece with picture and sound from an open brief, such as a one-line prompt, a launch film, a title sequence or a showreel. Use when t | Apache-2.0 |
+| copy-video-style | Free sample version of copy-style. Copies the editing style of ONE reference video (a YouTube, Instagram or TikTok link, or a video file): studies up to a minute of it frame by fra | MIT |
+| wifi-optimizer | Deep Wi-Fi troubleshooting and optimization for macOS and Windows. Use when the user reports Wi-Fi lag, latency spikes, packet loss, slow speed, unstable gaming or video calls, or  | MIT |
+| book-to-skill | Converts books and documents into structured agent skills from local files (PDF, EPUB, DOCX, HTML, Markdown, TXT, RTF, MOBI/AZW) or remote MCP book search (`/book-to-skill search < | MIT |

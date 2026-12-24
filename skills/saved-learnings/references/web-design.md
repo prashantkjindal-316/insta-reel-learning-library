@@ -126,3 +126,10 @@ React, Tailwind and Recharts.
   it. Use it as a reference board before writing an animation prompt.
 - To copy an animation you admire, the `reanimate` skill (see claude-tooling.md) measures
   the original and the copy frame by frame instead of guessing. Ask before installing.
+
+## Added 24 Dec 2026
+
+- Before any open creative choice, write down the first idea, then move away from it on purpose
+  using a real detail of the client, place or person (`antialgorithm`).
+- One scroll moment per page, described in one sentence, then checked with screenshots at points all
+  the way down on desktop and phone (Scrolltide method, in the skill library).

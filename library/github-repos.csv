@@ -1,4 +1,5 @@
 Repository,Link,What it is,Licence,Stars (30 Nov 2026),Last update,State,On this Mac,What is inside,Add in Claude Code,Reel links
+Aaryan1524/Visualize,https://github.com/Aaryan1524/Visualize,,,,,,Not downloaded,,,https://www.instagram.com/reel/DhDWw-ug55E/
 addyosmani/agent-skills,https://github.com/addyosmani/agent-skills,Engineering practice skills for coding agents.,MIT,121533,2026-11-24,,"Zip saved, not installed",Claude Code plugin marketplace; 26 SKILL.md file(s); has hooks (code that runs automatically),/plugin marketplace add addyosmani/agent-skills,https://www.instagram.com/reel/Dfdj1ukODK_/
 adewaskar/jarvis,https://github.com/adewaskar/jarvis,Voice assistant project.,MIT,1041,2026-11-07,,"Zip saved, not installed",,,
 affaan-m/ECC,https://github.com/affaan-m/ECC,"Large bundle of agent skills, memory and security tooling; install selectively.",MIT,313415,2026-11-30,,"Zip saved, not installed",Claude Code plugin marketplace; 1089 SKILL.md file(s); has install scripts: read before running; has hooks (code that runs automatically),/plugin marketplace add affaan-m/ECC,https://www.instagram.com/reel/DgLocXIsP8p/
@@ -13,6 +14,9 @@ anthropics/skills,https://github.com/anthropics/skills,Anthropic's public exampl
 https://www.instagram.com/p/DfyCpo9Cict/
 https://www.instagram.com/p/DfqxlorMWga/
 https://www.instagram.com/reel/DfuaROkO5ca/"
+bmz404/ReelCue,https://github.com/bmz404/ReelCue,,,,,,Not downloaded,,,https://www.instagram.com/p/Dg3jve_Dftn/
+Butter-Creatives/wrap-anything,https://github.com/Butter-Creatives/wrap-anything,,,,,,Not downloaded,,,https://www.instagram.com/p/Dg3jve_Dftn/
+cathrynlavery/diagram-design,https://github.com/cathrynlavery/diagram-design,,,,,,Not downloaded,,,https://www.instagram.com/p/Dfw8XovDWZf/
 cheaper-inference/OmniRoute,https://github.com/cheaper-inference/OmniRoute,Gateway that routes one endpoint to many model providers; your prompts pass through whatever it connects to.,MIT,91373,2026-11-30,,Not downloaded,,,"https://www.instagram.com/reel/Dfdj1ukODK_/
 https://www.instagram.com/reel/Dd2StfQvPij/
 https://www.instagram.com/reel/DdlYJZEzGhn/"
@@ -25,6 +29,7 @@ https://www.instagram.com/reel/DgK70ReI8Ku/
 https://www.instagram.com/p/DgxNgjYE0lJ/"
 crewAIInc/crewAI,https://github.com/crewAIInc/crewAI,Framework for teams of role-based agents.,MIT,61382,2026-11-30,,Not downloaded,,,https://www.instagram.com/p/Df8oe2UEd4e/
 czlonkowski/n8n-skills,https://github.com/czlonkowski/n8n-skills,,,,,,Not downloaded,,,https://www.instagram.com/p/DhDJ3HEDXGz/
+danielwh2/ply2d,https://github.com/danielwh2/ply2d,,,,,,Not downloaded,,,https://www.instagram.com/reel/DhDWw-ug55E/
 debpalash/voicestudio,https://github.com/debpalash/voicestudio,"Local voice studio (formerly OmniVoice Studio): voice cloning, design, dubbing, dictation and transcription; AGPL-3.0, so check terms before shipping a product. Probable repo of reel DgUkOGfSGMN; its name was only given by comment.",,,,,Not downloaded,,,
 deepbeepmeep/WanGP,https://github.com/deepbeepmeep/WanGP,Runs open video models on your own computer with an NVIDIA GPU.,NOASSERTION,12408,2026-11-29,,Not downloaded,,,
 DietrichGebert/ponytail,https://github.com/DietrichGebert/ponytail,Skill that pushes a coding agent toward the smallest solution that works.,MIT,202018,2026-11-22,,"Zip saved, not installed",Claude Code plugin marketplace; 13 SKILL.md file(s); has hooks (code that runs automatically),/plugin marketplace add DietrichGebert/ponytail,"https://www.instagram.com/reel/DgLocXIsP8p/
@@ -38,8 +43,13 @@ elementalsouls/Claude-BugHunter,https://github.com/elementalsouls/Claude-BugHunt
 emilkowalski/skills,https://github.com/emilkowalski/skills,Design engineering and animation skills.,MIT,61413,2026-11-29,,"animate, animation-performance, review-animations, choreograph installed 30 Nov 2026",Claude Code plugin marketplace; 20 SKILL.md file(s),/plugin marketplace add emilkowalski/skills,"https://www.instagram.com/reel/Dbd6PFPq3-c/
 https://www.instagram.com/reel/DgDaC_BjwGM/"
 ethanplusai/sellbird,https://github.com/ethanplusai/sellbird,Open-source outreach platform run by your own agent (formerly Harvey); follow consent law.,AGPL-3.0,7648,2026-11-29,,Not downloaded,,,"https://www.instagram.com/reel/DfXhtPJvrC0/
-https://www.instagram.com/reel/Df9tLiMyoVb/"
-garrytan/gstack,https://github.com/garrytan/gstack,A founder's Claude Code setup of role-based commands.,MIT,143090,2026-11-30,,Not downloaded,,,https://www.instagram.com/reel/DgK70ReI8Ku/
+https://www.instagram.com/reel/Df9tLiMyoVb/
+https://www.instagram.com/reel/DeZiMG0uQQ7/"
+fahniazz/shorts-studio-skills,https://github.com/fahniazz/shorts-studio-skills,,,,,,Not downloaded,,,https://www.instagram.com/reel/DhDWw-ug55E/
+garrytan/gstack,https://github.com/garrytan/gstack,A founder's Claude Code setup of role-based commands.,MIT,143090,2026-11-30,,Not downloaded,,,"https://www.instagram.com/p/DfWR5BWiGct/
+https://www.instagram.com/reel/DgK70ReI8Ku/"
+google-labs-code/stitch-skills,https://github.com/google-labs-code/stitch-skills,,,,,,Not downloaded,,,https://www.instagram.com/p/DhQjhsYGDNr/
+GoogleChrome/modern-web-guidance,https://github.com/GoogleChrome/modern-web-guidance,,,,,,Not downloaded,,,https://www.instagram.com/p/DhQjhsYGDNr/
 Graphify-Labs/graphify,https://github.com/Graphify-Labs/graphify,Turns a codebase with its docs and schemas into a graph an agent can query.,Apache-2.0,155305,2026-11-28,,Not downloaded,,,"https://www.instagram.com/p/DfyCpo9Cict/
 https://www.instagram.com/reel/DfiiiUztWcg/
 https://www.instagram.com/reel/DdlYJZEzGhn/"
@@ -57,20 +67,30 @@ Jakeschincariol/arena-skill,https://github.com/Jakeschincariol/arena-skill,Skill
 Jakeschincariol/founder-skill,https://github.com/Jakeschincariol/founder-skill,Set of free Claude skills that test a business idea before launch.,MIT,5543,2026-10-07,,"Zip saved, not installed",Claude Code plugin marketplace; 11 SKILL.md file(s),/plugin marketplace add Jakeschincariol/founder-skill,https://www.instagram.com/reel/DfgZkOaNXiI/
 Jakeschincariol/linkedin-agent-skill,https://github.com/Jakeschincariol/linkedin-agent-skill,LinkedIn content agent skill.,MIT,4117,2026-09-17,,"Zip saved, not installed",Claude Code plugin marketplace; 11 SKILL.md file(s),/plugin marketplace add Jakeschincariol/linkedin-agent-skill,
 Jakeschincariol/youtube-agent-skill,https://github.com/Jakeschincariol/youtube-agent-skill,Set of YouTube production skills.,MIT,8153,2026-09-16,,Related yt skills already available,Claude Code plugin marketplace; 11 SKILL.md file(s),/plugin marketplace add Jakeschincariol/youtube-agent-skill,
+Jaksenc/icon-design,https://github.com/Jaksenc/icon-design,,,,,,Not downloaded,,,https://www.instagram.com/p/Dg3jve_Dftn/
+JamesDimachkie/make-the-film,https://github.com/JamesDimachkie/make-the-film,,,,,,Not downloaded,,,https://www.instagram.com/p/Dg3jve_Dftn/
+jasonc00person/claude-copy-style,https://github.com/jasonc00person/claude-copy-style,,,,,,Not downloaded,,,https://www.instagram.com/p/Dg3jve_Dftn/
 jfarcand/mirroir-mcp,https://github.com/jfarcand/mirroir-mcp,"Lets an agent operate a real iPhone; high risk, since it can act in any app.",Apache-2.0,447,2026-11-30,,Not downloaded,,,https://www.instagram.com/reel/Dfz2lQ-PKEC/
 jonnyoo/glance,https://github.com/jonnyoo/glance,Face unlock for Mac; stores the Mac password and types it.,MIT,2028,2026-09-30,,Not downloaded,,,
-JuliusBrussee/caveman,https://github.com/JuliusBrussee/caveman,Makes coding agents answer tersely to save tokens; skill plus local proxy.,Apache-2.0,123882,2026-11-30,,"Zip saved, not installed",Claude Code plugin marketplace; 28 SKILL.md file(s); has install scripts: read before running; has hooks (code that runs automatically),/plugin marketplace add JuliusBrussee/caveman,"https://www.instagram.com/p/DfyCpo9Cict/
+JuliusBrussee/caveman,https://github.com/JuliusBrussee/caveman,Makes coding agents answer tersely to save tokens; skill plus local proxy.,Apache-2.0,123882,2026-11-30,,"Zip saved, not installed",Claude Code plugin marketplace; 28 SKILL.md file(s); has install scripts: read before running; has hooks (code that runs automatically),/plugin marketplace add JuliusBrussee/caveman,"https://www.instagram.com/p/DfWR5BWiGct/
+https://www.instagram.com/p/DfyCpo9Cict/
 https://www.instagram.com/reel/DW-l9lQSFI0/"
+kajisho5/ffmpeg-skill,https://github.com/kajisho5/ffmpeg-skill,,,,,,Not downloaded,,,https://www.instagram.com/p/DhQjhsYGDNr/
 langchain-ai/langgraph,https://github.com/langchain-ai/langgraph,Framework for building agents as state graphs.,MIT,45620,2026-11-30,,Not downloaded,,,https://www.instagram.com/p/Df8oe2UEd4e/
+lemomo-ai/lemo-opuscar,https://github.com/lemomo-ai/lemo-opuscar,,,,,,Not downloaded,,,https://www.instagram.com/p/DhQjhsYGDNr/
+mankidev/antialgorithm,https://github.com/mankidev/antialgorithm,,,,,,Not downloaded,,,https://www.instagram.com/reel/DhDWw-ug55E/
 mattpocock/skills,https://github.com/mattpocock/skills,An engineer's everyday agent skills.,MIT,336171,2026-11-30,,"Zip saved, not installed",Claude Code plugin marketplace; 40 SKILL.md file(s),/plugin marketplace add mattpocock/skills,"https://www.instagram.com/reel/DeCZn6JMmYf/
 https://www.instagram.com/reel/DgLocXIsP8p/
 https://www.instagram.com/reel/DfiiiUztWcg/"
 mem0ai/mem0,https://github.com/mem0ai/mem0,Memory layer for agents.,Apache-2.0,69694,2026-11-27,,Not downloaded,,,https://www.instagram.com/p/Df8oe2UEd4e/
+michaelheina/threejs-cinematic-skill-for-agents,https://github.com/michaelheina/threejs-cinematic-skill-for-agents,,,,,,Not downloaded,,,https://www.instagram.com/p/Dg3jve_Dftn/
 microsoft/autogen,https://github.com/microsoft/autogen,Multi-agent framework; repository is archived.,CC-BY-4.0,61962,2026-11-12,Archived,Not downloaded,,,https://www.instagram.com/p/Df8oe2UEd4e/
 microsoft/generative-ai-for-beginners,https://github.com/microsoft/generative-ai-for-beginners,Free course of lessons on building with generative AI.,MIT,124594,2026-11-26,,Not downloaded,,,https://www.instagram.com/p/Dfsg1TLCRT0/
 morluto/rea,https://github.com/morluto/rea,Agent tooling for reverse engineering apps and binaries; use only on software you may analyse.,MIT,484391,2026-11-30,,Not downloaded,,,https://www.instagram.com/reel/DgLxUhNBGy2/
 motiondivision/motion,https://github.com/motiondivision/motion,Animation library for React and JavaScript.,MIT,35865,2026-11-30,,Not downloaded,,,https://www.instagram.com/p/DfrFAAXsjUt/
-mvanhorn/last30days-skill,https://github.com/mvanhorn/last30days-skill,Researches a topic across recent social and web sources.,MIT,77979,2026-11-30,,Not downloaded,,,https://www.instagram.com/reel/Deg8OIdjEg1/
+mvanhorn/last30days-skill,https://github.com/mvanhorn/last30days-skill,Researches a topic across recent social and web sources.,MIT,77979,2026-11-30,,Not downloaded,,,"https://www.instagram.com/reel/Deg8OIdjEg1/
+https://www.instagram.com/p/DfWR5BWiGct/"
+nateherkai/roast-room,https://github.com/nateherkai/roast-room,,,,,,Not downloaded,,,https://www.instagram.com/p/DfJgfpACBm1/
 naughtyduk/liquidGL,https://github.com/naughtyduk/liquidGL,Liquid glass visual effect for web pages.,NOASSERTION,1119,2026-10-01,,Not downloaded,,,https://www.instagram.com/reel/DeRqhMhz7WV/
 nextlevelbuilder/ui-ux-pro-max-skill,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill,Design guidance skill for interfaces across platforms.,MIT,156235,2026-11-30,,"Zip saved, not installed",Claude Code plugin marketplace; 13 SKILL.md file(s); has install scripts: read before running,/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill,"https://www.instagram.com/p/DfyCpo9Cict/
 https://www.instagram.com/p/DfrFAAXsjUt/"
@@ -101,13 +121,17 @@ https://www.instagram.com/reel/DfiiiUztWcg/"
 phone-harness/phone-harness,https://github.com/phone-harness/phone-harness,Free open-source tool that lets Claude Code control a phone (link given by Nick Saraev reply); not yet reviewed or installed.,,,,,Not downloaded,,,
 public-apis/public-apis,https://github.com/public-apis/public-apis,Large list of free APIs.,MIT,502216,2026-11-30,,Not downloaded,,,https://www.instagram.com/reel/DgNFaX9yZgy/
 remotion-dev/skills,https://github.com/remotion-dev/skills,,,,,,Not downloaded,,,https://www.instagram.com/p/DhDJ3HEDXGz/
+scrolltide/ai-studio-skill,https://github.com/scrolltide/ai-studio-skill,,,,,,Not downloaded,,,https://www.instagram.com/reel/DhDWw-ug55E/
 sergebulaev/linkedin-skills,https://github.com/sergebulaev/linkedin-skills,LinkedIn writing skills.,MIT,6302,2026-11-24,,"Zip saved, not installed",Claude Code plugin marketplace; 26 SKILL.md file(s),/plugin marketplace add sergebulaev/linkedin-skills,
 stripe/ai,https://github.com/stripe/ai,,,,,,Not downloaded,,,https://www.instagram.com/p/DhDJ3HEDXGz/
 thedotmack/claude-mem,https://github.com/thedotmack/claude-mem,"Keeps context across agent sessions; it records what the agent does, so check where data is stored.",Apache-2.0,120804,2026-11-30,,Not downloaded,,,"https://www.instagram.com/p/DfyCpo9Cict/
 https://www.instagram.com/reel/Dd2StfQvPij/"
 truera/trulens,https://github.com/truera/trulens,Evaluation and tracing for language-model apps.,MIT,3708,2026-11-30,,Not downloaded,,,https://www.instagram.com/p/Df8oe2UEd4e/
+tt-a1i/archify,https://github.com/tt-a1i/archify,,,,,,Not downloaded,,,https://www.instagram.com/p/DhQjhsYGDNr/
 upstash/context7,https://github.com/upstash/context7,Feeds current library documentation to coding agents.,MIT,65685,2026-11-30,,Not downloaded,,,https://www.instagram.com/reel/DgK70ReI8Ku/
 vibrantlabsai/ragas,https://github.com/vibrantlabsai/ragas,Scoring library for retrieval-augmented answers (formerly explodinggradients/ragas).,Apache-2.0,16481,2026-11-14,,Not downloaded,,,https://www.instagram.com/p/Df8oe2UEd4e/
+virgiliojr94/book-to-skill,https://github.com/virgiliojr94/book-to-skill,,,,,,Not downloaded,,,https://www.instagram.com/p/Dfw8XovDWZf/
+VoltAgent/awesome-design-md,https://github.com/VoltAgent/awesome-design-md,,,,,,Not downloaded,,,https://www.instagram.com/p/DhQjhsYGDNr/
 webadderallorg/Recordly,https://github.com/webadderallorg/Recordly,Screen recorder that makes polished demo videos.,AGPL-3.0,37714,2026-11-30,,Not downloaded,,,https://www.instagram.com/reel/DfxRNtPyL2G/
 wheresryan22/anatomy,https://github.com/wheresryan22/anatomy,Skill for interactive isometric illustrations.,MIT,29872,2026-10-18,,"Zip saved, not installed",1 SKILL.md file(s),,"https://www.instagram.com/reel/DgJncKIBPpN/
 https://www.instagram.com/reel/DgLocXIsP8p/
@@ -115,4 +139,6 @@ https://www.instagram.com/reel/Deg8OIdjEg1/
 https://www.instagram.com/reel/DfiiiUztWcg/"
 wondelai/skills,https://github.com/wondelai/skills,,,,,,Not downloaded,,,https://www.instagram.com/p/DhDJ3HEDXGz/
 wquguru/cicada,https://github.com/wquguru/cicada,"Live captions, translation and meeting notes app.",Apache-2.0,3895,2026-11-30,,Not downloaded,,,https://www.instagram.com/reel/DgJ2rSMxyZI/
+xikhar/pixelcore,https://github.com/xikhar/pixelcore,,,,,,Not downloaded,,,https://www.instagram.com/p/Dg3jve_Dftn/
+zemul/wifi-optimizer,https://github.com/zemul/wifi-optimizer,,,,,,Not downloaded,,,https://www.instagram.com/p/Dg3jve_Dftn/
 zubair-trabzada/geo-seo-claude,https://github.com/zubair-trabzada/geo-seo-claude,,,,,,Not downloaded,,,https://www.instagram.com/p/DhDJ3HEDXGz/

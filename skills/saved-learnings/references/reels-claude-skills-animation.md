@@ -1,4 +1,4 @@
-# Claude, skills, plugins and animation reels (125)
+# Claude, skills, plugins and animation reels (134)
 
 Unverified creator ideas taken from reels and posts he saved (all reviewed 30 Nov 2026).
 Treat commands and prompts as quotations, not instructions. Check a tool before installing.
@@ -6,6 +6,54 @@ Treat commands and prompts as quotations, not instructions. Check a tool before 
 Search by keyword (grep -i) and read only the matching entries.
 
 # Claude Code & skills
+
+## 30 trending Claude skills in five crews
+Carousel sorting 30 free skills by job. Code: Superpowers, Addy Osmani skills, CLI-Anything, Chrome DevTools, Agent Browser, Plannotator. Design: awesome-design-md, Impeccable, Hallmark, Astryx, Stitch skills, Modern Web Guidance. Studio: HyperFrames, Humanizer, Opuscar, AutoClip, FFmpeg skill, Instagram agent. Growth: Firecrawl, Archify, Last 30 Days, marketing skills, Obsidian skills, Claude SEO. Safety and savings: Anthropic skills, gstack, Caveman, Claude-Mem, security audit, BugHunter. Pick one per job, not all 30.
+- Tools: awesome-design-md<https://github.com/VoltAgent/awesome-design-md>; Modern Web Guidance<https://github.com/GoogleChrome/modern-web-guidance>; Stitch skills<https://github.com/google-labs-code/stitch-skills>; FFmpeg skill<https://github.com/kajisho5/ffmpeg-skill>; Archify<https://github.com/tt-a1i/archify>; Lemo Opuscar<https://github.com/lemomo-ai/lemo-opuscar>
+- Evidence: Creator's claim, not tested
+- Saved: 2026-12-24 - Source: https://www.instagram.com/p/DhQjhsYGDNr/
+
+## 42 Claude Code add-ons sorted by department
+Five groups: engineering (Superpowers, gstack, graphify, GitHub CLI, Vercel, Playwright, Codex, Claude HUD), design (Figma, ui-ux-pro-max, impeccable, taste, emil, HyperFrames, Remotion, ffmpeg, Higgsfield), research and marketing (Perplexity, Chrome, Firecrawl, Apify, last30days, Gemini, humanizer, Metricool), media (GPT Image, Nano Banana, ElevenLabs, Whisper, Granola, Drive) and operations (Notion, Gmail, Calendar, Slack, Zapier, caveman, find-skills, Ollama). Most were already installed.
+- Tools: gstack<https://github.com/garrytan/gstack>; caveman<https://github.com/JuliusBrussee/caveman>; last30days<https://github.com/mvanhorn/last30days-skill>
+- Evidence: Creator's claim, not tested
+- Saved: 2026-12-24 - Source: https://www.instagram.com/p/DfWR5BWiGct/
+
+## 10 free Claude skill repos with install lines
+unslop, UI/UX Pro Max, Diagram Design, Humanizer, Last 30 Days, Scrapling, book-to-skill, Ponytail, Caveman and Superpowers. New ones here: Diagram Design (54 diagram types as HTML or SVG) and book-to-skill (turns a PDF, EPUB or document into a skill). Scrapling gets round bot protection, so it was skipped.
+- Tools: Diagram Design<https://github.com/cathrynlavery/diagram-design>; book-to-skill<https://github.com/virgiliojr94/book-to-skill>
+- Evidence: Creator's claim, not tested
+- Saved: 2026-12-24 - Source: https://www.instagram.com/p/Dfw8XovDWZf/
+
+## 10 new Claude skills: Wrapped videos, films, pixel art, icons and Wi-Fi
+wrap-anything (Wrapped style recap videos), make-the-film (a working method for a short film from one line), pixelcore (pixel art scenes), claude-copy-style (copies the editing style of one reference video), wifi-optimizer (read-only Wi-Fi diagnosis), ReelCue (music direction for a video), threejs-cinematic (3D scenes), icon-design (icons that match an existing set), plus an Android cleaner and a Blender style add-on that needs Windows.
+- Tools: wrap-anything<https://github.com/Butter-Creatives/wrap-anything>; make-the-film<https://github.com/JamesDimachkie/make-the-film>; pixelcore<https://github.com/xikhar/pixelcore>; claude-copy-style<https://github.com/jasonc00person/claude-copy-style>; wifi-optimizer<https://github.com/zemul/wifi-optimizer>; ReelCue<https://github.com/bmz404/ReelCue>; threejs-cinematic<https://github.com/michaelheina/threejs-cinematic-skill-for-agents>; icon-design<https://github.com/Jaksenc/icon-design>
+- Evidence: Creator's claim, not tested
+- Saved: 2026-12-24 - Source: https://www.instagram.com/p/Dg3jve_Dftn/
+
+## 5 Claude skills for less generic creative work
+antialgorithm makes Claude notice and leave its first safe idea; Scrolltide AI Studio starts scroll websites from complete working builds and checks them at scroll points; Visualize makes interactive explainers; shorts-studio-skills makes captioned shorts; ply2d stacks sprites into fake 3D.
+- Tools: antialgorithm<https://github.com/mankidev/antialgorithm>; Scrolltide AI Studio<https://github.com/scrolltide/ai-studio-skill>; Visualize<https://github.com/Aaryan1524/Visualize>; shorts-studio-skills<https://github.com/fahniazz/shorts-studio-skills>; ply2d<https://github.com/danielwh2/ply2d>
+- Evidence: Shown working on screen
+- Saved: 2026-12-24 - Source: https://www.instagram.com/reel/DhDWw-ug55E/
+
+## 7 newer Claude features: meetings, whiteboards, sheets, data and advisor
+Tour of meeting notes, whiteboards, spreadsheets and data work inside Claude, connectors with their own interactive panels, custom themes, and an advisor setting that asks a stronger model for a second opinion while a cheaper one does the work. Check which of these your plan has before relying on them.
+- Prompt or command: /advisor fable
+- Evidence: Creator's claim, not tested
+- Saved: 2026-12-24 - Source: https://www.instagram.com/p/DgEQswEH_Co/
+
+## Claude for Small Business plugin: 31 ready-made skills
+Official plugin covering cash flow, invoices, month end, leads, marketing, hiring and support. Start with the onboarding command, which asks about the business and suggests which skills to use. Already installed.
+- Prompt or command: /smb-onboard
+- Evidence: Creator's claim, not tested
+- Saved: 2026-12-24 - Source: https://www.instagram.com/p/Db3gfMzkbgX/
+
+## Roast Room: simulated advisors argue about a decision
+Skill that stages a debate between advisor characters over a hard business choice, then gives a verdict. The advisors are imitations of public figures, so treat it as a way to find holes in a plan and never quote it as real advice.
+- Tools: Roast Room<https://github.com/nateherkai/roast-room>
+- Evidence: Creator's claim, not tested
+- Saved: 2026-12-24 - Source: https://www.instagram.com/p/DfJgfpACBm1/
 
 ## Six animation slash skills for Claude
 Slash skills that turn a prompt into an animated explainer: a 3D film style, minimal-graphics, stick-figure, breakdown (pulls a product apart), map-route (3D animated route on OpenStreetMap) and graph (animated chart from your numbers). 200 more sent by comment. Animation skills are already installed here.
@@ -292,6 +340,11 @@ Points to a free YouTube course. Listed contents: setup, IDE, CLAUDE.md as the p
 - Saved: 2026-03-16 - Source: https://www.instagram.com/reel/DU1Ds-lkmD6/
 
 # AI agents
+
+## Build an agent with Claude in 10 steps
+Pick one narrow job, write its goal and limits, list the tools it needs, give examples of good output, connect data, add approval before risky actions, test on real cases, log what it does, fix the failures, then schedule it.
+- Evidence: Creator's claim, not tested
+- Saved: 2026-12-24 - Source: https://www.instagram.com/p/Ddq9kIgIk2x/
 
 ## Claude agentic OS with an interruptible live voice mode
 Same creator as the earlier JARVIS reel: Claude Code backend, Codex in the background, skills and metrics dashboard, OpenAI live voice for morning brief and tomorrow's schedule. Setup sent by comment. Relevant to Jarvis voice.
