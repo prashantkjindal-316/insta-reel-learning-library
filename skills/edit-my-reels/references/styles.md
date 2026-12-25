@@ -1,4 +1,4 @@
-# Styles from the reels Prashant saved (read 26 Dec 2026)
+# Styles from the saved reels (read 26 Dec 2026)
 
 Sources: reels saved from Instagram chats. Numbers were measured from the videos.
 "Why it works" is an opinion. Copy the structure, never the footage, song or wording.
