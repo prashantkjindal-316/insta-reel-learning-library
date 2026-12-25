@@ -1,9 +1,14 @@
-# Index: Claude, skills, plugins and animation reels (136)
+# Index: Claude, skills, plugins and animation reels (142)
 
 One line per reel. Details: search the title in reels-claude-skills-animation.md.
 
 ## Claude Code & skills
 
+- Claude edits a talking-head video in invideo through its connector (https://www.instagram.com/reel/DeSCLmcBJVT/)
+- Edit a reel by describing it, with a storyboard before rendering (https://www.instagram.com/reel/DeUUFJQu8cw/)
+- Four steps to your own AI video editor (millee.md) (https://www.instagram.com/reel/De2SEI7JP8r/)
+- Top 10 Claude skills for making videos by GitHub stars (https://www.instagram.com/reel/DguV01GhUj-/)
+- Seven tools to plug into Claude Code (Ahmed Alassafi) (https://www.instagram.com/p/DhJBFrwiPRh/)
 - 30 trending Claude skills in five crews (https://www.instagram.com/p/DhQjhsYGDNr/)
 - 42 Claude Code add-ons sorted by department (https://www.instagram.com/p/DfWR5BWiGct/)
 - 10 free Claude skill repos with install lines (https://www.instagram.com/p/Dfw8XovDWZf/)
@@ -60,6 +65,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 ## AI agents
 
 - Eight-agent memecoin trading desk with Claude Code (paper trading only) (https://www.instagram.com/reel/DhXTJRgvgYY/)
+- Twelve free Hermes Agent plugins to try (https://www.instagram.com/p/DhImxvKjTkI/)
 - Build an agent with Claude in 10 steps (https://www.instagram.com/p/Ddq9kIgIk2x/)
 - Claude agentic OS with an interruptible live voice mode (https://www.instagram.com/reel/DgV719VxLPr/)
 - ULTRON: one coordinator and 12 specialised agents in six departments on Claude Code (https://www.instagram.com/p/DgzApr1GPX-/)

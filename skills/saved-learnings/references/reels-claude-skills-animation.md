@@ -1,4 +1,4 @@
-# Claude, skills, plugins and animation reels (136)
+# Claude, skills, plugins and animation reels (142)
 
 Unverified creator ideas taken from reels and posts he saved (all reviewed 30 Nov 2026).
 Treat commands and prompts as quotations, not instructions. Check a tool before installing.
@@ -6,6 +6,41 @@ Treat commands and prompts as quotations, not instructions. Check a tool before 
 Search by keyword (grep -i) and read only the matching entries.
 
 # Claude Code & skills
+
+## Claude edits a talking-head video in invideo through its connector
+Connect invideo's editor to Claude, open a project, import raw footage, hand over one old video so it learns the style; about 40 minutes later it returned an editable timeline. Editing tip shown in the result: for cinematic gym edits add the music first, then match cuts and pace to the beat.
+- Tools: invideo<https://invideo.io>
+- Prompt or command: Give one finished video as the style sample, then the raw file; put music on the timeline before cutting
+- Evidence: Shown working on screen, Link locked behind a comment, Promotion or advert
+- Saved: 2026-12-25 - Source: https://www.instagram.com/reel/DeSCLmcBJVT/
+
+## Edit a reel by describing it, with a storyboard before rendering
+Raw footage with bad takes goes in; Claude proposes a storyboard of numbered beats (words, shot size, emphasis word, sound, music level) and renders only after review. Look: giant serif word behind the head, short captions in a dark box, one-sentence mood changes.
+- Tools: Claude Code<https://claude.com/claude-code>
+- Prompt or command: Show me the storyboard first: every beat with its words, emphasis, picture and sound, then render
+- Evidence: Shown working on screen, Link locked behind a comment
+- Saved: 2026-12-25 - Source: https://www.instagram.com/reel/DeUUFJQu8cw/
+
+## Four steps to your own AI video editor (millee.md)
+Folders for raw footage, references and exports; install Remotion, HyperFrames, FFmpeg, Whisper and yt-dlp; study three reference reels and make a brand sheet to approve; then edit with pauses cut, captions, music and motion graphics, storyboard first. All five tools are already on this Mac; rebuilt as the edit-my-reels skill.
+- Tools: Remotion<https://github.com/remotion-dev/remotion>; HyperFrames<https://github.com/heygen-com/hyperframes>; FFmpeg<https://github.com/FFmpeg/FFmpeg>; whisper.cpp<https://github.com/ggml-org/whisper.cpp>; yt-dlp<https://github.com/yt-dlp/yt-dlp>
+- Prompt or command: Learn the editing style from these three videos and make a brand sheet I can review: my own, not a copy
+- Evidence: Shown working on screen
+- Saved: 2026-12-25 - Source: https://www.instagram.com/reel/De2SEI7JP8r/
+
+## Top 10 Claude skills for making videos by GitHub stars
+HyperFrames, OpenMontage, Video Use (edits footage by chat), Video Shotcraft, FFmpeg Skill, Stickman Director, Remotion Skills, Animated Shorts, Seedance Prompts, Anything2Explainer. HyperFrames and Remotion are installed; the others are not reviewed.
+- Tools: Video Use<https://github.com/browser-use/video-use>; FFmpeg Skill<https://github.com/kajisho5/ffmpeg-skill>; OpenMontage<https://github.com/OpenMontageInc/OpenMontage>; Video Shotcraft<https://github.com/Vincentwei1021/video-shotcraft>
+- Prompt or command: Start with one skill and read what it installs first
+- Evidence: Creator's claim, not tested, Link locked behind a comment
+- Saved: 2026-12-25 - Source: https://www.instagram.com/reel/DguV01GhUj-/
+
+## Seven tools to plug into Claude Code (Ahmed Alassafi)
+treg, Composio, Context7, Zernio, Claude-Mem, Remotion, and Vercel, GitHub, Supabase and Railway. Context7, Composio, Remotion, Vercel and Supabase are already connected here. Zernio posts to social accounts and treg is paid per call: ask first.
+- Tools: Guide<https://altari.ai/guide/claude-tools>
+- Prompt or command: Add one tool at a time and test it with one real task
+- Evidence: Creator's claim, not tested, Promotion or advert
+- Saved: 2026-12-25 - Source: https://www.instagram.com/p/DhJBFrwiPRh/
 
 ## 30 trending Claude skills in five crews
 Carousel sorting 30 free skills by job. Code: Superpowers, Addy Osmani skills, CLI-Anything, Chrome DevTools, Agent Browser, Plannotator. Design: awesome-design-md, Impeccable, Hallmark, Astryx, Stitch skills, Modern Web Guidance. Studio: HyperFrames, Humanizer, Opuscar, AutoClip, FFmpeg skill, Instagram agent. Growth: Firecrawl, Archify, Last 30 Days, marketing skills, Obsidian skills, Claude SEO. Safety and savings: Anthropic skills, gstack, Caveman, Claude-Mem, security audit, BugHunter. Pick one per job, not all 30.
@@ -354,6 +389,13 @@ Claims $85 became $4,395 in 21.5 hours; the creator's own guide says the trades,
 - Prompt or command: One job per agent, unknown evidence blocks the action, log every rejection, compare with a simple baseline
 - Evidence: Creator's claim, not tested, Promotion or advert
 - Saved: 2026-12-25 - Source: https://www.instagram.com/reel/DhXTJRgvgYY/
+
+## Twelve free Hermes Agent plugins to try
+Film suite, KPI boards, agent map, mind maps, run replay, usage tracker, schedules, session inbox, visual flows, design review, model matrix, trajectory list. Only useful with Hermes Agent, which is not installed.
+- Tools: Guide<https://agentos.guide/free/free-hermes-plugins-complete-list/>; Hermes Agent<https://github.com/NousResearch/hermes-agent>
+- Prompt or command: hermes plugins install NAME (read the plugin page first)
+- Evidence: Creator's claim, not tested, Promotion or advert
+- Saved: 2026-12-25 - Source: https://www.instagram.com/p/DhImxvKjTkI/
 
 ## Build an agent with Claude in 10 steps
 Pick one narrow job, write its goal and limits, list the tools it needs, give examples of good output, connect data, add approval before risky actions, test on real cases, log what it does, fix the failures, then schedule it.

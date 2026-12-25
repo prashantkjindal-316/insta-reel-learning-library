@@ -66,3 +66,12 @@
 - Compare a reel with its own creator's median views, leaving out pinned reels. 3x or more is a
   signal; raw views are not. Reuse the hook formula with your own topic and proof.
 - Full workflow: the `reel-parasite` skill.
+
+## Added 26 Dec 2026: editing his own footage
+
+- Use the `edit-my-reels` skill: measured styles from his saved boxing and talking-head reels, plus a local
+  tool that checks clips, finds beats and renders with matching colour, titles and words behind the person.
+- Method shared by the editing reels: music first, three references into a one-page style sheet, storyboard
+  before rendering, director-style notes, then save the approved result as a reusable style.
+- invideo has a Claude connector that returns an editable timeline (own account; may need a paid plan). Not connected.
+- Video Use and FFmpeg Skill are other open-source chat editors. Not reviewed or installed.
