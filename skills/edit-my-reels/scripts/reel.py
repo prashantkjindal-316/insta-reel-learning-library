@@ -98,18 +98,39 @@ def beat_data(music):
     return dict(bpm=round(float(60 * fr / p), 1), beats=beats, hits=hits)
 
 
-def grade(lk, f, i, c):
-    L = LOOKS[lk]; parts = []
+def quiet_lut(k, tmp):
+    """smooth colour map: skin and red stay, green, yellow and purple clutter fades by k (0-1), blue half as much"""
+    p = Path(tmp, f"quiet{round(k * 100)}.cube")
+    if p.exists(): return p
+    n = 33; v = np.linspace(0, 1, n); b, g, r = [x.ravel() for x in np.meshgrid(v, v, v, indexing="ij")]; c = np.stack([r, g, b], 1)
+    mx, mn = c.max(1), c.min(1); d = mx - mn + 1e-9
+    h = np.where(mx == r, (g - b) / d % 6, np.where(mx == g, (b - r) / d + 2, (r - g) / d + 4)) * 60
+    fade = np.interp(h, [0, 8, 32, 58, 165, 200, 228, 262, 318, 345, 360], [.35, 0, 0, 1, 1, .5, .5, 1, 1, .6, .35]); y = (c @ [.299, .587, .114])[:, None]
+    q = y + (c - y) * (1 - k * fade)[:, None]; t = Path(tmp, f"{p.name}.{id(q)}")
+    t.write_text(f"LUT_3D_SIZE {n}\n" + "\n".join("%.5f %.5f %.5f" % tuple(x) for x in np.clip(q, 0, 1))); t.replace(p); return p
+
+
+def light_png(k, fx, fy, w, h, p):
+    """soft pool of light around the person; k is how dark the rest gets"""
+    y, x = np.mgrid[0:h, 0:w].astype(np.float32); d = ((x / w - fx) / .52) ** 2 + ((y / h - fy) / .36) ** 2
+    m = 1 - k * (1 - np.exp(-d / 1.6)); m = m * 255 + np.random.default_rng(0).uniform(-.5, .5, m.shape); cv2.imwrite(str(p), np.repeat(m.clip(0, 255).astype(np.uint8)[..., None], 3, 2)); return p
+
+
+def grade(lk, f, i, c, tmp="."):
+    L = LOOKS[lk]; parts = []; sat = L["sat"]; m0, m1 = c.get("meter", (c["in"], c["out"]))
+    if L.get("sat_target"):                                # match the colour strength of the references
+        q = small(f, i, 64, 4, m0, m1 - m0).astype(np.float32); sat = min(L.get("sat_max", 1.05), L["sat_target"] / max((q.max(3) - q.min(3)).mean() / (q.mean() + 6), .02))
     if L["luma"]:
-        g = small(f, i, 64, 4, c["in"], c["out"] - c["in"]).astype(np.float32) @ [.114, .587, .299]
+        g = small(f, i, 64, 4, m0, m1 - m0).astype(np.float32) @ [.114, .587, .299]
         s = np.percentile(g, [5, 50, 95]); mix = c.get("strength", 1.0); t = np.array(L["luma"], float)
-        t[1] = max(t[1], .22 * s[1]); t[2] = max(t[2], .5 * s[2]); t = s + (t - s) * mix
+        fl = L.get("floor", .22); t[1] = max(t[1], fl * s[1]); t[2] = max(t[2], 2.3 * fl * s[2]); t = s + (t - s) * mix
         pts = [(0, 0)]
         for a, b in zip(s, t):
             if a > pts[-1][0] * 255 + 8 and a < 247: pts.append((a / 255, max(b / 255, pts[-1][1])))
         pts.append((1, min(1, max(pts[-1][1] + .1, 1.35 * t[2] / 255))))
         parts.append("curves=master='" + " ".join(f"{a:.3f}/{b:.3f}" for a, b in pts) + "':interp=pchip")
-    parts += [f"hue=s={L['sat']}", f"colorbalance={L['bal']}"]
+    parts += [f"hue=s={sat:.3f}", f"colorbalance={L['bal']}"]
+    if L.get("quiet"): parts.append(f"lut3d='{quiet_lut(L['quiet'], tmp)}':interp=tetrahedral")
     if L["vig"]: parts.append(f"vignette=a={L['vig']}")
     return ",".join(parts)
 
@@ -121,17 +142,19 @@ def clip_job(a):
     n, c, plan, tmp = a; f = Path(plan["_dir"], c["src"]).resolve(); i = info(f); sp_ = c.get("speed", 1)
     if c["out"] > i["dur"] + .05: sys.exit(f"clip {n}: 'out' {c['out']} is past the end of {f.name} ({i['dur']:.2f}s)")
     if sp_ < 1 and i["fps"] * sp_ < 23: print(f"note: clip {n} slowed to {i['fps'] * sp_:.0f} fps, may look choppy")
-    N = c["_n"]; shape = c.get("frame", plan.get("frame", "full")); th = {"full": H, "square": W, "wide": 720, "3:4": 1440}[shape]
+    G = frames_of(c.get("gap", 0)); N = c["_n"] - G; shape = c.get("frame", plan.get("frame", "full")); th = {"full": H, "square": W, "wide": 720, "3:4": 1440}[shape]
     z = c.get("zoom", 1.0); x, y = c.get("x", .5), c.get("y", .5)
     vf = (f"{tonemap(i)}setpts=(PTS-STARTPTS)/{sp_},fps={FPS},scale={round(W * z)}:{round(th * z)}:force_original_aspect_ratio=increase,"
-          f"crop={W}:{th}:(iw-{W})*{x}:(ih-{th})*{y},{grade(c.get('look', plan.get('look', 'clean')), f, i, c)}")
+          f"crop={W}:{th}:(iw-{W})*{x}:(ih-{th})*{y},{grade(c.get('look', plan.get('look', 'clean')), f, i, c, tmp)}")
+    lt = LOOKS[c.get('look', plan.get('look', 'clean'))].get('light')
+    if lt: vf += f",format=gbrp[pic];movie='{light_png(lt, *c.get('focus', (.5, .45)), W, th, tmp / f'l{n:03d}.png')}':loop=0,setpts=N/{FPS}/TB,format=gbrp[lit];[pic][lit]blend=all_mode=multiply:shortest=1"
     if c.get("punch"): vf += f",scale=w='2*trunc({W}*(1+{c['punch']}*exp(-n/4))/2)':h=-2:eval=frame,crop={W}:{th}"
     if c.get("flip"): vf += ",hflip"
     if c.get("fade"): d = c["fade"]; vf += f",fade=in:st=0:d={d},fade=out:st={N / FPS - d:.3f}:d={d}"
     if th < H: vf += f",pad={W}:{H}:0:(oh-ih)/2:black"
-    vf += f",setsar=1,format=yuv420p,tpad=stop_mode=clone:stop_duration=1"
+    vf += ",setsar=1,format=yuv420p,tpad=stop_mode=clone:stop_duration=1" + (f",tpad=start={G}:start_mode=add:color=black" if G else "")
     out = tmp / f"c{n:03d}.mp4"
-    run(["ffmpeg", "-y", "-v", "error", "-ss", c["in"], "-t", c["out"] - c["in"] + .2, "-i", f, "-an", "-vf", vf, "-frames:v", N,
+    run(["ffmpeg", "-y", "-v", "error", "-ss", c["in"], "-t", c["out"] - c["in"] + .2, "-i", f, "-an", "-vf", vf, "-frames:v", N + G,
          "-r", FPS, "-c:v", "libx264", "-crf", 14, "-preset", "veryfast", out])
     return out
 
@@ -150,17 +173,30 @@ def text_png(t, path):
     im.save(path)
 
 
+def ass_file(c, path):
+    """word captions: {"y", "size", "font", "color", "items": [{"text", "a", "b"}]}"""
+    fam = {"clean": "Helvetica Neue", "heavy": "Arial Black", "serif": "Didot", "poster": "Impact", "hindi": "Kohinoor Devanagari"}[c.get("font", "clean")]
+    h = c.get("color", "#ffffff").lstrip("#"); col = f"&H00{h[4:6]}{h[2:4]}{h[0:2]}"; tc = lambda t: f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
+    L = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 0", "[V4+ Styles]",
+         "Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV",
+         f"Style: C,{fam},{c.get('size', 74)},{col},&H00000000,&H80000000,-1,1,4,1,5,130,130,0", "[Events]", "Format: Layer,Start,End,Style,Text"]
+    for x in c["items"]:
+        t = x["text"].replace("\\", "").replace("{", "(").replace("}", ")").replace("\n", " ")
+        L.append(f"Dialogue: 0,{tc(x['a'])},{tc(x['b'])},C,{{\\pos({W // 2},{int(c.get('y', .66) * H)})}}{t}")
+    Path(path).write_text("\n".join(L), encoding="utf-8")
+
+
 def make(pf):
-    pf = Path(pf).resolve(); plan = json.loads(pf.read_text()); plan["_dir"] = str(pf.parent)
+    pf = Path(pf).resolve(); plan = json.loads(pf.read_text()); plan["_dir"] = str(pf.parent); LOOKS.update(plan.get("looks", {}))
     out = Path(plan["_dir"], plan["output"]); srcs = {Path(plan["_dir"], c["src"]).resolve() for c in plan["clips"]}
     if out.resolve() in srcs: sys.exit("output would overwrite a source clip")
     out.parent.mkdir(parents=True, exist_ok=True); tmp = Path(tempfile.mkdtemp(prefix="reel_"))
     t = 0; prev = 0                                        # whole-frame timing so cuts never drift off the beat
     for c in plan["clips"]:
-        if "until" in c: end = frames_of(c["until"]); c["out"] = c["in"] + (end - prev) / FPS * c.get("speed", 1)
-        else: end = prev + frames_of((c["out"] - c["in"]) / c.get("speed", 1))
+        if "until" in c: end = frames_of(c["until"]); c["out"] = c["in"] + (end - prev - frames_of(c.get("gap", 0))) / FPS * c.get("speed", 1)
+        else: end = prev + frames_of((c["out"] - c["in"]) / c.get("speed", 1)) + frames_of(c.get("gap", 0))
         c["_n"] = end - prev
-        if c["_n"] < 2: sys.exit("a clip is shorter than 2 frames: check 'until'")
+        if c["_n"] - frames_of(c.get("gap", 0)) < 2: sys.exit("a clip is shorter than 2 frames: check 'until'")
         prev = end
     total = prev / FPS
     with ThreadPoolExecutor(3) as ex: parts = list(ex.map(clip_job, [(n, c, plan, tmp) for n, c in enumerate(plan["clips"])]))
@@ -180,6 +216,7 @@ def make(pf):
                    f"[al{n}][nm{n}]blend=all_mode=multiply:shortest=1[am{n}]", f"[ta{n}][am{n}]alphamerge,setpts=PTS+{a}/TB[x{n}]"]
         else: fc.append(ch + f",setpts=PTS+{a}/TB[x{n}]")
         fc.append(f"[{cur}][x{n}]overlay=enable='between(t,{a},{b})':eof_action=pass[v{n}]"); cur = f"v{n}"
+    if plan.get("captions"): ass_file(plan["captions"], tmp / "c.ass"); fc.append(f"[{cur}]ass={tmp / 'c.ass'}[vc]"); cur = "vc"
     fc.append(f"[{cur}]" + (f"noise=alls={plan['grain']}:allf=t," if plan.get("grain") else "") + "format=yuv420p[vo]")
     mixes = []
     for x in plan.get("audio", []):
@@ -191,7 +228,7 @@ def make(pf):
         fc.append("".join(mixes) + f"amix=inputs={len(mixes)}:normalize=0:duration=longest,apad,atrim=0:{total:.3f},loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,afade=out:st={total - fo:.3f}:d={fo}[ao]")
         maps += ["-map", "[ao]", "-c:a", "aac", "-b:a", "192k"]
     run(["ffmpeg", "-y", "-v", "error", *inp, "-filter_complex", ";".join(fc), *maps, "-t", f"{total:.3f}", "-r", FPS, "-c:v", "libx264", "-crf", plan.get("crf", 18),
-         "-preset", "medium", "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-movflags", "+faststart", out])
+         "-preset", plan.get("preset", "medium"), "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-movflags", "+faststart", out])
     run(["ffmpeg", "-y", "-v", "error", "-i", out, "-vf", f"fps={24 / total:.5f},scale=200:-2,tile=8x3:padding=3", "-frames:v", 1, out.with_suffix(".check.jpg")])
     shutil.rmtree(tmp); i = info(out); print(json.dumps(dict(output=str(out), check=str(out.with_suffix('.check.jpg')), cuts_at=[round(sum(c['_n'] for c in plan['clips'][:n]) / FPS, 3) for n in range(1, len(plan['clips']))], **i)))
 

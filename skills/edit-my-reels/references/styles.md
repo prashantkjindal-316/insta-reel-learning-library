@@ -102,3 +102,18 @@ Not taken on trust: "Claude edits in 5 minutes" (another of these reels shows 40
 - Phone on something solid. The same combination from 4 places: wide, side, close on gloves, feet or from behind.
 - Hold 2 s of stillness before and after each take. Film vertical, with space above the head for text.
 - Extra shots: wraps, bell, gloves closing, breath, walking in and out.
+
+## G. One locked take, relit (reference DOOT0rXkRk7)
+
+- 13.5 s, one camera position, no cuts, no zoom, no slow motion. Pure black and white: middle brightness 2, brightest areas 94, lamp only at 170+.
+- Black bag against a slightly lighter wall, one pool of light on the floor, tiny words (light, last word bold) in the exact middle, matched to a calm voice, outlined arched logo at the end.
+- He asked for one real camera zoom of about 1 s in the middle, from his own footage. Never enlarge low-quality footage: he rejected version 1 because crops of 1.5x looked poor.
+- Working scripts: `Reel Edits/project-one-take/` (hold the camera still, clean room picture, repair the cut-out, relight, words, sound, export).
+- Feedback 26 Dec: he rated the relit version 1/10 ("darkness is blurring the image"). Do NOT cut him out and relight, smooth, or go near-black. Grade the real picture: normal darkness, strong contrast, sharp, no name or logo at the end. Scripts: `Reel Edits/project-sharp/` (Mac's built-in enlarger, one resample, contrast curve, detail boost).
+- Feedback 26 Dec, version 4 (sharpened, high contrast, computer voice, words): "pathetic and super edited"; he wants the reference's natural feel. Default from now on: one soft brightness curve plus gentle fall-off of light, no added sharpness, no local contrast, no grain, no computer voice, real gym sound, words only if he asks. Skin highlights near 160 of 255. Scripts: `Reel Edits/project-natural/`.
+
+## H. Quote mix-up (26 Dec 2026, verdict pending)
+
+Asked for: a clip of him, then something related to the quote, then him boxing. First version: face close-up, storm, close punch, storm, then fast bag work with half-second storm cuts between combinations, kick near the end. About 10 s on a 0.6 s beat, all in one natural black-and-white tone, real gym sound with low thunder.
+Stock: Mixkit clips marked "Free License" only (avoid "Restricted"). The site blocks scripts, so he downloads them himself.
+Project: `Reel Edits/project-storm/`.

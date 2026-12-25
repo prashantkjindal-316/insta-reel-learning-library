@@ -1,0 +1,135 @@
+{
+ "refs": [
+  "DeSCLmcBJVT"
+ ],
+ "lead": "DeSCLmcBJVT",
+ "frame": "full",
+ "look": {
+  "luma": [
+   4.0,
+   27.0,
+   85.0
+  ],
+  "sat": 1.161,
+  "tint": [
+   0.076,
+   0.224,
+   0.144
+  ],
+  "edge": 0.52,
+  "odd": 0.02
+ },
+ "seconds": 50.27,
+ "cut_every": 5.25,
+ "on_beat": false,
+ "speech": 0.99,
+ "words": {
+  "share": 1.0,
+  "y": 0.68,
+  "size": 0.019,
+  "cover": 1.0,
+  "same_all_through": false
+ },
+ "words_by": {
+  "DeSCLmcBJVT": {
+   "y": 0.68,
+   "size": 0.019,
+   "cover": 1.0,
+   "same_all_through": false
+  }
+ },
+ "rhythms": {
+  "DeSCLmcBJVT": [
+   {
+    "dur": 6.47,
+    "gap": 0.0,
+    "action": 0.0651,
+    "peak": 0.07,
+    "pan": 0.04,
+    "zoom": -0.018,
+    "size": "close",
+    "fade": false,
+    "luma": [
+     0.0,
+     24.0,
+     89.0
+    ]
+   },
+   {
+    "dur": 4.03,
+    "gap": 0.0,
+    "action": 0.0146,
+    "peak": 0.1,
+    "pan": 0.009,
+    "zoom": 0.005,
+    "size": "medium",
+    "fade": false,
+    "luma": [
+     5.0,
+     25.0,
+     51.0
+    ]
+   },
+   {
+    "dur": 2.23,
+    "gap": 0.0,
+    "action": 0.059,
+    "peak": 0.23,
+    "pan": 0.011,
+    "zoom": 0.003,
+    "size": "medium",
+    "fade": false,
+    "luma": [
+     0.0,
+     20.0,
+     80.0
+    ]
+   },
+   {
+    "dur": 16.43,
+    "gap": 0.0,
+    "action": 0.0237,
+    "peak": 0.27,
+    "pan": 0.011,
+    "zoom": 0.003,
+    "size": "wide",
+    "fade": false,
+    "luma": [
+     6.0,
+     27.0,
+     40.0
+    ]
+   },
+   {
+    "dur": 18.1,
+    "gap": 0.0,
+    "action": 0.0259,
+    "peak": 0.87,
+    "pan": 0.02,
+    "zoom": 0.001,
+    "size": "medium",
+    "fade": false,
+    "luma": [
+     13.0,
+     30.0,
+     101.0
+    ]
+   },
+   {
+    "dur": 2.97,
+    "gap": 0.0,
+    "action": 0.0572,
+    "peak": 0.81,
+    "pan": 0.041,
+    "zoom": -0.005,
+    "size": "close",
+    "fade": false,
+    "luma": [
+     0.0,
+     21.0,
+     92.0
+    ]
+   }
+  ]
+ }
+}

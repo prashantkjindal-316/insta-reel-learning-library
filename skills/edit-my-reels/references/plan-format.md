@@ -28,3 +28,7 @@ slow through it. `zoom`, `x`, `y` (0 to 1) reframe. `punch` 0.04 to 0.1 is a qui
 `fade`. `behind: true` puts big words behind the person (slower: one mask per frame; keep it under about 5 s).
 
 **Audio:** each has `src`, `in`, `at`, `dur`, `gain` in dB. The mix is set near Instagram's usual -14 LUFS.
+
+**Written by match.py, also usable by hand:** `gap` (seconds of black before a clip), `focus` [x, y] (where the light falls),
+plan-level `looks` {name: settings} for a custom grade (`luma`, `sat_target`, `quiet` 0 to 1 for clutter colours, `light` 0 to 1),
+and `captions` {`y`, `size`, `font`, `items`: [{`text`, `a`, `b`}]} for spoken words.

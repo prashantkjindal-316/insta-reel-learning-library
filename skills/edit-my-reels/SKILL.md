@@ -1,6 +1,6 @@
 ---
 name: edit-my-reels
-description: Edit raw clips into finished vertical reels in the styles saved on Instagram (dark boxing and gym mood edits, numbered technique breakdowns, black-and-white graphic edits, talking-head edits). Use whenever he sends or points to video files and asks to edit, cut, grade, caption, make a reel, or "edit it like the ones I sent".
+description: Edit raw clips into finished vertical reels in the styles he saved on Instagram (dark boxing and gym mood edits, numbered technique breakdowns, black-and-white graphic edits, talking-head edits), or in the style of any new reel links or videos he gives, by measuring them and matching his clips automatically. Use whenever he sends or points to video files and asks to edit, cut, grade, caption, make a reel, "edit it like the ones I sent", "make mine like this reel", or shares reels as a style to copy for his own footage. Not for making a video without his footage (use hyperframes).
 ---
 
 # Edit my reels
@@ -9,6 +9,19 @@ Cuts, grades, titles and mixes his own footage on this Mac with `scripts/reel.py
 
 Read `references/styles.md` (what each saved style does, with measurements) and
 `references/plan-format.md` (every setting) before the first edit of a session.
+
+## Start here: automatic matching
+
+`scripts/match.py` does the first full version; read `references/auto-match.md` first.
+
+1. Which look? New links or videos from him: `study` them. Otherwise pick a saved recipe by what he filmed. If he only says "edit this", choose
+   the closest recipe and say which.
+2. `look` at his clips (step 1 below), then `match.py auto` (or `talk` when he speaks to camera), with a short line of your own writing in his voice.
+3. Open the check picture and one full frame per shot. Fix what is wrong with `--avoid`, `--use`, `--lead` or by editing the plan, and render again
+   until nothing is wrong. A good score is not enough.
+4. Send it with one line on which reels it follows, what is weak in the footage, and what to film next time.
+
+The steps below are for hand-made edits and for improving an automatic one.
 
 ## Steps
 
