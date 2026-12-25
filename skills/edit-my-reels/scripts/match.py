@@ -8,9 +8,13 @@
        --text "A|B"    his words, placed where the references put theirs ("\\n" for a line break)
        --font NAME     clean heavy serif poster brush hindi      --size N
        --use "clip.mp4:5-30"       only use these parts of that clip (read the contact sheets first)
+       --grade MODE    natural (default: real picture, soft curve) or match (push the colours all the way to the references)
+       --slowmo        long shots slip into half speed just after the hit (50 fps footage or higher)
+       --thump         a low made-from-scratch thud under the three strongest hits
+       --joins MODE    auto (as in the references), none, blur, flash, both
        --seconds N     finished length       --avoid "clip.mp4:12-18,clip2.mp4:0-3"   never use these parts
        --plan-only     write the plan, do not render
-  match.py talk   RECIPE.json OUT.mp4 clip.mp4 [--lang en] [--plan-only]   cut pauses, alternate framing, word captions
+  match.py talk   RECIPE.json OUT.mp4 clip.mp4 [--lang en] [--cut "12.4-15"] [--plan-only]   cut pauses, alternate framing, word captions
   match.py check  RECIPE.json video.mp4                how close a finished video is to the recipe
 
 References are measured only. No footage, song or wording is taken from them.
@@ -119,6 +123,17 @@ def find_shots(a):
     return keep
 
 
+def joins(a, sh):
+    """does the picture flash or smear for a few frames as each shot arrives?"""
+    y = a.astype(np.float32).mean((1, 2, 3)); s = np.array([cv2.Laplacian(cv2.cvtColor(x, cv2.COLOR_BGR2GRAY), cv2.CV_32F).var() / (x.var() + 20) for x in a]); out = [""]
+    for p, q in zip(sh, sh[1:]):
+        k = q[0]; w = slice(max(0, k - 3), k + 4); u, v = slice(max(0, k - 12), max(1, k - 4)), slice(min(k + 5, len(a) - 1), k + 13)
+        if p[2] or q[2]: out.append(""); continue
+        fl = y[w].max() > 1.35 * max(np.median(y[u]), np.median(y[v])) + 12; bl = np.sort(s[w])[:2].max() < .4 * min(np.median(s[u]), np.median(s[v]))
+        out.append("both" if fl and bl else "flash" if fl else "blur" if bl else "")
+    return out
+
+
 def speech_share(f, dur):
     try:
         import torch; from silero_vad import get_speech_timestamps, load_silero_vad
@@ -136,13 +151,14 @@ def study_one(f):
         ks = np.unique(np.linspace(0, len(mids) - 1, 12).astype(int))
         for q, t in zip(ks, scene(f, i, [mids[q] for q in ks], 480)): sc[q]["text"] = t["text"]
     shots = []; gap = 0; k = 0
-    for s in sh:
+    jn = joins(v, sh)
+    for s, j in zip(sh, jn):
         n = (s[1] - s[0]) / fps
         if s[2]: gap += n; continue
         q = v[s[0]:s[1]]; pan, zm, act = camera(g[s[0]:s[1]:1]) if len(q) > 3 else (np.zeros(1), np.zeros(1), np.zeros(1)); lum = q.mean((1, 2, 3)); top = np.median(lum) + 1
         fade = len(lum) > 6 and lum[0] < .45 * top and lum[-1] < .6 * top; pk = int(np.argmax(np.convolve(act, np.ones(3) / 3, "same")))
         shots.append(dict(at=r2(s[0] / fps), dur=r2(n), gap=r2(gap), action=r2(np.percentile(act, 80), 4), peak=r2(pk / max(len(act), 1)), pan=r2(np.median(pan) * fps, 3),
-                          zoom=r2(np.median(zm) * fps, 3), size=size_of(sc[k]), fade=bool(fade), text=[t for t in sc[k]["text"] if not STOP.search(t[0])], **colour(q[::max(1, len(q) // 12)])))
+                          zoom=r2(np.median(zm) * fps, 3), size=size_of(sc[k]), fade=bool(fade), join=j, text=[t for t in sc[k]["text"] if not STOP.search(t[0])], **colour(q[::max(1, len(q) // 12)])))
         gap = 0; k += 1
     d = i["dur"]; beat = None
     if i["audio"] and d > 4:
@@ -209,11 +225,11 @@ def recipe(S):
                 speech=med([s["speech"] or 0 for s in S]), words=dict(share=r2(len(w) / len(S)), y=med([x["y"] for x in w]), size=med([x["size"] for x in w]), cover=med([x["cover"] for x in w]),
                 same_all_through=sum(x["same_all_through"] for x in w) * 2 > len(w)) if w else None,
                 words_by={s["id"]: {k: v for k, v in s["words"].items() if k != "seen"} for s in S if s["words"]},
-                rhythms={s["id"]: [{k: x[k] for k in ("dur", "gap", "action", "peak", "pan", "zoom", "size", "fade", "luma")} for x in s["shots"]] for s in S})
+                rhythms={s["id"]: [{k: x[k] for k in ("dur", "gap", "action", "peak", "pan", "zoom", "size", "fade", "luma", "join")} for x in s["shots"]] for s in S})
 
 
 def studied(f, cache):
-    st = f.stat(); key = cache / (hashlib.md5(f"{f.name}{st.st_size}v4".encode()).hexdigest() + ".json")
+    st = f.stat(); key = cache / (hashlib.md5(f"{f.name}{st.st_size}v5".encode()).hexdigest() + ".json")
     if key.exists(): return json.loads(key.read_text()) | dict(file=str(f))
     s = study_one(f); key.write_text(json.dumps(s, ensure_ascii=False)); return s
 
@@ -271,7 +287,7 @@ def candidates(C, L, avoid, use):
             if t + L > D["dur"] - .1 or any(D["file"].endswith(f) and t < e and t + L > s for f, s, e in avoid): continue
             mine = [(s, e) for f, s, e in use if D["file"].endswith(f)]
             if use and not any(t >= s - .05 and t + L <= e + .05 for s, e in mine): continue
-            w = act[a:a + n]; P = D["people"][int(t * 4):max(int(t * 4) + 1, int((t + L) * 4))] or D["people"][-1:]; p = dict(P[len(P) // 2]); gs = [q["guard"] for q in P]; p["guard"] = float(np.mean(gs) + np.percentile(gs, 20)) / 2; p["cut"] = float(np.mean([q["cut"] for q in P])); p["there"] = float(np.mean([q["x"] is not None for q in P]))
+            w = act[a:a + n]; P = D["people"][int(t * 4):max(int(t * 4) + 1, int((t + L) * 4))] or D["people"][-1:]; p = dict(P[len(P) // 2]); gs = [q["guard"] for q in P]; p["guard"] = float(np.mean(gs) + np.percentile(gs, 20)) / 2; p["cut"] = float(np.mean([q["cut"] for q in P])); p["there"] = float(np.mean([q["x"] is not None for q in P])); p["posing"] = float(np.mean([bool(q["face"] and q["face"][3] > .08 and q["guard"] < .75) for q in P])); p["heads"] = [(q["top"], 2 * (q["y"] - q["top"]) * .17) for q in P if q["x"] is not None]
             out.append(dict(c=c, t=t, L=L, action=float(np.percentile(w, 80)), peak=int(np.argmax(w)) / n, shake=float(np.percentile(np.abs(np.diff(pan[a:a + n])), 80)) if n > 3 else 0, sharp=float(np.median(sh[a:a + n])), **p))
     return out
 
@@ -297,7 +313,7 @@ def choose(slots, C, avoid, use):
             allc[L] = c
     for n, s in enumerate(slots):
         c = allc[round(s["src"], 2)]; first, last = n == 0, n == len(slots) - 1; want = max(sr[n], .8 if first else 0)
-        base = [1.6 * abs(x["r_action"] - want) + .4 * abs(SZ[x["size"]] - SZ[s["size"]]) + .5 * x["r_shake"] + .7 * (1 - x["r_sharp"]) + .5 * abs(x["peak"] - s["peak"]) + (.6 if first and x["size"] == "detail" and s["size"] != "detail" else 0) + (3.6 * (1 - x["guard"]) * (.5 if sr[n] < .3 and not first else 1) if trains else 0) + 1.1 * x["cut"] + 1.2 * (1 - x["there"]) * (.6 if s["size"] == "detail" else 1) for x in c]
+        base = [1.6 * abs(x["r_action"] - want) + .4 * abs(SZ[x["size"]] - SZ[s["size"]]) + .5 * x["r_shake"] + .7 * (1 - x["r_sharp"]) + .5 * abs(x["peak"] - s["peak"]) + (.6 if first and x["size"] == "detail" and s["size"] != "detail" else 0) + (3.6 * (1 - x["guard"]) * (.5 if sr[n] < .3 and not first else 1) if trains else 0) + (3 * x["posing"] if trains else 0) + 1.1 * x["cut"] + 1.2 * (1 - x["there"]) * (.6 if s["size"] == "detail" else 1) for x in c]
         top = [c[k] | dict(cost=base[k]) for k in np.argsort(base)[:260]]; nb = []
         for sc, seq in beam:
             for x in top:
@@ -337,6 +353,12 @@ def correct(lk, got, want):
     lk["bal"] = ":".join(f"r{k}={x}:b{k}={-x}" for k, x in zip("smh", b)); return lk
 
 
+def natural(R):
+    """his standing preference: the real picture, one soft brightness curve, gentle fall-off of light, calmer clutter, nothing forced"""
+    L = R["look"]; k = first_look(R); s = 0 if L["sat"] < .06 else r2(np.clip(.55 + L["sat"], 0, .95)); b = [r2(x * .4, 3) for x in k["_b"]]
+    return dict(luma=L["luma"], sat=s, bal=":".join(f"r{q}={x}:b{q}={-x}" for q, x in zip("smh", b)), vig=0, light=r2(min(k["light"], .4)), quiet=r2(min(k["quiet"], .6)), floor=.45)
+
+
 def colour_miss(g, w): return abs(g["luma"][1] - w["luma"][1]) / 12 + abs(g["luma"][2] - w["luma"][2]) / 25 + max(g["sat"] - w["sat"], (w["sat"] - g["sat"]) * .3) / .12 + max(0, g["odd"] - w["odd"]) / .15 + sum(abs(a - b) for a, b in zip(g["tint"], w["tint"])) / .12
 
 
@@ -369,8 +391,24 @@ def parse_avoid(s):
     return out
 
 
+def thump(cache):
+    """a low thud made from scratch, so there is no licence to worry about"""
+    import wave
+    p = cache / "thump.wav"; sr = 48000; t = np.arange(int(sr * .45)) / sr; f = 42 + 85 * np.exp(-t * 32)
+    x = np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-t * 11) + .25 * np.random.default_rng(3).normal(0, 1, len(t)) * np.exp(-t * 140); x *= .8 / np.abs(x).max()
+    with wave.open(str(p), "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((x * 32767).astype("<i2").tobytes())
+    return p
+
+
+def recipe(p):
+    """a path, or just the name of a saved recipe"""
+    q = Path(p); q = q if q.is_file() else HERE.parent / "references/recipes" / (q.stem + ".json")
+    if not q.is_file(): sys.exit(f"no such recipe: {p}. Saved: " + ", ".join(sorted(x.stem for x in q.parent.glob("*.json"))))
+    return json.loads(q.read_text())
+
+
 def auto(o):
-    R = json.loads(Path(o.recipe).read_text()); out = Path(o.out).resolve(); out.parent.mkdir(parents=True, exist_ok=True); cache = out.parent / ".match-cache"; cache.mkdir(exist_ok=True)
+    R = recipe(o.recipe); out = Path(o.out).resolve(); out.parent.mkdir(parents=True, exist_ok=True); cache = out.parent / ".match-cache"; cache.mkdir(exist_ok=True)
     lead = o.lead or R["lead"]
     if lead not in R["rhythms"]: sys.exit(f"--lead must be one of {list(R['rhythms'])}")
     if R["speech"] > .5: print("note: these references are carried by speech. For him talking use `match.py talk`; this makes a version with no voice.")
@@ -397,10 +435,18 @@ def auto(o):
             y = b[np.argmin(np.abs(b - x))] if len(b) else x; e.append(float(y) if abs(y - x) < .3 and y > e[-1] + .25 else max(x, e[-1] + .25))
         edges = e
     for s, a, b in zip(slots, edges[:-1], edges[1:]): s["dur"] = b - a - s["gap"]; s["src"] = s["dur"]
-    seq = choose(slots, C, parse_avoid(o.avoid), parse_avoid(o.use)); clips = []; root = out.parent; base = {}
+    seq = choose(slots, C, parse_avoid(o.avoid), parse_avoid(o.use))
+    if o.music:                                            # nudge each moment so its strongest movement lands on a beat
+        b = np.array(reel.beat_data(o.music)["beats"])
+        for a, s, x in zip(edges, slots, seq):
+            hit = a + s["gap"] + x["peak"] * x["L"]; d = hit - b[np.argmin(np.abs(b - hit))] if len(b) else 0
+            t = x["t"] + d; D = C[x["c"]]; free = all(y is x or y["c"] != x["c"] or t + x["L"] < y["t"] or t > y["t"] + y["L"] for y in seq)
+            if abs(d) < .3 and 0 <= t and t + x["L"] < D["dur"] - .1 and free: x["t"] = float(t); x["on"] = True
+    clips = []; root = out.parent; base = {}
     for D in C: base[D["file"]] = headroom(D)
     prev = None
-    for s, x in zip(slots, seq):
+    flashed = -9
+    for s, x, a0 in zip(slots, seq, edges):
         D = C[x["c"]]; c = dict(src=D["file"], out=r2(x["t"] + x["L"], 3), gap=r2(s["gap"], 3), look="match"); c["in"] = r2(x["t"], 3)
         z = 1.0
         if SZ[s["size"]] > SZ[x["size"]] and s["size"] != "detail": z = min(1.35, base[D["file"]])
@@ -410,25 +456,46 @@ def auto(o):
         px, py, tp = (x["x"], x["y"], x["top"]) if x["x"] is not None else (.5, .5, .2); want = tp + vh * .42 if vh < .85 else .5
         at = lambda c0, v: float(np.clip((c0 - v / 2) / (1 - v), 0, 1)) if v < .995 else .5
         c["x"], c["y"] = r2(at(px, vw), 3), r2(at(want, vh), 3); c["focus"] = [r2(np.clip((px - (1 - vw) * c["x"]) / vw, .15, .85)), r2(np.clip((py - (1 - vh) * c["y"]) / vh, .25, .75))]
-        x["_face"] = [(x["face"][1] - (1 - vh) * c["y"]) / vh * th / reel.H + (1 - th / reel.H) / 2, x["face"][3] / vh * th / reel.H] if x["face"] else None
+        sq = th / reel.H; x["_heads"] = [((q - (1 - vh) * c["y"]) / vh * sq + (1 - sq) / 2, h / vh * sq) for q, h in x["heads"]]      # where his head is through the whole shot
         if s["fade"]: c["fade"] = r2(min(.2, s["dur"] / 3))
-        clips.append(c); prev = (x["c"], x["size"], z)
-    plan = dict(output=str(out), frame=R["frame"], looks=dict(match=first_look(R)), look="match", grain=3 if R["look"]["luma"][1] < 45 else 0, clips=clips, text=[], audio=[])
+        j = (s.get("join") or "") if (o.joins or "auto") == "auto" else "" if o.joins == "none" or not clips else o.joins
+        if j in ("flash", "both"):                         # never more than two flashes a second: tiring, and unsafe for some viewers
+            if a0 - flashed < .5: j = "blur"
+            else: flashed = a0
+        if j and clips: c["join"] = j; clips[-1]["leave"] = j
+        a = float(np.clip(x["peak"] * x["L"] + .08, .35, x["L"] - .7)) if x["L"] >= 1.4 else 0
+        if o.slowmo and a and D["fps"] >= 48:
+            c2 = dict(c, speed=.5, gap=0); c2.pop("join", None); c2.pop("fade", None); c2["in"] = r2(c["in"] + a, 3); c2["out"] = r2(c2["in"] + (x["L"] - a) / 2, 3); c["out"] = c2["in"]; clips += [c, c2]
+        else: clips.append(c)
+        prev = (x["c"], x["size"], z)
+    plan = dict(output=str(out), frame=R["frame"], looks=dict(match=first_look(R)), look="match", grain=3 if R["look"]["luma"][1] < 45 and o.grade == "match" else 0, clips=clips, text=[], audio=[])
+    if o.grade != "match":
+        plan["looks"] = dict(match=natural(R))
+        for c in clips: c["strength"] = .45
     T = edges[-1]; W_ = R["words"] and dict(R["words"], **R["words_by"].get(lead, {}))
     if o.text:
         parts = [p.replace("\\n", "\n").strip() for p in o.text.split("|") if p.strip()]; y = min(max(W_["y"] if W_ else .36, .14), .73); size = o.size or int(np.clip((W_["size"] if W_ else .024) * 1920 / 1.05, 38, 120))
         for k, p in enumerate(parts):
             t = dict(text=p, size=size, y=y, font=o.font or "clean", stroke=0 if R["look"]["luma"][1] < 60 else 4)
             if len(parts) > 1: e = np.array(edges); a, b = (float(e[np.argmin(np.abs(e - T * q / len(parts)))]) for q in (k, k + 1)); t.update({"from": r2(a, 3), "to": r2(b, 3)})
-            fs = [z["_face"] for z, a in zip(seq, edges) if z["_face"] and t.get("from", 0) - .1 <= a < t.get("to", T)]; hh = size * 1.18 * (p.count("\n") + 1) / reel.H
-            hit = lambda q: sum(max(0, min(q + hh / 2, f[0] + f[1] * 1.1) - max(q - hh / 2, f[0] - f[1] * .3)) for f in fs)
+            fs = [(q, h, 1 / len(z["_heads"])) for z, a in zip(seq, edges) if t.get("from", 0) - .1 <= a < t.get("to", T) for q, h in z["_heads"]]; hh = size * 1.18 * (p.count("\n") + 1) / reel.H
+            hit = lambda q: sum(max(0, min(q + hh / 2, f[0] + f[1] * 1.15) - max(q - hh / 2, f[0] - f[1] * .1)) * f[2] for f in fs)
             t["y"] = r2(min(np.arange(.14, .735, .01), key=lambda q: hit(q) * 12 + abs(q - y)), 3); plan["text"].append(t)      # nearest place to the references that leaves faces clear
     elif W_ and W_["share"] >= .5: print(f"note: these references use words at height {W_['y']} (0 top, 1 bottom). Pass --text with a line of his own.")
     if o.music: plan["audio"].append(dict(src=str(Path(o.music).resolve())))
-    for c, a, s in zip(clips, edges, slots):
-        if C[[d["file"] for d in C].index(c["src"])]["audio"]: plan["audio"].append({"src": c["src"], "in": c["in"], "at": r2(a + s["gap"], 3), "dur": r2(s["dur"], 3), "gain": -14 if o.music else 0})
+    for x, a, s in zip(seq, edges, slots):
+        D = C[x["c"]]; tail = float(np.clip(D["dur"] - x["t"] - x["L"] - .05, 0, .14))       # each shot's sound runs on a touch under the next one
+        if D["audio"]: plan["audio"].append({"src": D["file"], "in": r2(x["t"], 3), "at": r2(a + s["gap"], 3), "dur": r2(x["L"] + tail, 3), "tail": r2(max(tail, .03), 3), "gain": -14 if o.music else 0})
+    if o.thump:
+        top = []
+        for k in sorted(range(len(seq)), key=lambda k: -seq[k]["action"]):
+            h = edges[k] + slots[k]["gap"] + seq[k]["peak"] * seq[k]["L"]
+            if all(abs(h - q) > 1.8 for q in top) and .1 < h < T - .4: top.append(float(h))
+            if len(top) == 3: break
+        plan["audio"] += [dict(src=str(thump(cache)), at=r2(h, 3), gain=-5) for h in sorted(top)]; print("thud at", [r2(h) for h in sorted(top)])
     pf = out.with_suffix(".plan.json")
     if o.plan_only: pf.write_text(json.dumps(plan, indent=1, ensure_ascii=False))
+    elif o.grade != "match": print("natural colours: colour and brightness misses below are expected"); render(plan, pf)
     else: tuned(plan, pf, R, out)
     print("\n  at    length  from                      moment   distance"); [print(f"{a + s['gap']:5.2f}  {s['dur']:5.2f}   {Path(C[x['c']]['file']).name[-24:]:24}  {x['t']:6.1f}s  {x['size']}{' (wanted ' + s['size'] + ')' if x['size'] != s['size'] else ''}") for a, s, x in zip(edges, slots, seq)]
     low = [Path(D["file"]).name for D in C if max(reel.W / D["w"], reel.H / D["h"]) > 1.3]
@@ -439,7 +506,7 @@ def auto(o):
 
 # ---------- talking ----------
 def talk(o):
-    R = json.loads(Path(o.recipe).read_text()); f = Path(o.clip).resolve(); i = reel.info(f); out = Path(o.out).resolve(); out.parent.mkdir(parents=True, exist_ok=True)
+    R = recipe(o.recipe); f = Path(o.clip).resolve(); i = reel.info(f); out = Path(o.out).resolve(); out.parent.mkdir(parents=True, exist_ok=True)
     if not i["audio"]: sys.exit("this clip has no sound, so there is nothing to caption")
     d = Path(tempfile.mkdtemp(prefix="talk_")); reel.run(["ffmpeg", "-y", "-v", "error", "-i", f, "-ac", 1, "-ar", 16000, d / "a.wav"])
     M = Path.home() / "hyperframes-tools/whisper.cpp/models/ggml-large-v3-turbo-q5_0.bin"; reel.run(["whisper-cli", "-m", M, "-f", d / "a.wav", "-l", o.lang, "-ml", 1, "-sow", "-oj", "-of", d / "w", "-np"])
@@ -448,6 +515,19 @@ def talk(o):
     raw = np.frombuffer(sp.run(["ffmpeg", "-v", "error", "-i", str(d / "a.wav"), "-f", "f32le", "-"], capture_output=True).stdout, np.float32); shutil.rmtree(d)
     V = [(max(0, x["start"] - .08), min(i["dur"], x["end"] + .12)) for x in get_speech_timestamps(torch.from_numpy(raw.copy()), load_silero_vad(onnx=True), return_seconds=True, min_silence_duration_ms=280)]
     if not W or not V: sys.exit("no speech found in this clip")
+    norm = lambda w: re.sub(r"[^\w']", "", w.lower()); um = [w for w in W if norm(w["w"]) in ("um", "uh", "umm", "uhh", "erm", "hmm", "mm")]; W = [w for w in W if w not in um]
+    L, cur = [], []                                        # phrases, to spot a line he started twice
+    for w in W:
+        if cur and w["a"] - cur[-1]["b"] > .35: L.append(cur); cur = []
+        cur.append(w)
+        if re.search(r"[.!?।]$", w["w"]): L.append(cur); cur = []
+    if cur: L.append(cur)
+    for p, q in zip(L, L[1:]):
+        a, b = [norm(w["w"]) for w in p], [norm(w["w"]) for w in q]; n = min(3, len(a), len(b))
+        if n >= 2 and a[:n] == b[:n]: print(f"said twice? {p[0]['a']:.1f}-{p[-1]['b']:.1f}s \"{' '.join(w['w'] for w in p)}\" then \"{' '.join(w['w'] for w in q)}\"  -> add --cut \"{p[0]['a']:.2f}-{q[0]['a']:.2f}\" to drop the first")
+    for a, b in [(w["a"] - .02, w["b"] + .02) for w in um] + [tuple(map(float, x.split("-"))) for x in filter(None, (o.cut or "").split(","))]:
+        V = [z for v0, v1 in V for z in ((v0, min(v1, a)), (max(v0, b), v1)) if z[1] - z[0] > .12]; W = [w for w in W if not a <= (w["a"] + w["b"]) / 2 <= b]
+    if not V or not W: sys.exit("nothing is left after those cuts")
     J = [list(V[0])]
     for a, b in V[1:]:
         if a - J[-1][1] < .12: J[-1][1] = b
@@ -494,7 +574,10 @@ def check(R, f, slots=None):
     row("shots", len(s["shots"]), len(sl), abs(len(s["shots"]) - len(sl)) <= max(1, len(sl) * .2)); row("seconds per shot", s["cut_every"], med([x["dur"] for x in sl]), abs(np.log2(s["cut_every"] / med([x["dur"] for x in sl]))) < .45)
     row("middle brightness", L["luma"][1], T["luma"][1], abs(L["luma"][1] - T["luma"][1]) < 12); row("bright areas", L["luma"][2], T["luma"][2], abs(L["luma"][2] - T["luma"][2]) < 28)
     row("colour strength", L["sat"], T["sat"], -.25 < L["sat"] - T["sat"] < .12); row("clutter colours", L["odd"], T["odd"], L["odd"] < T["odd"] + .15); row("tint", L["tint"], T["tint"], sum(abs(a - b) for a, b in zip(L["tint"], T["tint"])) < .12); row("frame", s["frame"], R["frame"], s["frame"] == R["frame"])
-    a, b = {x["size"] for x in s["shots"]}, {x["size"] for x in sl}; row("shot distances", sorted(a), sorted(b), len(b - a) == 0)
+    a, b = {x["size"] for x in s["shots"]}, {x["size"] for x in sl}
+    if any(x.get("join") for x in sl): n, m = sum(bool(x["join"]) for x in s["shots"]), sum(bool(x.get("join")) for x in sl); row("flash or blur joins", n, m, abs(n - m) <= max(1, m * .4))
+    if reel.info(f)["audio"]: q = reel.loudness(f); print(f"  sound: {q['lufs']} LUFS (Instagram is about -14), peak {q['peak']} dB"); rows.append(q["peak"] is not None and q["peak"] <= -.5)
+    row("shot distances", sorted(a), sorted(b), len(b - a) == 0)
     print(f"  {sum(rows)} of {len(rows)} match. This measures rhythm and look only; watch it before sending.")
 
 
@@ -503,8 +586,8 @@ if __name__ == "__main__":
     p = S.add_parser("study"); p.add_argument("out"); p.add_argument("files", nargs="+")
     p = S.add_parser("auto"); p.add_argument("recipe"); p.add_argument("out"); p.add_argument("clips", nargs="+")
     for x in ("lead", "music", "text", "font", "avoid", "use"): p.add_argument("--" + x)
-    p.add_argument("--size", type=int); p.add_argument("--seconds", type=float); p.add_argument("--plan-only", action="store_true")
-    p = S.add_parser("talk"); p.add_argument("recipe"); p.add_argument("out"); p.add_argument("clip"); p.add_argument("--lang", default="en"); p.add_argument("--text"); p.add_argument("--font"); p.add_argument("--size", type=int); p.add_argument("--plan-only", action="store_true")
+    p.add_argument("--size", type=int); p.add_argument("--grade", choices=["natural", "match"], default="natural"); p.add_argument("--slowmo", action="store_true"); p.add_argument("--thump", action="store_true"); p.add_argument("--joins", choices=["auto", "none", "blur", "flash", "both"]); p.add_argument("--seconds", type=float); p.add_argument("--plan-only", action="store_true")
+    p = S.add_parser("talk"); p.add_argument("recipe"); p.add_argument("out"); p.add_argument("clip"); p.add_argument("--lang", default="en"); p.add_argument("--cut"); p.add_argument("--text"); p.add_argument("--font"); p.add_argument("--size", type=int); p.add_argument("--plan-only", action="store_true")
     p = S.add_parser("check"); p.add_argument("recipe"); p.add_argument("video")
     o = A.parse_args()
     if o.do == "study": study(o.out, o.files)
@@ -514,4 +597,4 @@ if __name__ == "__main__":
     elif o.do == "talk":
         if Path(o.out).resolve() == Path(o.clip).resolve(): sys.exit("output would overwrite a source clip")
         talk(o)
-    else: check(json.loads(Path(o.recipe).read_text()), o.video)
+    else: check(recipe(o.recipe), o.video)

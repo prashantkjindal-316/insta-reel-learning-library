@@ -45,5 +45,6 @@ The steps below are for hand-made edits and for improving an automatic one.
 - Do not add someone else's footage, voice or song. The references are for style only.
 - Do not change anyone's body, face or performance: no fake speed on a punch presented as real skill advice.
 - Safe zone on 1080x1920: keep text between y 0.12 and 0.75 and away from the right 230 px.
+- Sound effects: few, each tied to something you can see. About three thuds in a reel feels designed; one on every cut feels cheap.
 - Never post or upload. He posts.
 - For graphics beyond titles (animated cards, icons, word-by-word captions) use `hyperframes` or `remotion-best-practices`.

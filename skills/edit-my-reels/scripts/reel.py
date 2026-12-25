@@ -150,6 +150,10 @@ def clip_job(a):
     if lt: vf += f",format=gbrp[pic];movie='{light_png(lt, *c.get('focus', (.5, .45)), W, th, tmp / f'l{n:03d}.png')}':loop=0,setpts=N/{FPS}/TB,format=gbrp[lit];[pic][lit]blend=all_mode=multiply:shortest=1"
     if c.get("punch"): vf += f",scale=w='2*trunc({W}*(1+{c['punch']}*exp(-n/4))/2)':h=-2:eval=frame,crop={W}:{th}"
     if c.get("flip"): vf += ",hflip"
+    j, o = c.get("join", ""), c.get("leave", "")          # how this shot arrives and how it goes: "blur", "flash" or "both"
+    if j in ("blur", "both"): vf += ",dblur=angle=0:radius=70:enable='lt(n,2)',dblur=angle=0:radius=24:enable='eq(n,2)',rgbashift=rh=16:bh=-16:enable='lt(n,3)'"
+    if o in ("blur", "both"): vf += f",dblur=angle=0:radius=60:enable='between(n,{N - 2},{N - 1})',rgbashift=rh=-14:bh=14:enable='between(n,{N - 2},{N - 1})'"
+    if j in ("flash", "both"): vf += ",eq=brightness='0.3*exp(-n*0.8)':eval=frame:enable='lt(n,5)'"
     if c.get("fade"): d = c["fade"]; vf += f",fade=in:st=0:d={d},fade=out:st={N / FPS - d:.3f}:d={d}"
     if th < H: vf += f",pad={W}:{H}:0:(oh-ih)/2:black"
     vf += ",setsar=1,format=yuv420p,tpad=stop_mode=clone:stop_duration=1" + (f",tpad=start={G}:start_mode=add:color=black" if G else "")
@@ -157,6 +161,19 @@ def clip_job(a):
     run(["ffmpeg", "-y", "-v", "error", "-ss", c["in"], "-t", c["out"] - c["in"] + .2, "-i", f, "-an", "-vf", vf, "-frames:v", N + G,
          "-r", FPS, "-c:v", "libx264", "-crf", 14, "-preset", "veryfast", out])
     return out
+
+
+def soft(x):
+    """tiny fades on every piece of sound, or each cut can click"""
+    if "dur" not in x: return ""
+    f = min(x.get("tail", .03), x["dur"] / 3); return f",afade=in:st=0:d={min(.03, x['dur'] / 3):.3f},afade=out:st={x['dur'] - f:.3f}:d={f:.3f}"
+
+
+def loudness(f):
+    r = sp.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(f), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
+    g = lambda k: float(r.rsplit(k, 1)[1].split()[0]) if k in r else None
+    try: return dict(lufs=g("I:"), peak=g("Peak:"))
+    except ValueError: return dict(lufs=None, peak=None)
 
 
 def text_png(t, path):
@@ -221,7 +238,7 @@ def make(pf):
     mixes = []
     for x in plan.get("audio", []):
         f = Path(plan["_dir"], x["src"]).resolve(); inp += ["-ss", x.get("in", 0), "-t", x.get("dur", total), "-i", f]
-        d = int(x.get("at", 0) * 1000); fc.append(f"[{k}:a]aresample=48000,aformat=channel_layouts=stereo,volume={x.get('gain', 0)}dB,adelay={d}|{d}[a{k}]"); mixes.append(f"[a{k}]"); k += 1
+        d = int(x.get("at", 0) * 1000); fc.append(f"[{k}:a]aresample=48000,aformat=channel_layouts=stereo,volume={x.get('gain', 0)}dB{soft(x)},adelay={d}|{d}[a{k}]"); mixes.append(f"[a{k}]"); k += 1
     maps = ["-map", "[vo]"]
     if mixes:
         fo = plan.get("audio_fade", .4)

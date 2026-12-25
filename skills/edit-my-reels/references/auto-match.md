@@ -35,8 +35,22 @@ match.py auto RECIPE OUT.mp4 clips... --text "His own line" [--music song.mp3] [
 match.py talk RECIPE OUT.mp4 clip.mp4 --lang en        # or hi
 ```
 
+Extras, added 26 Dec 2026:
+
+| Option | What it does | When |
+|---|---|---|
+| `--grade natural` (default) | the real picture: one soft brightness curve, gentle fall-off of light | always, unless asked otherwise. `match` pushes light and colour all the way to the references and can look over-edited on WhatsApp video |
+| `--joins auto` (default) | blur or flash between shots only where the reference has one; `none`, `blur`, `flash`, `both` force it | `none` for calm edits |
+| `--slowmo` | long shots drop to half speed just after the hit | clips at 50 fps or more; makes more pieces than the reference, so "MISS shots" is expected |
+| `--thump` | a low thud, made from scratch, under the three strongest moments | only without music, or if the song is thin |
+| `talk --cut "12.4-15"` | drops those seconds | a bad take; repeated openings are printed with the exact times |
+
+With `--music`, each shot is shifted so its strongest movement lands on a beat where the clip allows it.
+Flashes are kept at least half a second apart: more is tiring and unsafe for some viewers. Never loosen that.
+
 It finds moments where he is really training (hands up, whole body in frame, sharp, steady), matches each shot's energy and distance,
-never repeats a moment, lights the area around him, calms green, yellow and purple clutter, renders, measures and corrects the colour.
+never repeats a moment, skips him standing and facing the camera, keeps words off his face, calms green, yellow and purple clutter, renders
+and measures. With `--grade natural`, misses on brightness and colour are expected. RECIPE is a saved name or a path.
 Beside the video it leaves `.plan.json`; edit that and run `reel.py make` for small changes.
 
 ## What it cannot judge: always look
@@ -46,5 +60,8 @@ Beside the video it leaves `.plan.json`; edit that and run `reel.py make` for sm
 - Swap a bad moment with `--avoid`, or give the good ranges with `--use`, and run again.
 - "MISS shot distances: wanted detail" means he has no close-ups of gloves, feet or wraps. Say so and ask him to film them.
 - "low quality source": WhatsApp shrinks video to 464x832. Ask for the original by AirDrop or a file, not WhatsApp.
+- The sound is measured (loudness, peak), not heard. Say so, and ask him to listen once with headphones. The thud marks the strongest
+  movement in the picture, which is not always the exact punch: check it lands, or move its `at` in the plan.
+- `talk` removes "um" and "uh" only when the speech reader writes them down; it often leaves them out, so listen for them.
 - `talk` can mishear words: read the printed captions, fix them in the plan, render again. Background music in the clip is cut at each join.
 - Training is recognised from raised hands. For lifting, running or anything else, choose the moments yourself with `--use`.

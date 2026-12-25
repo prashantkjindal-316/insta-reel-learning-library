@@ -22,12 +22,16 @@ slow through it. `zoom`, `x`, `y` (0 to 1) reframe. `punch` 0.04 to 0.1 is a qui
 `fade` fades from and to black. `flip` mirrors (never when there is writing in shot). `frame`: full, square, 3:4, wide.
 `look`, `strength` (0 to 1) set the grade per clip.
 
+`join` on a clip and the same `leave` on the clip before it: `blur`, `flash` or `both`. Use them on a real change of place or angle, not on every cut.
+
 **Looks:** clean, cold_dark, warm_black, graphic_bw. The grade reads each clip's brightness, so mixed clips match.
 
 **Text:** `font` clean, heavy, serif, poster, brush, hindi. `size`, `y`, `color`, `stroke`, `box` (label colour), `from`, `to`,
 `fade`. `behind: true` puts big words behind the person (slower: one mask per frame; keep it under about 5 s).
 
 **Audio:** each has `src`, `in`, `at`, `dur`, `gain` in dB. The mix is set near Instagram's usual -14 LUFS.
+With `dur`, each sound gets a tiny fade at both ends so cuts do not click; `tail` lengthens the fade out. Let a shot's sound run
+about 0.14 s under the next one (add it to `dur`, and set `tail` the same).
 
 **Written by match.py, also usable by hand:** `gap` (seconds of black before a clip), `focus` [x, y] (where the light falls),
 plan-level `looks` {name: settings} for a custom grade (`luma`, `sat_target`, `quiet` 0 to 1 for clutter colours, `light` 0 to 1),
