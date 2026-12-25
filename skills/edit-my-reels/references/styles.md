@@ -11,6 +11,7 @@ Sources: reels saved from Instagram chats. Numbers were measured from the videos
 | One technique, or a list of 3 to 8 moves | D |
 | Moves with a strong pose, wants it to look designed | C |
 | Himself talking | E |
+| Old clips plus new ones, or only gear and details | F |
 | One long static shot of bag work | A, single take with one line of text |
 
 ## A. Go dark, lock in (his most sent style)
@@ -57,6 +58,8 @@ References: DhS9pPoSBBa, DhP-_CjuWBr, DgqJbugISqv, DfuuIP6jxGA, Df9yyW2sG2S, Dgn
 - Whole body and the bag in shot, camera locked, same framing each time so only the move changes. Natural colour.
 - Label at the top, white with a dark outline or a white rounded box; text never covers hands or feet.
 - "Level 1 to 4" (DfuuIP) gives a reason to stay to the end. Put the hardest move last.
+- "What's your fav move??" with only 1 to 5 on screen (DgQ5PUwoYwx, 164K likes and 438 comments): viewers answer with a
+  number. The easiest format to film; plain wall, one dummy or bag, camera locked.
 - For one move: name it, freeze or slow the key moment, one red circle or arrow, one short reason (DdCM).
 - 1, 2, 3 over the footwork, then full speed with "Now you can do it" (DgnfIg).
 - Settings: look clean, font clean or heavy, size 56 to 72, y 0.14 to 0.20, stroke 4. Slow part from 60 fps only.
@@ -71,6 +74,15 @@ References: DeUUFJQu8cw, DeSCLmcBJVT, De2SEI7JP8r.
 - Captions one to three words at a time, centred at chest height, one style throughout.
 - Emphasis on one word per sentence only. Music drops about 5 dB under key lines; one sound per change on screen.
 - Split screen (graphic above, speaker below) when explaining steps.
+
+## F. Smaller ideas worth using
+
+- Then and now (Da0NvbhvmNG): the same pad drill years apart, same framing, only the year on screen. Strong with any old
+  clip he has.
+- One line over a still, moody shot (DY9ybeEvEp7): no cuts at all, text in the middle, slow small movement.
+- Gym story (DMxVR8qymgC): short spoken lines from people at the gym between training shots, small subtitles, soft background.
+- Gear close-ups (DJUyn6IBLVA): gloves lit from one side against a dark or single-colour background, five or six details, the
+  whole pair last. Good opener for style A.
 
 ## Working method shared by the editing reels
 

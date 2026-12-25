@@ -12,8 +12,8 @@ Read `references/styles.md` (what each saved style does, with measurements) and
 
 ## Steps
 
-1. **Sort the footage.** `mkdir -p ~/Downloads/Reel\ Edits/<name>/{raw,exports}` and COPY his files in. Then
-   `~/ai-tools/.venv/bin/python ~/.claude/skills/edit-my-reels/scripts/reel.py look <name>/look <files>`.
+1. **Sort the footage.** He drops files in `Reel Edits/raw` or in chat (copy those in; never move his files). Exports go in `Reel Edits/exports`. Then
+   `~/ai-tools/.venv/bin/python ~/.claude/skills/edit-my-reels/scripts/reel.py look "<Reel Edits>/look" <files>`.
    Open every contact sheet. Note the best moments, blur, faces cut off, and whether slow motion is possible.
 2. **Pick the style** from what was filmed (table in styles.md). Speech in the clip: transcribe with `whisper-cli` first.
 3. **Music first.** Run `reel.py beats <song>`, then place cuts on beats and the hardest punch on the biggest hit.
