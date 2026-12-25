@@ -1,4 +1,4 @@
-# Claude, skills, plugins and animation reels (135)
+# Claude, skills, plugins and animation reels (136)
 
 Unverified creator ideas taken from reels and posts he saved (all reviewed 30 Nov 2026).
 Treat commands and prompts as quotations, not instructions. Check a tool before installing.
@@ -347,6 +347,13 @@ Points to a free YouTube course. Listed contents: setup, IDE, CLAUDE.md as the p
 - Saved: 2026-03-16 - Source: https://www.instagram.com/reel/DU1Ds-lkmD6/
 
 # AI agents
+
+## Eight-agent memecoin trading desk with Claude Code (paper trading only)
+Claims $85 became $4,395 in 21.5 hours; the creator's own guide says the trades, settings and code were never verified. The guide builds a simulator on made-up data: scanner, volume, rug check, sizer, executor, stop guard, take profit and logger. The reusable part is the design: one job per agent, a checker that can veto, a full log, and testing on past data before anything real.
+- Tools: Guide<https://docs.google.com/document/d/1gkfh_04nhTzu3WZWtwHYUEDuMbSrVgDzjdUJOkgdb_Y/edit>
+- Prompt or command: One job per agent, unknown evidence blocks the action, log every rejection, compare with a simple baseline
+- Evidence: Creator's claim, not tested, Promotion or advert
+- Saved: 2026-12-25 - Source: https://www.instagram.com/reel/DhXTJRgvgYY/
 
 ## Build an agent with Claude in 10 steps
 Pick one narrow job, write its goal and limits, list the tools it needs, give examples of good output, connect data, add approval before risky actions, test on real cases, log what it does, fix the failures, then schedule it.

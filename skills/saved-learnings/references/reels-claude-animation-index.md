@@ -1,4 +1,4 @@
-# Index: Claude, skills, plugins and animation reels (135)
+# Index: Claude, skills, plugins and animation reels (136)
 
 One line per reel. Details: search the title in reels-claude-skills-animation.md.
 
@@ -59,6 +59,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 
 ## AI agents
 
+- Eight-agent memecoin trading desk with Claude Code (paper trading only) (https://www.instagram.com/reel/DhXTJRgvgYY/)
 - Build an agent with Claude in 10 steps (https://www.instagram.com/p/Ddq9kIgIk2x/)
 - Claude agentic OS with an interruptible live voice mode (https://www.instagram.com/reel/DgV719VxLPr/)
 - ULTRON: one coordinator and 12 specialised agents in six departments on Claude Code (https://www.instagram.com/p/DgzApr1GPX-/)

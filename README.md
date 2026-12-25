@@ -1,6 +1,6 @@
 # Prashant's AI learning library (Instagram reels, links, repos)
 
-Everything collected and made from saved Instagram reels and links, 26 Nov to 24 Dec 2026.
+Everything collected and made from saved Instagram reels and links, 26 Nov to 25 Dec 2026.
 
 ## For Claude: how to use this repo
 1. Read `SHARE-INDEX.md`, then `weekly-plan.md` (ranked 11-week plan plus backlog, 257 items).

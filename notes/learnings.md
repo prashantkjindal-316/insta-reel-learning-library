@@ -166,3 +166,8 @@ Careful with
 - Saved as the `reel-parasite` skill, in our own words with credit. Idea: a reel matters when it beats its own creator's usual views by 3x or more; take the hook formula, never the words.
 - It uses the vidIQ connector, with a local script for the maths. The guide's paid tool, treg, is not installed.
 - His cost figure (200 creators for about $1.09) is his own claim and was not tested.
+
+## 25 Dec 2026
+
+- Eight-agent paper-trading guide (seb.ai): the profit claim is unverified by the guide itself. Kept the design ideas only (one job per agent, a veto step, a full log, a baseline comparison) in `saved-learnings`, `ai-agents.md`.
+- The six-agent CRM guide was shared again; it matches the copy saved earlier.

@@ -68,3 +68,21 @@ What is installed and how to call it: `~/ai-tools/README.md`.
   are in the reel notes (search "7 AI services"); they are US claims, so check local prices.
 - Open-source outreach tool that holds every email for approval: Sellbird (downloaded, not
   installed). Cold email rules in the EU and UK still apply, and saad-outreach writes the words.
+
+## Added 25 Dec 2026: agents that must not act on bad evidence (from a trading-bot guide)
+
+The guide's profit claim is unverified by its own author, so ignore the claim. The design is useful
+for any agent that spends, sends or decides:
+
+- One job per agent, each returning a status and its evidence. Give all of them the same
+  timestamped snapshot so results can be replayed.
+- One checker can veto. Missing critical evidence means blocked, not "probably fine".
+- Start in simulation with made-up data and no credentials. Include costs, failures and partial
+  results, or the simulation will look better than real life.
+- Log rejections and losses as well as wins, and work out results in code from that log.
+- Compare with a simple baseline on the same past data. More agents or a newer model prove nothing
+  without that comparison, and rules must not change after seeing the outcome.
+- Agent files only define roles. Something still has to run them.
+
+Trading itself: never connect a wallet, key or live order, and do not sell signals or a bot. That
+needs proper legal advice and, for securities in India, checking the current SEBI rules.
