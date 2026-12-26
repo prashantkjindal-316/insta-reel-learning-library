@@ -42,11 +42,16 @@ Extras, added 26 Dec 2026:
 | `--grade natural` (default) | the real picture: one soft brightness curve, gentle fall-off of light | always, unless asked otherwise. `match` pushes light and colour all the way to the references and can look over-edited on WhatsApp video |
 | `--joins auto` (default) | blur or flash between shots only where the reference has one; `none`, `blur`, `flash`, `both` force it | `none` for calm edits |
 | `--slowmo` | long shots drop to half speed just after the hit | clips at 50 fps or more; makes more pieces than the reference, so "MISS shots" is expected |
+| `--open fast` | five cuts of 8, 3, 3, 4 and 5 frames before the first shot | a high-energy reel; not for calm or teaching ones |
+| `--layers` | riser, whoosh and hit on the one biggest cut | once per reel; pairs well with `--open fast` |
+| `--ramp` | long shots rush in, drop to half speed on the hit, then run normally | 50 fps or more; mood edits only, never a reel that teaches technique |
 | `--thump` | a low thud, made from scratch, under the three strongest moments | only without music, or if the song is thin |
 | `talk --cut "12.4-15"` | drops those seconds | a bad take; repeated openings are printed with the exact times |
 
 With `--music`, each shot is shifted so its strongest movement lands on a beat where the clip allows it.
 Flashes are kept at least half a second apart: more is tiring and unsafe for some viewers. Never loosen that.
+
+Always on: the next shot tends to start where he already was in the picture, so cuts feel smooth. `talk` adds a slow 4% push in on longer pieces.
 
 It finds moments where he is really training (hands up, whole body in frame, sharp, steady), matches each shot's energy and distance,
 never repeats a moment, skips him standing and facing the camera, keeps words off his face, calms green, yellow and purple clutter, renders

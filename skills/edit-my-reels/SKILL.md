@@ -7,6 +7,8 @@ description: Edit raw clips into finished vertical reels in the styles he saved 
 
 Cuts, grades, titles and mixes his own footage on this Mac with `scripts/reel.py`. Free, offline, never changes the originals.
 
+For ideas on cuts, sound, colour, openings and what to film, search `references/editing-lessons.md` (lessons from the editing reels).
+
 Read `references/styles.md` (what each saved style does, with measurements) and
 `references/plan-format.md` (every setting) before the first edit of a session.
 

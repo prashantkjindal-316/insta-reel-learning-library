@@ -149,6 +149,8 @@ def clip_job(a):
     lt = LOOKS[c.get('look', plan.get('look', 'clean'))].get('light')
     if lt: vf += f",format=gbrp[pic];movie='{light_png(lt, *c.get('focus', (.5, .45)), W, th, tmp / f'l{n:03d}.png')}':loop=0,setpts=N/{FPS}/TB,format=gbrp[lit];[pic][lit]blend=all_mode=multiply:shortest=1"
     if c.get("punch"): vf += f",scale=w='2*trunc({W}*(1+{c['punch']}*exp(-n/4))/2)':h=-2:eval=frame,crop={W}:{th}"
+    if c.get("drift"):                                     # slow smooth push in: 0.05 = 5% closer by the end
+        g = f"(0.5-0.5/(1+{c['drift']}*(1-cos(PI*min(on/{max(N, 1)},1)))/2))"; vf += f",perspective=x0='W*{g}':y0='H*{g}':x1='W*(1-{g})':y1='H*{g}':x2='W*{g}':y2='H*(1-{g})':x3='W*(1-{g})':y3='H*(1-{g})':interpolation=cubic:sense=source:eval=frame"
     if c.get("flip"): vf += ",hflip"
     j, o = c.get("join", ""), c.get("leave", "")          # how this shot arrives and how it goes: "blur", "flash" or "both"
     if j in ("blur", "both"): vf += ",dblur=angle=0:radius=70:enable='lt(n,2)',dblur=angle=0:radius=24:enable='eq(n,2)',rgbashift=rh=16:bh=-16:enable='lt(n,3)'"

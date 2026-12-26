@@ -9,6 +9,9 @@
        --font NAME     clean heavy serif poster brush hindi      --size N
        --use "clip.mp4:5-30"       only use these parts of that clip (read the contact sheets first)
        --grade MODE    natural (default: real picture, soft curve) or match (push the colours all the way to the references)
+       --open fast     five very short cuts (8, 3, 3, 4, 5 frames) before the first shot
+       --layers        riser, whoosh and hit on the one biggest cut
+       --ramp          long shots rush in and slow down on the hit (50 fps or higher)
        --slowmo        long shots slip into half speed just after the hit (50 fps footage or higher)
        --thump         a low made-from-scratch thud under the three strongest hits
        --joins MODE    auto (as in the references), none, blur, flash, both
@@ -287,7 +290,7 @@ def candidates(C, L, avoid, use):
             if t + L > D["dur"] - .1 or any(D["file"].endswith(f) and t < e and t + L > s for f, s, e in avoid): continue
             mine = [(s, e) for f, s, e in use if D["file"].endswith(f)]
             if use and not any(t >= s - .05 and t + L <= e + .05 for s, e in mine): continue
-            w = act[a:a + n]; P = D["people"][int(t * 4):max(int(t * 4) + 1, int((t + L) * 4))] or D["people"][-1:]; p = dict(P[len(P) // 2]); gs = [q["guard"] for q in P]; p["guard"] = float(np.mean(gs) + np.percentile(gs, 20)) / 2; p["cut"] = float(np.mean([q["cut"] for q in P])); p["there"] = float(np.mean([q["x"] is not None for q in P])); p["posing"] = float(np.mean([bool(q["face"] and q["face"][3] > .08 and q["guard"] < .75) for q in P])); p["heads"] = [(q["top"], 2 * (q["y"] - q["top"]) * .17) for q in P if q["x"] is not None]
+            w = act[a:a + n]; P = D["people"][int(t * 4):max(int(t * 4) + 1, int((t + L) * 4))] or D["people"][-1:]; p = dict(P[len(P) // 2]); gs = [q["guard"] for q in P]; p["guard"] = float(np.mean(gs) + np.percentile(gs, 20)) / 2; p["cut"] = float(np.mean([q["cut"] for q in P])); p["there"] = float(np.mean([q["x"] is not None for q in P])); near = D["people"][max(0, int((t - .8) * 4)):int((t + L + .8) * 4) + 1]; big = [q for q in near if q["face"] and q["face"][3] > .08]; p["posing"] = float(len(big) / max(1, len(near)) * (np.mean([q["guard"] for q in big]) < .8)) if big else 0.; p["heads"] = [(q["top"], 2 * (q["y"] - q["top"]) * .17) for q in P if q["x"] is not None]
             out.append(dict(c=c, t=t, L=L, action=float(np.percentile(w, 80)), peak=int(np.argmax(w)) / n, shake=float(np.percentile(np.abs(np.diff(pan[a:a + n])), 80)) if n > 3 else 0, sharp=float(np.median(sh[a:a + n])), **p))
     return out
 
@@ -323,6 +326,7 @@ def choose(slots, C, avoid, use):
                     p = seq[-1]
                     if p["c"] == x["c"]: e += .35 + (.5 if abs(p["t"] - x["t"]) < 2 else 0)
                     if p["size"] == x["size"]: e += .3
+                    if p["x"] is not None and x["x"] is not None: e += .5 * abs(p["x"] - x["x"])      # start the next shot where the viewer was already looking
                 nb.append((sc + e, seq + [x]))
         if not nb: sys.exit(f"ran out of different moments at shot {n + 1} of {len(slots)}; send more footage or use --seconds")
         nb.sort(key=lambda z: z[0]); beam = []; seen = {}
@@ -400,6 +404,20 @@ def thump(cache):
     return p
 
 
+def layers(cache):
+    """riser, whoosh and hit for one big cut, made from scratch"""
+    import wave
+    sr = 48000; out = []; rng = np.random.default_rng(5)
+    def band(x, lo, hi): F = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1 / sr); F *= 1 / (1 + (lo / np.maximum(f, 1)) ** 4) / (1 + (f / hi) ** 4); return np.fft.irfft(F, len(x))
+    t = np.arange(int(sr * .9)) / sr; n = rng.normal(0, 1, len(t)); u = t / t[-1]; riser = (band(n, 300, 900) * (1 - u) + band(n, 1500, 6000) * u) * u ** 2.2
+    t = np.arange(int(sr * .4)) / sr; n = rng.normal(0, 1, len(t)); whoosh = band(n, 400, 3500) * np.exp(-((t - .16) / .07) ** 2)
+    for name, x, top in (("riser", riser, .35), ("whoosh", whoosh, .5)):
+        p = cache / f"{name}.wav"; x = x / np.abs(x).max() * top; x[-240:] *= np.linspace(1, 0, 240)
+        with wave.open(str(p), "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((x * 32767).astype("<i2").tobytes())
+        out.append(str(p))
+    return out
+
+
 def recipe(p):
     """a path, or just the name of a saved recipe"""
     q = Path(p); q = q if q.is_file() else HERE.parent / "references/recipes" / (q.stem + ".json")
@@ -423,6 +441,11 @@ def auto(o):
         mid = slots[1:-1]; k = 0
         while sum(s["dur"] + s["gap"] for s in slots) < goal: slots.insert(-1, dict(mid[k % len(mid)])); k += 1
     elif len(slots) <= 2: f = goal / tot; [s.update(dur=s["dur"] * f) for s in slots]
+    quick = 0
+    if o.open == "fast" and len(slots) > 2:                # five very short cuts, then the first real shot; the time comes out of the longest shot
+        q = [n / 30 for n in (8, 3, 3, 4, 5)]; big = max(slots, key=lambda s: s["dur"])
+        if big["dur"] > sum(q) + .6: big["dur"] -= sum(q)
+        slots = [dict(slots[0], dur=d, gap=0, fade=False, join="") for d in q] + slots; slots[5] = dict(slots[5], gap=0); quick = 5
     for f in o.clips:
         if not Path(f).is_file() or Path(f).suffix.lower() not in (".mp4", ".mov", ".m4v", ".mkv", ".webm", ".avi"): sys.exit(f"not a video I can read: {f}")
         if reel.info(f)["dur"] < 1: sys.exit(f"shorter than one second: {f}")
@@ -430,8 +453,8 @@ def auto(o):
     edges = [0.]
     for s in slots: edges.append(edges[-1] + s["gap"] + s["dur"])
     if o.music and R["on_beat"]:                           # land every cut on the nearest beat, never closer than .25s apart
-        b = np.array(sorted(set(reel.beat_data(o.music)["beats"] + reel.beat_data(o.music)["hits"]))); e = [0.]
-        for x in edges[1:]:
+        b = np.array(sorted(set(reel.beat_data(o.music)["beats"] + reel.beat_data(o.music)["hits"]))); e = edges[:quick + 1]
+        for x in edges[quick + 1:]:
             y = b[np.argmin(np.abs(b - x))] if len(b) else x; e.append(float(y) if abs(y - x) < .3 and y > e[-1] + .25 else max(x, e[-1] + .25))
         edges = e
     for s, a, b in zip(slots, edges[:-1], edges[1:]): s["dur"] = b - a - s["gap"]; s["src"] = s["dur"]
@@ -464,6 +487,16 @@ def auto(o):
             else: flashed = a0
         if j and clips: c["join"] = j; clips[-1]["leave"] = j
         a = float(np.clip(x["peak"] * x["L"] + .08, .35, x["L"] - .7)) if x["L"] >= 1.4 else 0
+        hit = float(np.clip(x["peak"] * x["L"], .3, x["L"] - .8)) if x["L"] >= 1.3 else 0; t0 = x["t"] + hit - .1 - 1.8 * (hit - .1)
+        lead_in = [q["guard"] for q in D["people"][max(0, int(t0 * 4)):int(x["t"] * 4) + 2]]
+        if o.ramp and hit and D["fps"] >= 48 and t0 >= 0 and np.mean(lead_in or [0]) >= .6 and min(lead_in or [0]) > 0:   # rushes in, drops to half speed on the hit, then normal; the hit keeps its place on the beat
+            m = x["t"] + hit - .1; bits = [(t0, m, 1.8), (m, m + .25, .5), (m + .25, m + .25 + x["L"] - (hit - .1) - .5, 1)]
+            if bits[2][1] < D["dur"] - .05 and not any(y is not x and y["c"] == x["c"] and t0 < y["t"] + y["L"] and bits[2][1] > y["t"] for y in seq):
+                for k, (p, q, v) in enumerate(bits):
+                    d = dict(c, speed=v, gap=c["gap"] if k == 0 else 0); d["in"], d["out"] = r2(p, 3), r2(q, 3)
+                    if k: d.pop("join", None); d.pop("fade", None)
+                    clips.append(d)
+                prev = (x["c"], x["size"], z); continue
         if o.slowmo and a and D["fps"] >= 48:
             c2 = dict(c, speed=.5, gap=0); c2.pop("join", None); c2.pop("fade", None); c2["in"] = r2(c["in"] + a, 3); c2["out"] = r2(c2["in"] + (x["L"] - a) / 2, 3); c["out"] = c2["in"]; clips += [c, c2]
         else: clips.append(c)
@@ -486,11 +519,15 @@ def auto(o):
     for x, a, s in zip(seq, edges, slots):
         D = C[x["c"]]; tail = float(np.clip(D["dur"] - x["t"] - x["L"] - .05, 0, .14))       # each shot's sound runs on a touch under the next one
         if D["audio"]: plan["audio"].append({"src": D["file"], "in": r2(x["t"], 3), "at": r2(a + s["gap"], 3), "dur": r2(x["L"] + tail, 3), "tail": r2(max(tail, .03), 3), "gain": -14 if o.music else 0})
+    big = None
+    if o.layers and len(seq) > 1:                          # once per reel, on the cut into the strongest shot
+        k = quick or max(range(1, len(seq)), key=lambda k: seq[k]["action"]); big = edges[k] + slots[k]["gap"]; ri, wh = layers(cache)
+        cut = max(0, .9 - big); plan["audio"] += [{"src": ri, "in": r2(cut, 3), "dur": r2(.9 - cut, 3), "at": r2(big - .9 + cut, 3), "gain": -9}, dict(src=wh, at=r2(max(0, big - .16), 3), gain=-7), dict(src=str(thump(cache)), at=r2(big, 3), gain=-3)]; print("big cut sound at", r2(big))
     if o.thump:
         top = []
         for k in sorted(range(len(seq)), key=lambda k: -seq[k]["action"]):
             h = edges[k] + slots[k]["gap"] + seq[k]["peak"] * seq[k]["L"]
-            if all(abs(h - q) > 1.8 for q in top) and .1 < h < T - .4: top.append(float(h))
+            if all(abs(h - q) > 1.8 for q in top + ([big] if big else [])) and .1 < h < T - .4: top.append(float(h))
             if len(top) == 3: break
         plan["audio"] += [dict(src=str(thump(cache)), at=r2(h, 3), gain=-5) for h in sorted(top)]; print("thud at", [r2(h) for h in sorted(top)])
     pf = out.with_suffix(".plan.json")
@@ -543,6 +580,7 @@ def talk(o):
     for n, (a, b) in enumerate(segs):
         k = round((b - a) * reel.FPS); c = {"src": str(f), "in": r2(a, 3), "out": r2(a + k / reel.FPS, 3), "look": "match", "y": .3}
         if n % 2 and z > 1.02: c["zoom"] = r2(z)
+        if b - a >= 2: c["drift"] = .04                     # a slow push in keeps a still talking shot alive
         clips.append(c); mp.append((a, b, t)); t += k / reel.FPS
     caps = []; cur = []
     def flush():
@@ -586,7 +624,7 @@ if __name__ == "__main__":
     p = S.add_parser("study"); p.add_argument("out"); p.add_argument("files", nargs="+")
     p = S.add_parser("auto"); p.add_argument("recipe"); p.add_argument("out"); p.add_argument("clips", nargs="+")
     for x in ("lead", "music", "text", "font", "avoid", "use"): p.add_argument("--" + x)
-    p.add_argument("--size", type=int); p.add_argument("--grade", choices=["natural", "match"], default="natural"); p.add_argument("--slowmo", action="store_true"); p.add_argument("--thump", action="store_true"); p.add_argument("--joins", choices=["auto", "none", "blur", "flash", "both"]); p.add_argument("--seconds", type=float); p.add_argument("--plan-only", action="store_true")
+    p.add_argument("--size", type=int); p.add_argument("--grade", choices=["natural", "match"], default="natural"); p.add_argument("--open", choices=["fast"]); p.add_argument("--layers", action="store_true"); p.add_argument("--ramp", action="store_true"); p.add_argument("--slowmo", action="store_true"); p.add_argument("--thump", action="store_true"); p.add_argument("--joins", choices=["auto", "none", "blur", "flash", "both"]); p.add_argument("--seconds", type=float); p.add_argument("--plan-only", action="store_true")
     p = S.add_parser("talk"); p.add_argument("recipe"); p.add_argument("out"); p.add_argument("clip"); p.add_argument("--lang", default="en"); p.add_argument("--cut"); p.add_argument("--text"); p.add_argument("--font"); p.add_argument("--size", type=int); p.add_argument("--plan-only", action="store_true")
     p = S.add_parser("check"); p.add_argument("recipe"); p.add_argument("video")
     o = A.parse_args()

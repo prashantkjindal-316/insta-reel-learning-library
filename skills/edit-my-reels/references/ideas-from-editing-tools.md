@@ -9,3 +9,10 @@ Read only; none of their code was run, installed or copied. Everything here was 
 | OpenMontageInc/OpenMontage | AGPL-3.0 | let sound run across a cut, keep words out of Instagram's button areas | mostly paid AI video makers; its licence means its code must not be copied into other work |
 
 Go back to them for: animated diagrams and cards (video-use, `skills/manim-video`), product promo shots (video-shotcraft, `references/shots`).
+
+## Added 26 Dec 2026, second batch (read only, nothing run)
+
+- Talking videos (video-agent-skills, MIT): something changes every 2 to 4 seconds, on the exact word it illustrates. The first frame is readable on its own. Text on screen adds to the spoken hook, never repeats it. When there are retakes, keep the last complete attempt of each line. Skin stays bright and warm, never grey or green. Hits only on a real payoff.
+- Clips from a long video (same project): start on a line that needs no context, hold one idea for 20 to 60 seconds, end on a finished thought.
+- Film look for photos and covers (charles-skills, MIT): grain, a faint warm glow round bright parts, exposure, then darker and slightly blue shadows with skin untouched. Size the grain for a 1080 wide phone.
+- Sounds made offline from recordings (Earshot, MIT): ask the user before installing.

@@ -24,6 +24,8 @@ slow through it. `zoom`, `x`, `y` (0 to 1) reframe. `punch` 0.04 to 0.1 is a qui
 
 `join` on a clip and the same `leave` on the clip before it: `blur`, `flash` or `both`. Use them on a real change of place or angle, not on every cut.
 
+`drift` 0.03 to 0.05 is a slow, smooth push in over the whole clip.
+
 **Looks:** clean, cold_dark, warm_black, graphic_bw. The grade reads each clip's brightness, so mixed clips match.
 
 **Text:** `font` clean, heavy, serif, poster, brush, hindi. `size`, `y`, `color`, `stroke`, `box` (label colour), `from`, `to`,
