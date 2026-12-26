@@ -16,3 +16,4 @@ Go back to them for: animated diagrams and cards (video-use, `skills/manim-video
 - Clips from a long video (same project): start on a line that needs no context, hold one idea for 20 to 60 seconds, end on a finished thought.
 - Film look for photos and covers (charles-skills, MIT): grain, a faint warm glow round bright parts, exposure, then darker and slightly blue shadows with skin untouched. Size the grain for a 1080 wide phone.
 - Sounds made offline from recordings (Earshot, MIT): ask the user before installing.
+- Tried and dropped: blending frames for motion blur on sped-up clips. At 60 fps it shows double arms and a smeared face. Ramps stay sharp; real blur needs a slower shutter while filming.

@@ -3,6 +3,7 @@
 Creator claims, not tested unless marked. Codes are Instagram reel ids.
 
 ## Cuts and rhythm
+- Overlays look cleaner when they sit behind the cut-out speaker with a soft split edge, not pasted on top (DYv2FHXh_vg).
 - Talking reels: something changes every two to three seconds, B-roll whenever you mention a thing, then check where viewers left and fix that second next time (Ddt7pJQsnw3, C74qPC7CClE).
 - Contrast makes rhythm: mix fast clips with slow ones, and let sound land on those moments (DPsUMzpEaVC).
 - One tutorial's exact pattern: runs of four to six 0.10 s cuts between shots of 1.4 to 1.8 s (DEAeLdgpziL).
@@ -62,6 +63,7 @@ Creator claims, not tested unless marked. Codes are Instagram reel ids.
 - No words needed: slam, drink, put glasses on, drop something, cross arms (DZmqDVHRvDj). Black and white into colour, swipe, random object (DdhoUcHuHCH).
 - Triple hook: context, then contrast, then a reason to stay (Da_GbGQvJ_x). Templates: "three years of X in 60 seconds", "never start X without these", "this is what you want to see when" (DeJ8N6lIaLm).
 ## Claude editing set-ups
+- Instagram's free Edits app for Mac has a built-in connection for AI tools: Settings, Automation, Enable Automation Server, then the command under "Connect an AI client" (DfY8_wHzpaX, Dfp3nl6CGNp, DfvO3iLjJCD). It needs an access token, which the user copies and keeps private. A community plugin (not from Meta) claims to expose more of the editor; read its code before installing. Never let it post.
 - Shared recipe: one folder, HyperFrames + FFmpeg + yt-dlp + Whisper, reference reels studied into a style sheet, then render (Dg3OPT3BhbL, DgZ1LwyPuIW, DfW8v5iSPUs, DeuFOUKv9lo).
 - Problem named often: no preview until the render ends, so use a real timeline: OpenChatCut, OpenFilm, HyperFrames studio (DhVf1MNOh4T, DgKp34yhdEJ).
 - Prompts worth keeping: smooth flow pass, matched font pair, then sound (Dgr4hO4TRJc).
