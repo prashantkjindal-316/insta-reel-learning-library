@@ -10,6 +10,7 @@
        --use "clip.mp4:5-30"       only use these parts of that clip (read the contact sheets first)
        --grade MODE    natural (default: real picture, soft curve) or match (push the colours all the way to the references)
        --open fast     five very short cuts (8, 3, 3, 4, 5 frames) before the first shot
+       --open tease    opens on the wind-up of the best punch, which lands later
        --layers        riser, whoosh and hit on the one biggest cut
        --ramp          long shots rush in and slow down on the hit (50 fps or higher)
        --slowmo        long shots slip into half speed just after the hit (50 fps footage or higher)
@@ -259,12 +260,14 @@ def guard(p):
     for a in "lr":
         w, e, s = p.get(a + "w"), p.get(a + "e"), p.get(a + "s")
         if w and s and w[1] < s[1] + .45 * t and (not e or w[1] < e[1] + .1 * t): up += 1
+    hi = [p[a + "w"] for a in "lr" if a + "w" in p and p[a + "w"][1] < p["neck"][1] + .02 * t]
+    if len(hi) == 1 and len({"lw", "rw"} & p.keys()) == 2 and abs(hi[0][0] - p["neck"][0]) * .56 < .35 * t: return -1      # one hand on the face or in the hair
     return up / 2
 
 
 def index(f, cache):
     """every half second of a clip: action, camera shake, sharpness, brightness, how close, where the person is"""
-    f = Path(f).resolve(); st = f.stat(); key = cache / (hashlib.md5(f"{f}{st.st_size}{st.st_mtime}v6".encode()).hexdigest() + ".json")
+    f = Path(f).resolve(); st = f.stat(); key = cache / (hashlib.md5(f"{f}{st.st_size}{st.st_mtime}v7".encode()).hexdigest() + ".json")
     if key.exists(): return json.loads(key.read_text())
     i = reel.info(f); a = reel.small(f, i, FW, 15); g = [cv2.cvtColor(x, cv2.COLOR_BGR2GRAY) for x in a]; pan, zm, act = camera(g); act = np.convolve(act, np.ones(3) / 3, "same")
     sharp = np.array([cv2.Laplacian(x, cv2.CV_32F).var() / (x.var() + 20) for x in g]); y = np.array([x.mean() for x in g]); d = Path(tempfile.mkdtemp(prefix="index_")); reel.run(["ffmpeg", "-y", "-v", "error", "-i", f, "-vf", f"{reel.tonemap(i)}fps=4,scale=360:-2", "-q:v", 3, d / "%05d.jpg"])
@@ -316,7 +319,7 @@ def choose(slots, C, avoid, use):
             allc[L] = c
     for n, s in enumerate(slots):
         c = allc[round(s["src"], 2)]; first, last = n == 0, n == len(slots) - 1; want = max(sr[n], .8 if first else 0)
-        base = [1.6 * abs(x["r_action"] - want) + .4 * abs(SZ[x["size"]] - SZ[s["size"]]) + .5 * x["r_shake"] + .7 * (1 - x["r_sharp"]) + .5 * abs(x["peak"] - s["peak"]) + (.6 if first and x["size"] == "detail" and s["size"] != "detail" else 0) + (3.6 * (1 - x["guard"]) * (.5 if sr[n] < .3 and not first else 1) if trains else 0) + (3 * x["posing"] if trains else 0) + 1.1 * x["cut"] + 1.2 * (1 - x["there"]) * (.6 if s["size"] == "detail" else 1) for x in c]
+        base = [1.6 * abs(x["r_action"] - want) + .4 * abs(SZ[x["size"]] - SZ[s["size"]]) + .5 * x["r_shake"] + .7 * (1 - x["r_sharp"]) + .5 * abs(x["peak"] - s["peak"]) + (.6 if first and x["size"] == "detail" and s["size"] != "detail" else 0) + (3.6 * (1 - x["guard"]) * (.5 if sr[n] < .3 and not first else 1) if trains else 0) + (3 * x["posing"] if trains else 0) + 1.1 * x["cut"] + (3 if trains else 1.2) * (1 - x["there"]) * (1 if trains or s["size"] != "detail" else .6) for x in c]
         top = [c[k] | dict(cost=base[k]) for k in np.argsort(base)[:260]]; nb = []
         for sc, seq in beam:
             for x in top:
@@ -446,6 +449,10 @@ def auto(o):
         q = [n / 30 for n in (8, 3, 3, 4, 5)]; big = max(slots, key=lambda s: s["dur"])
         if big["dur"] > sum(q) + .6: big["dur"] -= sum(q)
         slots = [dict(slots[0], dur=d, gap=0, fade=False, join="") for d in q] + slots; slots[5] = dict(slots[5], gap=0); quick = 5
+    if o.open == "tease" and len(slots) > 3:               # half a second of the best punch, cut just before it lands; it lands later in the reel
+        big = max(slots, key=lambda s: s["dur"])
+        if big["dur"] > 1.1: big["dur"] -= .5
+        slots = [dict(slots[0], dur=.5, gap=0, fade=False, join="")] + slots; slots[1] = dict(slots[1], gap=0)
     for f in o.clips:
         if not Path(f).is_file() or Path(f).suffix.lower() not in (".mp4", ".mov", ".m4v", ".mkv", ".webm", ".avi"): sys.exit(f"not a video I can read: {f}")
         if reel.info(f)["dur"] < 1: sys.exit(f"shorter than one second: {f}")
@@ -459,6 +466,9 @@ def auto(o):
         edges = e
     for s, a, b in zip(slots, edges[:-1], edges[1:]): s["dur"] = b - a - s["gap"]; s["src"] = s["dur"]
     seq = choose(slots, C, parse_avoid(o.avoid), parse_avoid(o.use))
+    if o.open == "tease" and len(seq) > 4:
+        L0 = seq[0]["L"]; ok = [x for x in seq[3:] if x["t"] + x["peak"] * x["L"] >= L0 + .07]
+        if ok: x = max(ok, key=lambda x: x["action"]); hit = x["t"] + x["peak"] * x["L"]; seq[0] = dict(x, t=hit - L0 - .07, L=L0, peak=0., action=0.); print("opens on the wind-up; the punch lands at", r2(edges[seq.index(x)] + x["peak"] * x["L"]))
     if o.music:                                            # nudge each moment so its strongest movement lands on a beat
         b = np.array(reel.beat_data(o.music)["beats"])
         for a, s, x in zip(edges, slots, seq):
@@ -624,7 +634,7 @@ if __name__ == "__main__":
     p = S.add_parser("study"); p.add_argument("out"); p.add_argument("files", nargs="+")
     p = S.add_parser("auto"); p.add_argument("recipe"); p.add_argument("out"); p.add_argument("clips", nargs="+")
     for x in ("lead", "music", "text", "font", "avoid", "use"): p.add_argument("--" + x)
-    p.add_argument("--size", type=int); p.add_argument("--grade", choices=["natural", "match"], default="natural"); p.add_argument("--open", choices=["fast"]); p.add_argument("--layers", action="store_true"); p.add_argument("--ramp", action="store_true"); p.add_argument("--slowmo", action="store_true"); p.add_argument("--thump", action="store_true"); p.add_argument("--joins", choices=["auto", "none", "blur", "flash", "both"]); p.add_argument("--seconds", type=float); p.add_argument("--plan-only", action="store_true")
+    p.add_argument("--size", type=int); p.add_argument("--grade", choices=["natural", "match"], default="natural"); p.add_argument("--open", choices=["fast", "tease"]); p.add_argument("--layers", action="store_true"); p.add_argument("--ramp", action="store_true"); p.add_argument("--slowmo", action="store_true"); p.add_argument("--thump", action="store_true"); p.add_argument("--joins", choices=["auto", "none", "blur", "flash", "both"]); p.add_argument("--seconds", type=float); p.add_argument("--plan-only", action="store_true")
     p = S.add_parser("talk"); p.add_argument("recipe"); p.add_argument("out"); p.add_argument("clip"); p.add_argument("--lang", default="en"); p.add_argument("--cut"); p.add_argument("--text"); p.add_argument("--font"); p.add_argument("--size", type=int); p.add_argument("--plan-only", action="store_true")
     p = S.add_parser("check"); p.add_argument("recipe"); p.add_argument("video")
     o = A.parse_args()

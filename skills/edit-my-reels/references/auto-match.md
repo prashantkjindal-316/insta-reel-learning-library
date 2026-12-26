@@ -43,6 +43,7 @@ Extras, added 26 Dec 2026:
 | `--joins auto` (default) | blur or flash between shots only where the reference has one; `none`, `blur`, `flash`, `both` force it | `none` for calm edits |
 | `--slowmo` | long shots drop to half speed just after the hit | clips at 50 fps or more; makes more pieces than the reference, so "MISS shots" is expected |
 | `--open fast` | five cuts of 8, 3, 3, 4 and 5 frames before the first shot | a high-energy reel; not for calm or teaching ones |
+| `--open tease` | half a second of the best punch, cut just before it lands; it lands later | makes people wait for the hit; good default for training reels |
 | `--layers` | riser, whoosh and hit on the one biggest cut | once per reel; pairs well with `--open fast` |
 | `--ramp` | long shots rush in, drop to half speed on the hit, then run normally | 50 fps or more; mood edits only, never a reel that teaches technique |
 | `--thump` | a low thud, made from scratch, under the three strongest moments | only without music, or if the song is thin |
