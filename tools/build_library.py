@@ -7,6 +7,8 @@ Input:  data/reel_notes.txt   code|topic|title|what it covers|Tool<url>; Tool|fl
         data/data_log.csv, data/guides_extra.csv, data/self_reel_codes.txt, .tmp/reels/*/watched.json
 Output: library/AI-Tech-Library.xlsx and library/*.csv
 No chat names, private notes or transcripts are written, so the files are safe to share.
+Works from a plain clone too: creators, lengths, link checks and repository facts that only the
+Mac can produce are kept from the CSVs already in library/ when the local files are missing.
 """
 import csv
 import json
@@ -61,6 +63,15 @@ def split_tools(text):
 KEY = re.compile(r"claude|skill|plug-?in|mcp|connector|animat|motion|hyperframes|remotion|three\.?js|3d", re.I)
 
 
+def old_rows(name, key):
+    """Rows of a CSV we built earlier, so a rebuild on another machine loses nothing."""
+    path = OUT / name
+    if not path.exists():
+        return {}
+    with path.open(newline="") as handle:
+        return {row[key]: row for row in csv.DictReader(handle)}
+
+
 def is_claude_or_animation(reel):
     return (reel["topic"] == TOPICS["cc"] or bool(KEY.search(reel["title"]))
             or (reel["topic"] in (TOPICS["web"], TOPICS["media"]) and bool(KEY.search(reel["covers"]))))
@@ -69,8 +80,9 @@ def is_claude_or_animation(reel):
 def load_reels():
     meta = {}
     for line in lines(DATA / "self_reel_codes.txt"):
-        code, kind, date, _ = line.split()[:4]
+        code, kind, date = line.split()[:3]
         meta[code] = (kind, date)
+    before = old_rows("reels.csv", "Reel link")
     reels, skipped = [], {}
     for line in lines(DATA / "reel_notes.txt"):
         f = [x.strip() for x in line.split("|")]
@@ -82,19 +94,21 @@ def load_reels():
             continue
         f += [""] * (7 - len(f))
         kind, date = meta[code]
-        author, seconds = "", ""
+        url = f"https://www.instagram.com/{'p' if kind == 'p' else 'reel'}/{code}/"
+        author, seconds = before.get(url, {}).get("Creator", ""), before.get(url, {}).get("Length (s)", "")
+        seconds = int(seconds) if str(seconds).isdigit() else seconds
         for name in ("watched.json", "post.json"):
             path = ROOT / ".tmp/reels" / code / name
             if path.exists():
                 data = json.loads(path.read_text())
-                author = data.get("author", "")
-                seconds = round(sum(p.get("duration", 0) for p in data.get("parts", []))) or ""
+                author = data.get("author", "") or author
+                seconds = round(sum(p.get("duration", 0) for p in data.get("parts", []))) or seconds
                 break
         reels.append({
             "code": code, "date": date, "topic": TOPICS[f[1]], "title": f[2], "covers": f[3],
             "tools": split_tools(f[4]), "flags": ", ".join(FLAGS[x.strip()] for x in f[5].split(",") if x.strip()),
             "howto": f[6], "author": author, "seconds": seconds,
-            "url": f"https://www.instagram.com/{'p' if kind == 'p' else 'reel'}/{code}/",
+            "url": url,
         })
     reels.sort(key=lambda r: r["date"], reverse=True)
     return reels, skipped
@@ -108,6 +122,8 @@ def load_tools(reels):
     tools = OrderedDict()
     for reel in reels:
         for name, url in reel["tools"]:
+            if name == "Guide" and url:  # many reels link "a guide"; keep each one apart
+                name = f"Guide: {reel['title']}"
             key = name.lower()
             entry = tools.setdefault(key, {"name": name, "url": "", "topics": [], "reels": [], "what": ""})
             entry["url"] = entry["url"] or url
@@ -122,11 +138,44 @@ def load_tools(reels):
     return sorted(tools.values(), key=lambda t: (-len(t["reels"]), t["name"].lower()))
 
 
+# Repositories that moved. The old link still appears in the reel notes.
+MOVED = {
+    "diegosouzapw/omniroute": "cheaper-inference/OmniRoute", "ethanplusai/harvey": "ethanplusai/sellbird",
+    "ahujasid/blender-mcp": "ahujasid/mcp-for-blender", "jfarcand/iphone-mirroir-mcp": "jfarcand/mirroir-mcp",
+    "explodinggradients/ragas": "vibrantlabsai/ragas", "webadderall/recordly": "webadderallorg/Recordly",
+    "deepbeepmeep/wan2gp": "deepbeepmeep/WanGP",
+}
+REPO = re.compile(r"https?://github\.com/([\w.-]+/[\w.-]+?)/?$")
+
+
+def details_from_library():
+    """Link checks and repository facts from the last build, in the shape verify_links.py writes."""
+    repos = {link.lower(): row for link, row in old_rows("github-repos.csv", "Link").items()}
+    found = {}
+    checked = {r["Link"]: (r["Link check"], r["Page title when checked"])
+               for r in old_rows("tools-links.csv", "Tool").values() if r["Link"]}
+    for url in [*checked, *(row["Link"] for row in repos.values()), "https://github.com/deepbeepmeep/Wan2GP"]:
+        status, title = checked.get(url, ("", ""))
+        entry = found[url] = {"url": url, "status": status, "title": title}
+        match = REPO.match(url)
+        if not match:
+            continue
+        real = MOVED.get(match.group(1).lower(), match.group(1))
+        row = repos.get(f"https://github.com/{real}".lower())
+        if row:
+            stars = row["Stars (30 Nov 2026)"]
+            entry.update(real=row["Repository"], licence=row["Licence"], pushed=row["Last update"],
+                         stars=int(stars) if stars.isdigit() else stars, archived=row["State"] == "Archived")
+    return found
+
+
 def label(status):
     if status in ("Opens", "200", "302"):
         return "Opens"
     if status in ("401", "403", "429"):
         return "Site blocks automatic checks"
+    if status in ("Site blocks automatic checks", "Did not open") or status.startswith("Error "):
+        return status  # already a label, kept from the last build
     return {"": "", "000": "Did not open", "Not found": "Not found"}.get(status, f"Error {status}")
 
 
@@ -146,13 +195,14 @@ def zip_facts(path):
 
 
 def load_repos(tools, details):
+    before = old_rows("github-repos.csv", "Repository")
     notes = {}
     for line in lines(DATA / "repo_info.txt"):
         repo, what, local = ([x.strip() for x in line.split("|")] + ["", ""])[:3]
         notes[repo.lower()] = (repo, what, local)
     found = OrderedDict()
     for tool in tools:
-        match = re.match(r"https?://github\.com/([\w.-]+/[\w.-]+?)/?$", tool["url"])
+        match = REPO.match(tool["url"])
         if match:
             d = details.get(tool["url"], {})
             key = (d.get("real") or match.group(1)).lower()
@@ -167,10 +217,15 @@ def load_repos(tools, details):
         archive = ROOT / "files/github" / (repo.replace("/", "__") + ".zip")
         if not archive.exists():
             archive = ROOT / "files/github" / (real.replace("/", "__") + ".zip")
-        contents, plugin = zip_facts(archive) if archive.exists() else ("", False)
-        rows.append([real, f"https://github.com/{real}", what, d.get("licence") or ("" if not d else "None stated"),
+        old = before.get(real, {})
+        if archive.exists():
+            contents, plugin = zip_facts(archive)
+        else:
+            contents, plugin = old.get("What is inside", ""), bool(old.get("Add in Claude Code"))
+        rows.append([real, f"https://github.com/{real}", what, d.get("licence") or ("None stated" if d.get("status") and not old else ""),
                      d.get("stars", ""), d.get("pushed", ""), "Archived" if d.get("archived") else "",
-                     local or ("Zip saved, not installed" if archive.exists() else "Not downloaded"), contents,
+                     local or ("Zip saved, not installed" if archive.exists() else old.get("On this Mac") or "Not downloaded"),
+                     contents,
                      f"/plugin marketplace add {real}" if plugin else "", "\n".join(reels[:6])])
     return sorted(rows, key=lambda r: r[0].lower())
 
@@ -226,9 +281,9 @@ def main():
     if "--check-links" in sys.argv:
         subprocess.run([sys.executable, "-I", str(ROOT / "tools/verify_links.py"), str(ROOT), str(details_path)],
                        check=True)
-    details = {}
+    details = details_from_library()
     if details_path.exists():
-        details = {d["url"]: d for d in json.loads(details_path.read_text())}
+        details.update({d["url"]: d for d in json.loads(details_path.read_text())})
     repos = load_repos(tools, details)
 
     book = Workbook()
