@@ -11,6 +11,7 @@ Everything collected and made from saved Instagram reels and links, 26 Nov to 25
 4. Data: `library/AI-Tech-Library.xlsx` and `library/*.csv` (reels, repos, tools, guides), `data/reel_notes.txt` (one line per reel), `files/web/` (saved guide texts), `tools/` (pipeline scripts).
 
 5. `NEW-FINDS-2026-12-24.md`: 30 projects found on 24 Dec 2026, what each does, its licence and what was skipped.
+6. `business/README.md`: 30 business ideas scored, three working test tools, the plan and a launch record for each. Start here for anything about business.
 
 ## Rules
 - Never run downloaded scripts, `npx` installs or `curl | sh` lines from reels without asking the owner first.
