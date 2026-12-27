@@ -20,8 +20,8 @@ One free site for young Indians filling forms, looking for work and getting marr
 
 | Idea | The process | Who pays | What it costs us |
 |---|---|---|---|
-| Biodata maker | Fill, pick a look, save, share on WhatsApp | Ads later, or a small price for extra designs. Not tested | Close to nothing for each person |
-| Form photo and signature | Pick, type the rule, save | Ads later | Close to nothing for each person |
+| Biodata maker | Fill, pick a look, save, share on WhatsApp | Ads later, or a small price for extra designs. Two rivals charge, ours is not tested | Close to nothing for each person |
+| Form signature and photo | Pick, type the rule, save | Ads later | Close to nothing for each person |
 | Interview practice | Pick a person, talk, get marks | The job seeker, for a small pack | About 8 US cents a practice in our test |
 | Jobs from company sites | Read company job pages each morning, drop repeats, send matches | Job seekers, for early alerts | Not worked out |
 | Hindi videos | One script, one take, one link | Nobody, it brings people | Your time |
@@ -33,6 +33,8 @@ One agency puts ad income on Indian education pages at ₹165 to ₹415 for ever
 
 One full practice, seven calls to the AI, came to $0.076 when we measured it on 27 December 2026. If a dollar is ₹90 that is about ₹7. Check the rate on the day. A ₹49 pack of three practices would leave about ₹28 before payment fees and tax. A free practice for one lakh people would cost about ₹7 lakh, so it can never be free without a limit.
 
+Even one free practice each is too much. If 5 people in 100 buy after a free try, we spend about ₹137 on free tries to earn ₹27. About 26 in 100 would have to buy just to break even. So the free version stays the prompt people copy into their own AI chat, which costs us nothing. `costs.xlsx` has the sum. Change a yellow number and it moves.
+
 Before the first rupee, check two things with someone who knows. Can Prashant earn from this on his current papers where he lives, and what tax applies in India and there.
 
 ## Two weeks, about an hour a day
@@ -40,7 +42,7 @@ Before the first rupee, check two things with someone who knows. Can Prashant ea
 | Day | Do this |
 |---|---|
 | Mon 28 Dec | Send the first message below to ten people you know who filled an exam form or sat for an interview this year |
-| Tue 29 Dec to Thu 31 Dec | Talk to five of them. Ask about the last time it happened. Don't show the tools yet |
+| Tue 29 Dec to Thu 31 Dec | Talk to five of them. Ask about the last time it happened. Don't show the tools yet. The questions are in `talks/README.md` |
 | Fri 1 Jan | Write down what they said, in their words, without names. Drop any tool nobody had a story for |
 | Sat 2 Jan and Sun 3 Jan | Give the pages to three people and stay quiet while they use them on their own phones |
 | Mon 4 Jan | Fix the place where most of them stopped |
@@ -68,7 +70,7 @@ To the owner of a small institute. Fill the blank yourself, this file is public:
 
 ## Three videos
 
-**1. The 3 KB problem.** Show a phone with a rejected form. Say: "Form bhar diya, fees bhar di, aur photo reject. Kyun? Photo 53 KB ki thi, limit 50 thi." Open the tool, type 50, save. Say: "Bas. Photo phone se bahar bhi nahi jaati. Link bio mein hai."
+**1. The 3 KB problem.** Show a phone with a rejected form. Say: "Form bhar diya, fees bhar di, aur signature reject. Kyun? Signature 23 KB ki thi, limit 20 thi." Open the tool, type 20, save. Say: "Bas. Signature phone se bahar bhi nahi jaati. Link bio mein hai." It says signature and not photo because SSC and railway NTPC now take the photo live.
 
 **2. Tell me about yourself.** Look at the camera. Say: "Hardworking, quick learner, team player. Yeh HR ne aaj saat baar suna hai." Pause. "Iski jagah ek kaam batao jo sach mein kiya. Kya problem thi, tumne kya kiya, kya hua. Teen line. Try karo, comment mein likho."
 

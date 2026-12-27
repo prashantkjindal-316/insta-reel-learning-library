@@ -10,6 +10,8 @@ const info=f=>execFileSync('python3',['-I','-c','import sys\nfrom PIL import Ima
  const up=async(b64,n='a.png')=>{await p.setInputFiles('#file',{name:n,mimeType:'image/png',buffer:Buffer.from(b64,'base64')});await p.waitForFunction(()=>!document.getElementById('save').disabled,null,{timeout:15000})};
  const save=async()=>{const[d]=await Promise.all([p.waitForEvent('download'),p.click('#save')]);const f=await d.path();return[f,fs.statSync(f).size]};
  const set=async o=>{for(const[k,v]of Object.entries(o))await p.fill('#'+k,String(v));await p.waitForTimeout(250);await p.waitForFunction(()=>!document.getElementById('save').disabled||document.getElementById('out').dataset.ok==='0',null,{timeout:15000})};
+ // it opens on the signature, because big exams now take the photo live
+ assert.equal(await p.getAttribute('#k_sign','aria-pressed'),'true');await p.click('#k_photo');
  await up(pics.face);
  // many size rules: right pixels, inside the KB limits counted both ways (1000 and 1024), opens in another program
  for(const[w,h,min,max]of[[350,450,20,50],[200,230,20,50],[100,120,4,12],[600,800,50,100],[413,531,100,300],[120,140,40,100]]){await set({w,h,min,max});const[f,n]=await save();assert.equal(info(f),`JPEG ${w} ${h} 200`);assert(n>=min*1024&&n<=max*1000,`${w}x${h} came to ${n}`)}
@@ -27,6 +29,10 @@ const info=f=>execFileSync('python3',['-I','-c','import sys\nfrom PIL import Ima
  // signature: grey paper becomes white, ink stays
  await p.click('#k_sign');await up(pics.sign);{const[f,n]=await save();assert.equal(info(f),'JPEG 350 150 200');assert(n>=10240&&n<=20000);if(shots)fs.copyFileSync(f,shots+'/fp-sign.jpg');
   const o=execFileSync('python3',['-I','-c','import sys\nfrom PIL import Image\ni=Image.open(sys.argv[1]).convert("L");d=list(i.getdata());print(sum(v>245 for v in d)/len(d),min(d))',f]).toString().trim().split(' ').map(Number);assert(o[0]>.8&&o[1]<60,'signature '+o)}
+ // the signature rules three big exams published for 2026, as coaching sites quote them (see ideas/evidence.md)
+ for(const[name,o,cm,size]of[['SSC CGL main notice',{w:6,h:2,dpi:200,min:10,max:20},1,'472 157 200'],['SSC CGL annexure',{w:4,h:2,dpi:200,min:10,max:20},1,'315 157 200'],['RRB NTPC',{w:350,h:150,min:30,max:49},0,'350 150 200'],['RRB NTPC smallest',{w:140,h:60,min:30,max:49},0,'140 60 200'],['UPSC three signatures',{w:350,h:500,min:20,max:100},0,'350 500 200']]){
+  await p.selectOption('#unit',cm?'cm':'px');await set(o);const[f,n]=await save();assert.equal(info(f),'JPEG '+size,name);assert(n>=o.min*1024&&n<=o.max*1000,name+' came to '+n)}
+ await p.selectOption('#unit','px');await p.waitForTimeout(500);
  await p.setInputFiles('#file',{name:'a.jpg',mimeType:'image/jpeg',buffer:Buffer.from('nope')});await p.waitForTimeout(200);assert.match(await p.locator('#out').innerText(),/did not open/);
  for(const w of[360,390,720,1200])for(const d of[0,1]){const q=await page(w,820,d);assert.equal(await q.evaluate(()=>document.documentElement.scrollWidth-innerWidth),0);if(shots&&w===390)await q.screenshot({path:`${shots}/fp-390-${d}.png`,fullPage:true})}
  assert.deepEqual(errs,[]);console.log('formphoto: all checks passed');await b.close()})().catch(e=>{console.error(e);process.exit(1)});

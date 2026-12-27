@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Form photo and signature</title>
+<title>Form signature and photo</title>
 <meta name="claude:search" content="A free tool that gets a photo or a signature ready for exam and job forms in India. You pick the picture, type the size and KB limits from your notice, move it inside the box, and save a JPG that fits. It can clean a signature shot on paper and print a name and date under a photo. Nothing is uploaded. Looks like a blue and white exam hall form. Also known as a photo resizer, signature resizer or compress to 20 KB.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Get your photo and signature to the exact pixels and KB your exam or job form asks for. Free, no login, nothing uploaded.">
+<meta name="description" content="Get your signature and photo to the exact size and KB your exam or job form asks for. Free, no login, nothing uploaded.">
 <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; img-src 'self' file: data: blob:; font-src 'self' file:">
 <style>
 @font-face{font-family:"Mukta";font-weight:400;font-display:swap;src:url(fonts/mukta-devanagari-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+900-977,U+979-97F,U+1CD0-1CF4,U+200C-200D,U+2044,U+20A8,U+20B9,U+25CC,U+A8FB}
@@ -46,9 +46,9 @@ canvas{max-width:100%;max-height:360px;background:#fff;touch-action:none;cursor:
 </style>
 </head>
 <body>
-<header class="wall"><div class="in"><h1>Form photo and signature</h1><p>Get your photo and signature to the exact size your form asks for. Nothing is uploaded, it all happens on this phone.</p></div></header>
+<header class="wall"><div class="in"><h1>Form signature and photo</h1><p>Get your signature and photo to the exact size your form asks for. Nothing is uploaded, it all happens on this phone.</p></div></header>
 <main><div class="in">
-  <div class="tabs" role="group" aria-label="What you are preparing"><button type="button" id="k_photo" aria-pressed="true">Photo</button><button type="button" id="k_sign" aria-pressed="false">Signature</button></div>
+  <div class="tabs" role="group" aria-label="What you are preparing"><button type="button" id="k_sign" aria-pressed="true">Signature</button><button type="button" id="k_photo" aria-pressed="false">Photo</button></div>
   <div class="two">
     <div>
       <div class="box"><h2>1. Pick the picture</h2><label for="file"><span id="flabel">Your photo</span><input id="file" type="file" accept="image/*"></label><p class="note" id="tip"></p></div>
@@ -65,7 +65,7 @@ canvas{max-width:100%;max-height:360px;background:#fff;touch-action:none;cursor:
       </div>
     </div>
     <div class="box"><h2>3. Set it and save</h2>
-      <div class="stage"><canvas id="c" width="350" height="450" tabindex="0" role="img" aria-label="Your picture inside the box. Drag it, or use the arrow keys."></canvas></div>
+      <div class="stage"><canvas id="c" width="350" height="150" tabindex="0" role="img" aria-label="Your picture inside the box. Drag it, or use the arrow keys."></canvas></div>
       <label for="zoom" style="margin-top:12px">Closer or further<input id="zoom" type="range" min="0.3" max="4" step="0.01" value="1"></label>
       <label class="check" id="cleanl" for="clean" hidden><input id="clean" type="checkbox">Make the paper white and the ink dark</label>
       <label class="check" id="stampl" for="stamp"><input id="stamp" type="checkbox">Print my name and photo date at the bottom</label>
@@ -83,7 +83,7 @@ canvas{max-width:100%;max-height:360px;background:#fff;touch-action:none;cursor:
 <script>
 {
 const $=i=>document.getElementById(i),c=$("c"),x=c.getContext("2d",{willReadFrequently:true});
-const FRESH=()=>({kind:"photo",photo:{w:350,h:450,unit:"px",dpi:200,min:20,max:50,zoom:1,x:0,y:0},sign:{w:350,h:150,unit:"px",dpi:200,min:10,max:20,zoom:1,x:0,y:0,clean:true},stamp:false,nm:"",dt:""});
+const FRESH=()=>({kind:"sign",photo:{w:350,h:450,unit:"px",dpi:200,min:20,max:50,zoom:1,x:0,y:0},sign:{w:350,h:150,unit:"px",dpi:200,min:10,max:20,zoom:1,x:0,y:0,clean:true},stamp:false,nm:"",dt:""});
 let S=FRESH(),pic={photo:null,sign:null},made=null,run=0,dl=null;
 const R=()=>S[S.kind];
 const px=()=>{const r=R(),k=r.unit==="cm"?r.dpi/2.54:1;return[Math.round(r.w*k),Math.round(r.h*k)]};
@@ -120,7 +120,7 @@ let t;const soon=()=>{clearTimeout(t);if(!wrong())paint();$("save").disabled=tru
 function show(){const r=R();for(const k of["w","h","unit","dpi","min","max","zoom"])$(k).value=r[k];$("dpil").hidden=r.unit!=="cm";
   for(const k of["photo","sign"])$("k_"+k).setAttribute("aria-pressed",k===S.kind);const s=S.kind==="sign";
   $("cleanl").hidden=!s;$("stampl").hidden=s;$("stampf").hidden=s||!S.stamp;$("clean").checked=S.sign.clean;$("stamp").checked=S.stamp;$("nm").value=S.nm;$("dt").value=S.dt;
-  $("flabel").textContent=s?"A photo of your signature":"Your photo";$("tip").textContent=s?"Sign with a black pen on plain white paper. Shoot it in daylight, from straight above, with no shadow.":"A clear face, looking straight, plain light background. Use a real photo. Don't change your face, forms get rejected for it.";soon()}
+  $("flabel").textContent=s?"A photo of your signature":"Your photo";$("tip").textContent=s?"Sign with a black pen on plain white paper. Shoot it in daylight, from straight above, with no shadow.":"A clear face, looking straight, plain light background. Use a real photo. Don't change your face, forms get rejected for it. Some forms, SSC and railway NTPC among them, now take the photo live on camera, so read your notice first.";soon()}
 for(const k of["photo","sign"])$("k_"+k).onclick=()=>{S.kind=k;$("file").value="";$("msg").textContent="";show()};
 for(const k of["w","h","dpi","min","max","zoom"])$(k).oninput=e=>{R()[k]=parseFloat(e.target.value)||0;soon()};
 $("unit").onchange=e=>{const r=R(),k=r.dpi/2.54;if(e.target.value!==r.unit){const f=e.target.value==="cm"?v=>+(v/k).toFixed(2):v=>Math.round(v*k);r.w=f(r.w);r.h=f(r.h);r.unit=e.target.value}show()};

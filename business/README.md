@@ -9,7 +9,7 @@ On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already po
 | Rank | Idea | Score | Where it stands |
 |---|---|---|---|
 | 1 | Marriage biodata maker | 82.4 | Test version works: `tools/biodata.html` |
-| 2 | Photo and signature for exam forms | 81.2 | Test version works: `tools/formphoto.html` |
+| 2 | Signature and photo for exam forms | 81.2 | Test version works: `tools/formphoto.html` |
 | 3 | Interview practice in Hindi and English | 78.2 | Test version works: `tools/practice.html` |
 | 4 | Jobs straight from company sites | 77.6 | Written plan only |
 | 5 | Short videos in Hindi | 76.8 | Three scripts written |
@@ -17,9 +17,13 @@ On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already po
 
 ## What is where
 
-`ideas/README.md` has the ranking, the reasons and the links. `ideas/ideas-scored.xlsx` has the live scores. Change a yellow weight and the ranks move. It also holds 56 US ideas and 44 useful websites.
+`ideas/README.md` has the ranking, the reasons and the links. `ideas/ideas-scored.xlsx` has the live scores. Change a yellow weight and the ranks move. It also holds 56 US ideas, all scored now, and 44 useful websites. `ideas/evidence.md` has the rivals and the exam rules, with links.
 
 `PLAN.md` has the plan, the process for each idea, the two weeks, the messages and the scripts.
+
+`talks/README.md` is the next thing to do. It has the questions for the five talks and a place to write what people said.
+
+`costs.xlsx` works out if the ₹49 pack makes money.
 
 `launch-records/` has one record per product, made from the launch checklist. Read the record before you touch a product.
 
@@ -39,9 +43,17 @@ node business/tests/formphoto.test.js
 node business/tests/practice.test.js
 ```
 
+```bash
+node business/tests/privacy.test.js
+```
+
+```bash
+node business/tests/speed.test.js
+```
+
 `tests/practice.live.js` runs 20 practice cases on the real Claude. It uses up some of your plan each time.
 
-Private copies also sit in the Claude account that made them. The files here are the ones to keep.
+Private copies also sit in the Claude account that made them. Those are the older version now. The files here are the ones to keep. The pages need the `tools/fonts` folder beside them, so copy both together.
 
 ## For Claude
 

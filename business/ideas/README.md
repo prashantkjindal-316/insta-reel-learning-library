@@ -19,6 +19,14 @@ The 18 questions and their weights: little money to start 15, popular already 15
 | 9 | Chasing unpaid invoices for small firms | 73.6 | 11 | 9 |
 | 10 | AI workshop for one trade | 70.2 | 10 | 17 |
 
+## The other 31 US ideas
+
+The first round scored 25 of the 56 US ideas, and five ideas of our own. The other 31 now have marks too, on the same questions and weights. They are in the sheet called More US ideas scored, and in `more-us-ideas-scored.csv`.
+
+None of them beats the top three. The best was running a paid community, at 73.0. That puts it 10th of all 61. It is cheap and people come back, but you need an audience first and it takes your hours. Next was live tutors plus an AI language school at 68.0, then counting calories from a photo at 67.2.
+
+The YC list was not scored by itself. The parts that fit India, paperwork help, government schemes and licences, are already in there under their own names. The rest needs factories, rockets or research money.
+
 ## Does the order hold?
 
 Mostly. With all 18 questions weighing the same, biodata stays first and interview practice moves up to second. On the first four questions alone, exam forms goes first and biodata second. Sales practice for small teams is the one that swings. It is 7th with equal weights and 25th on the first four, because it is good work but small volume.
@@ -43,4 +51,6 @@ An AI astrologer came 7th. The demand is huge. It was left out because it earns 
 | Ad income of ₹165 to ₹415 per 1,000 views on Indian education pages, an agency's estimate | https://upgrowth.in/how-to-calculate-google-adsense-earnings-india/ |
 | Coaching ads can't promise selection or a job | https://pib.gov.in/PressReleasePage.aspx?PRID=2073013 |
 
-Not found: any price people pay for a biodata, how many use Haqdarshak, and how many biodatas are made in a year.
+`evidence.md` has what we found on rivals and exam rules, with links. Two things in it matter here. SSC CGL and railway NTPC now take the photo live, so the photo half of the exam tool is worth less than it was and the signature half matters more. And some sites do charge for a biodata.
+
+Not found: how much people pay for a biodata, how many use Haqdarshak, and how many biodatas are made in a year.
