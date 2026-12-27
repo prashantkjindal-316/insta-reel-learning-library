@@ -4,7 +4,7 @@ Test version, 27 December 2026. File: `business/tools/biodata.html`. It is a sim
 
 **In one line.** When a family starts looking for a match, someone has to make a neat biodata on a phone and send it on WhatsApp the same day.
 
-**Version one does this.** Fill a form, pick one of three looks and one of four heading languages, add a photo, save a picture or a PDF. Done means a stranger does that on their own phone without help.
+**Version one does this.** Fill a form, pick one of six looks and one of four heading languages, add a photo, save a picture or a PDF, or copy it as a WhatsApp message. Done means a stranger does that on their own phone without help.
 
 **Not in version one.** Ten languages, kundli, matching, logins, saved profiles, a link instead of a file, paid designs.
 
@@ -21,6 +21,8 @@ Test version, 27 December 2026. File: `business/tools/biodata.html`. It is a sim
 **Still to do for Gate 5.** Ask someone who reads Marathi and someone who reads Gujarati to check the headings. Claude wrote them. Try it on a real cheap Android and an iPhone. Check the name.
 
 **Done on 27 December.** The page has a privacy note. The letters now come from our own folder and not from Google, so nothing about the visitor goes to anyone else. The page is also blocked from sending anything out, and `tests/privacy.test.js` checks that. It used to jump while loading and pull 609 KB. Now it stays still and pulls 271 KB.
+
+**Also on 27 December.** New look, three more designs, a WhatsApp message, and a button on the phone that jumps to your page. `SCORECARD.md` has the marks.
 
 **Main risk.** A biodata has a phone number, a birth date and sometimes caste and income. The page keeps none of it. Never add a server that does without all of Gate 5.
 

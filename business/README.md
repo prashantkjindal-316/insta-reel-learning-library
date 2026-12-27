@@ -4,14 +4,14 @@ Start here. This is for Prashant, and for any Claude he opens this repo with.
 
 ## What happened
 
-On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already popular, big volume and a simple process carried more than half the weight, because those are what Prashant asked for. Then we built test versions of the top three. Nobody outside has used them yet.
+On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already popular, big volume and a simple process carried more than half the weight, because those are what Prashant asked for. Then we built test versions of the top four. They sit on one street, `tools/index.html`, called Kaam Ki Gali. You drive down it in an auto and each tool is a shop. Nobody outside has used any of it yet.
 
 | Rank | Idea | Score | Where it stands |
 |---|---|---|---|
 | 1 | Marriage biodata maker | 82.4 | Test version works: `tools/biodata.html` |
 | 2 | Signature and photo for exam forms | 81.2 | Test version works: `tools/formphoto.html` |
 | 3 | Interview practice in Hindi and English | 78.2 | Test version works: `tools/practice.html` |
-| 4 | Jobs straight from company sites | 77.6 | Written plan only |
+| 4 | Jobs straight from company sites | 77.6 | Test version works: `tools/jobs.html`, 747 real jobs from 35 companies |
 | 5 | Short videos in Hindi | 76.8 | Three scripts written |
 | 16 | Sales practice for small teams | 66.2 | Second tab inside the practice page |
 
@@ -22,6 +22,8 @@ On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already po
 `PLAN.md` has the plan, the process for each idea, the two weeks, the messages and the scripts.
 
 `talks/README.md` is the next thing to do. It has the questions for the five talks and a place to write what people said.
+
+`SCORECARD.md` marks all of it as an engineer, a UX designer and a product manager, and against rivals.
 
 `costs.xlsx` works out if the ₹49 pack makes money.
 
@@ -44,6 +46,14 @@ node business/tests/practice.test.js
 ```
 
 ```bash
+node business/tests/street.test.js
+```
+
+```bash
+node business/tests/jobs.test.js
+```
+
+```bash
 node business/tests/privacy.test.js
 ```
 
@@ -51,14 +61,22 @@ node business/tests/privacy.test.js
 node business/tests/speed.test.js
 ```
 
+Run the speed one alone. The others can run together.
+
 `tests/practice.live.js` runs 20 practice cases on the real Claude. It uses up some of your plan each time.
 
-Private copies also sit in the Claude account that made them. Those are the older version now. The files here are the ones to keep. The pages need the `tools/fonts` folder beside them, so copy both together.
+Private copies also sit in the Claude account that made them. Those are the older version now. The files here are the ones to keep. Copy the whole `tools` folder together, because the pages share letters, the job list and the street.
+
+`tools/gali.js` is made from `tools/src/gali.js`. Never edit the made one. The build line is at the top of the source file. To get fresh jobs, run this.
+
+```bash
+node business/jobs/collect.js
+```
 
 ## For Claude
 
-Follow `skills/launch-checklist/SKILL.md`. Gate 1 and Gate 2 are open on all three products. Only real people can close them, so never tick them from a guess. Don't add features before five people have used what is here. This repo is public, so keep out private details, career facts and customer names. When Prashant comes back with notes from people, write what they said into the launch record without names, then fix the thing most of them got stuck on.
+Follow `skills/launch-checklist/SKILL.md`. Gate 1 and Gate 2 are open on all four products. Only real people can close them, so never tick them from a guess. The rule is no new features before five people have used what is here. Prashant set it aside once, on 27 December, when he asked for more tools and better design. It holds again now. This repo is public, so keep out private details, career facts and customer names. When Prashant comes back with notes from people, write what they said into the launch record without names, then fix the thing most of them got stuck on.
 
 ## Putting it online for free
 
-All three are plain single files with no server. After this is merged to main, open the repo on GitHub, go to Settings, then Pages, pick the main branch and save. The pages will then open at the Pages address followed by `business/tools/biodata.html`. On a normal website the practice page can't talk to Claude by itself, so it offers the prompt to copy. Making it work for everyone needs a paid AI key behind a small server. That comes after Gate 2.
+They are plain files with no server. After this is merged to main, open the repo on GitHub, go to Settings, then Pages, pick the main branch and save. The pages will then open at the Pages address followed by `business/tools/index.html`. On a normal website the practice page can't talk to Claude by itself, so it offers the prompt to copy. Making it work for everyone needs a paid AI key behind a small server. That comes after Gate 2.

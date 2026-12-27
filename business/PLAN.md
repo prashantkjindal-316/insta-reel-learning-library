@@ -23,7 +23,7 @@ One free site for young Indians filling forms, looking for work and getting marr
 | Biodata maker | Fill, pick a look, save, share on WhatsApp | Ads later, or a small price for extra designs. Two rivals charge, ours is not tested | Close to nothing for each person |
 | Form signature and photo | Pick, type the rule, save | Ads later | Close to nothing for each person |
 | Interview practice | Pick a person, talk, get marks | The job seeker, for a small pack | About 8 US cents a practice in our test |
-| Jobs from company sites | Read company job pages each morning, drop repeats, send matches | Job seekers, for early alerts | Not worked out |
+| Jobs from company sites | Read company job pages each morning, drop repeats, send matches | Job seekers, for early alerts | Not worked out. The board itself is built: `tools/jobs.html` |
 | Hindi videos | One script, one take, one link | Nobody, it brings people | Your time |
 | Sales practice for teams | Meet the owner, one week of practice, show marks before and after | The owner of the institute or firm | Same AI cost, plus your hours |
 
@@ -80,4 +80,4 @@ Don't promise a job or a selection in any video. Coaching ads in India can't do 
 
 ## Not now
 
-An app in the stores, logins, payments, ten languages, a jobs feed, WhatsApp bots and paid ads. All of these wait until one product has people coming back.
+An app in the stores, logins, payments, ten languages, job alerts, WhatsApp bots and paid ads. All of these wait until one product has people coming back.
