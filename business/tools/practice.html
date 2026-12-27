@@ -427,6 +427,9 @@ if(hot?.ready)hot.ready(start);else start(hot?.data??{});
 (async()=>{
   const use=n=>window.claude?.use?window.claude.use(n).catch(()=>null):null;
   use("tts")?.then(v=>{voice=v;if(v)draw()});
+  /* Outside Claude, use a voice that lives on the phone itself. Voices that send the words away are skipped. */
+  if(!window.claude&&window.speechSynthesis){const pickv=()=>{if(voice)return;const v=speechSynthesis.getVoices().filter(v=>v.localService&&/^(hi|en)[-_]IN/i.test(v.lang)),of=()=>v.find(x=>/^hi/i.test(x.lang)===(S.call.lang!=="english"))||v[0];if(!v.length)return;
+    voice={speak:t=>new Promise(r=>{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t),s=document.querySelector(".who");u.voice=of();u.lang=u.voice.lang;u.rate=.96;u.onstart=()=>{s.classList.remove("talk");void s.offsetWidth;s.style.setProperty("--n",400);s.classList.add("talk")};u.onend=u.onerror=()=>{s.classList.remove("talk");r()};speechSynthesis.speak(u)}),stop:()=>speechSynthesis.cancel()};draw()};pickv();speechSynthesis.addEventListener?.("voiceschanged",pickv)}
   use("dictation")?.then(d=>{mic=d;if(!d)return;$("mic").hidden=false;
     d.onFinal(({text})=>{const b=$("box");b.value=S.draft=(b.value.trim()+" "+text.trim()).trim()});
     d.onState(({state})=>{listening=state==="listening";$("mic").textContent=listening?"Stop listening":"Speak"})});

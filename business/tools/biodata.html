@@ -53,7 +53,7 @@ button{font:700 17px/1.1 Mukta,sans-serif;min-height:48px;padding:10px 18px;bord
 .pick label{position:relative;border:2.5px solid var(--line);border-radius:12px;padding:10px;text-align:center;cursor:pointer;justify-items:center}
 .pick input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}.pick i{width:100%;max-width:70px;height:44px;border-radius:6px;display:block}
 .pick label:has(:checked){border-color:var(--hot)}.pick label:has(:focus-visible){outline:3px solid var(--gold)}
-#looks{min-height:93px}#fields:empty{min-height:1750px}
+#looks{min-height:196px}#fields:empty{min-height:1750px}
 @media(min-width:900px){#fields:empty{min-height:900px}}
 .priv{border-top:1.5px solid var(--line);margin-top:30px;padding-top:6px}.priv summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline}.priv summary:focus-visible{outline:3px solid currentColor;outline-offset:2px}.priv p{max-width:68ch;margin-bottom:10px}
 @view-transition{navigation:auto}@keyframes vopen{from{clip-path:circle(0 at 50% 60%)}to{clip-path:circle(140% at 50% 60%)}}::view-transition-new(root){animation:vopen .75s cubic-bezier(.6,0,.2,1)}::view-transition-old(root){animation:none}
@@ -91,7 +91,7 @@ button{font:700 17px/1.1 Mukta,sans-serif;min-height:48px;padding:10px 18px;bord
   </form>
   <section class="see" aria-label="Your biodata">
     <div class="stage"><div id="tilt"><canvas id="page" width="1240" height="1754" role="img" aria-label="Preview of the biodata"></canvas></div></div>
-    <div class="row"><button class="go" id="png" type="button">Save picture for WhatsApp</button><button id="pdf" type="button">Save PDF</button></div>
+    <div class="row"><button class="go" id="png" type="button">Save picture for WhatsApp</button><button id="pdf" type="button">Save PDF</button><button id="words" type="button">Copy as a WhatsApp message</button></div>
     <p class="note" id="msg" role="status"></p>
     <p class="note">Send it only to people you know. Think twice before putting your full address or income on a page that gets forwarded.</p>
   </section>
@@ -112,7 +112,10 @@ father:["Father","पिता का नाम","वडिलांचे न�
 phone:["Phone","फ़ोन","फोन","ફોન"],who:["Speak to","किससे बात करें","कोणाशी बोलावे","કોની સાથે વાત કરવી"],addr:["City or address","शहर या पता","शहर किंवा पत्ता","શહેર અથવા સરનામું"]};
 const SEC={me:["name","dob","tob","pob","height","edu","work","income","comm","gotra","rashi","like"],fam:["father","fwork","mother","mwork","sib","native"],con:["who","phone","addr"]};
 const LG=["en","hi","mr","gu"],LOC=["en-IN","hi-IN","mr-IN","gu-IN"];
-const LOOKS={rani:{n:"Rani",bg:"#fff6f9",a:"#b3134f",b:"#f2a900",ink:"#35101f",css:"linear-gradient(#b3134f 30%,#fff6f9 30%)"},genda:{n:"Genda",bg:"#fffdf3",a:"#c25100",b:"#f5b301",ink:"#3a1c05",css:"linear-gradient(#f5b301 30%,#fffdf3 30%)"},saada:{n:"Saada",bg:"#ffffff",a:"#1f3a5f",b:"#9fb3c8",ink:"#16202c",css:"linear-gradient(#1f3a5f 8%,#ffffff 8%)"}};
+const LOOKS={rani:{n:"Rani",bg:"#fff6f9",a:"#b3134f",b:"#f2a900",ink:"#35101f",css:"linear-gradient(#b3134f 30%,#fff6f9 30%)"},genda:{n:"Genda",bg:"#fffdf3",a:"#c25100",b:"#f5b301",ink:"#3a1c05",css:"linear-gradient(#f5b301 30%,#fffdf3 30%)"},saada:{n:"Saada",bg:"#ffffff",a:"#1f3a5f",b:"#9fb3c8",ink:"#16202c",css:"linear-gradient(#1f3a5f 8%,#ffffff 8%)"},
+mor:{n:"Mor",bg:"#f3fbf8",a:"#0a6464",b:"#c98f1c",ink:"#0d2b2b",top:136,css:"radial-gradient(circle at 0 0,#123f8a 0 16%,#0e9a8a 17% 32%,transparent 33%),radial-gradient(circle at 100% 0,#123f8a 0 16%,#0e9a8a 17% 32%,transparent 33%),#f3fbf8"},
+jaali:{n:"Jaali",bg:"#fbf9ee",a:"#1c5b3e",b:"#b98a2c",ink:"#1b2a20",top:166,css:"repeating-linear-gradient(45deg,#fff5 0 3px,transparent 3px 8px),linear-gradient(#1c5b3e 34%,#fbf9ee 34%)"},
+raat:{n:"Raat",bg:"#141d3d",a:"#ffd27a",b:"#d9a441",ink:"#f6f1e3",top:140,css:"radial-gradient(circle at 78% 34%,#ffe6ae 0 15%,transparent 16%),#141d3d"}};
 const SAMPLE={name:"Ananya Kulkarni",dob:"1999-08-14",tob:"6:40 in the morning",pob:"Nashik",height:"5 ft 4 in",edu:"BSc Nursing, Pune",work:"Staff nurse at a city hospital",comm:"",like:"Old Hindi songs, badminton, making pickles with Aaji",father:"Mr Suresh Kulkarni",fwork:"Retired school teacher",mother:"Mrs Medha Kulkarni",mwork:"Runs a tiffin service",sib:"One younger brother, studying engineering",native:"Sinnar, near Nashik",who:"Mr Suresh Kulkarni, father",phone:"98 555 01234",addr:"Nashik"};
 let S={v:{...SAMPLE},lang:"en",look:"rani",bless:"elders",own:"",sample:true},img=null,dl=null;
 
@@ -131,9 +134,20 @@ function frame(c,L,w,h){c.fillStyle=L.bg;c.fillRect(0,0,w,h);
     c.fillStyle=L.b;for(let x=90;x<w-60;x+=44)for(const y of[17,h-17]){c.beginPath();c.arc(x,y,6,0,7);c.fill()}for(let y=90;y<h-60;y+=44)for(const x of[17,w-17]){c.beginPath();c.arc(x,y,6,0,7);c.fill()}}
   if(S.look==="genda"){const n=4,s=w/n;for(let k=0;k<n;k++)for(let i=0;i<=12;i++){const t=i/12,x=k*s+t*s,y=16+Math.sin(t*Math.PI)*62;flower(c,x,y,25,i%2?"#f5b301":"#e8730c",i%2?"#e8730c":"#f5b301")}
     for(let x=20;x<w;x+=48)flower(c,x,h-16,22,(x/48|0)%2?"#f5b301":"#e8730c","#c25100")}
+  if(S.look==="mor"){c.strokeStyle=L.b;c.lineWidth=4;c.strokeRect(34,34,w-68,h-68);c.lineWidth=1.5;c.strokeRect(46,46,w-92,h-92);
+    const feather=(x,y,a,s)=>{c.save();c.translate(x,y);c.rotate(a);c.scale(s,s);c.strokeStyle="#0a6464";c.lineWidth=3;c.beginPath();c.moveTo(0,0);c.quadraticCurveTo(10,-60,0,-112);c.stroke();c.lineWidth=1.6;c.strokeStyle="#0e9a8a";for(let i=0;i<13;i++){const y=-14-i*7,l=12+i*1.9;c.beginPath();c.moveTo(3,y);c.quadraticCurveTo(-l*.5,y-4,-l,y-20);c.moveTo(3,y);c.quadraticCurveTo(l*.5,y-4,l,y-20);c.stroke()}
+      for(const[r,q,k]of[[34,44,"#0e9a8a"],[25,33,"#d9a441"],[17,23,"#0b8fae"],[10,13,"#123f8a"]]){c.fillStyle=k;c.beginPath();c.ellipse(0,-140+(34-r)*.35,r,q,0,0,7);c.fill()}c.restore()};
+    for(const[x,y,a]of[[34,34,Math.PI*.75],[w-34,34,-Math.PI*.75],[34,h-34,Math.PI*.25],[w-34,h-34,-Math.PI*.25]])for(const d of[-.42,0,.42])feather(x,y,a+d,d?.62:.72)}
+  if(S.look==="jaali"){c.fillStyle=L.a;c.fillRect(0,0,w,128);c.fillRect(0,h-64,w,64);const star=(x,y,r)=>{c.beginPath();for(let i=0;i<16;i++){const t=i*Math.PI/8-Math.PI/8,q=i%2?r:r*.58;c.lineTo(x+Math.cos(t)*q,y+Math.sin(t)*q)}c.closePath()};
+    c.lineWidth=2.5;for(let i=0;i<=20;i++)for(let j=0;j<2;j++){c.strokeStyle="#e8c877";star(i*62+(j?31:0),30+j*52,29);c.stroke()}for(let i=0;i<=20;i++){star(i*62,h-32,25);c.stroke()}
+    c.fillStyle=L.bg;for(let i=0;i<10;i++){const x=i*w/10,s=w/10;c.beginPath();c.moveTo(x,130);c.lineTo(x,112);c.quadraticCurveTo(x+s*.08,82,x+s/2,72);c.quadraticCurveTo(x+s*.92,82,x+s,112);c.lineTo(x+s,130);c.fill()}
+    c.strokeStyle=L.b;c.lineWidth=3;c.strokeRect(40,148,w-80,h-148-86)}
+  if(S.look==="raat"){let q=7;const r=()=>(q=q*16807%2147483647)/2147483647;for(let i=0;i<150;i++){const x=r()*w,y=r()*h,e=Math.min(x,w-x,y,h-y);if(e>90)continue;c.fillStyle=`rgba(255,240,205,${.35+r()*.6})`;c.beginPath();c.arc(x,y,1+r()*2.6,0,7);c.fill()}
+    c.fillStyle="#ffe6ae";c.beginPath();c.arc(w-150,126,52,0,7);c.fill();c.fillStyle=L.bg;c.beginPath();c.arc(w-172,112,46,0,7);c.fill();c.strokeStyle=L.b;c.lineWidth=3;c.strokeRect(36,36,w-72,h-72);c.lineWidth=1.2;c.strokeRect(46,46,w-92,h-92);
+    for(const x of[180,250]){const l=70+(x%4)*26;c.strokeStyle=L.b;c.lineWidth=2;c.beginPath();c.moveTo(x-90,46);c.lineTo(x-90,46+l);c.stroke();c.fillStyle="#ffb43a";c.beginPath();c.ellipse(x-90,64+l,13,18,0,0,7);c.fill();c.fillStyle="#fff2cf";c.beginPath();c.ellipse(x-90,66+l,5,9,0,0,7);c.fill()}}
   if(S.look==="saada"){c.fillStyle=L.a;c.fillRect(0,0,w,26);c.strokeStyle=L.b;c.lineWidth=2;c.strokeRect(46,66,w-92,h-112)}}
 function paint(c,k,dry){ // draws at size k, returns where the text ends
-  const L=LOOKS[S.look],w=1240,h=1754,g=LG.indexOf(S.lang),x0=120,x1=w-120;let y=S.look==="genda"?150:120;
+  const L=LOOKS[S.look],w=1240,h=1754,g=LG.indexOf(S.lang),x0=120,x1=w-120;let y=L.top||(S.look==="genda"?150:120);
   if(!dry)frame(c,L,w,h);
   const text=(t,x,y)=>{if(!dry)c.fillText(t,x,y)};
   c.textBaseline="alphabetic";c.textAlign="center";
@@ -152,7 +166,7 @@ function paint(c,k,dry){ // draws at size k, returns where the text ends
       c.fillStyle=L.a;ls.forEach((t,i)=>text(t,x0,y+(i+1)*41*k));c.fillStyle=L.ink;c.font=`400 ${31*k}px ${FONT}`;vs.forEach((t,i)=>text(t,lx,y+(i+1)*41*k));
       y+=Math.max(vs.length,ls.length)*41*k+8*k}}
   return y}
-function draw(){const c=$("page").getContext("2d");let k=1.18;while(k>.5&&paint(c,k,true)>1754-(S.look==="genda"?90:100))k-=.02;paint(c,k);$("ownl").hidden=S.bless!=="own";$("prow").hidden=!img}
+function draw(){const c=$("page").getContext("2d");let k=1.18;while(k>.5&&paint(c,k,true)>1754-(S.look==="genda"?90:S.look==="jaali"?112:S.look==="mor"?172:100))k-=.02;paint(c,k);$("ownl").hidden=S.bless!=="own";$("prow").hidden=!img}
 
 const blob=t=>new Promise(r=>$("page").toBlob(r,t,.92));
 async function pdf(){ // one A4 page holding the picture
@@ -180,6 +194,10 @@ $("form").onsubmit=e=>e.preventDefault();
 $("form").oninput=e=>{const i=e.target.id;if(i.startsWith("f_")){const k=i.slice(2),v=e.target.value;if(S.sample){S.v={[k]:v};S.sample=false;fill();$("msg").textContent="You started yours, so the sample details are gone."}else S.v[k]=v}else if(e.target.name==="look"){S.look=e.target.value;turn();const q=e.target.getBoundingClientRect();shower(26,q.left+q.width/2,q.top)}else if(i==="lang"){S.lang=e.target.value;turn()}else if(i==="bless")S.bless=e.target.value;else if(i==="own")S.own=e.target.value;draw()};
 $("photo").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{img=await createImageBitmap(f);$("msg").textContent=""}catch{img=null;$("msg").textContent="That file did not open as a photo. Try a JPG or PNG."}draw()};
 $("nophoto").onclick=()=>{img=null;$("photo").value="";draw()};
+/* The same details as plain words. Stars make bold on WhatsApp. */
+function words(){const g=LG.indexOf(S.lang),o=["*"+W.title[g]+"*"];const b=S.bless==="own"?S.own.trim():S.bless==="elders"?W.elders[g]:S.bless;if(b)o.unshift(b);for(const[s,f]of Object.entries(SEC)){const on=f.filter(q=>value(q));if(on.length)o.push("","*"+W[s][g]+"*",...on.map(q=>W[q][g]+": "+value(q)))}return o.join("\n")}
+$("words").onclick=async()=>{const m=$("msg");if(S.sample){m.textContent="This is still the sample person. Press Clear the sample first, then fill in yours.";return}if(!value("name")){m.textContent="Add a name first.";$("f_name").focus();return}
+  const t=words();try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement("textarea");a.value=t;a.style.cssText="position:fixed;opacity:0";document.body.append(a);a.select();const ok=document.execCommand("copy");a.remove();if(!ok){m.textContent="It did not copy here. Save the picture instead.";return}}m.textContent="Copied. Open WhatsApp and paste it.";shower(30)};
 $("png").onclick=()=>save("png");$("pdf").onclick=()=>save("pdf");
 
 /* The show: a marigold toran you can brush with your hand, petals, and a card that turns. None of it runs for people who ask for less movement. */

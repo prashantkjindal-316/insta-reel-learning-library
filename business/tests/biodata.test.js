@@ -25,4 +25,9 @@ const url='file://'+path.resolve(__dirname,'../tools/biodata.html'),shots=proces
   const edge=await q.evaluate(()=>{const c=document.getElementById('page'),x=c.getContext('2d'),d=x.getImageData(1160,300,20,1200).data;let n=0;for(let i=0;i<d.length;i+=4)if(d[i]<120&&d[i+1]<90)n++;return n});assert.equal(edge,0,'text near the right edge in '+lang);
   if(shots)fs.writeFileSync(`${shots}/bio-${lang}.png`,Buffer.from((await q.evaluate(()=>document.getElementById('page').toDataURL())).split(',')[1],'base64'))}
  for(const w of[360,390,720,1200])for(const d of[0,1]){const q=await page(w,820,d);assert.equal(await q.evaluate(()=>document.documentElement.scrollWidth-innerWidth),0,'sideways scroll at '+w);if(shots&&w===390)await q.screenshot({path:`${shots}/bio-390-${d}.png`})}
- assert.deepEqual(errs,[]);console.log('biodata: all checks passed');await b.close()})().catch(e=>{console.error(e);process.exit(1)});
+ assert.deepEqual(errs,[]);// every look paints something different, and the last line stays inside the page
+ {const p=await(await b.newContext({viewport:{width:1100,height:900}})).newPage();await p.addInitScript(()=>{window.__c='';Object.defineProperty(navigator,'clipboard',{value:{writeText:async t=>{window.__c=t}}})});await p.goto('file://'+path.resolve(__dirname,'../tools/biodata.html'));await p.waitForTimeout(400);
+ const seen=new Set();for(const k of['rani','genda','saada','mor','jaali','raat']){await p.locator('#look_'+k).check({force:true});seen.add(await p.evaluate(()=>document.querySelector('#page').toDataURL('image/png').length))}assert.equal(seen.size,6);
+ await p.click('#words');assert.match(await p.locator('#msg').innerText(),/sample/);assert.equal(await p.evaluate(()=>__c),'');
+ await p.click('#fresh');await p.fill('#f_name','Meena Rao');await p.fill('#f_edu','BCom');await p.selectOption('#lang','hi');await p.click('#words');const c=await p.evaluate(()=>__c);assert(c.includes('*विवाह बायोडाटा*')&&c.includes('नाम: Meena Rao')&&c.includes('शिक्षा: BCom')&&!c.includes('Kulkarni'),c)}
+ console.log('biodata: all checks passed');await b.close()})().catch(e=>{console.error(e);process.exit(1)});
