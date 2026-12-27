@@ -56,11 +56,24 @@ button{font:700 17px/1.1 Mukta,sans-serif;min-height:48px;padding:10px 18px;bord
 #looks{min-height:93px}#fields:empty{min-height:1750px}
 @media(min-width:900px){#fields:empty{min-height:900px}}
 .priv{border-top:1.5px solid var(--line);margin-top:30px;padding-top:6px}.priv summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline}.priv summary:focus-visible{outline:3px solid currentColor;outline-offset:2px}.priv p{max-width:68ch;margin-bottom:10px}
+@view-transition{navigation:auto}@keyframes vopen{from{clip-path:circle(0 at 50% 60%)}to{clip-path:circle(140% at 50% 60%)}}::view-transition-new(root){animation:vopen .75s cubic-bezier(.6,0,.2,1)}::view-transition-old(root){animation:none}
+.home{display:inline-flex;align-items:center;min-height:44px;padding:9px 15px;border-radius:10px;background:#16130d;color:#fff;font-weight:600;text-decoration:none;position:relative;z-index:3}.home:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.wall{position:relative;overflow:hidden;padding-top:112px;background:radial-gradient(circle at 78% 120%,#ff5c97 0,transparent 46%),var(--wall)}#toran{position:absolute;inset:0 0 auto;width:100%;height:170px;border-radius:0;box-shadow:none;background:none;max-height:none;margin:0;pointer-events:none}
+.wall .in{position:relative;z-index:1}.wall h1{line-height:.9;margin-top:14px}.wall h1 b{display:inline-block;font-size:clamp(76px,17vw,178px);line-height:.86;letter-spacing:-.02em;color:#ffc93c;text-shadow:0 .035em 0 #7a0c37,0 .07em 0 #7a0c37}.wall h1 span{font-size:clamp(24px,4vw,42px)}
+.stage{perspective:1300px;background:radial-gradient(circle at 50% 0,#ff7aa9,#b3134f 62%);border-radius:18px;padding:clamp(14px,3vw,30px);position:relative;overflow:hidden}.stage::before{content:"";position:absolute;inset:-60%;background:repeating-conic-gradient(#ffffff17 0 8deg,transparent 8deg 20deg);animation:spin 70s linear infinite}@keyframes spin{to{transform:rotate(1turn)}}
+#tilt{position:relative;transition:transform .35s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}#tilt::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:6px;background:radial-gradient(circle at var(--gx,20%) var(--gy,0%),#ffffff55,transparent 45%);mix-blend-mode:soft-light}
+#petals{position:fixed;inset:0;width:100%;height:100%;max-height:none;margin:0;background:none;box-shadow:none;pointer-events:none;z-index:20}
+@media(min-width:900px){.stage canvas{max-height:calc(100vh - 230px)}}
+.pick label{transition:transform .25s cubic-bezier(.2,1.6,.4,1)}.pick label:hover{transform:translateY(-4px)}.pick label:has(:checked){transform:scale(1.04)}button{transition:transform .15s}button:active{transform:scale(.96)}
+::file-selector-button{font:700 15px/1 Mukta,sans-serif;background:var(--hot);color:var(--onhot);border:0;border-radius:7px;padding:9px 13px;margin-right:11px;cursor:pointer}input[type=file]{padding:5px}
+#peek{display:none}@media(max-width:899px){#peek{display:block;position:fixed;right:14px;bottom:14px;z-index:9;background:var(--gold);color:#2b0a18;border:0;box-shadow:0 6px 20px #0007;transition:transform .3s}#peek.off{transform:translateY(90px);visibility:hidden}}
+@media(max-width:600px){.wall{padding-top:92px}#toran{height:140px}.wall h1 span{display:block}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}@view-transition{navigation:none}}
 [hidden]{display:none!important}
 </style>
 </head>
 <body>
-<header class="wall"><div class="in"><h1>Rishta biodata maker</h1><p>Fill what you want to share. Leave the rest empty and it won't show. Nothing is uploaded, it all stays on this phone.</p><button id="fresh" type="button">Clear the sample and start mine</button></div></header>
+<header class="wall"><canvas id="toran" aria-hidden="true"></canvas><div class="in"><a class="home" href="index.html">Back to the street</a><h1><b>Rishta</b> <span>biodata maker</span></h1><p>Fill what you want to share. Leave the rest empty and it won't show. Nothing is uploaded, it all stays on this phone.</p><button id="fresh" type="button">Clear the sample and start mine</button></div></header>
 <main><div class="in two">
   <form id="form" autocomplete="off">
     <fieldset><legend>Look and language</legend>
@@ -77,7 +90,7 @@ button{font:700 17px/1.1 Mukta,sans-serif;min-height:48px;padding:10px 18px;bord
     <div id="fields"></div>
   </form>
   <section class="see" aria-label="Your biodata">
-    <canvas id="page" width="1240" height="1754" role="img" aria-label="Preview of the biodata"></canvas>
+    <div class="stage"><div id="tilt"><canvas id="page" width="1240" height="1754" role="img" aria-label="Preview of the biodata"></canvas></div></div>
     <div class="row"><button class="go" id="png" type="button">Save picture for WhatsApp</button><button id="pdf" type="button">Save PDF</button></div>
     <p class="note" id="msg" role="status"></p>
     <p class="note">Send it only to people you know. Think twice before putting your full address or income on a page that gets forwarded.</p>
@@ -87,6 +100,8 @@ button{font:700 17px/1.1 Mukta,sans-serif;min-height:48px;padding:10px 18px;bord
   <p>It doesn't keep a copy either. Close the page and what you typed is gone. Only the picture or PDF you save stays, in your own downloads.</p>
   <p>Once you send that file to someone, they can forward it. If you type another person's details, ask them first.</p>
   <p>The place that hosts this page may note that a visit happened, like any website does. It never sees your biodata.</p></details></div></main>
+<button type="button" id="peek">See my page</button>
+<canvas id="petals" aria-hidden="true"></canvas>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -153,19 +168,36 @@ async function save(ext){const b=$("png"),d=$("pdf"),m=$("msg");if(S.sample){m.t
   b.disabled=d.disabled=true;m.textContent="Getting it ready.";
   try{await letters().catch(()=>{});draw();const f=ext==="pdf"?await pdf():await blob("image/png"),name="biodata."+ext;
     if(dl)await dl.save({filename:name,data:f});else if(window.claude)throw 0;else{const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4e3)}
-    m.textContent="Done. Look in your downloads."}
+    m.textContent="Done. Look in your downloads.";shower(90)}
   catch{m.textContent="It did not save here. You can press and hold the picture, or take a screenshot."}
   b.disabled=d.disabled=false}
 
 function fill(){for(const k of Object.values(SEC).flat())$("f_"+k).value=S.v[k]||"";$("lang").value=S.lang;$("bless").value=S.bless;$("own").value=S.own;$("look_"+S.look).checked=true;$("fresh").textContent=S.sample?"Clear the sample and start mine":"Clear everything"}
 let sure=0;
 $("fresh").onclick=()=>{if(!S.sample&&Date.now()-sure>4e3){sure=Date.now();$("fresh").textContent="Press again to clear everything";setTimeout(fill,4e3);return}
-  sure=0;S.v={};S.sample=false;img=null;$("photo").value="";$("msg").textContent="";fill();draw();$("f_name").focus()};
+  sure=0;S.v={};S.sample=false;img=null;$("photo").value="";$("msg").textContent="";fill();draw();shower(40);$("f_name").focus()};
 $("form").onsubmit=e=>e.preventDefault();
-$("form").oninput=e=>{const i=e.target.id;if(i.startsWith("f_")){const k=i.slice(2),v=e.target.value;if(S.sample){S.v={[k]:v};S.sample=false;fill();$("msg").textContent="You started yours, so the sample details are gone."}else S.v[k]=v}else if(e.target.name==="look")S.look=e.target.value;else if(i==="lang")S.lang=e.target.value;else if(i==="bless")S.bless=e.target.value;else if(i==="own")S.own=e.target.value;draw()};
+$("form").oninput=e=>{const i=e.target.id;if(i.startsWith("f_")){const k=i.slice(2),v=e.target.value;if(S.sample){S.v={[k]:v};S.sample=false;fill();$("msg").textContent="You started yours, so the sample details are gone."}else S.v[k]=v}else if(e.target.name==="look"){S.look=e.target.value;turn();const q=e.target.getBoundingClientRect();shower(26,q.left+q.width/2,q.top)}else if(i==="lang"){S.lang=e.target.value;turn()}else if(i==="bless")S.bless=e.target.value;else if(i==="own")S.own=e.target.value;draw()};
 $("photo").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{img=await createImageBitmap(f);$("msg").textContent=""}catch{img=null;$("msg").textContent="That file did not open as a photo. Try a JPG or PNG."}draw()};
 $("nophoto").onclick=()=>{img=null;$("photo").value="";draw()};
 $("png").onclick=()=>save("png");$("pdf").onclick=()=>save("pdf");
+
+/* The show: a marigold toran you can brush with your hand, petals, and a card that turns. None of it runs for people who ask for less movement. */
+const calm=matchMedia("(prefers-reduced-motion: reduce)");
+const dot=(c,x,y,r,a,b)=>{c.fillStyle=a;for(let i=0;i<9;i++){const t=i*.7;c.beginPath();c.arc(x+Math.cos(t)*r*.62,y+Math.sin(t)*r*.62,r*.46,0,7);c.fill()}c.fillStyle=b;c.beginPath();c.arc(x,y,r*.55,0,7);c.fill()};
+{const cv=$("toran"),c=cv.getContext("2d");let w=0,h=0,L=[],on=false,seen=true,last=0,px=null;
+ const size=()=>{const k=Math.min(devicePixelRatio||1,2);w=cv.clientWidth;h=cv.clientHeight;cv.width=w*k;cv.height=h*k;c.setTransform(k,0,0,k,0,0);const n=Math.max(7,Math.round(w/62));L=Array.from({length:n+1},(_,i)=>({x:i*w/n,a:0,v:0,n:i%2?3:i%4?5:7,p:i*1.3}));paint1(0)};
+ const paint1=t=>{c.clearRect(0,0,w,h);const R=w<600?8:10;for(let i=0;i<L.length-1;i++){const a=L[i],b=L[i+1];for(let j=0;j<=6;j++){const u=j/6;dot(c,a.x+(b.x-a.x)*u,4+Math.sin(u*Math.PI)*15,R*.9,j%2?"#ffc21a":"#ff7a1a",j%2?"#ff8f1a":"#ffc93c")}}
+  for(const s of L){let x=s.x,y=8,a=0;for(let j=0;j<s.n;j++){a+=s.a/Math.sqrt(s.n)*(1+j*.12);x+=Math.sin(a)*R*1.75;y+=Math.cos(a)*R*1.75;dot(c,x,y,R,j%2?"#ff7a1a":"#ffc21a",j%2?"#ffc93c":"#ff8f1a")}c.save();c.translate(x,y+R);c.rotate(-a);c.fillStyle="#3fae5a";for(const d of[-.55,0,.55]){c.save();c.rotate(d);c.beginPath();c.moveTo(0,0);c.quadraticCurveTo(-7,11,0,25);c.quadraticCurveTo(7,11,0,0);c.fill();c.restore()}c.restore()}};
+ const go=t=>{if(!seen||calm.matches||document.hidden){on=false;return}const d=Math.min(.033,(t-last)/1000||.016);last=t;for(const s of L){s.v+=(-s.a*17-s.v*1.5+Math.sin(t/1100+s.p)*.8)*d;s.a+=s.v*d}paint1(t);requestAnimationFrame(go)};
+ const run=()=>{if(!on&&seen&&!calm.matches){on=true;requestAnimationFrame(go)}};
+ new ResizeObserver(size).observe(cv);new IntersectionObserver(e=>{seen=e[0].isIntersecting;run()}).observe(cv);document.addEventListener("visibilitychange",run);
+ document.querySelector(".wall").addEventListener("pointermove",e=>{const x=e.clientX;if(px!=null)for(const s of L){const q=Math.abs(s.x-x);if(q<80)s.v+=Math.max(-1.5,Math.min(1.5,(x-px)*.05))*(1-q/80)}px=x},{passive:true})}
+let P=[],pon=false;
+function shower(n,x,y){if(calm.matches)return;const cv=$("petals"),k=Math.min(devicePixelRatio||1,2);if(!pon){cv.width=innerWidth*k;cv.height=innerHeight*k}for(let i=0;i<n;i++)P.push({x:x??Math.random()*innerWidth,y:y??-20-Math.random()*260,vx:(Math.random()-.5)*(x?300:60),vy:x?-120-Math.random()*220:60+Math.random()*90,r:5+Math.random()*7,a:Math.random()*7,s:(Math.random()-.5)*7,c:["#ffc21a","#ff7a1a","#ff4f8b","#ffd9e6"][i%4]});if(pon)return;pon=true;let l=performance.now();const c=cv.getContext("2d");const go=t=>{const d=Math.min(.033,(t-l)/1000);l=t;c.setTransform(k,0,0,k,0,0);c.clearRect(0,0,innerWidth,innerHeight);P=P.filter(p=>p.y<innerHeight+30);for(const p of P){p.vy+=(130-p.vy)*d*1.3;p.vx*=1-d;p.x+=(p.vx+Math.sin(t/400+p.a)*32)*d;p.y+=p.vy*d;p.a+=p.s*d;c.save();c.translate(p.x,p.y);c.rotate(p.a);c.scale(1,.45+.5*Math.abs(Math.sin(p.a*1.4)));c.fillStyle=p.c;c.beginPath();c.moveTo(0,-p.r);c.quadraticCurveTo(p.r*1.1,0,0,p.r);c.quadraticCurveTo(-p.r*1.1,0,0,-p.r);c.fill();c.restore()}if(P.length)requestAnimationFrame(go);else{pon=false;c.clearRect(0,0,innerWidth,innerHeight)}};requestAnimationFrame(go)}
+$("peek").onclick=()=>{document.querySelector(".see").scrollIntoView({behavior:calm.matches?"auto":"smooth"});$("png").focus({preventScroll:true})};new IntersectionObserver(e=>$("peek").classList.toggle("off",e[0].isIntersecting)).observe(document.querySelector(".see"));
+function turn(){const t=$("tilt");if(calm.matches||!t.animate)return;t.animate([{transform:"rotateY(-88deg) scale(.94)"},{transform:"rotateY(12deg)",offset:.7},{transform:"none"}],{duration:620,easing:"cubic-bezier(.2,.8,.2,1)"})}
+{const s=document.querySelector(".stage"),t=$("tilt");s.addEventListener("pointermove",e=>{if(calm.matches||e.pointerType!=="mouse")return;const b=s.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;t.style.transform=`rotateY(${x*13}deg) rotateX(${-y*9}deg)`;t.style.setProperty("--gx",x*100+50+"%");t.style.setProperty("--gy",y*100+50+"%")});s.addEventListener("pointerleave",()=>t.style.transform="")}
 
 function start(d){if(d&&d.v)S={...S,...d};fill();draw();
   letters().then(draw,()=>{})}

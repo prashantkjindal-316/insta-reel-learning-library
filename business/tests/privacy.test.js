@@ -1,15 +1,16 @@
 // The pages promise that nothing is sent away. This checks the promise. Run: node business/tests/privacy.test.js
 const {chromium}=require('playwright'),path=require('path'),assert=require('assert'),fs=require('fs'),http=require('http');
-const root=path.resolve(__dirname,'../tools'),TYPE={'.html':'text/html','.woff2':'font/woff2','.txt':'text/plain'};
+const root=path.resolve(__dirname,'../tools'),TYPE={'.html':'text/html','.woff2':'font/woff2','.js':'text/javascript','.txt':'text/plain'};
 (async()=>{
  const hits=[],srv=http.createServer((q,r)=>{hits.push(q.method+' '+q.url);const f=path.join(root,path.normalize(q.url.split('?')[0]));if(!f.startsWith(root)||!fs.existsSync(f)||fs.statSync(f).isDirectory()){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':TYPE[path.extname(f)]||'application/octet-stream'});r.end(fs.readFileSync(f))});
  await new Promise(r=>srv.listen(0,'127.0.0.1',r));const at='http://127.0.0.1:'+srv.address().port+'/',b=await chromium.launch();
- for(const n of['biodata','formphoto','practice'])for(const base of['file://'+root+'/',at]){
+ for(const n of['index','jobs','biodata','formphoto','practice'])for(const base of['file://'+root+'/',at]){
   const p=await(await b.newContext()).newPage(),out=[],errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('request',r=>{const u=r.url();if(!u.startsWith(base)&&!/^(data|blob):/.test(u))out.push(u)});
   await p.goto(base+n+'.html');await p.evaluate(()=>document.fonts.load('400 20px Mukta','Aनाम').then(()=>document.fonts.ready));await p.waitForTimeout(300);
   assert.deepEqual(out,[],n+' called outside');assert.deepEqual(errs,[]);
   // our own copies of the letters really load
   assert(await p.evaluate(()=>[...document.fonts].some(f=>f.family.replace(/"/g,'')==='Mukta'&&f.status==='loaded')),n+' letters did not load from '+base);
+  if(n==='index'||n==='jobs'){const got=await p.evaluate(u=>fetch(u+'leak-fetch',{method:'POST',body:'x',mode:'no-cors'}).then(()=>'sent',()=>'stopped'),at);assert.equal(got,'stopped');continue}
   // the note is there and opens
   await p.click('#priv summary');assert((await p.locator('#priv').innerText()).length>300);
   if(n==='practice')continue; // that one says openly that it sends your words to Claude

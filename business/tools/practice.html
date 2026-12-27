@@ -84,12 +84,29 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weig
 .people:empty{min-height:257px}.call{min-height:560px}#face{width:52px;height:52px;flex:none}
 @media(max-width:480px){.tabs{flex-wrap:nowrap}.tabs button{padding:10px 12px}}
 .priv{border-top:1.5px solid var(--line);margin-top:30px;padding-top:6px}.priv summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline}.priv summary:focus-visible{outline:3px solid currentColor;outline-offset:2px}.priv p{max-width:68ch;margin-bottom:10px}
+@view-transition{navigation:auto}@keyframes vopen{from{clip-path:circle(0 at 50% 60%)}to{clip-path:circle(140% at 50% 60%)}}::view-transition-new(root){animation:vopen .75s cubic-bezier(.6,0,.2,1)}::view-transition-old(root){animation:none}
+.home{display:inline-flex;align-items:center;min-height:44px;padding:9px 15px;border-radius:10px;background:#16130d;color:#fff;font-weight:600;text-decoration:none;position:relative;z-index:3}.home:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.wall{position:relative;overflow:hidden}.wall .in{position:relative;z-index:1}.rays{position:absolute;left:70%;top:20%;width:180vmax;height:180vmax;margin:-90vmax;background:repeating-conic-gradient(light-dark(#ffb800,#7f151c) 0 7deg,transparent 7deg 15deg);animation:spin 90s linear infinite}@keyframes spin{to{transform:rotate(1turn)}}
+.top{margin-top:14px}.wall h1{font-size:clamp(68px,15vw,172px);line-height:.8;letter-spacing:-.02em;color:light-dark(#b8141a,#ffcf1a);text-shadow:.018em .03em 0 light-dark(#fff,#1d0a0a),.03em .055em 0 light-dark(#1d1208,#1d0a0a)}
+.people label{flex-basis:186px;transition:transform .3s cubic-bezier(.2,1.7,.4,1);padding:14px;border-radius:18px}.people svg{width:96px;height:96px}.people label:hover{transform:translateY(-6px) rotate(-1.5deg)}.people label:has(:checked){transform:translateY(-4px)}.people{padding-top:12px;margin-right:calc(-1*max(5vw,16px));scrollbar-width:thin}.people:empty{min-height:312px}
+.who{position:relative;overflow:hidden;padding:20px 20px 16px;background:light-dark(#ffcf1a,#6d1016);min-height:172px;border-bottom:0;gap:20px}.who p{font-size:16px;color:light-dark(#3b2a12,#ffe6c0)}.who h2{font-size:42px}.who::before{content:"";position:absolute;left:86px;top:50%;width:1500px;height:1500px;margin:-750px;background:repeating-conic-gradient(light-dark(#ffb800,#861a20) 0 9deg,transparent 9deg 20deg);animation:spin 60s linear infinite}.who>*{position:relative}
+#face{width:132px;height:132px;border-radius:50%;box-shadow:0 0 0 5px light-dark(#1d1208,#ffcf1a)}.who #face svg{width:132px;height:132px;display:block}
+.ey{transform-origin:32px 31px;animation:blink 4.6s infinite}@keyframes blink{0%,94%,100%{transform:none}97%{transform:scaleY(.08)}}.fc .ta{opacity:0;transform-origin:32px 41.5px}
+.talk .ta{animation:talk .26s calc(var(--n)*1) alternate both}.talk .mo{animation:hush calc(var(--n)*.26s) both}@keyframes talk{from{opacity:1;transform:scaleY(.25)}to{opacity:1;transform:scaleY(1.3)}}@keyframes hush{0%,99%{opacity:0}100%{opacity:1}}.talk #face{animation:ring .78s calc(var(--n)/3)}@keyframes ring{0%{outline:0 solid #b8141acc;outline-offset:5px}100%{outline:0 solid transparent;outline-offset:30px;outline-width:9px}}
+.think #face svg{animation:nod 1.2s ease-in-out infinite alternate}@keyframes nod{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+#log .pop{animation:pop .4s cubic-bezier(.2,1.5,.4,1) both}#log .them.pop{transform-origin:0 100%}#log .me.pop{transform-origin:100% 100%}@keyframes pop{from{transform:scale(.4) translateY(14px);opacity:0}}
+.mark{align-items:center}.mark b{font-size:132px;line-height:.86;display:inline-block;overflow:hidden;white-space:nowrap}.mark b span{display:inline-block}.reveal .mark b span{animation:roll .7s cubic-bezier(.2,1.3,.4,1) calc(var(--i)*130ms) both}@keyframes roll{from{transform:translateY(105%)}}.mood svg{width:92px;height:92px;display:block}.reveal .mood{animation:pop .5s .35s both}.mark{flex-wrap:wrap}.mark>div{flex:1 1 170px}
+.bar i{height:13px;border-radius:7px}.bar i::after{border-radius:7px;transform-origin:0 0}.reveal .bar i::after{animation:grow .8s .25s cubic-bezier(.2,.9,.2,1) both}@keyframes grow{from{transform:scaleX(0)}}
+button{transition:transform .15s}button:active{transform:scale(.96)}.home{margin-bottom:4px}
+@media(max-width:480px){.people label{flex-basis:164px}.who h2{font-size:34px}#face,.who #face svg{width:104px;height:104px}.mark b{font-size:112px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}@view-transition{navigation:none}}
 [hidden]{display:none!important}
 @media(max-width:480px){.row .go{flex:1}.people label{flex-basis:150px}}
 </style>
 </head>
 <body>
-<header class="band wall"><div class="in">
+<header class="band wall"><i class="rays" aria-hidden="true"></i><div class="in">
+  <a class="home" href="index.html">Back to the street</a>
   <div class="top"><h1>Bolke Dekho</h1><p>Say it here once before you say it for real. Pick who you will face. An AI plays them, and an AI marks you.</p></div>
   <div class="tabs" role="group" aria-label="What to practise"><button type="button" id="m_job" aria-pressed="true">Job interview</button><button type="button" id="m_sell" aria-pressed="false">Admission sales call</button></div>
   <fieldset class="people" id="people" aria-label="Who you will face"></fieldset>
@@ -239,7 +256,7 @@ const now=()=>kindOf(S.call.scene);
 const by=i=>CALLERS.find(c=>c.id===i)||CALLERS[0];
 
 /* Faces are drawn from a few flat shapes. */
-function face(f){return `<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#ffe9a3"/>${f.long?`<path d="M14 58V28a18 18 0 0 1 36 0v30z" fill="${f.hair}"/>`:""}${f.scarf?`<path d="M11 64V30a21 21 0 0 1 42 0v34z" fill="${f.hair}"/>`:""}<path d="M10 64c0-13 10-17 22-17s22 4 22 17z" fill="${f.wear}"/><rect x="26" y="40" width="12" height="12" rx="6" fill="${f.skin}"/><ellipse cx="32" cy="31" rx="13" ry="15" fill="${f.skin}"/>${f.beard?`<path d="M19 32c0 12 5 17 13 17s13-5 13-17c-2 6-6 6-13 6s-11 0-13-6z" fill="${f.hair}"/>`:""}${f.scarf?`<path d="M18 28c2-11 26-11 28 0 2-16-6-17-14-17s-16 1-14 17z" fill="${f.hair}"/>`:f.spike?`<path d="M18 27l-1-11 7 3 4-7 5 6 7-4 1 6 6 1-2 9c-7-7-19-7-27-3z" fill="${f.hair}"/>`:`<path d="M18 29c-2-13 6-17 14-17s16 4 14 17c-3-8-7-10-14-10s-11 2-14 10z" fill="${f.hair}"/>`}<circle cx="27" cy="31" r="1.7" fill="#1d1208"/><circle cx="37" cy="31" r="1.7" fill="#1d1208"/>${f.glasses?`<g fill="none" stroke="#1d1208" stroke-width="1.5"><circle cx="27" cy="31" r="4.4"/><circle cx="37" cy="31" r="4.4"/></g>`:""}${f.bindi?`<circle cx="32" cy="24" r="1.7" fill="#b8141a"/>`:""}${f.tache?`<path d="M25 38c3-3 5-2 7 0 2-2 4-3 7 0-3 1-11 1-14 0z" fill="${f.hair}"/>`:`<path d="M28 39.500q4 3 8 0" fill="none" stroke="#1d1208" stroke-width="1.6" stroke-linecap="round"/>`}</svg>`}
+function face(f,mood){return `<svg class="fc" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#ffe9a3"/>${f.long?`<path d="M14 58V28a18 18 0 0 1 36 0v30z" fill="${f.hair}"/>`:""}${f.scarf?`<path d="M11 64V30a21 21 0 0 1 42 0v34z" fill="${f.hair}"/>`:""}<path d="M10 64c0-13 10-17 22-17s22 4 22 17z" fill="${f.wear}"/><rect x="26" y="40" width="12" height="12" rx="6" fill="${f.skin}"/><ellipse cx="32" cy="31" rx="13" ry="15" fill="${f.skin}"/>${f.beard?`<path d="M19 32c0 12 5 17 13 17s13-5 13-17c-2 6-6 6-13 6s-11 0-13-6z" fill="${f.hair}"/>`:""}${f.scarf?`<path d="M18 28c2-11 26-11 28 0 2-16-6-17-14-17s-16 1-14 17z" fill="${f.hair}"/>`:f.spike?`<path d="M18 27l-1-11 7 3 4-7 5 6 7-4 1 6 6 1-2 9c-7-7-19-7-27-3z" fill="${f.hair}"/>`:`<path d="M18 29c-2-13 6-17 14-17s16 4 14 17c-3-8-7-10-14-10s-11 2-14 10z" fill="${f.hair}"/>`}<g class="ey"><circle cx="27" cy="31" r="1.9" fill="#1d1208"/><circle cx="37" cy="31" r="1.9" fill="#1d1208"/></g>${f.glasses?`<g fill="none" stroke="#1d1208" stroke-width="1.5"><circle cx="27" cy="31" r="4.4"/><circle cx="37" cy="31" r="4.4"/></g>`:""}${f.bindi?`<circle cx="32" cy="24" r="1.7" fill="#b8141a"/>`:""}${f.tache?`<path d="M25 38c3-3 5-2 7 0 2-2 4-3 7 0-3 1-11 1-14 0z" fill="${f.hair}"/>`:""}<path class="mo" d="${mood==="up"?"M26 40.500q6 6 12 0q-6 2-12 0z":mood==="down"?"M28 42.500q4-3 8 0":f.tache?"M29 42q3 2 6 0":"M28 39.500q4 3 8 0"}" fill="${mood==="up"?"#fff":"none"}" stroke="#1d1208" stroke-width="1.5" stroke-linecap="round"/><ellipse class="ta" cx="32" cy="41.500" rx="3.4" ry="2.700" fill="#5a1414"/></svg>`}
 
 const offerText=k=>KINDS[k].fields.map(([i,n])=>n+": "+(S.offer[i]||"not given")).join("\n");
 const rules=c=>{const k=KINDS[kindOf(c.scene)];return `You are playing one person in a practice ${k.word} so that a real person in India can rehearse. The ${k.me}'s lines are the user turns.
@@ -300,11 +317,13 @@ const why=e=>WHY[e&&e.code]||"That did not go through. Your words are safe. Try 
 const noClaude="Claude can't be reached from this copy of the page, so the live practice won't run here. Copy the practice prompt below and paste it into any Claude chat.";
 
 const mine=()=>S.turns.filter(t=>t.r==="me").length;
+let heard=0,showed=null;
 function draw(){
   const c=by(S.call.scene),last=S.turns[S.turns.length-1];
-  $("face").innerHTML=face(c.f);$("name").textContent=c.name;$("about").textContent=c.about;
+  const fresh=S.turns.length>heard&&last&&last.r==="them",grew=S.turns.length>heard;heard=S.turns.length;if($("face").dataset.w!==c.id){$("face").dataset.w=c.id;$("face").innerHTML=face(c.f)}if(fresh&&!S.sample){const st=document.querySelector(".who");st.classList.remove("talk");void st.offsetWidth;st.style.setProperty("--n",Math.min(26,Math.max(4,Math.round(last.t.length/9))));st.classList.add("talk")}document.querySelector(".who").classList.toggle("think",busy==="reply"||busy==="score");$("name").textContent=c.name;$("about").textContent=c.about;
   const log=$("log");log.replaceChildren(...S.turns.map(t=>{const li=el("li",t.r,t.t);if(t.r==="them"&&voice){const b=el("button","hear","Hear it");b.type="button";b.onclick=()=>voice.speak(t.t).catch(()=>{});li.append(b)}return li}));
   if(busy==="reply")log.append(el("li","them wait",c.name+" is thinking..."));
+  if(grew&&!S.sample&&log.lastElementChild)log.lastElementChild.classList.add("pop");
   log.scrollTop=S.sample?0:log.scrollHeight;
   $("info").textContent=S.sample?"This is a sample, written by hand, so you can see how it works. Press Start to try your own.":S.ended?"This one is over.":S.care?"The practice has stopped and nothing will be marked. You can keep typing. In India, Tele MANAS on 14416 is free, day and night. In an emergency call 112.":busy==="score"?"Marking you. This can take up to a minute.":busy==="hint"?"Finding you a nudge.":"";
   const off=S.sample||S.ended,wait=!off&&last&&last.r==="me";
@@ -318,7 +337,7 @@ function drawCard(){
   const box=$("card"),r=S.score,sk=KINDS[now()].skills;box.replaceChildren();
   if(!r){box.append(el("h2","", "Your scorecard"));const p=el("p","note","Talk to "+by(S.call.scene).name+" first, then press End and score me. You need at least two answers.");p.style.marginTop="8px";box.append(p);
     const u=el("div");u.style.marginTop="14px";for(const[,n]of sk)u.append(bar(n,null));box.append(u);return}
-  const total=2*sk.reduce((a,[k])=>a+r.s[k],0),m=el("div","mark");m.append(el("b","",total));
+  const total=2*sk.reduce((a,[k])=>a+r.s[k],0),m=el("div","mark");const big=el("b","");[...String(total)].forEach((d,i)=>{const q=el("span","",d);q.style.setProperty("--i",i);big.append(q)});m.append(big);const sm=el("span","mood");sm.innerHTML=face(by(S.call.scene).f,total>=70?"up":total<45?"down":"");m.append(sm);box.classList.toggle("reveal",showed!==r);showed=r;
   const w=el("div");w.append(el("h2","",S.sample?"Sample scorecard":"Your scorecard"),el("p","note",S.sample?"out of 100, written by hand":"out of 100, marked by an AI. Useful, not final."));m.append(w);box.append(m,el("p","",r.sum));
   const bars=el("div");bars.style.marginTop="12px";for(const[k,n]of sk)bars.append(bar(n,r.s[k]));box.append(bars);
   const sec=(h,...k)=>{const s=el("section");s.append(el("h3","",h),...k);box.append(s)};
@@ -373,7 +392,7 @@ const score=()=>work("score",async signal=>{const r=clean(await ask.json(scoreAs
 function say(){const t=$("box").value.trim(),last=S.turns[S.turns.length-1];if(!t||busy||S.ended||last.r==="me")return;
   if(!ask){work("reply");return}
   hush();S.turns.push({r:"me",t});$("box").value=S.draft="";reply()}
-function begin(){run++;ctl?.abort();busy=null;hush();voice?.stop?.();
+function begin(){heard=0;run++;ctl?.abort();busy=null;hush();voice?.stop?.();
   S.call={scene:S.scene,lang:S.lang,mood:S.mood};S.turns=[{r:"them",t:by(S.scene).open[S.lang]}];S.sample=S.ended=S.care=false;S.score=S.odd=null;S.draft=$("box").value="";
   $("err").textContent=ready&&!ask?noClaude:"";draw();$("box").focus({preventScroll:innerWidth>=940})}
 async function hush(){if(listening)try{await mic.stop()}catch{}}
