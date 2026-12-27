@@ -20,7 +20,7 @@ const wav=(()=>{const n=8000,b=Buffer.alloc(44+n*2);b.write('RIFF',0);b.writeUIn
   const pr=await p.evaluate(async()=>{window.print=()=>{};document.querySelector('[data-do=print]').click();await new Promise(r=>setTimeout(r,700));const g=[...document.querySelectorAll('#printbook .pb .tx')].map(e=>e.textContent).join(' ');document.querySelector('#printbook').style.cssText='display:block';const over=[...document.querySelectorAll('#printbook .pb')].filter(e=>e.scrollHeight>e.clientHeight+2).length,n=document.querySelectorAll('#printbook .pg').length;document.querySelector('#printbook').style.cssText='';return{g,over,n}});
   assert(pr.g.replace(/\s+/g,'')===evil.replace(/\s+/g,''),'words are missing from the book');assert.equal(pr.over,0,'words fall off a page');assert.equal(pr.n%2,0);
   const pdf=await p.pdf({preferCSSPageSize:true,printBackground:true}),cnt=(pdf.toString('latin1').match(/\/Type\s*\/Page\b/g)||[]).length;assert.equal(cnt,pr.n,'the PDF has '+cnt+' pages, not '+pr.n);
-  await p.fill('#by','Asked by <i>Riya</i>');await p.waitForTimeout(700);const[f,name]=await save(p);assert.equal(name,'Maa ki Kahani.html');
+  await p.fill('#by','Asked by <i>Riya</i>');await p.waitForTimeout(700);const[f,name]=await save(p);assert.equal(name,'Maa story.html');
   // it is still here after a reload
   await p.reload();await p.waitForFunction(()=>/माँ की कहानी/.test(document.title)||document.querySelector('#rack .y'));await go(p,'#q-radio-3');await p.waitForFunction(()=>document.querySelector('#txt').value.length>100);assert(await p.inputValue('#txt')===evil,'the text changed');
   // the file opens by itself, with no code running, and the voices play

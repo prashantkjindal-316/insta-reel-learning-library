@@ -1,4 +1,4 @@
-# Launch record: Phone Uthao
+# Launch record: Pick Up
 
 Test version, 27 December 2026. File: `business/tools/phone.html`. No login, no payment, no server. It is our small take on Hyperbound.
 
@@ -12,13 +12,13 @@ Test version, 27 December 2026. File: `business/tools/phone.html`. No login, no 
 |---|---|---|
 | 1. Problem | Open | No conversations yet. Needs five people who run or train a small sales team |
 | 2. Business | Open | Awarathon and Trovex sell to big Indian companies. Nobody has been asked to pay us |
-| 3. Scope | Done, except the name check | One web search found no brand called Phone Uthao. Trademarks and web addresses not checked |
+| 3. Scope | Done, except the name check | The name changed to Pick Up on 27 December and that one is not checked. Trademarks and web addresses not checked |
 | 4. Build | Works in our tests, not with strangers | `tests/phone.test.js`: every customer won and lost in both languages, the mic, the team link, the bills, nasty links |
 | 5. Ready | Part done | Privacy note is on the page. No outside requests. No real phone has been tried |
 | 6. Launch | Not started | |
 | 7. Learn | Not started | |
 
-**Say this honestly to a buyer.** The customer has fixed lines. You mark yourself by picking the closest one. The version with an AI customer is Bolke Dekho, and it needs a paid key before the public can use it. A bill can be faked by anyone who tries.
+**Say this honestly to a buyer.** The customer has fixed lines. You mark yourself by picking the closest one. The version with an AI customer is Say It First, and it needs a paid key before the public can use it. A bill can be faked by anyone who tries.
 
 **Main risk.** It feels like a quiz after the third call. If a team does not come back in the second week, that is why.
 

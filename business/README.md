@@ -2,19 +2,39 @@
 
 Start here. This is for Prashant, and for any Claude he opens this repo with.
 
+## How to open these, and carry on from another account
+
+Everything is in this repo on GitHub, not in one Claude account. If that account runs out, nothing here is lost.
+
+Until pull request 4 is merged, the newest work is on the branch `claude/business-gate-work`. After the merge it is on `main`.
+
+**To use the tools.** Open the branch on GitHub, press Code, then Download ZIP. Unzip it and open `business/tools/index.html`. Keep the folder together.
+
+**To carry on with a new Claude account.** Connect the same GitHub account to it, start a Claude Code session on this repo, and paste this.
+
+```text
+Use the branch claude/business-gate-work. Read CLAUDE.md, then business/README.md, then the files in business/launch-records. Tell me in ten lines where each tool stands and what is left. Then carry on with the "What is left" part of business/README.md. English first on every page, Hindi only as a switch.
+```
+
+**What does not come along.** The chat itself, and anything not pushed yet. Stories, bills and drafts you save inside a tool stay in the browser where you made them.
+
+## What is left
+
+Finish the rendered film for the trunk and the phone, and the full size pictures for the front wall. The scripts are in `tools/src/film`. Add the Hindi switch to the other pages. Have fresh eyes check every page again. After that, the next build is a morning letter for one city, like 6AM City.
+
 ## What happened
 
-On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already popular, big volume and a simple process carried more than half the weight, because those are what Prashant asked for. Then we built test versions of the top four. After that we took two US startups from the list and built small Indian versions. All six sit on one wall, `tools/index.html`, called Kaam Ki Gali. You walk along an old blue lane at dusk, and a lamp comes on over each tool. Nobody outside has used any of it yet.
+On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already popular, big volume and a simple process carried more than half the weight, because those are what Prashant asked for. Then we built test versions of the top four. After that we took two US startups from the list and built small Indian versions. All six sit on one wall, `tools/index.html`, called The Tool Lane. You walk along an old blue lane at dusk, and a lamp comes on over each tool. Nobody outside has used any of it yet.
 
 | Rank | Idea | Score | Where it stands |
 |---|---|---|---|
-| 1 | Marriage biodata maker | 82.4 | Test version works: `tools/biodata.html` |
-| 2 | Signature and photo for exam forms | 81.2 | Test version works: `tools/formphoto.html` |
-| 3 | Interview practice in Hindi and English | 78.2 | Test version works: `tools/practice.html` |
-| 4 | Jobs straight from company sites | 77.6 | Test version works: `tools/jobs.html`, 747 real jobs from 35 companies |
+| 1 | Biodata, a marriage biodata maker | 82.4 | Test version works: `tools/biodata.html` |
+| 2 | Right Size, signature and photo for exam forms | 81.2 | Test version works: `tools/formphoto.html` |
+| 3 | Say It First, interview practice in English and Hindi | 78.2 | Test version works: `tools/practice.html` |
+| 4 | Job Junction, jobs straight from company sites | 77.6 | Test version works: `tools/jobs.html`, 747 real jobs from 35 companies |
 | 5 | Short videos in Hindi | 76.8 | Three scripts written |
-| 16 | Sales practice for small teams, like Hyperbound | 66.2 | Test version works: `tools/phone.html` |
-| US list | A parent's stories made into a book, like Storyworth | 64.4 | Test version works: `tools/kahani.html` |
+| 16 | Pick Up, sales practice for small teams, like Hyperbound | 66.2 | Test version works: `tools/phone.html` |
+| US list | And Then What, a parent's stories made into a book, like Storyworth | 64.4 | Test version works: `tools/kahani.html` |
 
 ## What is where
 

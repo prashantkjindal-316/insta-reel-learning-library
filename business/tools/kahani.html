@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Phir Kya Hua</title>
+<title>And Then What?</title>
 <meta name="claude:search" content="Keep a parent's or grandparent's life stories in their own voice and turn them into a book. An old painted Indian tin trunk opens in 3D and eight things float out, each with five questions in Hindi, Hinglish or English. Record on a cassette, add a WhatsApp voice note, or type. The book turns page by page and prints. An Indian take on Storyworth.">
 <meta name="description" content="Forty questions for your parents, in Hindi, Hinglish or English. Keep the answers in their own voice, and turn them into a book.">
 <meta name="theme-color" content="#24443a">
@@ -120,9 +120,9 @@ fieldset{border:0;margin:0;padding:0}legend{padding:0;margin-bottom:6px}#room le
 <body>
 <main id="home">
 <section id="room" aria-label="The trunk">
-<div id="push"><div id="stage"><canvas id="sandook" role="img" aria-label="An old blue tin trunk on a red floor, in the afternoon sun."></canvas><svg class="nm a" viewBox="0 0 1000 330" preserveAspectRatio="none" aria-hidden="true"><text x="500" y="170">फिर क्या हुआ?</text></svg></div><div id="spot"></div></div>
+<div id="push"><div id="stage"><canvas id="sandook" role="img" aria-label="An old blue tin trunk on a red floor, in the afternoon sun."></canvas><svg class="nm a" viewBox="0 0 1000 330" preserveAspectRatio="none" aria-hidden="true"><text x="500" y="170">And then what?</text></svg></div><div id="spot"></div></div>
 <a class="home" href="index.html">All tools</a>
-<div id="ask0"><h1><bdi lang="hi">फिर क्या हुआ?</bdi><span class="vh">Phir Kya Hua</span></h1>
+<div id="ask0"><h1>And then what?</h1>
 <p>Your parents and grandparents have stories you have never asked about. Ask, keep the answers in their own voice, and turn them into a book. Free, no sign up. The stories stay on your phone.</p>
 <div class="pickers"><fieldset id="who"><legend>Whose trunk is this?</legend><div class="chips"></div><input type="text" id="other" maxlength="24" aria-label="Their name, or what you call them" placeholder="What do you call them?" hidden></fieldset>
 <fieldset id="lang"><legend>Ask the questions in</legend><div class="chips"></div></fieldset></div>
@@ -162,7 +162,7 @@ fieldset{border:0;margin:0;padding:0}legend{padding:0;margin-bottom:6px}#room le
 const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],K=window.KAHANI,still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const mmss=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")},wait=ms=>new Promise(r=>setTimeout(r,ms));
-const REL={maa:["माँ","Maa"],papa:["पापा","Papa"],dadi:["दादी","Dadi"],dada:["दादा जी","Dada ji"],nani:["नानी","Nani"],nana:["नाना जी","Nana ji"]},LANG={hi:"हिंदी",hl:"Hinglish",en:"English"},LI={hi:0,hl:1,en:2};
+const REL={maa:["माँ","Maa"],papa:["पापा","Papa"],dadi:["दादी","Dadi"],dada:["दादा जी","Dada ji"],nani:["नानी","Nani"],nana:["नाना जी","Nana ji"]},LANG={en:"English",hl:"Hinglish",hi:"हिंदी"},LI={hi:0,hl:1,en:2};
 const CLOTH={maroon:"#7c1033",neel:"#17407f",hara:"#14523f",kala:"#26211d"};
 const ART={bachpan:'<path d="M50 8 84 44 50 80 16 44zM50 8v72M16 44q34-14 68 0M50 80q8 5 0 9t0 9"/>',ghar:'<path d="M34 34h32l8 34H26zM30 68h40v14H30zM38 34v-8h24v8M34 26a16 16 0 0 1 32 0M50 42q9 11 0 20-9-9 0-20"/>',school:'<path d="M12 18h76v60H12zM19 25h62v46H19zM32 58l8-22 8 22M35 51h10M58 40h14M65 40v20"/>',radio:'<path d="M10 34h80v48H10zM52 42h30v14H52zM60 42v14M58 34 78 8M18 44h26M18 52h26M18 60h26M18 68h26M60 69a5 5 0 1 0 .1 0M76 69a5 5 0 1 0 .1 0"/>',kaam:'<path d="M26 30h48v18H26zM26 48h48v18H26zM26 66h48v18H26zM26 30q24-14 48 0M22 26v60M78 26v60M22 26q6-14 28-14t28 14"/>',shaadi:'<path d="M38 24a26 26 0 1 0 .1 0M50 24a26 26 0 1 1-.1 0M62 24a26 26 0 1 0 .1 0"/>',hum:'<path d="M50 10a22 22 0 1 0 .1 0M28 32h44M50 54v24M50 78a7 7 0 1 0 .1 0M40 22v.1M50 20v.1M60 22v.1"/>',seekh:'<path d="M10 24h80v54H10zM10 24l40 32 40-32M10 78l28-32M90 78 62 46"/>',own:'<path d="M20 12h44l16 16v60H20zM64 12v16h16M42 44q0-10 9-10t9 9q0 7-9 11v6M51 70v.1"/>'};
 
@@ -191,11 +191,11 @@ const short=(t,n=36)=>{const a=[...t];return a.length>n?a.slice(0,n-1).join("").
 const reel=(el,f)=>{const l=el&&el.querySelector(".tl"),r=el&&el.querySelector(".tr");if(l){l.setAttribute("r",38-20*f);r.setAttribute("r",18+20*f)}};
 
 /* ---------- the front ---------- */
-const D={who:"",name:"",lang:"hi"};
+const D={who:"",name:"",lang:"en"};
 $("#who .chips").innerHTML=Object.entries(REL).map(([k,v])=>`<label><input type="radio" name="who" value="${k}"><span>${v[1]}</span></label>`).join("")+'<label><input type="radio" name="who" value="other"><span>Someone else</span></label>';
-$("#lang .chips").innerHTML=Object.entries(LANG).map(([k,v])=>`<label><input type="radio" name="lang" value="${k}"${k==="hi"?" checked":""}><span${k==="hi"?' lang="hi"':""}>${v}</span></label>`).join("");
+$("#lang .chips").innerHTML=Object.entries(LANG).map(([k,v])=>`<label><input type="radio" name="lang" value="${k}"${k==="en"?" checked":""}><span${k==="hi"?' lang="hi"':""}>${v}</span></label>`).join("");
 const G=()=>window.Sandook;
-function paint(){const t=trunkOf(B||{who:D.who||"none",name:D.name,lang:D.lang});G()&&G().paint(t||"फिर क्या हुआ?");$("#open").textContent=B&&count()?`Open ${uiName()}’s trunk again`:nameIn({...D},"en")?`Open ${nameIn({...D},"en")}’s trunk`:"Open the trunk"}
+function paint(){const t=trunkOf(B||{who:D.who||"none",name:D.name,lang:D.lang});G()&&G().paint(t||"And then what?");$("#open").textContent=B&&count()?`Open ${uiName()}’s trunk again`:nameIn({...D},"en")?`Open ${nameIn({...D},"en")}’s trunk`:"Open the trunk"}
 function pickWho(){D.who=($("#who input:checked")||{}).value||"";D.lang=$("#lang input:checked").value;const o=D.who==="other";$("#other").hidden=!o;D.name=o?$("#other").value.trim():"";$("#err0").hidden=true;
  // go back to their trunk if there is one. Never rename a trunk that already has stories in it
  const same=b=>b&&b.who===D.who&&(D.who!=="other"||b.name===D.name);if(D.who&&!same(B)){const old=Object.values(ST.books).find(same);if(old){B=old;D.lang=B.lang;$(`#lang input[value="${B.lang}"]`).checked=true}else if(B&&(count(B)||B.own.length)){if(D.who!=="other"||D.name)B=null}else if(B&&(D.who!=="other"||D.name)){B.who=D.who;B.name=D.name}}
@@ -228,7 +228,7 @@ async function route(){stopPlay();$("#toast").classList.remove("on");await flush
  const was=at,swap=async()=>{at=nx;if(nx.v==="one"){if(was.c!==nx.c){const u=G()?G().portrait(nx.c):"";$("#one").style.setProperty("--im",u?`url(${u})`:"none")}show("one");await one()}else if(nx.v==="book"){show("book");bookView()}else{show("home");shelf();paint();if(document.body.classList.contains("opened")&&G())G().back();demoFit()}};
  if(document.startViewTransition&&!still&&was.v!==nx.v)try{await document.startViewTransition(swap).updateCallbackDone}catch{await swap()}else await swap();
  if(nx.v!=="home"){scrollTo(0,0);const h=nx.v==="one"?$("#q"):$("#bt");h.focus({preventScroll:true})}else if(was.v!=="home"){scrollTo(0,document.body.classList.contains("opened")&&!document.body.classList.contains("flat")?0:$("#shelf").offsetTop-10)}
- document.title=nx.v==="one"?short(qText(chap(nx.c),nx.i,B.lang),50)+" | Phir Kya Hua":nx.v==="book"?titleOf(B)+" | Phir Kya Hua":"Phir Kya Hua"}
+ document.title=nx.v==="one"?short(qText(chap(nx.c),nx.i,B.lang),50)+" | And Then What?":nx.v==="book"?titleOf(B)+" | And Then What?":"And Then What?"}
 addEventListener("hashchange",route);
 
 /* ---------- one question ---------- */
@@ -362,7 +362,7 @@ async function keepsake(b){let lost=0;const parts=[],meta={v:1,app:"phir-kya-hua
    if(s.t.trim())parts.push(`<p class="t">${esc(s.t.trim())}</p>`);parts.push("</article>")}}
  parts.push(`</main><footer>${b.lang==="hi"?"फिर क्या हुआ?":"Phir kya hua?"}</footer><script type="application/json" id="pkh">${JSON.stringify(meta).replace(/</g,"\\u003c")}<\/script></body></html>`);const out=new Blob(parts,{type:"text/html"});out.lost=lost;return out}
 // plain English letters only. Some phones drop a Hindi file name, and the .html with it
-const fname=b=>{const n=uiName(b).replace(/[^\w ]/g,"").trim();return(n?n+" ki Kahani":"Phir Kya Hua book")+".html"};
+const fname=b=>{const n=uiName(b).replace(/[^\w ]/g,"").trim();return(n?n+" story":"And Then What book")+".html"};
 function give(blob,name){const a=document.createElement("a"),u=URL.createObjectURL(blob);a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),6e4)}
 async function keep(btn){await flush();if(!count())return toast("Nothing to save yet. Ask one question first.");btn.disabled=true;const b=B,n=b.n;try{const bl=await keepsake(b),name=fname(b);give(bl,name);if(bl.lost){btn.disabled=false;return toast(`This copy is not complete. ${bl.lost===1?"One recording":bl.lost+" recordings"} could not be read. Close this page, open it again, then save once more.`)}b.saved=n;ST.books[b.id]=b;await DB.set("state",ST);shelf();toast(`Saved. ${bl.size>1e6?(bl.size/1e6).toFixed(1)+" MB":Math.max(1,Math.round(bl.size/1e3))+" KB"}. Look in your downloads, then send it to one more person.`)}catch{toast("That did not save. Free up some space, then press save again. Don't close this page yet.")}btn.disabled=false}
 const dataBlob=u=>{const m=/^data:((?:audio|video|image)\/[\w.+-]+)(?:;[\w=.+-]+)*;base64,([A-Za-z0-9+/=]*)$/.exec(u||"");if(!m)return null;const s=atob(m[2]),a=new Uint8Array(s.length);for(let i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return new Blob([a],{type:m[1]})};
@@ -376,7 +376,7 @@ $("#imp").onchange=async e=>{const f=e.target.files[0];e.target.value="";if(!f)r
 
 /* ---------- one question every Sunday, in their own calendar app ---------- */
 function ics(){const b=B||{who:D.who||"none",name:D.name,lang:D.lang,s:{},own:[]},Q=[];for(let i=0;i<5;i++)for(const c of K.chapters)if(!has(b.s[c.id+"-"+i])&&!(b.who==="other"&&c.id==="shaadi"&&i>2))Q.push(qText(c,i,b.lang));if(!Q.length)return toast("Every question is already told. There is nothing left to remind you about.");
- const p=n=>String(n).padStart(2,"0"),d=new Date();d.setDate(d.getDate()+((7-d.getDay())%7||7));const fold=s=>{const o=[],e=new TextEncoder();let l="";for(const ch of s){if(e.encode(l+ch).length>72){o.push(l);l=" "}l+=ch}o.push(l);return o.join("\r\n")},x=s=>s.replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\n/g,"\\n"),stamp=new Date().toISOString().replace(/[-:]|\.\d+/g,""),L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Phir Kya Hua//EN","CALSCALE:GREGORIAN"];
+ const p=n=>String(n).padStart(2,"0"),d=new Date();d.setDate(d.getDate()+((7-d.getDay())%7||7));const fold=s=>{const o=[],e=new TextEncoder();let l="";for(const ch of s){if(e.encode(l+ch).length>72){o.push(l);l=" "}l+=ch}o.push(l);return o.join("\r\n")},x=s=>s.replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\n/g,"\\n"),stamp=new Date().toISOString().replace(/[-:]|\.\d+/g,""),L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//And Then What//EN","CALSCALE:GREGORIAN"];
  Q.forEach((q,i)=>{const t=new Date(d);t.setDate(d.getDate()+i*7);L.push("BEGIN:VEVENT",`UID:pkh-${stamp}-${i}@phir-kya-hua`,"DTSTAMP:"+stamp,`DTSTART:${t.getFullYear()}${p(t.getMonth()+1)}${p(t.getDate())}T133000Z`,"DURATION:PT20M",fold("SUMMARY:"+x(`Ask ${nameIn(b,"en")||"them"} one question`)),fold("DESCRIPTION:"+x(q+"\n\nSend it on WhatsApp: "+wl(q,b))),fold("URL:"+wl(q,b)),"BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:Ask one question","TRIGGER:PT0M","END:VALARM","END:VEVENT")});L.push("END:VCALENDAR");
  give(new Blob([L.join("\r\n")+"\r\n"],{type:"text/calendar"}),"one-question-every-sunday.ics");toast(`${Q.length} Sundays, 7 in the evening India time, one question each. Open the file to add them.`)}
 

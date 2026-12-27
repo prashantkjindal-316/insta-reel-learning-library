@@ -1,4 +1,4 @@
-/* The customers on the Phone Uthao page. Everyone here is made up, and so are the prices.
+/* The customers on the Pick Up page. Everyone here is made up, and so are the prices.
    Each call has five turns, and each turn tests one thing. An answer is
    [marks out of 10, change in trust, {what you say}, {what they reply}, why, "promise" if it is one you can't keep].
    sayOpen is what they say once their real worry is out. h is Hinglish, e is English. */

@@ -1,4 +1,4 @@
-/* The trunk in Phir Kya Hua. Real frames rendered in Blender and played on a canvas. Works without a graphics chip.
+/* The trunk in And Then What. Real frames rendered in Blender and played on a canvas. Works without a graphics chip.
    The name is painted on the tin with the same corners the camera saw (film/trunk/pts.js). */
 {
 const cv=document.getElementById("sandook"),cx=cv.getContext("2d",{alpha:false}),room=document.getElementById("room"),stage=document.getElementById("stage"),paints=[...document.querySelectorAll("#stage .nm")],spot=document.getElementById("spot"),still=matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -16,7 +16,10 @@ async function load(){
 /* the picture fills the room, whatever its shape */
 function fit(){const W=room.clientWidth,H=room.clientHeight,[w,h]=box;k=Math.max(W/w,H/h);ox=(W-w*k)*(kind==="wide"?.5:.5);oy=(H-h*k)*(kind==="wide"?.62:.8);stage.style.transform=`translate(${ox}px,${oy}px) scale(${k})`;tags()}
 const toRoom=p=>[p[0]*box[0]*k+ox,p[1]*box[1]*k+oy];
-function tags(){if(!TAG||!S.ready)return;const on=S.want&&S.open>.93&&!S.pick;for(const id of IDS){const b=TAG[id],up=kind==="wide"&&BACK.includes(id),p=toRoom(PTS[kind].spots[id][up?1:0]),w=b.offsetWidth,W=room.clientWidth;b.style.transform=`translate(${Math.max(6,Math.min(W-w-6,p[0]-w/2))}px,${up?Math.max(10,p[1]-b.offsetHeight-4):p[1]-(kind==="tall"?14:6)}px)`;b.classList.toggle("on",!!on)}}
+function tags(){if(!TAG||!S.ready)return;const on=S.want&&S.open>.93&&!S.pick,W=room.clientWidth,R=IDS.map(id=>{const b=TAG[id],up=kind==="wide"&&BACK.includes(id),p=toRoom(PTS[kind].spots[id][up?1:0]),w=b.offsetWidth,h=b.offsetHeight;return{b,w,h,x:p[0]-w/2,y:up?p[1]-h-4:p[1]-(kind==="tall"?14:6)}});
+ /* two labels that would sit on each other move apart, the short way */
+ for(let n=0;n<14;n++){for(const a of R)for(const c of R){if(a===c)continue;const dx=(a.w+c.w)/2+5-Math.abs(a.x+a.w/2-c.x-c.w/2),dy=(a.h+c.h)/2+4-Math.abs(a.y+a.h/2-c.y-c.h/2);if(dx<=0||dy<=0)continue;if(dx<dy*2.2){const s=(a.x+a.w/2<c.x+c.w/2?-1:1)*dx/2;a.x+=s;c.x-=s}else{const s=(a.y+a.h/2<c.y+c.h/2?-1:1)*dy/2;a.y+=s;c.y-=s}}for(const a of R){a.x=Math.max(6,Math.min(W-a.w-6,a.x));a.y=Math.max(10,a.y)}}
+ for(const{b,x,y}of R){b.style.transform=`translate(${x}px,${y}px)`;b.classList.toggle("on",!!on)}}
 /* four corners to a css matrix */
 function quad(p,w,h){const[[x0,y0],[x1,y1],[x2,y2],[x3,y3]]=p,dx1=x1-x2,dx2=x3-x2,dy1=y1-y2,dy2=y3-y2,sx=x0-x1+x2-x3,sy=y0-y1+y2-y3,d=dx1*dy2-dx2*dy1,g=(sx*dy2-dx2*sy)/d,H=(dx1*sy-sx*dy1)/d,a=x1-x0+g*x1,b=x3-x0+H*x3,c=y1-y0+g*y1,e=y3-y0+H*y3;return`matrix3d(${[a/w,c/w,0,g/w,b/h,e/h,0,H/h,0,0,1,0,x0,y0,0,1].join()})`}
 function plate(f){const P=PTS[kind].plate,i=Math.floor(f),u=f-i,A=P[i],B=P[Math.min(N-1,i+1)],m=quad(A.map((q,j)=>[(q[0]+(B[j][0]-q[0])*u)*box[0],(q[1]+(B[j][1]-q[1])*u)*box[1]]),1000,kind==="wide"?330:420);for(const e of paints){e.style.transform=m;if(!e.classList.contains("wipe"))e.style.opacity=Math.max(0,1-S.open*3)}}

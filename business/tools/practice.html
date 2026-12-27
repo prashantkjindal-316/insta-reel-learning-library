@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Bolke Dekho practice</title>
+<title>Say It First practice</title>
 <meta name="claude:search" content="A practice room for job interviews and admission sales calls in India. You pick who you will face, such as an HR interviewer or a parent worried about fees, and answer in Hinglish, Hindi or English while Claude plays them. Then you get a scorecard with your best line and the line to fix. Bright yellow painted wall look. Also known as a mock interview, AI interview coach or sales roleplay bot.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Practise a job interview or an admission call in Hinglish, Hindi or English. An AI plays the other person and marks you.">
@@ -107,11 +107,11 @@ button{transition:transform .15s}button:active{transform:scale(.96)}.home{margin
 <body>
 <header class="band wall"><i class="rays" aria-hidden="true"></i><div class="in">
   <a class="home" href="index.html">Back to the street</a>
-  <div class="top"><h1>Bolke Dekho</h1><p>Say it here once before you say it for real. Pick who you will face. An AI plays them, and an AI marks you.</p></div>
+  <div class="top"><h1>Say It First</h1><p>Say it here once before you say it for real. Pick who you will face. An AI plays them, and an AI marks you.</p></div>
   <div class="tabs" role="group" aria-label="What to practise"><button type="button" id="m_job" aria-pressed="true">Job interview</button><button type="button" id="m_sell" aria-pressed="false">Admission sales call</button></div>
   <fieldset class="people" id="people" aria-label="Who you will face"></fieldset>
   <div class="opts">
-    <label for="lang">Language<select id="lang"><option value="hinglish">Hinglish</option><option value="hindi">हिन्दी</option><option value="english">English</option></select></label>
+    <label for="lang">Language<select id="lang"><option value="english">English</option><option value="hinglish">Hinglish</option><option value="hindi">हिन्दी</option></select></label>
     <label for="mood">How hard<select id="mood"><option value="easy">Friendly</option><option value="normal">Like a real day</option><option value="tough">Tough</option></select></label>
     <button class="go" id="start" type="button">Start</button>
   </div>
@@ -355,7 +355,7 @@ function wrong(r,total,sk){const box=$("card"),s=el("section");s.id="wrong";s.ap
   const l=el("label","","What did it get wrong?"),t=el("textarea");t.id="oddwhy";t.rows=2;t.maxLength=600;t.value=S.odd.why;t.oninput=()=>S.odd.why=t.value;l.append(t);l.style.cssText="display:grid;gap:4px;font-weight:600;font-size:15px";
   const cl=el("label"),c=el("input");c.type="checkbox";c.id="oddtalk";c.checked=S.odd.talk;c.onchange=()=>S.odd.talk=c.checked;cl.append(c,el("span","","Put my whole practice in the note too"));cl.style.cssText="display:flex;gap:10px;align-items:center;min-height:44px";c.style.cssText="width:22px;height:22px;flex:none";
   const b=el("button","","Copy the note"),m=el("span","note");b.type="button";b.id="oddcopy";m.setAttribute("role","status");m.id="oddmsg";
-  b.onclick=async()=>{const n=by(S.call.scene).name,x=["Marks that looked wrong on Bolke Dekho",`Practice: ${n}, ${by(S.call.scene).tag}, ${S.call.lang}, ${S.call.mood}`,`Marks: ${total} of 100. `+sk.map(([k,q])=>`${q} ${r.s[k]}`).join(", "),"What I think: "+(S.odd.why.trim()||"no reason given")];
+  b.onclick=async()=>{const n=by(S.call.scene).name,x=["Marks that looked wrong on Say It First",`Practice: ${n}, ${by(S.call.scene).tag}, ${S.call.lang}, ${S.call.mood}`,`Marks: ${total} of 100. `+sk.map(([k,q])=>`${q} ${r.s[k]}`).join(", "),"What I think: "+(S.odd.why.trim()||"no reason given")];
     if(S.odd.talk)x.push("",...S.turns.map(q=>(q.r==="me"?"Me: ":n+": ")+q.t));
     try{await navigator.clipboard.writeText(x.join("\n"));m.textContent="Copied. Send it to the person who shared this page with you."}catch{m.textContent="Copy was blocked here. Take a screenshot instead."}};
   const w=el("div","row");w.append(b,m);s.append(el("p","note","Noted in your scores as one you disagreed with. Trust your own sense of how it went."),l,cl,w);box.append(s)}

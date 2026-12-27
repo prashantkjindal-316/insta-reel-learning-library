@@ -1,6 +1,6 @@
-# Launch record: Phir Kya Hua
+# Launch record: And Then What
 
-Test version, 27 December 2026. File: `business/tools/kahani.html`. No login, no payment, no server. It is our Hindi first take on Storyworth.
+Test version, 27 December 2026. File: `business/tools/kahani.html`. No login, no payment, no server. It is our take on Storyworth for Indian families, in English first with Hindi and Hinglish as a choice.
 
 **In one line.** Your parents have stories you never asked about. This page gives you forty questions, keeps the answers in their own voice, and turns them into a book.
 
@@ -34,8 +34,8 @@ Test version, 27 December 2026. File: `business/tools/kahani.html`. No login, no
 | Not for | Families who want someone else to do the interview and write the book |
 | What they use now | A voice note that gets lost in WhatsApp, or nothing. This is our guess until the talks |
 | Rivals | Ladoo writes the book for you, from [₹92,500, with a ₹990 trial](https://ladoo.ooo/one-story-trial-life-story-books). [Family Fables](https://www.familyfablescompany.com/) does it too. [Storyworth](https://welcome.storyworth.com/blog/storyworth-honest-review) is the American one. Alfaaz and Smriti came up in a search as WhatsApp ones in Indian languages. We have not opened them |
-| What is different | Free, in Hindi first, and nothing leaves the phone. They do the work for you. We don't |
-| Countries and languages | India. Hindi, Hinglish and English |
+| What is different | Free, in three languages, and nothing leaves the phone. They do the work for you. We don't |
+| Countries and languages | India. English, Hinglish and Hindi |
 | Website, app or both | Website |
 | Price | Free. The thing to try selling is a printed book |
 | Monthly fixed cost | ₹0 on free hosting |

@@ -12,7 +12,7 @@ Test version, 27 December 2026. File: `business/tools/biodata.html`. It is a sim
 |---|---|---|
 | 1. Problem | Open | No conversations yet. Needs five. Questions are in `talks/README.md` |
 | 2. Business | Open | Two rivals charge, amount not found. Nobody has been asked to pay us |
-| 3. Scope | Done, except the name check | This page. One web search found nothing called exactly Rishta biodata maker. Trademarks, web addresses and stores not checked |
+| 3. Scope | Done, except the name check | This page. The name is now just Biodata, which nobody can own. It needs a real name before a launch. Trademarks, web addresses and stores not checked |
 | 4. Build | Works in our tests, not with strangers | `tests/biodata.test.js`: long text, four languages, bad photo, both files, phone and laptop widths, light and dark |
 | 5. Ready | Part done | Privacy note is on the page. axe found no faults in light or dark. The Tab key reaches everything. On a slowed down laptop the main part shows in under a second and the page stays still. No outside requests. That is our own machine, not a real phone |
 | 6. Launch | Not started | |

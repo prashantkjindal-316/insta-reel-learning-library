@@ -12,7 +12,7 @@ Test version, 27 December 2026. File: `business/tools/practice.html`. An AI talk
 |---|---|---|
 | 1. Problem | Open | No conversations yet. Needs five. Questions are in `talks/README.md` |
 | 2. Business | Open | Rivals charge ₹49 for a video interview and ₹299 a month. Nobody has paid us. The cost sheet is `costs.xlsx` |
-| 3. Scope | Done, except the name check | One web search found no brand called Bolke Dekho. Trademark not checked |
+| 3. Scope | Done, except the name check | One web search found no brand called Say It First. Trademark not checked |
 | 4. Build | Works in our tests, not with strangers | `tests/practice.test.js`, and 20 cases on the real Claude |
 | 5. Ready | Open | Privacy note and a way to say the marks are wrong are on the page. axe found no faults in light or dark. The Tab key reaches everything. On a slowed down laptop the main part shows in under a second and the page stays still. That is our own machine, not a real phone |
 | 6. Launch | Not started | |

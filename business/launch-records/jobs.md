@@ -1,4 +1,4 @@
-# Launch record: Kaam Junction, jobs straight from company sites
+# Launch record: Job Junction, jobs straight from company sites
 
 Test version, 27 December 2026. File: `business/tools/jobs.html`. Prashant asked for more tools before the five talks, so this one was built with Gate 1 still open.
 

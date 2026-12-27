@@ -1,4 +1,4 @@
-/* The film behind Phone Uthao. Real frames, rendered in Blender, played on a canvas.
+/* The film behind Pick Up. Real frames, rendered in Blender, played on a canvas.
    Rain and headlights are drawn live and kept behind the phone with a mask.
    window.Booth is what the page talks to. */
 {

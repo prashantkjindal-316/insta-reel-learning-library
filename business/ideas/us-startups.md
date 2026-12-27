@@ -36,6 +36,6 @@ The two tools at the top of the first ranking, biodata and exam forms, are not U
 
 A high score is not the whole story. Most of the top rows are crowded. The three with some room and a decent score are 6AM City, Hyperbound and Storyworth.
 
-**Storyworth was the first pick, and it is built.** It is called Phir Kya Hua. We first wrote here that nobody does it in Hindi. That was wrong. A later search showed two WhatsApp ones, Alfaaz and Smriti. We only saw them in search results and have not opened them, so do that before you talk about it to anyone. The weak point is that it is a gift, so people buy once.
+**Storyworth was the first pick, and it is built.** It is called And Then What. We first wrote here that nobody does it in Hindi. That was wrong. A later search showed two WhatsApp ones, Alfaaz and Smriti. We only saw them in search results and have not opened them, so do that before you talk about it to anyone. The weak point is that it is a gift, so people buy once.
 
-**Hyperbound is the one to sell.** It is built as Phone Uthao, and it fits someone who has trained sales people. Small teams are the gap, because both Indian rivals sell to big companies.
+**Hyperbound is the one to sell.** It is built as Pick Up, and it fits someone who has trained sales people. Small teams are the gap, because both Indian rivals sell to big companies.

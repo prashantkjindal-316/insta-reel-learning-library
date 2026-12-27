@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Phone Uthao</title>
+<title>Pick Up</title>
 <meta name="claude:search" content="Sales call practice for small teams in India. A red phone rings on a wooden counter on a rainy night. Pick up, choose or say your answer, watch the trust meter, and get a printed bill with your marks. A team lead can write their own customer, send the call as a link on WhatsApp, and see where the whole team loses marks. In Hinglish and English. An Indian take on Hyperbound.">
 <meta name="description" content="Practise a sales call before the real one. A customer rings, you answer, and you get an honest bill. Write your own customer and send it to your team.">
 <meta name="theme-color" content="#090a12">
@@ -114,10 +114,10 @@ button:active,.b:active{transform:scale(.97)}button:disabled{opacity:.4;cursor:d
 <header id="room">
  <canvas id="booth" aria-hidden="true"></canvas>
  
- <div class="bar"><h1><span lang="hi" aria-hidden="true">फ़ोन उठाओ</span><span class="vh">Phone Uthao, sales call practice</span></h1><a class="home" href="index.html">All tools</a><button id="snd" type="button" aria-pressed="true">Sound on</button></div>
+ <div class="bar"><h1>Pick Up<span class="vh">, sales call practice</span></h1><a class="home" href="index.html">All tools</a><button id="snd" type="button" aria-pressed="true">Sound on</button></div>
  <div id="front">
   <div class="hi"><p id="big" aria-live="polite"></p><p id="intro"></p><div id="mine" hidden></div>
-   <div class="go"><button id="pick" class="red" type="button">Pick up</button><div class="seg" role="group" aria-label="Language of the call"><button type="button" data-l="h" aria-pressed="true">Hinglish</button><button type="button" data-l="e" aria-pressed="false">English</button></div></div></div>
+   <div class="go"><button id="pick" class="red" type="button">Pick up</button><div class="seg" role="group" aria-label="Language of the call"><button type="button" data-l="e" aria-pressed="true">English</button><button type="button" data-l="h" aria-pressed="false">Hinglish</button></div></div></div>
   <fieldset id="who"><legend>Or take someone else's call</legend></fieldset>
  </div>
  <section id="line" aria-label="The call">
@@ -139,7 +139,7 @@ button:active,.b:active{transform:scale(.97)}button:disabled{opacity:.4;cursor:d
  </div></div></section>
 <section class="band" id="more"><div class="in cols">
  <div><h3>Your bills</h3><p id="np">Nothing on the spike yet. Take one call and it goes here.</p><ol id="past"></ol><button id="clr" type="button" hidden>Throw them away</button></div>
- <div><h3>What this can't do</h3><p>The customer here has fixed lines, written by hand. They can't answer something new that you say. You say it out loud, then pick the line closest to it, and the marks go to the line you picked.</p><p>For a call where the customer really talks back, use <a href="practice.html">Bolke Dekho</a>. An AI plays them there, and it needs a Claude account.</p><p>It also can't listen to your real calls, and a bill is only as honest as the person who sends it. Anyone could change the code in it.</p></div>
+ <div><h3>What this can't do</h3><p>The customer here has fixed lines, written by hand. They can't answer something new that you say. You say it out loud, then pick the line closest to it, and the marks go to the line you picked.</p><p>For a call where the customer really talks back, use <a href="practice.html">Say It First</a>. An AI plays them there, and it needs a Claude account.</p><p>It also can't listen to your real calls, and a bill is only as honest as the person who sends it. Anyone could change the code in it.</p></div>
  <div class="d" style="grid-column:1/-1"><details id="priv"><summary>What happens to what I say</summary><p>If you use the mic, your voice stays in this page until you hang up or close it. It is not saved and it is not sent. We have no server.</p><p>Your last nine bills, the call you wrote and your team board are kept in this browser only. Clear the browser and they go.</p><p>A link you make has the whole call inside it, so anyone with the link can read it, the hidden worry too. Don't put a real customer's name or number in it. When you press Send on WhatsApp, the link or the bill goes to WhatsApp and to whoever you pick there.</p><p>Everyone who rings here is made up. So are the prices.</p></details></div>
 </div></section>
 </main>
@@ -153,7 +153,7 @@ const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],el=
 const still=matchMedia("(prefers-reduced-motion: reduce)").matches,BD=()=>window.Booth,wait=ms=>new Promise(r=>setTimeout(r,ms)),KEYS=Object.keys(SKILLS);
 const store=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem("phone."+k)||"null");v===null?localStorage.removeItem("phone."+k):localStorage.setItem("phone."+k,JSON.stringify(v))}catch{return null}};
 const mmss=s=>Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0");
-let L=store("lang")==="e"?"e":"h",who="deepa",own=null,R=null,run=0,soundOn=store("mute")!==1;
+let L=store("lang")==="h"?"h":"e",who="deepa",own=null,R=null,run=0,soundOn=store("mute")!==1;
 const pickd=()=>who==="own"&&own?own:CALLS.find(c=>c.id===who)||CALLS[0];
 let tt;const toast=x=>{const t=$("#toast");t.textContent=x;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,4200)};
 
@@ -230,14 +230,14 @@ const sum=s=>{let h=7;for(const c of s)h=(h*31+c.charCodeAt(0))%46656;return h.t
 const code=r=>{const s=b64(new TextEncoder().encode(JSON.stringify([$("#nm").value.trim().slice(0,30),r.c.name.slice(0,30),r.total,KEYS.map(k=>r.marks[k]??-1),r.end==="win"?2:r.end==="ok"?1:0,Math.round(r.when/6e4)])));return"PU1."+s+"."+sum(s)};
 const STAMP={win:"THEY SAID YES",ok:"MAYBE",lose:"LINE CUT"};
 function showBill(r){
- const p=$("#paper"),row=(a,b)=>{const d=el("div");d.append(el("dt","",a),el("dd","",b));return d},hr=()=>el("hr");p.replaceChildren(el("h2","","PHONE UTHAO"),el("p","c",new Date(r.when).toLocaleString("en-IN",{day:"numeric",month:"short",year:"numeric",hour:"numeric",minute:"2-digit"})),hr());
+ const p=$("#paper"),row=(a,b)=>{const d=el("div");d.append(el("dt","",a),el("dd","",b));return d},hr=()=>el("hr");p.replaceChildren(el("h2","","PICK UP"),el("p","c",new Date(r.when).toLocaleString("en-IN",{day:"numeric",month:"short",year:"numeric",hour:"numeric",minute:"2-digit"})),hr());
  const d=el("dl");d.append(row("CUSTOMER",r.c.name.toUpperCase()),row("TIME ON CALL",mmss(r.time)),row("YOU TALKED",Math.round(r.b/(r.a+r.b||1)*100)+"%"));if(r.rec)d.append(row("SAID OUT LOUD",mmss(r.rec)),row("LONGEST ANSWER",mmss(r.long)));d.append(row("TRUST AT THE END",r.trust+" / 10"));p.append(d,hr());
  const m=el("dl");for(const k of KEYS)if(k in r.marks){const x=row(SKILLS[k].toUpperCase(),r.marks[k]+" / 10"),i=el("i");i.style.setProperty("--w",r.marks[k]*10);x.append(i);m.append(x)}p.append(m,hr());
  const t=el("div","tot");t.append(el("span","","TOTAL"),el("b","",r.total));p.append(t,el("div","st",r.cut?"YOU HUNG UP":STAMP[r.end]),hr());
  p.append(el("p","s","WHAT "+r.c.name.toUpperCase()+" WAS NOT SAYING"),el("p","",r.c.secret));
  const bad=r.turns.map(x=>r.c.steps[x.i].o[x.n]).filter(o=>o[5]);if(bad.length){p.append(hr(),el("p","s","DON'T PROMISE THIS"));for(const o of bad)p.append(el("p","",`"${txt(o[2])}"`),el("p","",o[5]))}
  p.append(hr(),el("p","c","THANK YOU, CALL AGAIN"));link();const b=$("#bill");b.className="print";if(!b.open)b.showModal();b.scrollTop=0;p.focus({preventScroll:true});if(!still)for(let i=0;i<26;i++)noise(.05+i*.108,.05,.12,3200,2);replay(r)}
-const link=()=>{if(!R)return;const r=R,n=$("#nm").value.trim();$("#send").href="https://wa.me/?text="+encodeURIComponent(`${n?n+" took":"I took"} the call with ${r.c.name} on Phone Uthao. ${r.total} out of 100.\n${KEYS.filter(k=>k in r.marks).map(k=>`${SKILLS[k]}: ${r.marks[k]}`).join("\n")}\n\n${code(r)}`)};
+const link=()=>{if(!R)return;const r=R,n=$("#nm").value.trim();$("#send").href="https://wa.me/?text="+encodeURIComponent(`${n?n+" took":"I took"} the call with ${r.c.name} on Pick Up. ${r.total} out of 100.\n${KEYS.filter(k=>k in r.marks).map(k=>`${SKILLS[k]}: ${r.marks[k]}`).join("\n")}\n\n${code(r)}`)};
 $("#nm").oninput=()=>{store("name",$("#nm").value.trim()||null);link()};$("#nm").value=store("name")||"";
 let tearing=false;async function tear(then){if(tearing)return;tearing=true;const b=$("#bill");noise(0,.35,.5,2400,.6);if(!still){b.scrollTop=0;b.classList.remove("print");b.classList.add("tear");await wait(720)}b.close();b.className="";tearing=false;const n=R;if(history.state?.call)history.replaceState(null,"");quit();toast("On the spike with the others.");then?.(n)}
 $("#tearb").onclick=()=>tear(()=>$("#pick").focus());$("#see").onclick=()=>tear(()=>{$("#again").scrollIntoView({behavior:still?"auto":"smooth"});$("#ah").focus({preventScroll:true})});$("#bill").addEventListener("cancel",e=>{e.preventDefault();tear(()=>$("#pick").focus())});
@@ -245,7 +245,7 @@ function replay(r){const c=r.c,s=$("#again");s.hidden=false;const worst=r.turns.
  s.querySelector("ol").replaceChildren(...r.turns.map(t=>{const x=c.steps[t.i],o=x.o[t.n],li=el("li"),a=el("div"),b=el("div");const op=x.sayOpen&&r.turns.some(q=>q.i<t.i&&c.steps[q.i].k==="worry"&&q.m===10);a.append(el("p","k",SKILLS[x.k]+", "+t.m+" of 10"),el("p","q",txt(op?x.sayOpen:x.say)));const box=(cl,h,v)=>{const m=el("div",cl);m.append(el("b","",h),document.createTextNode(v));return m};b.append(box("m"+(t.m===10?" g":""),"You said",txt(o[2])));if(t.m<10)b.append(box("m g","Try this next time",txt(x.o[0][2])));if(o[4])b.append(el("p","w",o[4]));if(o[5])b.append(el("p","w k",o[5]));li.append(a,b);return li}))}
 
 /* a call your team lead writes. It lives inside the link, so nothing is stored anywhere else */
-const EX=()=>{const c=CALLS[3];return{name:"Deepa",about:"Runs a sweet shop. Needs 5,000 boxes before Diwali.",sell:c.sell,facts:c.facts.join("\n"),secret:c.secret,turns:c.steps.slice(0,3).map(s=>({k:s.k,s:s.say.h,g:s.o[0][2].h,w:s.o[1][2].h,b:s.o[2][2].h,y:s.o[0][4]}))}};
+const EX=()=>{const c=CALLS[3];return{name:"Deepa",about:"Runs a sweet shop. Needs 5,000 boxes before Diwali.",sell:c.sell,facts:c.facts.join("\n"),secret:c.secret,turns:c.steps.slice(0,3).map(s=>({k:s.k,s:s.say.e,g:s.o[0][2].e,w:s.o[1][2].e,b:s.o[2][2].e,y:s.o[0][4]}))}};
 const TOP=[["name","The customer's name, made up",30,1],["about","Who they are",120,1],["sell","What you sell",80,1],["facts","What your team can promise, one on each line. Put the price here",600,0],["secret","What the customer is hiding. Your team sees it after the call",400,0]],ROWS=[["s","The customer says",300],["g","A good answer",300],["w","A weak answer",300],["b","An answer that loses them. You can leave this empty",300],["y","Why the good one works. You can leave this empty",300]];
 let D=store("draft")||EX();const str=(x,n)=>typeof x==="string"?x.slice(0,n).trim():"";
 function clean(d){if(!d||typeof d!=="object")return null;const o={};for(const[k,,n]of TOP)o[k]=str(d[k],n);o.turns=(Array.isArray(d.turns)?d.turns:[]).slice(0,8).map(t=>{const q={k:KEYS.includes(t?.k)?t.k:"listen"};for(const[k,,n]of ROWS)q[k]=str(t?.[k],n);return q});return o}
