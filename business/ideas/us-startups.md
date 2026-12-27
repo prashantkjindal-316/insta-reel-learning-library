@@ -11,9 +11,9 @@ This is the list Prashant asked for. Top US startups first, then how well each o
 | 69.0 | ELSA | AI spoken English tutor | SpeakX, Stimuler, Enguru | Crowded | No |
 | 67.6 | 6AM City | A morning letter for one city | Lokal is the nearest | Some room | No |
 | 67.2 | Cal AI | Calories from a photo | HealthifyMe | Crowded | No |
-| 66.2 | Hyperbound | Sales people practise calls with an AI | Awarathon, Trovex, both sell to big companies | Some room | Yes, second tab in `tools/practice.html` |
+| 66.2 | Hyperbound | Sales people practise calls with an AI | Awarathon, Trovex, both sell to big companies | Some room | Yes, `tools/phone.html`, and a second tab in `tools/practice.html` |
 | 65.2 | MagicSchool | AI helper for teachers | DeepGrade, Pariksha Studio | Crowded | No |
-| 64.4 | Storyworth | A parent's life story, made into a book | Ladoo, Family Fables. No clear Hindi one | Some room | No |
+| 64.4 | Storyworth | A parent's life story, made into a book | Ladoo, Family Fables. Alfaaz and Smriti look like WhatsApp ones in Indian languages | Some room | Yes, `tools/kahani.html` |
 | 63.8 | Stan | A simple shop for creators | SuperProfile, Topmate, Cosmofeed | Crowded | No |
 | 61.4 | Brightwheel | Software for preschools | Kriyo, CuePilot AI | Crowded | No |
 | 59.6 | Fireflies, Otter | AI meeting notes | Plaud has come here itself | Some room | No |
@@ -32,10 +32,10 @@ This is the list Prashant asked for. Top US startups first, then how well each o
 
 ## What to notice
 
-The two tools at the top of the first ranking, biodata and exam forms, are not US copies. They are Indian ideas that scored well on low cost and volume. So of the five things built so far, two come from US startups. DirectRoles is in that two, but we have not checked where it is based.
+The two tools at the top of the first ranking, biodata and exam forms, are not US copies. They are Indian ideas that scored well on low cost and volume. So of the six tools built so far, three come from US startups. Those are DirectRoles, Storyworth and Hyperbound. We have not checked where DirectRoles is based.
 
 A high score is not the whole story. Most of the top rows are crowded. The three with some room and a decent score are 6AM City, Hyperbound and Storyworth.
 
-**Claude's pick for the next build is Storyworth.** Nobody we found does it Hindi first. It costs little to try. Parents talk into the phone in their own language, and the family gets a book. It can be tested with ten families. The weak point is that it is a gift, so people buy once.
+**Storyworth was the first pick, and it is built.** It is called Phir Kya Hua. We first wrote here that nobody does it in Hindi. That was wrong. A later search showed two WhatsApp ones, Alfaaz and Smriti. We only saw them in search results and have not opened them, so do that before you talk about it to anyone. The weak point is that it is a gift, so people buy once.
 
-**Hyperbound is the one to sell.** It is half built already, and it fits someone who has trained sales people. Small teams are the gap, because both Indian rivals sell to big companies.
+**Hyperbound is the one to sell.** It is built as Phone Uthao, and it fits someone who has trained sales people. Small teams are the gap, because both Indian rivals sell to big companies.

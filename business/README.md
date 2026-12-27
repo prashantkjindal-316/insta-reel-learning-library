@@ -4,7 +4,7 @@ Start here. This is for Prashant, and for any Claude he opens this repo with.
 
 ## What happened
 
-On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already popular, big volume and a simple process carried more than half the weight, because those are what Prashant asked for. Then we built test versions of the top four. They sit on one street, `tools/index.html`, called Kaam Ki Gali. You drive down it in an auto and each tool is a shop. Nobody outside has used any of it yet.
+On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already popular, big volume and a simple process carried more than half the weight, because those are what Prashant asked for. Then we built test versions of the top four. After that we took two US startups from the list and built small Indian versions. All six sit on one wall, `tools/index.html`, called Kaam Ki Gali. You walk along an old blue lane at dusk, and a lamp comes on over each tool. Nobody outside has used any of it yet.
 
 | Rank | Idea | Score | Where it stands |
 |---|---|---|---|
@@ -13,7 +13,8 @@ On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already po
 | 3 | Interview practice in Hindi and English | 78.2 | Test version works: `tools/practice.html` |
 | 4 | Jobs straight from company sites | 77.6 | Test version works: `tools/jobs.html`, 747 real jobs from 35 companies |
 | 5 | Short videos in Hindi | 76.8 | Three scripts written |
-| 16 | Sales practice for small teams | 66.2 | Second tab inside the practice page |
+| 16 | Sales practice for small teams, like Hyperbound | 66.2 | Test version works: `tools/phone.html` |
+| US list | A parent's stories made into a book, like Storyworth | 64.4 | Test version works: `tools/kahani.html` |
 
 ## What is where
 
@@ -48,6 +49,18 @@ node business/tests/practice.test.js
 ```
 
 ```bash
+node business/tests/kahani.test.js
+```
+
+```bash
+node business/tests/kahani-family.test.js
+```
+
+```bash
+node business/tests/phone.test.js
+```
+
+```bash
 node business/tests/street.test.js
 ```
 
@@ -67,9 +80,9 @@ Run the speed one alone. The others can run together.
 
 `tests/practice.live.js` runs 20 practice cases on the real Claude. It uses up some of your plan each time.
 
-Private copies also sit in the Claude account that made them. Those are the older version now. The files here are the ones to keep. Copy the whole `tools` folder together, because the pages share letters, the job list and the street.
+Private copies also sit in the Claude account that made them. Those are the older version now. The files here are the ones to keep. Copy the whole `tools` folder together, because the pages share letters, pictures and the job list.
 
-`tools/gali.js` is made from `tools/src/gali.js`. Never edit the made one. The build line is at the top of the source file. To get fresh jobs, run this.
+The pictures in `tools/film` are rendered in Blender. `tools/src/film/README.md` says how to make them again. To get fresh jobs, run this.
 
 ```bash
 node business/jobs/collect.js
@@ -77,7 +90,7 @@ node business/jobs/collect.js
 
 ## For Claude
 
-Follow `skills/launch-checklist/SKILL.md`. Gate 1 and Gate 2 are open on all four products. Only real people can close them, so never tick them from a guess. The rule is no new features before five people have used what is here. Prashant set it aside once, on 27 December, when he asked for more tools and better design. It holds again now. This repo is public, so keep out private details, career facts and customer names. When Prashant comes back with notes from people, write what they said into the launch record without names, then fix the thing most of them got stuck on.
+Follow `skills/launch-checklist/SKILL.md`. Gate 1 and Gate 2 are open on all six products. Only real people can close them, so never tick them from a guess. The rule is no new features before five people have used what is here. Prashant set it aside on 27 December, when he asked for more tools and better design. It comes back the day he says stop building. This repo is public, so keep out private details, career facts and customer names. When Prashant comes back with notes from people, write what they said into the launch record without names, then fix the thing most of them got stuck on.
 
 ## Putting it online for free
 

@@ -2,7 +2,7 @@
    The name is painted on the tin with the same corners the camera saw (film/trunk/pts.js). */
 {
 const cv=document.getElementById("sandook"),cx=cv.getContext("2d",{alpha:false}),room=document.getElementById("room"),stage=document.getElementById("stage"),paints=[...document.querySelectorAll("#stage .nm")],spot=document.getElementById("spot"),still=matchMedia("(prefers-reduced-motion: reduce)").matches;
-const PTS=window.TRUNK_PTS,N=40,IDS=["bachpan","ghar","school","radio","kaam","shaadi","hum","seekh"],S={ready:false,open:0,want:0,pick:null,name:""},D=v=>String(v).padStart(2,"0");
+const PTS=window.TRUNK_PTS,N=40,IDS=["bachpan","ghar","school","radio","kaam","shaadi","hum","seekh"],BACK=["ghar","bachpan","radio","kaam"],S={ready:false,open:0,want:0,pick:null,name:""},D=v=>String(v).padStart(2,"0");
 let kind="",F={},gen=0,TAG=null,k=1,ox=0,oy=0,seen=true,was=0,box=[1,1];
 const shape=()=>innerWidth/innerHeight>.95&&innerWidth>820?"wide":"tall",io=x=>x<.5?2*x*x:1-(2-2*x)**2/2;
 const get=src=>new Promise((ok,no)=>{const i=new Image();i.decoding="async";i.onload=()=>i.decode?i.decode().then(()=>ok(i),()=>ok(i)):ok(i);i.onerror=no;i.src=src});
@@ -11,12 +11,12 @@ async function load(){
  try{const a=await get(dir+"00.webp");if(g!==gen)return;F[0]=a}catch{return document.body.classList.add("flat")}
  cv.width=F[0].naturalWidth;cv.height=F[0].naturalHeight;box=[cv.width,cv.height];stage.style.width=box[0]+"px";stage.style.height=box[1]+"px";S.ready=true;fit();draw(0);document.body.classList.add("live");dispatchEvent(new Event("sandook:ready"));
  await get(dir+(N-1)+".webp").then(i=>{if(g===gen){F[N-1]=i;draw(0)}}).catch(()=>{});if(still)return;
- const q=[];for(let s=8;s>=1;s/=2)for(let i=s;i<N-1;i+=s)if(!q.includes(i))q.push(i);
+ const q=[];const thin=navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType));for(let s=8;s>=(thin?4:1);s/=2)for(let i=s;i<N-1;i+=s)if(!q.includes(i))q.push(i);
  await Promise.all([0,1,2,3,4,5].map(async()=>{while(q.length&&g===gen){const n=q.shift();try{const im=await get(dir+D(n)+".webp");if(g===gen)F[n]=im}catch{}}}))}
 /* the picture fills the room, whatever its shape */
 function fit(){const W=room.clientWidth,H=room.clientHeight,[w,h]=box;k=Math.max(W/w,H/h);ox=(W-w*k)*(kind==="wide"?.5:.5);oy=(H-h*k)*(kind==="wide"?.62:.8);stage.style.transform=`translate(${ox}px,${oy}px) scale(${k})`;tags()}
 const toRoom=p=>[p[0]*box[0]*k+ox,p[1]*box[1]*k+oy];
-function tags(){if(!TAG||!S.ready)return;const on=S.want&&S.open>.93&&!S.pick;for(const id of IDS){const b=TAG[id],p=toRoom(PTS[kind].spots[id][0]),w=b.offsetWidth,W=room.clientWidth;b.style.transform=`translate(${Math.max(6,Math.min(W-w-6,p[0]-w/2))}px,${p[1]-(kind==="tall"?14:10)}px)`;b.classList.toggle("on",!!on)}}
+function tags(){if(!TAG||!S.ready)return;const on=S.want&&S.open>.93&&!S.pick;for(const id of IDS){const b=TAG[id],up=kind==="wide"&&BACK.includes(id),p=toRoom(PTS[kind].spots[id][up?1:0]),w=b.offsetWidth,W=room.clientWidth;b.style.transform=`translate(${Math.max(6,Math.min(W-w-6,p[0]-w/2))}px,${up?Math.max(10,p[1]-b.offsetHeight-4):p[1]-(kind==="tall"?14:6)}px)`;b.classList.toggle("on",!!on)}}
 /* four corners to a css matrix */
 function quad(p,w,h){const[[x0,y0],[x1,y1],[x2,y2],[x3,y3]]=p,dx1=x1-x2,dx2=x3-x2,dy1=y1-y2,dy2=y3-y2,sx=x0-x1+x2-x3,sy=y0-y1+y2-y3,d=dx1*dy2-dx2*dy1,g=(sx*dy2-dx2*sy)/d,H=(dx1*sy-sx*dy1)/d,a=x1-x0+g*x1,b=x3-x0+H*x3,c=y1-y0+g*y1,e=y3-y0+H*y3;return`matrix3d(${[a/w,c/w,0,g/w,b/h,e/h,0,H/h,0,0,1,0,x0,y0,0,1].join()})`}
 function plate(f){const P=PTS[kind].plate,i=Math.floor(f),u=f-i,A=P[i],B=P[Math.min(N-1,i+1)],m=quad(A.map((q,j)=>[(q[0]+(B[j][0]-q[0])*u)*box[0],(q[1]+(B[j][1]-q[1])*u)*box[1]]),1000,kind==="wide"?330:420);for(const e of paints){e.style.transform=m;if(!e.classList.contains("wipe"))e.style.opacity=Math.max(0,1-S.open*3)}}

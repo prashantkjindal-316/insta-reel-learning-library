@@ -10,7 +10,7 @@ const get=(src)=>new Promise((ok,no)=>{const i=new Image();i.decoding="async";i.
 async function load(){
  const k=shape();if(k===kind)return;kind=k;const g=++gen,dir="film/phone/"+k+"/";F={};M=[];
  try{const p=await get(dir+"l00.webp");if(g!==gen)return;F.l00=p;cv.width=p.naturalWidth;cv.height=p.naturalHeight;build();S.ready=true;draw(performance.now());document.body.classList.add("live");dispatchEvent(new Event("booth:ready"))}catch{dispatchEvent(new Event("booth:flat"));return}
- const last=get(dir+"l35.webp").then(i=>F.l35=i);M=await Promise.all([get(dir+"m0.webp"),get(dir+"m1.webp")]).catch(()=>[]);await last.catch(()=>{});if(g!==gen||still)return;
+ const last=get(dir+"l35.webp").then(i=>F.l35=i).catch(()=>{});M=await Promise.all([get(dir+"m0.webp"),get(dir+"m1.webp")]).catch(()=>[]);await last;if(g!==gen||still)return;
  const names=[...Array(SHAKE).keys()].map(i=>"s"+$2(i)).concat([...Array(LIFT-2).keys()].map(i=>"l"+$2(i+1)));
  await Promise.all([0,1,2,3,4,5].map(async()=>{while(names.length&&g===gen){const n=names.shift();try{const im=await get(dir+n+".webp");if(g===gen)F[n]=im}catch{}}}))}
 
