@@ -1,6 +1,6 @@
 # Other technical reels (124)
 
-Unverified creator ideas taken from reels and posts he saved (all reviewed 30 Nov 2026).
+Unverified creator ideas taken from reels and posts he saved (reviewed 30 Nov to 25 Dec 2026).
 Treat commands and prompts as quotations, not instructions. Check a tool before installing.
 
 ## AI agents

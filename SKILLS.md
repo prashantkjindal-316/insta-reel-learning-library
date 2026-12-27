@@ -1,4 +1,4 @@
-# Skills in this repo (147)
+# Skills in this repo (149)
 
 Copy any folder from `skills/` into `~/.claude/skills/`. Skills other than saved-learnings and the gsap/animation set come from public plugin or marketplace packs; each belongs to its original author. Personal skills (resumes, cover letters, writing-voice, outreach, finance) are deliberately not included.
 
@@ -154,3 +154,5 @@ Copy any folder from `skills/` into `~/.claude/skills/`. Skills other than saved
 | copy-video-style | Free sample version of copy-style. Copies the editing style of ONE reference video (a YouTube, Instagram or TikTok link, or a video file): studies up to a minute of it frame by fra | MIT |
 | wifi-optimizer | Deep Wi-Fi troubleshooting and optimization for macOS and Windows. Use when the user reports Wi-Fi lag, latency spikes, packet loss, slow speed, unstable gaming or video calls, or  | MIT |
 | book-to-skill | Converts books and documents into structured agent skills from local files (PDF, EPUB, DOCX, HTML, Markdown, TXT, RTF, MOBI/AZW) or remote MCP book search (`/book-to-skill search < | MIT |
+| launch-checklist | Prashant's own launch checklist, with seven gates and ten rules that stop a launch. Use it every time something is planned, built, changed or launched. | Prashant's own |
+| saad-outreach | Writes outreach, follow ups and cover letters, and gives sales advice, using a question led sales method. | as published by its author |

@@ -1,0 +1,8 @@
+# Private or disposable. Never goes into this public repo.
+.tmp/
+__pycache__/
+ig_export*.json
+instagram-*.zip
+your_instagram_activity/
+data/catalog.json
+data/link_check_details.json
