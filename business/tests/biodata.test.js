@@ -8,6 +8,9 @@ const url='file://'+path.resolve(__dirname,'../tools/biodata.html'),shots=proces
  await p.fill('#f_name','Asha Rao');assert.equal(await p.inputValue('#f_father'),'');
  // both files save, and are what they say they are
  for(const[id,sig]of[['#png','\x89PNG'],['#pdf','%PDF']]){const[d]=await Promise.all([p.waitForEvent('download'),p.click(id)]);const f=await d.path(),x=fs.readFileSync(f);assert.equal(x.subarray(0,4).toString('latin1'),sig);if(shots)fs.copyFileSync(f,shots+'/bio'+(id==='#pdf'?'.pdf':'.png'))}
+ // the rupee sign is drawn in our own letters, even when its font file arrives after you type
+ await p.fill('#f_income','₹6,00,000 a year');await p.waitForTimeout(500);assert(await p.evaluate(()=>[...document.fonts].some(f=>f.unicodeRange.includes('U+20B9')&&f.status==='loaded')));
+ {const now=await p.evaluate(()=>document.getElementById('page').toDataURL());await p.fill('#f_income','x');await p.fill('#f_income','₹6,00,000 a year');assert.equal(await p.evaluate(()=>document.getElementById('page').toDataURL()),now,'page was drawn before the letters came')}
  // empty name stops the save
  await p.fill('#f_name','');await p.click('#png');assert.match(await p.locator('#msg').innerText(),/name/);
  // clear needs two presses, then empties the page

@@ -5,8 +5,21 @@
 <title>Bolke Dekho practice</title>
 <meta name="claude:search" content="A practice room for job interviews and admission sales calls in India. You pick who you will face, such as an HR interviewer or a parent worried about fees, and answer in Hinglish, Hindi or English while Claude plays them. Then you get a scorecard with your best line and the line to fix. Bright yellow painted wall look. Also known as a mock interview, AI interview coach or sales roleplay bot.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Khand:wght@600;700&family=Mukta:wght@400;600;700&display=swap">
+<meta name="description" content="Practise a job interview or an admission call in Hinglish, Hindi or English. An AI plays the other person and marks you.">
+<style>
+@font-face{font-family:"Mukta";font-weight:400;font-display:swap;src:url(fonts/mukta-devanagari-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+900-977,U+979-97F,U+1CD0-1CF4,U+200C-200D,U+2044,U+20A8,U+20B9,U+25CC,U+A8FB}
+@font-face{font-family:"Mukta";font-weight:600;font-display:swap;src:url(fonts/mukta-devanagari-600.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+900-977,U+979-97F,U+1CD0-1CF4,U+200C-200D,U+2044,U+20A8,U+20B9,U+25CC,U+A8FB}
+@font-face{font-family:"Mukta";font-weight:700;font-display:swap;src:url(fonts/mukta-devanagari-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+900-977,U+979-97F,U+1CD0-1CF4,U+200C-200D,U+2044,U+20A8,U+20B9,U+25CC,U+A8FB}
+@font-face{font-family:"Mukta";font-weight:400;font-display:swap;src:url(fonts/mukta-latin-ext-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+100-130,U+132-137,U+139-151,U+154-17E,U+192,U+1FC-1FF,U+218-21B,U+2C7,U+2C9,U+2DD,U+1E0C-1E0D,U+1E24-1E25,U+1E36-1E3B,U+1E42-1E49,U+1E5A-1E5F,U+1E62-1E63,U+1E6C-1E6F,U+1E80-1E85,U+1E8E-1E8F,U+1EF2-1EF3,U+2020,U+20A8,U+20B9,U+2113}
+@font-face{font-family:"Mukta";font-weight:600;font-display:swap;src:url(fonts/mukta-latin-ext-600.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+100-130,U+132-137,U+139-151,U+154-17E,U+192,U+1FC-1FF,U+218-21B,U+2C7,U+2C9,U+2DD,U+1E0C-1E0D,U+1E24-1E25,U+1E36-1E3B,U+1E42-1E49,U+1E5A-1E5F,U+1E62-1E63,U+1E6C-1E6F,U+1E80-1E85,U+1E8E-1E8F,U+1EF2-1EF3,U+2020,U+20A8,U+20B9,U+2113}
+@font-face{font-family:"Mukta";font-weight:700;font-display:swap;src:url(fonts/mukta-latin-ext-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+100-130,U+132-137,U+139-151,U+154-17E,U+192,U+1FC-1FF,U+218-21B,U+2C7,U+2C9,U+2DD,U+1E0C-1E0D,U+1E24-1E25,U+1E36-1E3B,U+1E42-1E49,U+1E5A-1E5F,U+1E62-1E63,U+1E6C-1E6F,U+1E80-1E85,U+1E8E-1E8F,U+1EF2-1EF3,U+2020,U+20A8,U+20B9,U+2113}
+@font-face{font-family:"Mukta";font-weight:400;font-display:swap;src:url(fonts/mukta-latin-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}
+@font-face{font-family:"Mukta";font-weight:600;font-display:swap;src:url(fonts/mukta-latin-600.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}
+@font-face{font-family:"Mukta";font-weight:700;font-display:swap;src:url(fonts/mukta-latin-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}
+@font-face{font-family:"Khand";font-weight:700;font-display:swap;src:url(fonts/khand-devanagari-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+901-903,U+905-939,U+93C-94D,U+950-954,U+958-961,U+964-970,U+972,U+97D,U+200B-200D,U+2044,U+20B9,U+25CC}
+@font-face{font-family:"Khand";font-weight:700;font-display:swap;src:url(fonts/khand-latin-ext-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+100-107,U+10C-113,U+116-11B,U+11E-11F,U+122-123,U+12A-12B,U+12E-130,U+136-137,U+139-13E,U+141-148,U+14C-14D,U+150-151,U+154-15B,U+15E-165,U+16A-16B,U+16E-173,U+178-17E,U+192,U+218-21B,U+2C7,U+2C9,U+2DD,U+2020,U+20B9,U+2113}
+@font-face{font-family:"Khand";font-weight:700;font-display:swap;src:url(fonts/khand-latin-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+200B,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}
+</style>
 <style>
 :root{color-scheme:light dark;
 --wall:light-dark(#ffcf1a,#6d1016);--onwall:light-dark(#1d1208,#fff3dc);
@@ -68,6 +81,9 @@ blockquote{margin:4px 0;padding:8px 12px;background:var(--them);border-radius:10
 #past b{font:700 30px/1 Khand,sans-serif;color:var(--hot)}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Mukta,sans-serif;background:var(--them);padding:14px;border-radius:12px;max-height:280px;overflow:auto;margin:12px 0}
 summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline}
+.people:empty{min-height:257px}.call{min-height:560px}#face{width:52px;height:52px;flex:none}
+@media(max-width:480px){.tabs{flex-wrap:nowrap}.tabs button{padding:10px 12px}}
+.priv{border-top:1.5px solid var(--line);margin-top:30px;padding-top:6px}.priv summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline}.priv summary:focus-visible{outline:3px solid currentColor;outline-offset:2px}.priv p{max-width:68ch;margin-bottom:10px}
 [hidden]{display:none!important}
 @media(max-width:480px){.row .go{flex:1}.people label{flex-basis:150px}}
 </style>
@@ -84,7 +100,8 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weig
   </div>
 </div></header>
 
-<main class="band"><div class="in two">
+<main>
+<div class="band"><div class="in two">
   <section class="call" aria-label="The conversation">
     <div class="who"><span id="face"></span><div><h2 id="name"></h2><p id="about"></p></div></div>
     <ol id="log" aria-live="polite" tabindex="0" aria-label="What has been said"></ol>
@@ -104,13 +121,13 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weig
     </div>
   </section>
   <section aria-label="Scorecard" id="card"></section>
-</div></main>
+</div></div>
 
 <section class="band"><div class="in">
   <h2 id="ftitle"></h2>
   <p class="note" id="fnote"></p>
   <div class="f" id="fields"></div>
-  <p class="note">Your answers go to Claude so it can reply and mark you. We keep no copy. Please leave out phone numbers, ID numbers and other people's names.</p>
+  <p class="note">Your answers go to Claude so it can reply and mark you. We keep no copy. Please leave out phone numbers, ID numbers and other people's names. More about this is at the bottom of the page.</p>
 </div></section>
 
 <section class="band"><div class="in two">
@@ -120,7 +137,12 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weig
   <div><h2>Practise in a normal Claude chat</h2><p>Copy this and paste it into any Claude chat, on any account. It runs the same practice with the person and language you picked above.</p>
     <details><summary>Read it first</summary><pre id="prompt"></pre></details>
     <div class="row" style="margin-top:12px"><button id="copy" type="button">Copy the practice prompt</button><span class="note" id="copied" role="status"></span></div></div>
-</div></section>
+</div><div class="in"><details class="priv" id="priv"><summary>What happens to what I say</summary>
+  <p>Your answers and the details you fill above go to Claude, an AI made by a company called Anthropic, so it can reply and mark you. It runs through your own Claude account, and Anthropic's rules decide how long it is kept.</p>
+  <p>We have no server and we get no copy. If you use Hear it or Speak, treat that the same way.</p>
+  <p>Your last 20 scores stay in this browser. It keeps the number, who you spoke to, the date and whether you disagreed, never your words. Clear my scores deletes them.</p>
+  <p>Leave out phone numbers, ID numbers, health matters and other people's names. If you copy the practice prompt, it carries the details you typed above, so read it before you share it.</p></details></div></section>
+</main>
 
 <script>
 {
@@ -305,11 +327,23 @@ function drawCard(){
   if(r.bad.length)sec(KINDS[now()].badhead,...r.bad.flatMap(b=>[el("blockquote","",b[0]),el("p","",b[1])]));
   sec("What "+by(S.call.scene).name+" was not saying",el("p","",by(S.call.scene).secret));
   if(r.next)sec("Next time",el("p","",r.next));
+  if(!S.sample)wrong(r,total,sk);
 }
+/* The AI can mark you wrongly. You say so, your score list remembers it, and you can copy a note to send to whoever shared this page. Nothing is sent from here. */
+function wrong(r,total,sk){const box=$("card"),s=el("section");s.id="wrong";s.append(el("h3","","Do these marks look wrong?"));
+  if(!S.odd){const b=el("button","","Yes, they look wrong");b.type="button";b.id="odd";b.onclick=()=>{S.odd={why:"",talk:false};const a=past();if(a[0]){a[0].x=1;try{localStorage.setItem("bolke.past",JSON.stringify(a))}catch{}}drawPast();drawCard();$("oddwhy").focus()};
+    s.append(el("p","note","An AI gave them. It can be too hard, too soft or just mistaken."),b);box.append(s);return}
+  const l=el("label","","What did it get wrong?"),t=el("textarea");t.id="oddwhy";t.rows=2;t.maxLength=600;t.value=S.odd.why;t.oninput=()=>S.odd.why=t.value;l.append(t);l.style.cssText="display:grid;gap:4px;font-weight:600;font-size:15px";
+  const cl=el("label"),c=el("input");c.type="checkbox";c.id="oddtalk";c.checked=S.odd.talk;c.onchange=()=>S.odd.talk=c.checked;cl.append(c,el("span","","Put my whole practice in the note too"));cl.style.cssText="display:flex;gap:10px;align-items:center;min-height:44px";c.style.cssText="width:22px;height:22px;flex:none";
+  const b=el("button","","Copy the note"),m=el("span","note");b.type="button";b.id="oddcopy";m.setAttribute("role","status");m.id="oddmsg";
+  b.onclick=async()=>{const n=by(S.call.scene).name,x=["Marks that looked wrong on Bolke Dekho",`Practice: ${n}, ${by(S.call.scene).tag}, ${S.call.lang}, ${S.call.mood}`,`Marks: ${total} of 100. `+sk.map(([k,q])=>`${q} ${r.s[k]}`).join(", "),"What I think: "+(S.odd.why.trim()||"no reason given")];
+    if(S.odd.talk)x.push("",...S.turns.map(q=>(q.r==="me"?"Me: ":n+": ")+q.t));
+    try{await navigator.clipboard.writeText(x.join("\n"));m.textContent="Copied. Send it to the person who shared this page with you."}catch{m.textContent="Copy was blocked here. Take a screenshot instead."}};
+  const w=el("div","row");w.append(b,m);s.append(el("p","note","Noted in your scores as one you disagreed with. Trust your own sense of how it went."),l,cl,w);box.append(s)}
 function bar(n,v){const d=el("div","bar");d.append(el("span","",n),el("b","",v==null?"":v));const i=el("i");i.style.setProperty("--w",(v||0)*10+"%");d.append(i);return d}
 function past(){let a=[];try{a=JSON.parse(localStorage.getItem("bolke.past")||"[]")}catch{}return Array.isArray(a)?a:[]}
 function drawPast(){const a=past();$("nopast").hidden=!!a.length;$("clear").hidden=!a.length;
-  $("past").replaceChildren(...a.map(p=>{const li=el("li");li.append(el("b","",Number(p.t)||0),el("span","",by(p.s).name+", "+by(p.s).tag.toLowerCase()),el("span","note",new Date(p.d).toLocaleDateString(undefined,{day:"numeric",month:"short"})));return li}))}
+  $("past").replaceChildren(...a.map(p=>{const li=el("li");li.append(el("b","",Number(p.t)||0),el("span","",by(p.s).name+", "+by(p.s).tag.toLowerCase()+(p.x?" (you disagreed)":"")),el("span","note",new Date(p.d).toLocaleDateString(undefined,{day:"numeric",month:"short"})));return li}))}
 const promptNow=()=>{$("prompt").textContent=chatPrompt();$("copied").textContent=""};
 
 const str=x=>typeof x==="string"?x.trim():"";
@@ -340,7 +374,7 @@ function say(){const t=$("box").value.trim(),last=S.turns[S.turns.length-1];if(!
   if(!ask){work("reply");return}
   hush();S.turns.push({r:"me",t});$("box").value=S.draft="";reply()}
 function begin(){run++;ctl?.abort();busy=null;hush();voice?.stop?.();
-  S.call={scene:S.scene,lang:S.lang,mood:S.mood};S.turns=[{r:"them",t:by(S.scene).open[S.lang]}];S.sample=S.ended=S.care=false;S.score=null;S.draft=$("box").value="";
+  S.call={scene:S.scene,lang:S.lang,mood:S.mood};S.turns=[{r:"them",t:by(S.scene).open[S.lang]}];S.sample=S.ended=S.care=false;S.score=S.odd=null;S.draft=$("box").value="";
   $("err").textContent=ready&&!ask?noClaude:"";draw();$("box").focus({preventScroll:innerWidth>=940})}
 async function hush(){if(listening)try{await mic.stop()}catch{}}
 

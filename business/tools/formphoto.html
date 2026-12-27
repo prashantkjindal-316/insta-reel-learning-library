@@ -5,14 +5,25 @@
 <title>Form photo and signature</title>
 <meta name="claude:search" content="A free tool that gets a photo or a signature ready for exam and job forms in India. You pick the picture, type the size and KB limits from your notice, move it inside the box, and save a JPG that fits. It can clean a signature shot on paper and print a name and date under a photo. Nothing is uploaded. Looks like a blue and white exam hall form. Also known as a photo resizer, signature resizer or compress to 20 KB.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap">
+<meta name="description" content="Get your photo and signature to the exact pixels and KB your exam or job form asks for. Free, no login, nothing uploaded.">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; img-src 'self' file: data: blob:; font-src 'self' file:">
+<style>
+@font-face{font-family:"Mukta";font-weight:400;font-display:swap;src:url(fonts/mukta-devanagari-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+900-977,U+979-97F,U+1CD0-1CF4,U+200C-200D,U+2044,U+20A8,U+20B9,U+25CC,U+A8FB}
+@font-face{font-family:"Mukta";font-weight:600;font-display:swap;src:url(fonts/mukta-devanagari-600.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+900-977,U+979-97F,U+1CD0-1CF4,U+200C-200D,U+2044,U+20A8,U+20B9,U+25CC,U+A8FB}
+@font-face{font-family:"Mukta";font-weight:700;font-display:swap;src:url(fonts/mukta-devanagari-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+900-977,U+979-97F,U+1CD0-1CF4,U+200C-200D,U+2044,U+20A8,U+20B9,U+25CC,U+A8FB}
+@font-face{font-family:"Mukta";font-weight:400;font-display:swap;src:url(fonts/mukta-latin-ext-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+100-130,U+132-137,U+139-151,U+154-17E,U+192,U+1FC-1FF,U+218-21B,U+2C7,U+2C9,U+2DD,U+1E0C-1E0D,U+1E24-1E25,U+1E36-1E3B,U+1E42-1E49,U+1E5A-1E5F,U+1E62-1E63,U+1E6C-1E6F,U+1E80-1E85,U+1E8E-1E8F,U+1EF2-1EF3,U+2020,U+20A8,U+20B9,U+2113}
+@font-face{font-family:"Mukta";font-weight:600;font-display:swap;src:url(fonts/mukta-latin-ext-600.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+100-130,U+132-137,U+139-151,U+154-17E,U+192,U+1FC-1FF,U+218-21B,U+2C7,U+2C9,U+2DD,U+1E0C-1E0D,U+1E24-1E25,U+1E36-1E3B,U+1E42-1E49,U+1E5A-1E5F,U+1E62-1E63,U+1E6C-1E6F,U+1E80-1E85,U+1E8E-1E8F,U+1EF2-1EF3,U+2020,U+20A8,U+20B9,U+2113}
+@font-face{font-family:"Mukta";font-weight:700;font-display:swap;src:url(fonts/mukta-latin-ext-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+100-130,U+132-137,U+139-151,U+154-17E,U+192,U+1FC-1FF,U+218-21B,U+2C7,U+2C9,U+2DD,U+1E0C-1E0D,U+1E24-1E25,U+1E36-1E3B,U+1E42-1E49,U+1E5A-1E5F,U+1E62-1E63,U+1E6C-1E6F,U+1E80-1E85,U+1E8E-1E8F,U+1EF2-1EF3,U+2020,U+20A8,U+20B9,U+2113}
+@font-face{font-family:"Mukta";font-weight:400;font-display:swap;src:url(fonts/mukta-latin-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}
+@font-face{font-family:"Mukta";font-weight:600;font-display:swap;src:url(fonts/mukta-latin-600.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}
+@font-face{font-family:"Mukta";font-weight:700;font-display:swap;src:url(fonts/mukta-latin-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}
+</style>
 <style>
 :root{color-scheme:light dark;--wall:light-dark(#1546a0,#0b2556);--bg:light-dark(#f4f8ff,#0a1220);--card:light-dark(#fff,#142038);--ink:light-dark(#0c1b38,#e7eefc);--mute:light-dark(#4d5d7c,#a7b6d3);--line:light-dark(#b9c9e6,#34476d);--hot:light-dark(#1546a0,#8db6ff);--onhot:light-dark(#fff,#0a1220);--good:light-dark(#0d6b3c,#7fdcaa);--bad:light-dark(#a51d1d,#ffaaa0)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Mukta,system-ui,sans-serif;overflow-x:clip}
-h1,h2{line-height:1.12;margin:0;font-weight:800}h1{font-size:clamp(31px,5.6vw,46px)}h2{font-size:23px;margin-bottom:10px}p{margin:0}
+h1,h2{line-height:1.12;margin:0;font-weight:700}h1{font-size:clamp(31px,5.6vw,46px)}h2{font-size:23px;margin-bottom:10px}p{margin:0}
 .wall{background:var(--wall);color:#fff;padding:clamp(18px,3vw,32px) max(5vw,16px)}.in{max-width:1080px;margin:auto}.wall p{max-width:58ch;margin-top:4px;font-size:18px}
 main{padding:26px max(5vw,16px) 50px}
 .two{display:grid;gap:26px;grid-template-columns:minmax(0,1fr)}@media(min-width:860px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
@@ -30,6 +41,7 @@ button:disabled{opacity:.5;cursor:default}.go{background:var(--hot);color:var(--
 canvas{max-width:100%;max-height:360px;background:#fff;touch-action:none;cursor:grab;box-shadow:0 2px 14px #0003}
 .note{font-size:14.5px;color:var(--mute);margin-top:8px}.note:empty{display:none}
 #out{font-weight:700;margin:12px 0}#out[data-ok="1"]{color:var(--good)}#out[data-ok="0"]{color:var(--bad)}
+.priv{border-top:1.5px solid var(--line);margin-top:30px;padding-top:6px}.priv summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline}.priv summary:focus-visible{outline:3px solid currentColor;outline-offset:2px}.priv p{max-width:68ch;margin-bottom:10px}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -63,6 +75,10 @@ canvas{max-width:100%;max-height:360px;background:#fff;touch-action:none;cursor:
       <p class="note" id="msg" role="status"></p>
     </div>
   </div>
+  <details class="priv" id="priv"><summary>What happens to my photo</summary>
+  <p>It stays on this phone. The resizing happens here, in your browser. The page has no server to send your photo to, and it is set to refuse sending it anywhere.</p>
+  <p>It doesn't keep a copy either. Close the page and the photo, signature and name are gone. Only the JPG you save stays, in your own downloads.</p>
+  <p>The place that hosts this page may note that a visit happened, like any website does. It never sees your photo.</p></details>
 </div></main>
 <script>
 {
@@ -118,7 +134,8 @@ c.onkeydown=e=>{const d={ArrowLeft:[-.02,0],ArrowRight:[.02,0],ArrowUp:[0,-.02],
 $("save").onclick=async()=>{if(!made)return;const f=made,name=S.kind==="sign"?"signature.jpg":"photo.jpg",m=$("msg");
   try{if(dl)await dl.save({filename:name,data:f});else if(window.claude)throw 0;else{const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4e3)}m.textContent="Done. Look in your downloads for "+name+"."}
   catch{m.textContent="It did not save here. Open this page in your normal browser and try again."}};
-function start(d){if(d&&d.photo)S={...S,...d};show();document.fonts.load("700 20px Mukta").then(soon,()=>{})}
+function start(d){if(d&&d.photo)S={...S,...d};show();document.fonts.load("700 20px Mukta","A"+S.nm).then(soon,()=>{})}
+document.fonts.addEventListener("loadingdone",soon);
 const hot=window.claude?.hot;hot?.snapshot?.(()=>S);if(hot?.ready)hot.ready(start);else start(hot?.data??{});
 window.claude?.use?.("downloads")?.then(d=>dl=d,()=>{});
 }
