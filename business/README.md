@@ -17,6 +17,8 @@ On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already po
 
 ## What is where
 
+`ideas/us-startups.md` is the list of US startups to copy in India, in order. Read this one first.
+
 `ideas/README.md` has the ranking, the reasons and the links. `ideas/ideas-scored.xlsx` has the live scores. Change a yellow weight and the ranks move. It also holds 56 US ideas, all scored now, and 44 useful websites. `ideas/evidence.md` has the rivals and the exam rules, with links.
 
 `PLAN.md` has the plan, the process for each idea, the two weeks, the messages and the scripts.
