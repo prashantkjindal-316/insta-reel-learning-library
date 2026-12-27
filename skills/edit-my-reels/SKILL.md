@@ -12,6 +12,21 @@ For ideas on cuts, sound, colour, openings and what to film, search `references/
 Read `references/styles.md` (what each saved style does, with measurements) and
 `references/plan-format.md` (every setting) before the first edit of a session.
 
+## The standard: every reel needs an idea
+
+A plain cut-together with one line of text is not finished work. For every reel, without being asked:
+
+1. **One idea first**, in a sentence (example: "me vs me": the person in colour, their other self in black and white). Every effect serves it.
+   Offer a new idea each time; do not reuse the last one's look by default.
+2. **Three or more designed moments**, chosen for the idea: words behind the person, a face-off split screen, a freeze that snaps back to speed,
+   colour against black and white, a slow-motion hit with shake and thud, music that drops to muffled before the last hit, an ending that loops.
+3. **Music and extra footage** when they help: free commercial licence only, checked on each item's own page, or made from scratch.
+   Mixkit pages marked "Restricted" are personal use only. Never present stock people as the user.
+4. **Build in Instagram's Edits app when its tools are available** (server `edits`; the app must be open; files must be in `~/Movies`). Otherwise use the scripts here.
+   Known limits: cutouts do not follow movement, so put words behind the person on freeze frames; plain slides look cleaner than blurry pans.
+5. **Cool, not cluttered:** big bold type inside the safe zone and off the face, natural colour, no blurry enlarged close-ups, no ragged cutouts.
+6. If it looks like a template, rework the weakest section before sending.
+
 ## Start here: automatic matching
 
 `scripts/match.py` does the first full version; read `references/auto-match.md` first.
@@ -44,7 +59,7 @@ The steps below are for hand-made edits and for improving an automatic one.
 
 ## Rules
 
-- Do not add someone else's footage, voice or song. The references are for style only.
+- Never use another creator's footage, voice or song; references are for style only. Free-licence stock and music are fine.
 - Do not change anyone's body, face or performance: no fake speed on a punch presented as real skill advice.
 - Safe zone on 1080x1920: keep text between y 0.12 and 0.75 and away from the right 230 px.
 - Sound effects: few, each tied to something you can see. About three thuds in a reel feels designed; one on every cut feels cheap.
