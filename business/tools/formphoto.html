@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Form photo and signature</title>
+<meta name="claude:search" content="A free tool that gets a photo or a signature ready for exam and job forms in India. You pick the picture, type the size and KB limits from your notice, move it inside the box, and save a JPG that fits. It can clean a signature shot on paper and print a name and date under a photo. Nothing is uploaded. Looks like a blue and white exam hall form. Also known as a photo resizer, signature resizer or compress to 20 KB.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--wall:light-dark(#1546a0,#0b2556);--bg:light-dark(#f4f8ff,#0a1220);--card:light-dark(#fff,#142038);--ink:light-dark(#0c1b38,#e7eefc);--mute:light-dark(#4d5d7c,#a7b6d3);--line:light-dark(#b9c9e6,#34476d);--hot:light-dark(#1546a0,#8db6ff);--onhot:light-dark(#fff,#0a1220);--good:light-dark(#0d6b3c,#7fdcaa);--bad:light-dark(#a51d1d,#ffaaa0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Mukta,system-ui,sans-serif;overflow-x:clip}
+h1,h2{line-height:1.12;margin:0;font-weight:800}h1{font-size:clamp(31px,5.6vw,46px)}h2{font-size:23px;margin-bottom:10px}p{margin:0}
+.wall{background:var(--wall);color:#fff;padding:clamp(18px,3vw,32px) max(5vw,16px)}.in{max-width:1080px;margin:auto}.wall p{max-width:58ch;margin-top:4px;font-size:18px}
+main{padding:26px max(5vw,16px) 50px}
+.two{display:grid;gap:26px;grid-template-columns:minmax(0,1fr)}@media(min-width:860px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
+.box{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:18px;margin-bottom:18px}
+.g{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+label{display:grid;gap:3px;font-weight:600;font-size:15px}
+input,select{font:400 16px/1.4 Mukta,sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:9px;padding:9px 11px;min-height:46px;width:100%}
+input[type=range]{padding:0;accent-color:var(--hot)}
+button{font:700 17px/1.1 Mukta,sans-serif;min-height:48px;padding:10px 18px;border-radius:9px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:disabled{opacity:.5;cursor:default}.go{background:var(--hot);color:var(--onhot);border-color:var(--hot);width:100%}
+.tabs{display:flex;gap:8px;margin-bottom:18px}.tabs button{flex:1}.tabs [aria-pressed=true]{background:var(--hot);color:var(--onhot);border-color:var(--hot)}
+:is(button,input,select,canvas):focus-visible{outline:3px solid light-dark(#e08a00,#ffc65c);outline-offset:2px}
+.check{display:flex;gap:10px;align-items:center;min-height:44px}.check input{width:22px;min-height:22px;flex:none}
+.stage{display:grid;place-items:center;background:light-dark(#dfe8f7,#0c1629);border-radius:9px;padding:16px;min-height:260px}
+canvas{max-width:100%;max-height:360px;background:#fff;touch-action:none;cursor:grab;box-shadow:0 2px 14px #0003}
+.note{font-size:14.5px;color:var(--mute);margin-top:8px}.note:empty{display:none}
+#out{font-weight:700;margin:12px 0}#out[data-ok="1"]{color:var(--good)}#out[data-ok="0"]{color:var(--bad)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="wall"><div class="in"><h1>Form photo and signature</h1><p>Get your photo and signature to the exact size your form asks for. Nothing is uploaded, it all happens on this phone.</p></div></header>
+<main><div class="in">
+  <div class="tabs" role="group" aria-label="What you are preparing"><button type="button" id="k_photo" aria-pressed="true">Photo</button><button type="button" id="k_sign" aria-pressed="false">Signature</button></div>
+  <div class="two">
+    <div>
+      <div class="box"><h2>1. Pick the picture</h2><label for="file"><span id="flabel">Your photo</span><input id="file" type="file" accept="image/*"></label><p class="note" id="tip"></p></div>
+      <div class="box"><h2>2. Copy the rule from your notice</h2>
+        <div class="g">
+          <label for="w">Width<input id="w" type="number" inputmode="decimal" min="0.5" max="3000" step="any"></label>
+          <label for="h">Height<input id="h" type="number" inputmode="decimal" min="0.5" max="3000" step="any"></label>
+          <label for="unit">Measured in<select id="unit"><option value="px">Pixels</option><option value="cm">Centimetres</option></select></label>
+          <label for="dpi" id="dpil" hidden>DPI<input id="dpi" type="number" inputmode="numeric" min="72" max="600"></label>
+          <label for="min">Smallest KB<input id="min" type="number" inputmode="numeric" min="0" max="5000"></label>
+          <label for="max">Largest KB<input id="max" type="number" inputmode="numeric" min="3" max="5000"></label>
+        </div>
+        <p class="note">The numbers here are only a starting point. Every exam has its own, and they change. Read your notice and type what it says.</p>
+      </div>
+    </div>
+    <div class="box"><h2>3. Set it and save</h2>
+      <div class="stage"><canvas id="c" width="350" height="450" tabindex="0" role="img" aria-label="Your picture inside the box. Drag it, or use the arrow keys."></canvas></div>
+      <label for="zoom" style="margin-top:12px">Closer or further<input id="zoom" type="range" min="0.3" max="4" step="0.01" value="1"></label>
+      <label class="check" id="cleanl" for="clean" hidden><input id="clean" type="checkbox">Make the paper white and the ink dark</label>
+      <label class="check" id="stampl" for="stamp"><input id="stamp" type="checkbox">Print my name and photo date at the bottom</label>
+      <div class="g" id="stampf" hidden><label for="nm">Name<input id="nm" maxlength="40"></label><label for="dt">Photo date<input id="dt" type="date"></label></div>
+      <p id="out" role="status">Pick a picture to begin.</p>
+      <button class="go" id="save" type="button" disabled>Save the JPG</button>
+      <p class="note" id="msg" role="status"></p>
+    </div>
+  </div>
+</div></main>
+<script>
+{
+const $=i=>document.getElementById(i),c=$("c"),x=c.getContext("2d",{willReadFrequently:true});
+const FRESH=()=>({kind:"photo",photo:{w:350,h:450,unit:"px",dpi:200,min:20,max:50,zoom:1,x:0,y:0},sign:{w:350,h:150,unit:"px",dpi:200,min:10,max:20,zoom:1,x:0,y:0,clean:true},stamp:false,nm:"",dt:""});
+let S=FRESH(),pic={photo:null,sign:null},made=null,run=0,dl=null;
+const R=()=>S[S.kind];
+const px=()=>{const r=R(),k=r.unit==="cm"?r.dpi/2.54:1;return[Math.round(r.w*k),Math.round(r.h*k)]};
+function wrong(){const r=R(),[w,h]=px();
+  if(!(w>=20&&h>=20&&w<=3000&&h<=3000))return"Check the width and height. They should come to between 20 and 3000 pixels.";
+  if(!(r.max>=3))return"Type the largest KB your notice allows.";if(r.min>=r.max)return"The smallest KB should be less than the largest.";return""}
+function paint(){const r=R(),im=pic[S.kind],[w,h]=px();if(c.width!==w)c.width=w;if(c.height!==h)c.height=h;
+  x.fillStyle="#fff";x.fillRect(0,0,w,h);if(!im)return;
+  const band=S.kind==="photo"&&S.stamp&&(S.nm||S.dt)?Math.round(h*.15):0,H=h-band;
+  const s=(S.kind==="photo"?Math.max(w/im.width,H/im.height):Math.min(w/im.width,H/im.height))*r.zoom,iw=im.width*s,ih=im.height*s;
+  x.save();x.beginPath();x.rect(0,0,w,H);x.clip();x.imageSmoothingQuality="high";x.drawImage(im,(w-iw)/2+r.x*w,(H-ih)/2+r.y*H,iw,ih);x.restore();
+  if(S.kind==="sign"&&r.clean){const d=x.getImageData(0,0,w,h),p=d.data,n=[];for(let i=0;i<p.length;i+=4)n.push(p[i]*.3+p[i+1]*.59+p[i+2]*.11);
+    const so=n.filter(v=>v<254).sort((a,b)=>a-b);if(so.length){const paper=so[so.length*.6|0],ink=so[so.length*.01|0],lo=ink+(paper-ink)*.15,hi=ink+(paper-ink)*.7;
+      if(paper-ink>25)for(let i=0;i<n.length;i++){const t=Math.max(0,Math.min(1,(n[i]-lo)/(hi-lo)));for(let j=0;j<3;j++)p[i*4+j]=Math.min(255,p[i*4+j]*(1-t)*.6+255*t)}
+      x.putImageData(d,0,0)}}
+  if(band){x.fillStyle="#fff";x.fillRect(0,H,w,band);x.fillStyle="#000";x.textAlign="center";x.textBaseline="middle";
+    const t=[S.nm.trim(),S.dt?S.dt.split("-").reverse().join("/"):""].filter(Boolean);let f=band/(t.length*1.25);
+    for(;f>6;f--){x.font=`700 ${f}px Mukta,sans-serif`;if(t.every(v=>x.measureText(v).width<w*.95))break}
+    t.forEach((v,i)=>x.fillText(v,w/2,H+band*(i+.5)/t.length))}}
+const jpg=q=>new Promise(r=>c.toBlob(r,"image/jpeg",q));
+// Sets the real DPI in the file, then adds harmless empty bytes if the form wants a bigger file.
+async function finish(b,dpi,min){const a=new Uint8Array(await b.arrayBuffer());if(a[2]===0xff&&a[3]===0xe0&&a[6]===0x4a){a[13]=1;a[14]=a[16]=dpi>>8;a[15]=a[17]=dpi&255}
+  let need=min-a.length;if(need<=0)return new Blob([a],{type:"image/jpeg"});
+  const pads=[];while(need>0){const n=Math.min(65000,Math.max(4,need)),u=new Uint8Array(n).fill(32);u[0]=0xff;u[1]=0xfe;u[2]=(n-2)>>8;u[3]=(n-2)&255;pads.push(u);need-=n}
+  return new Blob([a.subarray(0,20),...pads,a.subarray(20)],{type:"image/jpeg"})}
+async function make(){const me=++run,o=$("out"),r=R();made=null;$("save").disabled=true;$("msg").textContent="";const e=wrong();
+  if(e){o.dataset.ok=0;o.textContent=e;return}paint();if(!pic[S.kind]){delete o.dataset.ok;o.textContent="Pick a picture to begin.";return}
+  const top=r.max*1000-200,low=r.min?r.min*1024+100:0;let best=null,lo=.05,hi=.95;const first=await jpg(.95);if(me!==run)return;
+  if(first.size<=top)best=first;else for(let i=0;i<7;i++){const q=(lo+hi)/2,b=await jpg(q);if(me!==run)return;if(b.size<=top){best=b;lo=q}else hi=q}
+  if(!best){o.dataset.ok=0;o.textContent=`This size can't go under ${r.max} KB. Check the width and height again.`;return}
+  const goal=Math.min(low,top);const f=await finish(best,r.unit==="cm"?r.dpi:200,goal);if(me!==run)return;made=f;$("save").disabled=false;
+  o.dataset.ok=1;o.textContent=`Fits. ${c.width} by ${c.height} pixels, ${(f.size/1024).toFixed(1)} KB, JPG.`}
+let t;const soon=()=>{clearTimeout(t);if(!wrong())paint();$("save").disabled=true;t=setTimeout(make,160)};
+function show(){const r=R();for(const k of["w","h","unit","dpi","min","max","zoom"])$(k).value=r[k];$("dpil").hidden=r.unit!=="cm";
+  for(const k of["photo","sign"])$("k_"+k).setAttribute("aria-pressed",k===S.kind);const s=S.kind==="sign";
+  $("cleanl").hidden=!s;$("stampl").hidden=s;$("stampf").hidden=s||!S.stamp;$("clean").checked=S.sign.clean;$("stamp").checked=S.stamp;$("nm").value=S.nm;$("dt").value=S.dt;
+  $("flabel").textContent=s?"A photo of your signature":"Your photo";$("tip").textContent=s?"Sign with a black pen on plain white paper. Shoot it in daylight, from straight above, with no shadow.":"A clear face, looking straight, plain light background. Use a real photo. Don't change your face, forms get rejected for it.";soon()}
+for(const k of["photo","sign"])$("k_"+k).onclick=()=>{S.kind=k;$("file").value="";$("msg").textContent="";show()};
+for(const k of["w","h","dpi","min","max","zoom"])$(k).oninput=e=>{R()[k]=parseFloat(e.target.value)||0;soon()};
+$("unit").onchange=e=>{const r=R(),k=r.dpi/2.54;if(e.target.value!==r.unit){const f=e.target.value==="cm"?v=>+(v/k).toFixed(2):v=>Math.round(v*k);r.w=f(r.w);r.h=f(r.h);r.unit=e.target.value}show()};
+$("clean").onchange=e=>{S.sign.clean=e.target.checked;soon()};$("stamp").onchange=e=>{S.stamp=e.target.checked;show()};
+$("nm").oninput=e=>{S.nm=e.target.value;soon()};$("dt").oninput=e=>{S.dt=e.target.value;soon()};
+$("file").onchange=async e=>{const f=e.target.files[0],k=S.kind;if(!f)return;try{let im=await createImageBitmap(f);const m=Math.max(im.width,im.height);if(m>4000){const s=4000/m;im=await createImageBitmap(im,{resizeWidth:Math.round(im.width*s),resizeHeight:Math.round(im.height*s),resizeQuality:"high"})}
+    pic[k]=im;Object.assign(S[k],{zoom:1,x:0,y:0});show()}catch{$("out").dataset.ok=0;$("out").textContent="That file did not open as a picture. Try a JPG or PNG."}};
+let drag=null;c.onpointerdown=e=>{if(!pic[S.kind])return;c.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,R().x,R().y]};
+c.onpointermove=e=>{if(!drag)return;const b=c.getBoundingClientRect(),r=R();r.x=Math.max(-2,Math.min(2,drag[2]+(e.clientX-drag[0])/b.width));r.y=Math.max(-2,Math.min(2,drag[3]+(e.clientY-drag[1])/b.height));soon()};c.onpointerup=c.onpointercancel=()=>drag=null;
+c.onkeydown=e=>{const d={ArrowLeft:[-.02,0],ArrowRight:[.02,0],ArrowUp:[0,-.02],ArrowDown:[0,.02]}[e.key];if(!d)return;e.preventDefault();R().x+=d[0];R().y+=d[1];soon()};
+$("save").onclick=async()=>{if(!made)return;const f=made,name=S.kind==="sign"?"signature.jpg":"photo.jpg",m=$("msg");
+  try{if(dl)await dl.save({filename:name,data:f});else if(window.claude)throw 0;else{const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4e3)}m.textContent="Done. Look in your downloads for "+name+"."}
+  catch{m.textContent="It did not save here. Open this page in your normal browser and try again."}};
+function start(d){if(d&&d.photo)S={...S,...d};show();document.fonts.load("700 20px Mukta").then(soon,()=>{})}
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);if(hot?.ready)hot.ready(start);else start(hot?.data??{});
+window.claude?.use?.("downloads")?.then(d=>dl=d,()=>{});
+}
+</script>
+</body>
+</html>
