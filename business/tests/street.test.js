@@ -22,9 +22,9 @@ const at='file://'+path.resolve(__dirname,'../tools/index.html'),GL=['--use-gl=a
   await p.locator('.pads [data-y="-1"]').dispatchEvent('pointerdown',{pointerId:1});await until(p,z=>Gali.state.z<z-1.5,z0);await p.locator('.pads [data-y="-1"]').dispatchEvent('pointerup',{pointerId:1});assert.equal(await p.evaluate(()=>Gali.pad.y),0);
   await p.tap('#padhorn');assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true)})(),
  (async()=>{ // less movement: one still picture, plain links
-  const p=await open(b,{viewport:{width:800,height:500},reducedMotion:'reduce'}),a=await st(p);await p.waitForTimeout(700);assert.deepEqual(await st(p),a);assert.equal(await p.locator('.shop a[href$=".html"]').count()>=4,true);
+  const p=await open(b,{viewport:{width:800,height:500},reducedMotion:'reduce'}),a=await st(p);await p.waitForTimeout(700);assert.deepEqual(await st(p),a);assert.equal(await p.locator('.shop a[href$=".html"]').count()>=5,true);
   assert.equal(await p.locator('#kbn').textContent(),'19 KB')})(),
  (async()=>{ // an old phone with no 3D at all
   const o=await chromium.launch({args:['--disable-gpu','--disable-3d-apis','--disable-webgl','--disable-webgl2']}),p=await open(o,{viewport:{width:390,height:700}});assert(await p.evaluate(()=>document.body.classList.contains('flat')));
-  for(const n of['biodata','formphoto','practice','jobs'])assert(await p.locator('.shop a[href="'+n+'.html"]').count(),n+' has no link');await o.close()})()]);
+  for(const n of['biodata','formphoto','practice','kahani','jobs'])assert(await p.locator('.shop a[href="'+n+'.html"]').count(),n+' has no link');await o.close()})()]);
  assert.deepEqual(errs,[]);assert.deepEqual(out,[]);console.log('street: all checks passed');await b.close()})().catch(e=>{console.error(e);process.exit(1)});

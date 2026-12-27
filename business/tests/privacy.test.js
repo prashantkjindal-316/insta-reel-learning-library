@@ -4,7 +4,7 @@ const root=path.resolve(__dirname,'../tools'),TYPE={'.html':'text/html','.woff2'
 (async()=>{
  const hits=[],srv=http.createServer((q,r)=>{hits.push(q.method+' '+q.url);const f=path.join(root,path.normalize(q.url.split('?')[0]));if(!f.startsWith(root)||!fs.existsSync(f)||fs.statSync(f).isDirectory()){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':TYPE[path.extname(f)]||'application/octet-stream'});r.end(fs.readFileSync(f))});
  await new Promise(r=>srv.listen(0,'127.0.0.1',r));const at='http://127.0.0.1:'+srv.address().port+'/',b=await chromium.launch();
- for(const n of['index','jobs','biodata','formphoto','practice'])for(const base of['file://'+root+'/',at]){
+ for(const n of['index','jobs','biodata','formphoto','practice','kahani'])for(const base of['file://'+root+'/',at]){
   const p=await(await b.newContext()).newPage(),out=[],errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('request',r=>{const u=r.url();if(!u.startsWith(base)&&!/^(data|blob):/.test(u))out.push(u)});
   await p.goto(base+n+'.html');await p.evaluate(()=>document.fonts.load('400 20px Mukta','Aनाम').then(()=>document.fonts.ready));await p.waitForTimeout(300);
   assert.deepEqual(out,[],n+' called outside');assert.deepEqual(errs,[]);
