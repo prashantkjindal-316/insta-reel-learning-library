@@ -1,0 +1,32 @@
+// Run: node business/tests/formphoto.test.js [screenshot folder]
+const {chromium}=require('playwright'),path=require('path'),assert=require('assert'),fs=require('fs'),{execFileSync}=require('child_process');
+const url='file://'+path.resolve(__dirname,'../tools/formphoto.html'),shots=process.argv[2];
+const info=f=>execFileSync('python3',['-I','-c','import sys\nfrom PIL import Image\ni=Image.open(sys.argv[1]);i.load();print(i.format,i.width,i.height,round(i.info.get("dpi",(0,0))[0]))',f]).toString().trim();
+(async()=>{const b=await chromium.launch(),errs=[];const page=async(w,h,dark)=>{const p=await(await b.newContext({viewport:{width:w,height:h},colorScheme:dark?'dark':'light',acceptDownloads:true})).newPage();p.on('pageerror',e=>errs.push(e.message));await p.goto(url);await p.waitForTimeout(500);return p};
+ let p=await page(1200,900);assert(await p.locator('#save').isDisabled());
+ const pics=await p.evaluate(()=>{const mk=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'));return c.toDataURL('image/png').split(',')[1]};
+  return{face:mk(1500,2000,x=>{x.fillStyle='#cfe0ee';x.fillRect(0,0,1500,2000);const d=x.getImageData(0,0,1500,2000);for(let i=0;i<d.data.length;i++)if(i%4<3)d.data[i]+=((i*7919)%61)-30;x.putImageData(d,0,0);x.fillStyle='#a56b3f';x.beginPath();x.ellipse(750,800,330,430,0,0,7);x.fill();x.fillStyle='#233a66';x.fillRect(250,1300,1000,700)}),
+  sign:mk(1600,700,x=>{const g=x.createLinearGradient(0,0,1600,700);g.addColorStop(0,'#d8d2c4');g.addColorStop(1,'#a8a294');x.fillStyle=g;x.fillRect(0,0,1600,700);x.strokeStyle='#1b2456';x.lineWidth=14;x.beginPath();x.moveTo(200,450);for(let i=0;i<9;i++)x.quadraticCurveTo(260+i*130,i%2?600:120,330+i*130,400);x.stroke()})}});
+ const up=async(b64,n='a.png')=>{await p.setInputFiles('#file',{name:n,mimeType:'image/png',buffer:Buffer.from(b64,'base64')});await p.waitForFunction(()=>!document.getElementById('save').disabled,null,{timeout:15000})};
+ const save=async()=>{const[d]=await Promise.all([p.waitForEvent('download'),p.click('#save')]);const f=await d.path();return[f,fs.statSync(f).size]};
+ const set=async o=>{for(const[k,v]of Object.entries(o))await p.fill('#'+k,String(v));await p.waitForTimeout(250);await p.waitForFunction(()=>!document.getElementById('save').disabled||document.getElementById('out').dataset.ok==='0',null,{timeout:15000})};
+ await up(pics.face);
+ // many size rules: right pixels, inside the KB limits counted both ways (1000 and 1024), opens in another program
+ for(const[w,h,min,max]of[[350,450,20,50],[200,230,20,50],[100,120,4,12],[600,800,50,100],[413,531,100,300],[120,140,40,100]]){await set({w,h,min,max});const[f,n]=await save();assert.equal(info(f),`JPEG ${w} ${h} 200`);assert(n>=min*1024&&n<=max*1000,`${w}x${h} came to ${n}`)}
+ // tight window
+ await set({w:350,h:450,min:20,max:21});{const[,n]=await save();assert(n>=20*1024&&n<=21*1024,'tight '+n)}
+ // impossible and silly rules are refused in words
+ await set({w:2500,h:3000,min:0,max:5});assert(await p.locator('#save').isDisabled());assert.match(await p.locator('#out').innerText(),/can't go under/);
+ await set({w:350,h:450,min:60,max:50});assert.match(await p.locator('#out').innerText(),/less than/);await set({w:0,min:20,max:50});assert.match(await p.locator('#out').innerText(),/width and height/);
+ // centimetres
+ await set({w:350,h:450,min:20,max:50});await p.selectOption('#unit','cm');await set({w:3.5,h:4.5,dpi:200});{const[f]=await save();assert.equal(info(f),'JPEG 276 354 200')}
+ await p.selectOption('#unit','px');await set({w:350,h:450});
+ // name and date, drag, zoom
+ await p.check('#stamp');await p.fill('#nm','Asha Rao');await p.fill('#dt','2026-12-20');await p.fill('#zoom','1.3');const bx=await p.locator('#c').boundingBox();await p.mouse.move(bx.x+50,bx.y+50);await p.mouse.down();await p.mouse.move(bx.x+60,bx.y+90);await p.mouse.up();await p.waitForTimeout(400);
+ {const[f]=await save();if(shots)fs.copyFileSync(f,shots+'/fp-photo.jpg')}if(shots)await p.screenshot({path:shots+'/fp-wide.png'});
+ // signature: grey paper becomes white, ink stays
+ await p.click('#k_sign');await up(pics.sign);{const[f,n]=await save();assert.equal(info(f),'JPEG 350 150 200');assert(n>=10240&&n<=20000);if(shots)fs.copyFileSync(f,shots+'/fp-sign.jpg');
+  const o=execFileSync('python3',['-I','-c','import sys\nfrom PIL import Image\ni=Image.open(sys.argv[1]).convert("L");d=list(i.getdata());print(sum(v>245 for v in d)/len(d),min(d))',f]).toString().trim().split(' ').map(Number);assert(o[0]>.8&&o[1]<60,'signature '+o)}
+ await p.setInputFiles('#file',{name:'a.jpg',mimeType:'image/jpeg',buffer:Buffer.from('nope')});await p.waitForTimeout(200);assert.match(await p.locator('#out').innerText(),/did not open/);
+ for(const w of[360,390,720,1200])for(const d of[0,1]){const q=await page(w,820,d);assert.equal(await q.evaluate(()=>document.documentElement.scrollWidth-innerWidth),0);if(shots&&w===390)await q.screenshot({path:`${shots}/fp-390-${d}.png`,fullPage:true})}
+ assert.deepEqual(errs,[]);console.log('formphoto: all checks passed');await b.close()})().catch(e=>{console.error(e);process.exit(1)});

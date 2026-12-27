@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rishta biodata maker</title>
+<meta name="claude:search" content="A free marriage biodata maker for Indian families. You fill a short form, add a photo if you like, pick a design and one of four languages, and see the finished page change as you type. Save it as a picture for WhatsApp or as a PDF. Nothing is uploaded. Looks like a bright pink and marigold wedding card. Also known as a shaadi biodata, vivah biodata or marriage resume.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Mukta:wght@400;600;700&family=Mukta+Vaani:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--wall:light-dark(#c2185b,#5e0c2e);--onwall:#fff;--gold:#ffc93c;
+--bg:light-dark(#fff,#1f0a14);--ink:light-dark(#2b0a18,#ffeaf1);--mute:light-dark(#75505f,#d3a9b8);--line:light-dark(#dcc3cd,#5c2f42);--card:light-dark(#fff,#2e1220);--hot:light-dark(#a8124c,#ffc93c);--onhot:light-dark(#fff,#2b0a18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Mukta,"Mukta Vaani",system-ui,sans-serif;overflow-x:clip}
+h1,h2,legend{font-family:"Baloo 2",Mukta,sans-serif;font-weight:700;line-height:1.1;margin:0}
+h1{font-size:clamp(34px,6vw,50px)}h2,legend{font-size:25px}p{margin:0}
+.wall{background:var(--wall);color:var(--onwall);padding:clamp(18px,3vw,34px) max(5vw,16px)}
+.in{max-width:1160px;margin:auto}.wall p{max-width:56ch;margin-top:4px;font-size:18px}
+main{padding:26px max(5vw,16px) 50px}
+.two{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:start}.see{position:sticky;top:16px}}
+canvas{width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 6px 28px #0004;background:#fff}
+@media(min-width:900px){canvas{width:auto;max-width:100%;max-height:calc(100vh - 150px);margin:auto}}
+fieldset{border:0;padding:0;margin:0 0 26px}legend{padding:0;margin-bottom:8px}
+.g{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+label{display:grid;gap:3px;font-weight:600;font-size:15px}
+input,select{font:400 16px/1.4 Mukta,"Mukta Vaani",sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;min-height:46px;width:100%}
+button{font:700 17px/1.1 Mukta,sans-serif;min-height:48px;padding:10px 18px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.go{background:var(--hot);color:var(--onhot);border-color:var(--hot)}
+.wall button{background:var(--gold);color:#2b0a18;border-color:var(--gold);margin-top:14px}
+:is(button,input,select):focus-visible{outline:3px solid var(--gold);outline-offset:2px;box-shadow:0 0 0 2px var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}.row button{flex:1 1 150px}
+.note{font-size:14.5px;color:var(--mute);margin-top:8px}.note:empty{display:none}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pick label{position:relative;border:2.5px solid var(--line);border-radius:12px;padding:10px;text-align:center;cursor:pointer;justify-items:center}
+.pick input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}.pick i{width:100%;max-width:70px;height:44px;border-radius:6px;display:block}
+.pick label:has(:checked){border-color:var(--hot)}.pick label:has(:focus-visible){outline:3px solid var(--gold)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="wall"><div class="in"><h1>Rishta biodata maker</h1><p>Fill what you want to share. Leave the rest empty and it won't show. Nothing is uploaded, it all stays on this phone.</p><button id="fresh" type="button">Clear the sample and start mine</button></div></header>
+<main><div class="in two">
+  <form id="form" autocomplete="off">
+    <fieldset><legend>Look and language</legend>
+      <div class="pick" id="looks"></div>
+      <div class="g" style="margin-top:12px">
+        <label for="lang">Language of the headings<select id="lang"><option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option><option value="gu">ગુજરાતી</option></select></label>
+        <label for="bless">Line at the top<select id="bless"><option value="">Nothing</option><option>॥ श्री गणेशाय नमः ॥</option><option>॥ ૐ શ્રી ગણેશાય નમઃ ॥</option><option value="elders">With the blessings of our elders</option><option value="own">Write my own</option></select></label>
+        <label for="own" id="ownl" hidden>Your line<input id="own" maxlength="60"></label>
+        <label for="photo">Photo, if you want one<input id="photo" type="file" accept="image/*"></label>
+      </div>
+      <div class="row" id="prow" hidden><button type="button" id="nophoto">Remove the photo</button></div>
+      <p class="note">The headings change with the language. What you type stays as you typed it.</p>
+    </fieldset>
+    <div id="fields"></div>
+  </form>
+  <section class="see" aria-label="Your biodata">
+    <canvas id="page" width="1240" height="1754" role="img" aria-label="Preview of the biodata"></canvas>
+    <div class="row"><button class="go" id="png" type="button">Save picture for WhatsApp</button><button id="pdf" type="button">Save PDF</button></div>
+    <p class="note" id="msg" role="status"></p>
+    <p class="note">Send it only to people you know. Think twice before putting your full address or income on a page that gets forwarded.</p>
+  </section>
+</div></main>
+<script>
+{
+const $=i=>document.getElementById(i);
+const W={ // headings: English, Hindi, Marathi, Gujarati
+title:["Marriage Biodata","विवाह बायोडाटा","विवाह बायोडाटा","લગ્ન બાયોડેટા"],elders:["With the blessings of our elders","बड़ों के आशीर्वाद से","मोठ्यांच्या आशीर्वादाने","વડીલોના આશીર્વાદથી"],me:["About me","परिचय","परिचय","પરિચય"],fam:["Family","परिवार","कुटुंब","પરિવાર"],con:["Contact","संपर्क","संपर्क","સંપર્ક"],
+name:["Name","नाम","नाव","નામ"],dob:["Date of birth","जन्म तिथि","जन्मतारीख","જન્મ તારીખ"],tob:["Time of birth","जन्म समय","जन्मवेळ","જન્મ સમય"],pob:["Place of birth","जन्म स्थान","जन्मस्थळ","જન્મ સ્થળ"],height:["Height","कद","उंची","ઊંચાઈ"],edu:["Education","शिक्षा","शिक्षण","અભ્યાસ"],work:["Work","काम","नोकरी, व्यवसाय","નોકરી, વ્યવસાય"],income:["Income","आय","उत्पन्न","આવક"],comm:["Community","समाज","समाज","સમાજ"],gotra:["Gotra","गोत्र","गोत्र","ગોત્ર"],rashi:["Rashi","राशि","रास","રાશિ"],like:["Interests","रुचि","आवड","શોખ"],
+father:["Father","पिता का नाम","वडिलांचे नाव","પિતાનું નામ"],fwork:["Father's work","पिता का काम","वडिलांचा व्यवसाय","પિતાનો વ્યવસાય"],mother:["Mother","माता का नाम","आईचे नाव","માતાનું નામ"],mwork:["Mother's work","माता का काम","आईचा व्यवसाय","માતાનો વ્યવસાય"],sib:["Brothers and sisters","भाई बहन","भाऊ बहीण","ભાઈ બહેન"],native:["Home town","मूल स्थान","मूळ गाव","મૂળ વતન"],
+phone:["Phone","फ़ोन","फोन","ફોન"],who:["Speak to","किससे बात करें","कोणाशी बोलावे","કોની સાથે વાત કરવી"],addr:["City or address","शहर या पता","शहर किंवा पत्ता","શહેર અથવા સરનામું"]};
+const SEC={me:["name","dob","tob","pob","height","edu","work","income","comm","gotra","rashi","like"],fam:["father","fwork","mother","mwork","sib","native"],con:["who","phone","addr"]};
+const LG=["en","hi","mr","gu"],LOC=["en-IN","hi-IN","mr-IN","gu-IN"];
+const LOOKS={rani:{n:"Rani",bg:"#fff6f9",a:"#b3134f",b:"#f2a900",ink:"#35101f",css:"linear-gradient(#b3134f 30%,#fff6f9 30%)"},genda:{n:"Genda",bg:"#fffdf3",a:"#c25100",b:"#f5b301",ink:"#3a1c05",css:"linear-gradient(#f5b301 30%,#fffdf3 30%)"},saada:{n:"Saada",bg:"#ffffff",a:"#1f3a5f",b:"#9fb3c8",ink:"#16202c",css:"linear-gradient(#1f3a5f 8%,#ffffff 8%)"}};
+const SAMPLE={name:"Ananya Kulkarni",dob:"1999-08-14",tob:"6:40 in the morning",pob:"Nashik",height:"5 ft 4 in",edu:"BSc Nursing, Pune",work:"Staff nurse at a city hospital",comm:"",like:"Old Hindi songs, badminton, making pickles with Aaji",father:"Mr Suresh Kulkarni",fwork:"Retired school teacher",mother:"Mrs Medha Kulkarni",mwork:"Runs a tiffin service",sib:"One younger brother, studying engineering",native:"Sinnar, near Nashik",who:"Mr Suresh Kulkarni, father",phone:"98 555 01234",addr:"Nashik"};
+let S={v:{...SAMPLE},lang:"en",look:"rani",bless:"elders",own:"",sample:true},img=null,dl=null;
+
+$("looks").innerHTML=Object.entries(LOOKS).map(([k,l])=>`<label><i style="background:${l.css};border:1px solid ${l.a}"></i>${l.n}<input type="radio" name="look" id="look_${k}" value="${k}"></label>`).join("");
+$("fields").innerHTML=Object.entries(SEC).map(([s,f])=>`<fieldset><legend>${W[s][0]}</legend><div class="g">${f.map(k=>`<label for="f_${k}">${W[k][0]}<input id="f_${k}" maxlength="${k==="phone"?30:140}" ${k==="dob"?'type="date" max="2015-12-31" min="1930-01-01"':k==="phone"?'type="tel"':'type="text"'}></label>`).join("")}</div></fieldset>`).join("");
+
+const FONT='Mukta,"Mukta Vaani",sans-serif',HEAD='"Baloo 2",Mukta,"Mukta Vaani",sans-serif';
+function lines(c,t,w){const out=[];let l="";for(let x of t.split(/\s+/)){while(c.measureText(x).width>w){let n=x.length;while(n>1&&c.measureText(x.slice(0,n)).width>w)n--;if(l){out.push(l);l=""}out.push(x.slice(0,n));x=x.slice(n)}
+  const y=l?l+" "+x:x;if(c.measureText(y).width>w){out.push(l);l=x}else l=y}if(l)out.push(l);return out}
+function value(k){const v=(S.v[k]||"").trim();if(k!=="dob"||!/^\d{4}-\d\d-\d\d$/.test(v))return v;const[y,m,d]=v.split("-").map(Number);return new Date(y,m-1,d).toLocaleDateString(LOC[LG.indexOf(S.lang)],{day:"numeric",month:"long",year:"numeric"})}
+function arch(c,x,y,w,h){c.beginPath();c.moveTo(x,y+h);c.lineTo(x,y+h*.38);c.quadraticCurveTo(x,y+h*.12,x+w/2,y);c.quadraticCurveTo(x+w,y+h*.12,x+w,y+h*.38);c.lineTo(x+w,y+h);c.closePath()}
+function flower(c,x,y,r,a,b){c.fillStyle=a;for(let i=0;i<10;i++){const t=i*Math.PI/5;c.beginPath();c.arc(x+Math.cos(t)*r*.6,y+Math.sin(t)*r*.6,r*.42,0,7);c.fill()}c.fillStyle=b;c.beginPath();c.arc(x,y,r*.5,0,7);c.fill()}
+function frame(c,L,w,h){c.fillStyle=L.bg;c.fillRect(0,0,w,h);
+  if(S.look==="rani"){c.fillStyle=L.a;c.fillRect(0,0,w,34);c.fillRect(0,h-34,w,34);c.fillRect(0,0,34,h);c.fillRect(w-34,0,34,h);c.strokeStyle=L.b;c.lineWidth=5;c.strokeRect(50,50,w-100,h-100);
+    for(const[x,y]of[[50,50],[w-50,50],[50,h-50],[w-50,h-50]]){flower(c,x,y,50,L.b,L.a)}
+    c.fillStyle=L.b;for(let x=90;x<w-60;x+=44)for(const y of[17,h-17]){c.beginPath();c.arc(x,y,6,0,7);c.fill()}for(let y=90;y<h-60;y+=44)for(const x of[17,w-17]){c.beginPath();c.arc(x,y,6,0,7);c.fill()}}
+  if(S.look==="genda"){const n=4,s=w/n;for(let k=0;k<n;k++)for(let i=0;i<=12;i++){const t=i/12,x=k*s+t*s,y=16+Math.sin(t*Math.PI)*62;flower(c,x,y,25,i%2?"#f5b301":"#e8730c",i%2?"#e8730c":"#f5b301")}
+    for(let x=20;x<w;x+=48)flower(c,x,h-16,22,(x/48|0)%2?"#f5b301":"#e8730c","#c25100")}
+  if(S.look==="saada"){c.fillStyle=L.a;c.fillRect(0,0,w,26);c.strokeStyle=L.b;c.lineWidth=2;c.strokeRect(46,66,w-92,h-112)}}
+function paint(c,k,dry){ // draws at size k, returns where the text ends
+  const L=LOOKS[S.look],w=1240,h=1754,g=LG.indexOf(S.lang),x0=120,x1=w-120;let y=S.look==="genda"?150:120;
+  if(!dry)frame(c,L,w,h);
+  const text=(t,x,y)=>{if(!dry)c.fillText(t,x,y)};
+  c.textBaseline="alphabetic";c.textAlign="center";
+  const bless=S.bless==="own"?S.own.trim():S.bless==="elders"?W.elders[g]:S.bless;
+  if(bless){c.fillStyle=L.a;c.font=`600 ${32*k}px ${FONT}`;y+=30*k;text(bless,w/2,y);y+=22*k}
+  c.fillStyle=L.a;c.font=`700 ${62*k}px ${HEAD}`;y+=62*k;text(W.title[g],w/2,y);y+=30*k;
+  const top=y;let pw=0;
+  if(img){pw=300*k;const ph=380*k,px=x1-pw,py=top+16*k;if(!dry){c.save();arch(c,px,py,pw,ph);c.clip();const s=Math.max(pw/img.width,ph/img.height);c.drawImage(img,px+(pw-img.width*s)/2,py+(ph-img.height*s)*.25,img.width*s,img.height*s);c.restore();arch(c,px,py,pw,ph);c.strokeStyle=L.b;c.lineWidth=7;c.stroke()}}
+  const pend=top+16*k+380*k;c.textAlign="left";
+  for(const[s,f]of Object.entries(SEC)){const on=f.filter(q=>value(q));if(!on.length)continue;
+    if(s!=="me"&&img&&y<pend)y=pend;
+    y+=52*k;c.fillStyle=L.a;c.font=`700 ${38*k}px ${HEAD}`;text(W[s][g],x0,y);y+=14*k;
+    if(!dry){c.fillStyle=L.b;c.fillRect(x0,y,(img&&y<pend?x1-pw-40:x1)-x0,3)}y+=10*k;
+    for(const q of on){const lx=x0+330*k,room=(img&&y<pend+10?x1-pw-40:x1)-lx;
+      c.font=`400 ${31*k}px ${FONT}`;const vs=lines(c,value(q),room);c.font=`600 ${31*k}px ${FONT}`;const ls=lines(c,W[q][g],310*k);
+      c.fillStyle=L.a;ls.forEach((t,i)=>text(t,x0,y+(i+1)*41*k));c.fillStyle=L.ink;c.font=`400 ${31*k}px ${FONT}`;vs.forEach((t,i)=>text(t,lx,y+(i+1)*41*k));
+      y+=Math.max(vs.length,ls.length)*41*k+8*k}}
+  return y}
+function draw(){const c=$("page").getContext("2d");let k=1.18;while(k>.5&&paint(c,k,true)>1754-(S.look==="genda"?90:100))k-=.02;paint(c,k);$("ownl").hidden=S.bless!=="own";$("prow").hidden=!img}
+
+const blob=t=>new Promise(r=>$("page").toBlob(r,t,.92));
+async function pdf(){ // one A4 page holding the picture
+  const j=new Uint8Array(await(await blob("image/jpeg")).arrayBuffer()),e=new TextEncoder(),parts=[],off=[];let n=0;const add=x=>{const u=typeof x==="string"?e.encode(x):x;parts.push(u);n+=u.length},obj=(i,...x)=>{off[i]=n;add(i+" 0 obj\n");x.forEach(add);add("\nendobj\n")};
+  add("%PDF-1.4\n");obj(1,"<</Type/Catalog/Pages 2 0 R>>");obj(2,"<</Type/Pages/Kids[3 0 R]/Count 1>>");obj(3,"<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</XObject<</I 4 0 R>>>>/Contents 5 0 R>>");
+  obj(4,`<</Type/XObject/Subtype/Image/Width 1240/Height 1754/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${j.length}>>\nstream\n`,j,"\nendstream");const s="q 595 0 0 842 0 0 cm /I Do Q";obj(5,`<</Length ${s.length}>>\nstream\n${s}\nendstream`);
+  const at=n;add("xref\n0 6\n0000000000 65535 f \n"+[1,2,3,4,5].map(i=>String(off[i]).padStart(10,"0")+" 00000 n \n").join("")+`trailer<</Size 6/Root 1 0 R>>\nstartxref\n${at}\n%%EOF`);return new Blob(parts,{type:"application/pdf"})}
+async function save(ext){const b=$("png"),d=$("pdf"),m=$("msg");if(S.sample){m.textContent="This is still the sample person. Press Clear the sample first, then fill in yours.";return}
+  if(!value("name")){m.textContent="Add a name first.";$("f_name").focus();return}
+  b.disabled=d.disabled=true;m.textContent="Getting it ready.";
+  try{const f=ext==="pdf"?await pdf():await blob("image/png"),name="biodata."+ext;
+    if(dl)await dl.save({filename:name,data:f});else if(window.claude)throw 0;else{const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4e3)}
+    m.textContent="Done. Look in your downloads."}
+  catch{m.textContent="It did not save here. You can press and hold the picture, or take a screenshot."}
+  b.disabled=d.disabled=false}
+
+function fill(){for(const k of Object.values(SEC).flat())$("f_"+k).value=S.v[k]||"";$("lang").value=S.lang;$("bless").value=S.bless;$("own").value=S.own;$("look_"+S.look).checked=true;$("fresh").textContent=S.sample?"Clear the sample and start mine":"Clear everything"}
+let sure=0;
+$("fresh").onclick=()=>{if(!S.sample&&Date.now()-sure>4e3){sure=Date.now();$("fresh").textContent="Press again to clear everything";setTimeout(fill,4e3);return}
+  sure=0;S.v={};S.sample=false;img=null;$("photo").value="";$("msg").textContent="";fill();draw();$("f_name").focus()};
+$("form").onsubmit=e=>e.preventDefault();
+$("form").oninput=e=>{const i=e.target.id;if(i.startsWith("f_")){const k=i.slice(2),v=e.target.value;if(S.sample){S.v={[k]:v};S.sample=false;fill();$("msg").textContent="You started yours, so the sample details are gone."}else S.v[k]=v}else if(e.target.name==="look")S.look=e.target.value;else if(i==="lang")S.lang=e.target.value;else if(i==="bless")S.bless=e.target.value;else if(i==="own")S.own=e.target.value;draw()};
+$("photo").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{img=await createImageBitmap(f);$("msg").textContent=""}catch{img=null;$("msg").textContent="That file did not open as a photo. Try a JPG or PNG."}draw()};
+$("nophoto").onclick=()=>{img=null;$("photo").value="";draw()};
+$("png").onclick=()=>save("png");$("pdf").onclick=()=>save("pdf");
+
+function start(d){if(d&&d.v)S={...S,...d};fill();draw();
+  Promise.all(["700 40px 'Baloo 2'","400 30px Mukta","600 30px Mukta"].map(f=>document.fonts.load(f,"Aनाम")).concat(["400 30px 'Mukta Vaani'","600 30px 'Mukta Vaani'","700 30px 'Mukta Vaani'"].map(f=>document.fonts.load(f,"નામ")))).then(draw,()=>{})}
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);if(hot?.ready)hot.ready(start);else start(hot?.data??{});
+window.claude?.use?.("downloads")?.then(d=>dl=d,()=>{});
+}
+</script>
+</body>
+</html>

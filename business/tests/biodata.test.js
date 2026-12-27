@@ -1,0 +1,25 @@
+// Run: node business/tests/biodata.test.js [screenshot folder]
+const {chromium}=require('playwright'),path=require('path'),assert=require('assert'),fs=require('fs');
+const url='file://'+path.resolve(__dirname,'../tools/biodata.html'),shots=process.argv[2];
+(async()=>{const b=await chromium.launch(),errs=[];const page=async(w,h,dark)=>{const p=await(await b.newContext({viewport:{width:w,height:h},colorScheme:dark?'dark':'light',acceptDownloads:true})).newPage();p.on('pageerror',e=>errs.push(e.message));await p.goto(url);await p.waitForTimeout(700);return p};
+ let p=await page(1200,900);if(shots)await p.screenshot({path:shots+'/bio-wide.png'});
+ await p.click('#png');assert.match(await p.locator('#msg').innerText(),/sample/);
+ // typing into the sample removes the sample family
+ await p.fill('#f_name','Asha Rao');assert.equal(await p.inputValue('#f_father'),'');
+ // both files save, and are what they say they are
+ for(const[id,sig]of[['#png','\x89PNG'],['#pdf','%PDF']]){const[d]=await Promise.all([p.waitForEvent('download'),p.click(id)]);const f=await d.path(),x=fs.readFileSync(f);assert.equal(x.subarray(0,4).toString('latin1'),sig);if(shots)fs.copyFileSync(f,shots+'/bio'+(id==='#pdf'?'.pdf':'.png'))}
+ // empty name stops the save
+ await p.fill('#f_name','');await p.click('#png');assert.match(await p.locator('#msg').innerText(),/name/);
+ // clear needs two presses, then empties the page
+ await p.fill('#f_name','X');await p.click('#fresh');assert.equal(await p.inputValue('#f_name'),'X');await p.click('#fresh');assert.equal(await p.inputValue('#f_name'),'');
+ // a bad photo is refused in plain words, a good one is used
+ await p.setInputFiles('#photo',{name:'a.jpg',mimeType:'image/jpeg',buffer:Buffer.from('nope')});await p.waitForTimeout(200);assert.match(await p.locator('#msg').innerText(),/did not open/);
+ const png=await p.evaluate(()=>{const c=document.createElement('canvas');c.width=600;c.height=800;const x=c.getContext('2d');x.fillStyle='#8ab';x.fillRect(0,0,600,800);x.fillStyle='#a76';x.beginPath();x.arc(300,300,150,0,7);x.fill();return c.toDataURL().split(',')[1]});
+ // very long text, every field, every language and look: nothing runs off the page
+ const long='Assistant professor of applied mathematics and computing at a government college, on deputation since 2021 with extra charge of the hostel and the library too';
+ for(const[lang,look]of[['hi','genda'],['mr','saada'],['gu','rani'],['en','genda']]){const q=await page(1200,900);await q.fill('#f_name',lang==='en'?'Averyveryveryverylongsinglenamewithoutanyspacesatallinitforthistest':'अनन्या कुलकर्णी');for(const k of['pob','height','edu','work','income','comm','gotra','rashi','like','father','fwork','mother','mwork','sib','native','who','phone','addr'])await q.fill('#f_'+k,(lang==='en'?long:'पुणे, महाराष्ट्र').slice(0,140));await q.fill('#f_dob','1999-08-14');
+  await q.selectOption('#lang',lang);await q.check('#look_'+look,{force:true});await q.setInputFiles('#photo',{name:'a.png',mimeType:'image/png',buffer:Buffer.from(png,'base64')});await q.waitForTimeout(400);
+  const edge=await q.evaluate(()=>{const c=document.getElementById('page'),x=c.getContext('2d'),d=x.getImageData(1160,300,20,1200).data;let n=0;for(let i=0;i<d.length;i+=4)if(d[i]<120&&d[i+1]<90)n++;return n});assert.equal(edge,0,'text near the right edge in '+lang);
+  if(shots)fs.writeFileSync(`${shots}/bio-${lang}.png`,Buffer.from((await q.evaluate(()=>document.getElementById('page').toDataURL())).split(',')[1],'base64'))}
+ for(const w of[360,390,720,1200])for(const d of[0,1]){const q=await page(w,820,d);assert.equal(await q.evaluate(()=>document.documentElement.scrollWidth-innerWidth),0,'sideways scroll at '+w);if(shots&&w===390)await q.screenshot({path:`${shots}/bio-390-${d}.png`})}
+ assert.deepEqual(errs,[]);console.log('biodata: all checks passed');await b.close()})().catch(e=>{console.error(e);process.exit(1)});
