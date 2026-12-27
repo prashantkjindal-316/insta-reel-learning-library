@@ -49,6 +49,10 @@ def lines(path):
     return [x for x in path.read_text().splitlines() if x.strip() and not x.startswith("#")]
 
 
+def is_command(text):
+    return bool(re.match(r"\W*(npx|npm|npm i|uvx|uv|curl|brew|pip|skillspector|/plugin|hermes|Quick start|client\.|https?://)\b", text))
+
+
 def split_tools(text):
     found = []
     for item in filter(None, (t.strip() for t in text.split(";"))):
@@ -295,6 +299,7 @@ def main():
         [""],
         [f"Reels: {len(reels)} technical reels and posts, each with what it covers, tools, link and an evidence label."],
         [f"Claude & Animation: the reels about Claude, skills, plugins, connectors and animation."],
+        ["Prompts: the prompts and commands from those reels on their own. guides/prompts.md has the best ones, cleaned up."],
         [f"GitHub Repos: {len(repos)} repositories with licence, stars, what is inside and whether a copy is saved."],
         [f"Tools & Links: {len(tools)} tools named in those reels, with links, link check and how often they came up."],
         [f"Guides & Links: {len(guides)} documents, repositories and pages."],
@@ -320,6 +325,12 @@ def main():
     sheet(book, "Reels", header, [reel_row(r) for r in reels], widths, links=(6,))
     picked = [r for r in reels if is_claude_or_animation(r)]
     sheet(book, "Claude & Animation", header, [reel_row(r) for r in picked], widths, links=(6,))
+    # Prompts and commands on their own, without reposts of the same reel.
+    prompts = [r for r in reels if r["howto"] and FLAGS["duplicate"] not in r["flags"]]
+    sheet(book, "Prompts", ["Topic", "Kind", "Prompt or command", "From", "Evidence", "Reel link"],
+          [[r["topic"], "Command: read it before you run it" if is_command(r["howto"]) else "Prompt or idea",
+            r["howto"], r["title"], r["flags"], r["url"]] for r in prompts],
+          [24, 22, 100, 50, 24, 44], links=(5,))
     sheet(book, "GitHub Repos", ["Repository", "Link", "What it is", "Licence", "Stars (30 Nov 2026)",
                                  "Last update", "State", "On this Mac", "What is inside", "Add in Claude Code",
                                  "Reel links"], repos, [34, 48, 70, 14, 16, 13, 10, 34, 40, 44, 46], links=(1, 10))

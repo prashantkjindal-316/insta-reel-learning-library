@@ -1,5 +1,7 @@
 # What your saved AI and tech material teaches (26 Nov 2026)
 
+This is the diary, oldest first, and its early counts are old. For what to actually do, open `guides/README.md`. Counts today: 581 reels and posts reviewed, 319 technical.
+
 Full lists: `data/data_log.csv` (101 links, 68 AI/tech) and `data/reels_ai_tech.csv` (155 reels and posts).
 Reels were judged by caption only; no video was watched. Creator claims below are not verified.
 
@@ -80,11 +82,6 @@ Themes seen again and again in reels: Claude skills and plugins, agents as "AI e
 2. One portfolio project from the 15: text-to-SQL with guardrails fits a business and data profile and shows evaluation.
 3. The context-documents method on that project.
 
-## Latest email (read 26 Nov)
-
-- Gmail: Grosocial welcome (tutorials, prompts and app ideas stay locked until you press its confirm link yourself); Clera weekly job matches (strategy, business development and AI trainer roles).
-- Student mail: GBO Link profile reminder; a Drive folder "GIS Group Assignment" shared with you.
-- Gmail also shows an Anthropic notice, 25 Nov: a new trusted device added to your Claude account. If that was not you, review your devices.
 
 ## Not retrieved
 
@@ -171,3 +168,11 @@ Careful with
 
 - Eight-agent paper-trading guide (seb.ai): the profit claim is unverified by the guide itself. Kept the design ideas only (one job per agent, a veto step, a full log, a baseline comparison) in `saved-learnings`, `ai-agents.md`.
 - The six-agent CRM guide was shared again; it matches the copy saved earlier.
+
+## 27 Dec 2026
+
+- No new reels were read. Instagram was not open to this session, so everything up to 25 December is in and nothing after it.
+- Ten reels from 25 December had notes but were missing from the library sheet. They are in now.
+- 33 lines in `data/self_reel_codes.txt` had lost their date, which made the build crash on a fresh copy. 28 dates were put back from the older sheet. Five skipped reels say `unknown`.
+- Made 12 guide files in `guides/`, a prompts sheet, and `tools/import_chats.py`, which finds new reels in an Instagram export.
+- A private email section was taken out of this file.
