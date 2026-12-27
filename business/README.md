@@ -41,6 +41,8 @@ node business/tests/practice.test.js
 
 `tests/practice.live.js` runs 20 practice cases on the real Claude. It uses up some of your plan each time.
 
+Private copies also sit in the Claude account that made them. The files here are the ones to keep.
+
 ## For Claude
 
 Follow `skills/launch-checklist/SKILL.md`. Gate 1 and Gate 2 are open on all three products. Only real people can close them, so never tick them from a guess. Don't add features before five people have used what is here. This repo is public, so keep out private details, career facts and customer names. When Prashant comes back with notes from people, write what they said into the launch record without names, then fix the thing most of them got stuck on.

@@ -38,6 +38,9 @@ window.claude={use:async n=>n==='sample'?sample:null};`;
  assert.equal(await p.locator('.mark b').innerText(),'70');assert(!(await p.locator('#log').innerText()).includes('IT ENDS'));
  // hung up after a single answer: it can still be marked, and stars are stripped
  await p.click('#start');await p.evaluate(()=>__mode2='Bas, *rehne* do.\n[IT ENDS]');await p.fill('#box','Pata nahi');await p.press('#box','Enter');await p.waitForTimeout(700);assert.equal(await p.locator('.mark b').innerText(),'70');assert(!(await p.locator('#log').innerText()).includes('*'));
+ // someone sounds unsafe: the practice stops, shows help and gives no marks
+ await p.click('#start');await p.evaluate(()=>__mode2='Main sun rahi hoon.\n[NO MARKS]');for(const t of['Ek','Do']){await p.fill('#box',t);await p.press('#box','Enter');await p.waitForTimeout(400)}
+ assert(await p.locator('#end').isDisabled());assert.match(await p.locator('#info').innerText(),/14416/);assert(await p.locator('#box').isEnabled());assert(!(await p.locator('#log').innerText()).includes('NO MARKS'));
  // sales side
  await p.click('#m_sell');assert.equal(await p.locator('#people label').count(),6);assert.match(await p.locator('#prompt').textContent(),/Sunita/);
  await p.check('#scene_guarantee',{force:true});await p.selectOption('#lang','hindi');await p.click('#start');assert.match(await p.locator('#log').innerText(),/गारंटी/);
