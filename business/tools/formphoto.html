@@ -17,6 +17,7 @@
 @font-face{font-family:"Mukta";font-weight:400;font-display:swap;src:url(fonts/mukta-latin-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}
 @font-face{font-family:"Mukta";font-weight:600;font-display:swap;src:url(fonts/mukta-latin-600.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}
 @font-face{font-family:"Mukta";font-weight:700;font-display:swap;src:url(fonts/mukta-latin-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}
+#hi.home{margin-right:8px;cursor:pointer;border:0;font:inherit;font-weight:600}html[lang=hi] h1{margin-top:.22em}
 </style>
 <style>
 :root{color-scheme:light dark;--wall:light-dark(#1546a0,#0b2556);--bg:light-dark(#f4f8ff,#0a1220);--card:light-dark(#fff,#142038);--ink:light-dark(#0c1b38,#e7eefc);--mute:light-dark(#4d5d7c,#a7b6d3);--line:light-dark(#b9c9e6,#34476d);--hot:light-dark(#1546a0,#8db6ff);--onhot:light-dark(#fff,#0a1220);--good:light-dark(#0d6b3c,#7fdcaa);--bad:light-dark(#a51d1d,#ffaaa0)}
@@ -57,10 +58,12 @@ button{transition:transform .15s}button:active{transform:scale(.97)}
 @media(max-width:700px){.dori{width:320px;right:-150px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}@view-transition{navigation:none}}
 [hidden]{display:none!important}
+#hi.home{margin-right:8px;cursor:pointer;border:0;font:inherit;font-weight:600}html[lang=hi] h1{margin-top:.22em}
 </style>
+<link rel="stylesheet" href="cover.css">
 </head>
 <body>
-<header class="wall"><svg class="dori" viewBox="0 0 470 100" aria-hidden="true"><path d="M-40 10q275 14 560-2" fill="none" stroke="#fff" stroke-width="2"/><g class="pr" style="transform-origin:46px 14px;animation-delay:-0.5s"><path d="M42 6h8v16h-8z" fill="#c98b4a"/><path d="M20 17h52v66H20z" fill="#fff"/><path d="M25 22h42v50H25z" fill="#cfe6ff"/><path d="M29 72c0-14 7-18 17-18s17 4 17 18z" fill="#e8443a"/><ellipse cx="46" cy="43" rx="10" ry="12" fill="#b97a4e"/><path d="M35 43c-2-13 4-17 11-17s13 4 11 17c-2-7-5-9-11-9s-9 2-11 9z" fill="#1b120d"/></g><g class="pr" style="transform-origin:138px 14px;animation-delay:-2.7s"><path d="M134 6h8v16h-8z" fill="#c98b4a"/><path d="M112 17h52v66H112z" fill="#fff"/><path d="M117 22h42v50H117z" fill="#fff"/><path d="M121 72c0-14 7-18 17-18s17 4 17 18z" fill="#ffd21f"/><ellipse cx="138" cy="43" rx="10" ry="12" fill="#8a5432"/><path d="M127 43c-2-13 4-17 11-17s13 4 11 17c-2-7-5-9-11-9s-9 2-11 9z" fill="#120c09"/></g><g class="pr" style="transform-origin:230px 14px;animation-delay:-5.0s"><path d="M226 6h8v16h-8z" fill="#c98b4a"/><path d="M204 17h52v66H204z" fill="#fff"/><path d="M209 22h42v50H209z" fill="#ffe1ea"/><path d="M213 72c0-14 7-18 17-18s17 4 17 18z" fill="#1d8a5a"/><ellipse cx="230" cy="43" rx="10" ry="12" fill="#d79a6b"/><path d="M219 43c-2-13 4-17 11-17s13 4 11 17c-2-7-5-9-11-9s-9 2-11 9z" fill="#2a1710"/></g><g class="pr" style="transform-origin:322px 14px;animation-delay:-7.2s"><path d="M318 6h8v16h-8z" fill="#c98b4a"/><path d="M296 17h52v66H296z" fill="#fff"/><path d="M301 22h42v50H301z" fill="#cfe6ff"/><path d="M305 72c0-14 7-18 17-18s17 4 17 18z" fill="#7a3fb5"/><ellipse cx="322" cy="43" rx="10" ry="12" fill="#a5683f"/><path d="M311 43c-2-13 4-17 11-17s13 4 11 17c-2-7-5-9-11-9s-9 2-11 9z" fill="#6f6a66"/></g><g class="pr" style="transform-origin:414px 14px;animation-delay:-9.5s"><path d="M410 6h8v16h-8z" fill="#c98b4a"/><path d="M388 17h52v66H388z" fill="#fff"/><path d="M393 22h42v50H393z" fill="#fff"/><path d="M397 72c0-14 7-18 17-18s17 4 17 18z" fill="#ff8a1f"/><ellipse cx="414" cy="43" rx="10" ry="12" fill="#c98c5e"/><path d="M403 43c-2-13 4-17 11-17s13 4 11 17c-2-7-5-9-11-9s-9 2-11 9z" fill="#1b120d"/></g></svg><div class="in"><a class="home" href="index.html">All tools</a><h1><b>Right Size</b> <span>signature and photo for forms</span></h1><p>Get your signature and photo to the exact size your form asks for. Nothing is uploaded, it all happens on this phone.</p></div></header>
+<header class="cover" data-air="dust" style="--room:#1d4a9c;--shade:#0b2a66"><picture aria-hidden="true"><source media="(max-width:760px)" srcset="film/cover/2_tall.webp"><img src="film/cover/2_wide.webp" width="1600" height="900" alt="" fetchpriority="high"></picture><div class="in"><div class="navs"><a class="home" href="index.html">All tools</a></div><h1>Right Size <span>signature and photo for forms</span></h1><p>Get your signature and photo to the exact size your form asks for. Nothing is uploaded, it all happens on this phone.</p></div></header>
 <main><div class="in">
   <div class="tabs" role="group" aria-label="What you are preparing"><button type="button" id="k_sign" aria-pressed="true">Signature</button><button type="button" id="k_photo" aria-pressed="false">Photo</button></div>
   <div class="two">
@@ -79,7 +82,7 @@ button{transition:transform .15s}button:active{transform:scale(.97)}
       </div>
     </div>
     <div class="box"><h2>3. Set it and save</h2>
-      <div class="stage"><canvas id="c" width="350" height="150" tabindex="0" role="img" aria-label="Your picture inside the box. Drag it, or use the arrow keys."></canvas><i id="scan" aria-hidden="true"></i><i id="ok" aria-hidden="true">SAHI HAI</i></div>
+      <div class="stage"><canvas id="c" width="350" height="150" tabindex="0" role="img" aria-label="Your picture inside the box. Drag it, or use the arrow keys."></canvas><i id="scan" aria-hidden="true"></i><i id="ok" aria-hidden="true">JUST RIGHT</i></div>
       <svg id="dial" viewBox="0 0 320 214" aria-hidden="true"><path d="M50 160a110 110 0 0 1 220 0" class="tr"/><path id="zone" class="zn"/><g id="ticks"></g><g id="needle"><path d="M155 160 160 66l5 94z"/></g><circle cx="160" cy="160" r="13" class="hub"/><text id="kb" x="160" y="208" text-anchor="middle"></text></svg>
       <label for="zoom" style="margin-top:12px">Closer or further<input id="zoom" type="range" min="0.3" max="4" step="0.01" value="1"></label>
       <label class="check" id="cleanl" for="clean" hidden><input id="clean" type="checkbox">Make the paper white and the ink dark</label>
@@ -160,5 +163,6 @@ window.claude?.use?.("downloads")?.then(d=>dl=d,()=>{});
 }
 </script>
 <script src="hindi.js"></script>
+<script src="cover.js"></script>
 </body>
 </html>

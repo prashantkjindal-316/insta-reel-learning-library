@@ -23,6 +23,7 @@
 @font-face{font-family:"Baloo 2";font-weight:700;font-display:swap;src:url(fonts/baloo-2-devanagari-700.woff2) format("woff2");unicode-range:U+D,U+20,U+A0,U+2BC,U+900-97F,U+200B-200D,U+2044,U+20B9,U+25CC,U+A8FB}
 @font-face{font-family:"Baloo 2";font-weight:700;font-display:swap;src:url(fonts/baloo-2-latin-ext-700.woff2) format("woff2");unicode-range:U+D,U+20,U+A0,U+100-130,U+132-151,U+154-17E,U+18F,U+192,U+1A0-1A1,U+1AF-1B0,U+1C4-1DC,U+1E6-1E7,U+1EA-1EB,U+1FA-21B,U+22A-22D,U+230-233,U+237,U+251,U+259,U+261,U+2BC,U+2BE-2BF,U+2C7-2CC,U+2DD,U+300-301,U+303-304,U+308-309,U+323,U+1E08-1E09,U+1E0C-1E0F,U+1E14-1E17,U+1E1C-1E1D,U+1E20-1E21,U+1E24-1E25,U+1E2A-1E2B,U+1E2E-1E2F,U+1E36-1E3B,U+1E42-1E49,U+1E4C-1E53,U+1E5A-1E69,U+1E6C-1E6F,U+1E78-1E7B,U+1E80-1E85,U+1E8E-1E8F,U+1E92-1E93,U+1E97,U+1E9E,U+1EF2-1EF9,U+2020,U+20A1,U+20A3-20A4,U+20A6-20A7,U+20A9-20AB,U+20AD-20AE,U+20B1-20B2,U+20B5,U+20B9-20BA,U+20BC-20BD,U+2113}
 @font-face{font-family:"Baloo 2";font-weight:700;font-display:swap;src:url(fonts/baloo-2-latin-700.woff2) format("woff2");unicode-range:U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+1D5-1D8,U+1DB-1DC,U+1FA-1FB,U+22A-22D,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+300-304,U+308-30A,U+323,U+327,U+1E08-1E09,U+1E2E-1E2F,U+1E4C-1E4F,U+1EA0-1EA1,U+1EA4-1EAD,U+1EB8-1EB9,U+1EBE-1EC7,U+1ECC-1ECD,U+1ED0-1ED9,U+2009,U+200B,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2032-2033,U+2039-203A,U+2044,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+#hi.home{margin-right:8px;cursor:pointer;border:0;font:inherit;font-weight:600}html[lang=hi] h1{margin-top:.22em}
 </style>
 <style>
 :root{color-scheme:light dark;--wall:light-dark(#c2185b,#5e0c2e);--onwall:#fff;--gold:#ffc93c;
@@ -58,7 +59,7 @@ button{font:700 17px/1.1 Mukta,sans-serif;min-height:48px;padding:10px 18px;bord
 .priv{border-top:1.5px solid var(--line);margin-top:30px;padding-top:6px}.priv summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline}.priv summary:focus-visible{outline:3px solid currentColor;outline-offset:2px}.priv p{max-width:68ch;margin-bottom:10px}
 @view-transition{navigation:auto}@keyframes vopen{from{clip-path:circle(0 at 50% 60%)}to{clip-path:circle(140% at 50% 60%)}}::view-transition-new(root){animation:vopen .75s cubic-bezier(.6,0,.2,1)}::view-transition-old(root){animation:none}
 .home{display:inline-flex;align-items:center;min-height:44px;padding:9px 15px;border-radius:10px;background:#16130d;color:#fff;font-weight:600;text-decoration:none;position:relative;z-index:3}.home:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.wall{position:relative;overflow:hidden;padding-top:112px;background:radial-gradient(circle at 78% 120%,#ff5c97 0,transparent 46%),var(--wall)}#toran{position:absolute;inset:0 0 auto;width:100%;height:170px;border-radius:0;box-shadow:none;background:none;max-height:none;margin:0;pointer-events:none}
+.wall{position:relative;overflow:hidden;padding-top:112px;background:radial-gradient(circle at 78% 120%,#ff5c97 0,transparent 46%),var(--wall)}
 .wall .in{position:relative;z-index:1}.wall h1{line-height:.9;margin-top:14px}.wall h1 b{display:inline-block;font-size:clamp(76px,17vw,178px);line-height:.86;letter-spacing:-.02em;color:#ffc93c;text-shadow:0 .035em 0 #7a0c37,0 .07em 0 #7a0c37}.wall h1 span{font-size:clamp(24px,4vw,42px)}
 .stage{perspective:1300px;background:radial-gradient(circle at 50% 0,#ff7aa9,#b3134f 62%);border-radius:18px;padding:clamp(14px,3vw,30px);position:relative;overflow:hidden}.stage::before{content:"";position:absolute;inset:-60%;background:repeating-conic-gradient(#ffffff17 0 8deg,transparent 8deg 20deg);animation:spin 70s linear infinite}@keyframes spin{to{transform:rotate(1turn)}}
 #tilt{position:relative;transition:transform .35s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}#tilt::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:6px;background:radial-gradient(circle at var(--gx,20%) var(--gy,0%),#ffffff55,transparent 45%);mix-blend-mode:soft-light}
@@ -67,13 +68,15 @@ button{font:700 17px/1.1 Mukta,sans-serif;min-height:48px;padding:10px 18px;bord
 .pick label{transition:transform .25s cubic-bezier(.2,1.6,.4,1)}.pick label:hover{transform:translateY(-4px)}.pick label:has(:checked){transform:scale(1.04)}button{transition:transform .15s}button:active{transform:scale(.96)}
 ::file-selector-button{font:700 15px/1 Mukta,sans-serif;background:var(--hot);color:var(--onhot);border:0;border-radius:7px;padding:9px 13px;margin-right:11px;cursor:pointer}input[type=file]{padding:5px}
 #peek{display:none}@media(max-width:899px){#peek{display:block;position:fixed;right:14px;bottom:14px;z-index:9;background:var(--gold);color:#2b0a18;border:0;box-shadow:0 6px 20px #0007;transition:transform .3s}#peek.off{transform:translateY(90px);visibility:hidden}}
-@media(max-width:600px){.wall{padding-top:92px}#toran{height:140px}.wall h1 span{display:block}}
+@media(max-width:600px){.wall{padding-top:92px}.wall h1 span{display:block}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}@view-transition{navigation:none}}
 [hidden]{display:none!important}
+#hi.home{margin-right:8px;cursor:pointer;border:0;font:inherit;font-weight:600}html[lang=hi] h1{margin-top:.22em}
 </style>
+<link rel="stylesheet" href="cover.css">
 </head>
 <body>
-<header class="wall"><canvas id="toran" aria-hidden="true"></canvas><div class="in"><a class="home" href="index.html">All tools</a><h1><b>Biodata</b> <span>for marriage, made on your phone</span></h1><p>Fill what you want to share. Leave the rest empty and it won't show. Nothing is uploaded, it all stays on this phone.</p><button id="fresh" type="button">Clear the sample and start mine</button></div></header>
+<header class="cover" data-air="petals" style="--room:#a00e3c;--shade:#6d0629;--mw:5.6em;--fs:13.4vw;--mh:206vw"><picture aria-hidden="true"><source media="(max-width:760px)" srcset="film/cover/1_tall.webp"><img src="film/cover/1_wide.webp" width="1600" height="900" alt="" fetchpriority="high"></picture><div class="in"><div class="navs"><a class="home" href="index.html">All tools</a></div><h1>Your biodata, ready tonight</h1><p>Fill what you want to share. Leave the rest empty and it won't show. Nothing is uploaded, it all stays on this phone.</p><button id="fresh" type="button">Clear the sample and start mine</button></div></header>
 <main><div class="in two">
   <form id="form" autocomplete="off">
     <fieldset><legend>Look and language</legend>
@@ -200,17 +203,8 @@ $("words").onclick=async()=>{const m=$("msg");if(S.sample){m.textContent="This i
   const t=words();try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement("textarea");a.value=t;a.style.cssText="position:fixed;opacity:0";document.body.append(a);a.select();const ok=document.execCommand("copy");a.remove();if(!ok){m.textContent="It did not copy here. Save the picture instead.";return}}m.textContent="Copied. Open WhatsApp and paste it.";shower(30)};
 $("png").onclick=()=>save("png");$("pdf").onclick=()=>save("pdf");
 
-/* The show: a marigold toran you can brush with your hand, petals, and a card that turns. None of it runs for people who ask for less movement. */
+/* The show: petals when you change something, and a card that turns. None of it runs for people who ask for less movement. */
 const calm=matchMedia("(prefers-reduced-motion: reduce)");
-const dot=(c,x,y,r,a,b)=>{c.fillStyle=a;for(let i=0;i<9;i++){const t=i*.7;c.beginPath();c.arc(x+Math.cos(t)*r*.62,y+Math.sin(t)*r*.62,r*.46,0,7);c.fill()}c.fillStyle=b;c.beginPath();c.arc(x,y,r*.55,0,7);c.fill()};
-{const cv=$("toran"),c=cv.getContext("2d");let w=0,h=0,L=[],on=false,seen=true,last=0,px=null;
- const size=()=>{const k=Math.min(devicePixelRatio||1,2);w=cv.clientWidth;h=cv.clientHeight;cv.width=w*k;cv.height=h*k;c.setTransform(k,0,0,k,0,0);const n=Math.max(7,Math.round(w/62));L=Array.from({length:n+1},(_,i)=>({x:i*w/n,a:0,v:0,n:i%2?3:i%4?5:7,p:i*1.3}));paint1(0)};
- const paint1=t=>{c.clearRect(0,0,w,h);const R=w<600?8:10;for(let i=0;i<L.length-1;i++){const a=L[i],b=L[i+1];for(let j=0;j<=6;j++){const u=j/6;dot(c,a.x+(b.x-a.x)*u,4+Math.sin(u*Math.PI)*15,R*.9,j%2?"#ffc21a":"#ff7a1a",j%2?"#ff8f1a":"#ffc93c")}}
-  for(const s of L){let x=s.x,y=8,a=0;for(let j=0;j<s.n;j++){a+=s.a/Math.sqrt(s.n)*(1+j*.12);x+=Math.sin(a)*R*1.75;y+=Math.cos(a)*R*1.75;dot(c,x,y,R,j%2?"#ff7a1a":"#ffc21a",j%2?"#ffc93c":"#ff8f1a")}c.save();c.translate(x,y+R);c.rotate(-a);c.fillStyle="#3fae5a";for(const d of[-.55,0,.55]){c.save();c.rotate(d);c.beginPath();c.moveTo(0,0);c.quadraticCurveTo(-7,11,0,25);c.quadraticCurveTo(7,11,0,0);c.fill();c.restore()}c.restore()}};
- const go=t=>{if(!seen||calm.matches||document.hidden){on=false;return}const d=Math.min(.033,(t-last)/1000||.016);last=t;for(const s of L){s.v+=(-s.a*17-s.v*1.5+Math.sin(t/1100+s.p)*.8)*d;s.a+=s.v*d}paint1(t);requestAnimationFrame(go)};
- const run=()=>{if(!on&&seen&&!calm.matches){on=true;requestAnimationFrame(go)}};
- new ResizeObserver(size).observe(cv);new IntersectionObserver(e=>{seen=e[0].isIntersecting;run()}).observe(cv);document.addEventListener("visibilitychange",run);
- document.querySelector(".wall").addEventListener("pointermove",e=>{const x=e.clientX;if(px!=null)for(const s of L){const q=Math.abs(s.x-x);if(q<80)s.v+=Math.max(-1.5,Math.min(1.5,(x-px)*.05))*(1-q/80)}px=x},{passive:true})}
 let P=[],pon=false;
 function shower(n,x,y){if(calm.matches)return;const cv=$("petals"),k=Math.min(devicePixelRatio||1,2);if(!pon){cv.width=innerWidth*k;cv.height=innerHeight*k}for(let i=0;i<n;i++)P.push({x:x??Math.random()*innerWidth,y:y??-20-Math.random()*260,vx:(Math.random()-.5)*(x?300:60),vy:x?-120-Math.random()*220:60+Math.random()*90,r:5+Math.random()*7,a:Math.random()*7,s:(Math.random()-.5)*7,c:["#ffc21a","#ff7a1a","#ff4f8b","#ffd9e6"][i%4]});if(pon)return;pon=true;let l=performance.now();const c=cv.getContext("2d");const go=t=>{const d=Math.min(.033,(t-l)/1000);l=t;c.setTransform(k,0,0,k,0,0);c.clearRect(0,0,innerWidth,innerHeight);P=P.filter(p=>p.y<innerHeight+30);for(const p of P){p.vy+=(130-p.vy)*d*1.3;p.vx*=1-d;p.x+=(p.vx+Math.sin(t/400+p.a)*32)*d;p.y+=p.vy*d;p.a+=p.s*d;c.save();c.translate(p.x,p.y);c.rotate(p.a);c.scale(1,.45+.5*Math.abs(Math.sin(p.a*1.4)));c.fillStyle=p.c;c.beginPath();c.moveTo(0,-p.r);c.quadraticCurveTo(p.r*1.1,0,0,p.r);c.quadraticCurveTo(-p.r*1.1,0,0,-p.r);c.fill();c.restore()}if(P.length)requestAnimationFrame(go);else{pon=false;c.clearRect(0,0,innerWidth,innerHeight)}};requestAnimationFrame(go)}
 $("peek").onclick=()=>{document.querySelector(".see").scrollIntoView({behavior:calm.matches?"auto":"smooth"});$("png").focus({preventScroll:true})};new IntersectionObserver(e=>$("peek").classList.toggle("off",e[0].isIntersecting)).observe(document.querySelector(".see"));
@@ -225,5 +219,6 @@ window.claude?.use?.("downloads")?.then(d=>dl=d,()=>{});
 }
 </script>
 <script src="hindi.js"></script>
+<script src="cover.js"></script>
 </body>
 </html>

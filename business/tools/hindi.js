@@ -28,7 +28,7 @@ const T={
 "These are test versions, made to be used by real people and fixed after. If something breaks, that is worth telling us. Everything is free today. If the interview practice ever has a price, you will see it before you start and not after.":"ये अभी कच्चे रूप में हैं। लोग इस्तेमाल करेंगे, तो हम इन्हें ठीक करेंगे। कुछ टूटे तो हमें ज़रूर बताइए। आज सब कुछ मुफ़्त है। इंटरव्यू वाली प्रैक्टिस का कभी दाम लगा, तो वह शुरू करने से पहले दिखेगा, बाद में नहीं।",
 "The biodata, signature and phone pages send nothing out. The stories page keeps voices and photos in your own browser, so save a copy. The job board only asks company sites for their job lists. The interview page sends your answers to an AI company, and says so before you start.":"बायोडाटा, साइन और फ़ोन वाले पेज कुछ भी बाहर नहीं भेजते। कहानियों वाला पेज आवाज़ और फ़ोटो आपके अपने ब्राउज़र में रखता है, इसलिए एक कॉपी सेव कर लीजिए। नौकरियों वाला बोर्ड सिर्फ़ कंपनियों की साइट से उनकी लिस्ट मँगाता है। इंटरव्यू वाला पेज आपके जवाब एक AI कंपनी को भेजता है, और शुरू करने से पहले बता देता है।",
 "All tools":"सारे औज़ार",
-"for marriage, made on your phone":"शादी का बायोडाटा, अपने फ़ोन पर",
+"for marriage":"शादी के लिए",
 "Fill what you want to share. Leave the rest empty and it won't show. Nothing is uploaded, it all stays on this phone.":"जो बताना है वही भरिए। बाक़ी ख़ाली छोड़ दीजिए, वह दिखेगा नहीं। कुछ भी कहीं अपलोड नहीं होता, सब इसी फ़ोन में रहता है।",
 "Clear the sample and start mine":"नमूना हटाओ, मेरा शुरू करो",
 "Look and language":"रूप और भाषा",
@@ -52,7 +52,7 @@ const T={
 "Date of birth":"जन्म की तारीख़",
 "Time of birth":"जन्म का समय",
 "Place of birth":"जन्म की जगह",
-"Height":"कद",
+"Height":"ऊँचाई",
 "Education":"पढ़ाई",
 "Work":"काम",
 "Income":"कमाई",
@@ -135,6 +135,10 @@ const T={
 "Nothing. Your search and your tickets stay in this browser. If you press the button to check the sites, your browser asks the companies' job systems directly, like opening their careers page.":"कुछ नहीं। आपकी खोज और आपके टिकट इसी ब्राउज़र में रहते हैं। साइटें देखने वाला बटन दबाएँ, तो आपका ब्राउज़र सीधे कंपनियों से पूछता है, जैसे आपने उनका करियर पेज खोला हो।",
 "Sound on":"आवाज़ चालू",
 "Sound off":"आवाज़ बंद",
+"Your biodata, ready tonight":"आपका बायोडाटा, आज रात तैयार",
+"Straight from the company":"सीधे कंपनी से",
+"Read off the companies' own sites. No agents, no login.":"कंपनियों की अपनी साइट से पढ़ी हुई। न एजेंट, न लॉगिन।",
+"JUST RIGHT":"सही है",
 "Pick up":"उठाइए",
 "Dial":"मिलाइए",
 "Or take someone else's call":"या किसी और का फ़ोन लीजिए",
@@ -328,15 +332,39 @@ const T={
 "Your answers and the details you fill above go to Claude, an AI made by a company called Anthropic, so it can reply and mark you. It runs through your own Claude account, and Anthropic's rules decide how long it is kept.":"आपके जवाब और ऊपर भरी बातें Claude के पास जाती हैं। यह Anthropic नाम की कंपनी का AI है, जो जवाब और नंबर देता है। यह आपके अपने Claude अकाउंट से चलता है, और इसे कितने दिन रखा जाए, यह Anthropic के नियम तय करते हैं।",
 "We have no server and we get no copy. If you use Hear it or Speak, treat that the same way.":"हमारा कोई सर्वर नहीं है और हमें कोई कॉपी नहीं मिलती। सुनने और बोलने वाले बटन को भी ऐसे ही समझिए।",
 "Your last 20 scores stay in this browser. It keeps the number, who you spoke to, the date and whether you disagreed, never your words. Clear my scores deletes them.":"आपके पिछले 20 नंबर इसी ब्राउज़र में रहते हैं। नंबर, किससे बात की, तारीख़, और आप सहमत थे या नहीं, बस इतना रहता है। आपके शब्द कभी नहीं। \"मेरे नंबर हटाइए\" दबाने से ये मिट जाते हैं।",
-"Leave out phone numbers, ID numbers, health matters and other people's names. If you copy the practice prompt, it carries the details you typed above, so read it before you share it.":"फ़ोन नंबर, ID नंबर, बीमारी की बातें और दूसरों के नाम मत लिखिए। प्रॉम्प्ट कॉपी करें, तो उसमें ऊपर लिखी आपकी बातें भी जाती हैं। किसी को भेजने से पहले पढ़ लीजिए।"
+"Leave out phone numbers, ID numbers, health matters and other people's names. If you copy the practice prompt, it carries the details you typed above, so read it before you share it.":"फ़ोन नंबर, ID नंबर, बीमारी की बातें और दूसरों के नाम मत लिखिए। प्रॉम्प्ट कॉपी करें, तो उसमें ऊपर लिखी आपकी बातें भी जाती हैं। किसी को भेजने से पहले पढ़ लीजिए।",
+"is calling.":"का फ़ोन है।",
+"Call":"मिलाइए",
+", sales call practice":", सेल्स कॉल की प्रैक्टिस",
+"Say it":"बोलिए",
+"out of 100, written by hand":"100 में से, हाथ से लिखा",
+"out of 100, marked by an AI. Useful, not final.":"100 में से, AI ने दिए हैं। काम के हैं, आख़िरी बात नहीं।",
+"Kept it clear and short":"साफ़ और छोटा बोला",
+"Gave a real example":"असली मिसाल दी",
+"Answered what was asked":"जो पूछा वही बताया",
+"Stayed calm on the hard one":"मुश्किल सवाल पर शांत रहे",
+"Asked a good question back":"अच्छा सवाल वापस पूछा",
+"Your best line":"आपकी सबसे अच्छी बात",
+"The line to fix":"जो बात सुधारनी है",
+"Try this":"यह कहकर देखिए",
+"Next time":"अगली बार",
+"Say your own answer first, then press the line closest to it. Or just press one.":"पहले अपना जवाब बोलिए, फिर जो लाइन उसके सबसे पास हो वह दबाइए। या सीधे एक दबा दीजिए।",
+"On the spike with the others.":"बाक़ी बिलों के साथ टँग गया।"
 };
+/* lines with a number or a name inside */
+const RULES=[[/^Trust (\d+) of 10$/,"भरोसा, 10 में से $1"],[/^(\d+) jobs?$/,"$1 नौकरियाँ"],[/^(\d+) jobs?, (\d+) running late$/,"$1 नौकरियाँ, $2 लेट"],[/^Read from the company sites on (.+)\.$/,"कंपनियों की साइट से $1 को पढ़ी गई।"],[/^, (\d) of 5 told$/,", 5 में से $1 हो गई"],[/^Open (.+)’s trunk$/,"$1 का संदूक़ खोलिए"],[/^Open (.+)’s trunk again$/,"$1 का संदूक़ फिर खोलिए"],[/^(.+) Practise the call here before you take a real one\.$/,(m,a)=>(ABOUT[a]||a)+" असली कॉल से पहले यहाँ प्रैक्टिस कीजिए।"],[/^What (.+) was not saying$/,"$1 ने जो नहीं कहा"]],ABOUT={
+"Runs a grocery shop. You are calling him cold.":"किराने की दुकान चलाते हैं। आप उन्हें पहली बार फ़ोन कर रहे हैं।",
+"Saw the flat twelve days ago. Stopped replying.":"बारह दिन पहले फ़्लैट देखा था। तब से जवाब नहीं आया।",
+"Wants solar panels, and a zero bill in writing.":"सोलर पैनल चाहिए, और बिजली का बिल ज़ीरो होगा, यह लिखकर चाहिए।",
+"Runs a sweet shop. Needs 5,000 boxes before Diwali.":"मिठाई की दुकान है। दिवाली से पहले 5,000 डिब्बे चाहिए।"};
+const hindi=t=>{if(T[t])return T[t];for(const[r,v]of RULES)if(r.test(t))return t.replace(r,v);return ABOUT[t]};
 const SKIP="script,style,textarea,#cap,#opts,#paper,.pb,#pv,#log,#prompt,#rows,[data-raw]",old=new Map(),home=document.querySelector('a[href="index.html"]');
 let b=document.getElementById("hi"),on=false;try{on=localStorage.getItem("site.lang")==="hi"}catch{}
 if(!b&&home){b=document.createElement("button");b.id="hi";b.type="button";b.className="home";home.before(b)}
 const swap=r=>{const w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT),a=[];if(r.nodeType===3)a.push(r);while(w.nextNode())a.push(w.currentNode);
- for(const n of a){const e=n.parentElement;if(!e||b.contains(n)||e.closest(SKIP))continue;const o=old.get(n);if(on){const t=T[n.data.trim()];if(t){old.set(n,{en:n.data,hi:t});n.data=t}}else if(o){if(n.data===o.hi)n.data=o.en;old.delete(n)}}};
+ for(const n of a){const e=n.parentElement;if(!e||b.contains(n)||e.closest(SKIP))continue;const o=old.get(n);if(on){const t=hindi(n.data.trim());if(t){old.set(n,{en:n.data,hi:t});n.data=t}}else if(o){if(n.data===o.hi)n.data=o.en;old.delete(n)}}};
 /* lines the page writes later get the same treatment */
 const eye=new MutationObserver(l=>{for(const m of l)if(m.type==="characterData")swap(m.target);else m.addedNodes.forEach(swap)}),name=document.title;
-const show=()=>{document.documentElement.lang=on?"hi":"en-IN";if(on)eye.observe(document.body,{childList:true,subtree:true,characterData:true});else eye.disconnect();swap(document.body);if(T[name])document.title=on?T[name]:name;for(const i of document.querySelectorAll(".nm"))i.src=i.getAttribute("src").replace(/_(en|hi)_/,on?"_hi_":"_en_");b.textContent=on?"English":"हिंदी";b.lang=on?"en":"hi"};
+const show=()=>{document.documentElement.lang=on?"hi":"en-IN";if(on)eye.observe(document.body,{childList:true,subtree:true,characterData:true});else eye.disconnect();swap(document.body);if(T[name])document.title=on?T[name]:name;for(const i of document.querySelectorAll("img.nm"))i.src=i.getAttribute("src").replace(/_(en|hi)_/,on?"_hi_":"_en_");b.textContent=on?"English":"हिंदी";b.lang=on?"en":"hi"};
 if(b){b.onclick=()=>{on=!on;try{on?localStorage.setItem("site.lang","hi"):localStorage.removeItem("site.lang")}catch{}show()};show()}
 }
