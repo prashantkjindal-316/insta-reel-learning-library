@@ -3,11 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>Marriage biodata maker</title>
-<meta name="claude:search" content="A free marriage biodata maker for Indian families. You fill a short form, add a photo if you like, pick a design and one of four languages, and see the finished page change as you type. Save it as a picture for WhatsApp or as a PDF. Nothing is uploaded. Looks like a bright pink and marigold wedding card. Also known as a shaadi biodata, vivah biodata or marriage resume.">
+<meta name="claude:search" content="A free marriage biodata maker for Indian families. You fill a short form, add a photo if you like, pick a design and one of four languages, and see the finished page change as you type. Save it as a picture for WhatsApp or as a PDF. Nothing is uploaded. A 3D wedding card opens on the screen and fills in as you type. Also known as a shaadi biodata, vivah biodata or marriage resume.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Make a marriage biodata on your phone. English, Hindi, Marathi and Gujarati headings, six designs, a picture for WhatsApp or a PDF. Free, no login, nothing uploaded.">
+<meta name="description" content="Make a marriage biodata on your phone. English, Hindi, Marathi and Gujarati headings, twelve designs, a picture for WhatsApp or a PDF. Free, no login, nothing uploaded.">
 <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; img-src 'self' file: data: blob:; font-src 'self' file:">
 <style>
+@font-face{font-family:"Rozha One";font-weight:400;font-display:swap;src:url(fonts/rozha-one-devanagari-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+901-903,U+905-939,U+93C-94D,U+950-954,U+958-961,U+964-970,U+972,U+97D,U+200B-200D,U+2044,U+20B9,U+25CC}
+@font-face{font-family:"Rozha One";font-weight:400;font-display:swap;src:url(fonts/rozha-one-latin-ext-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+100-107,U+10A-123,U+125-130,U+132-137,U+139-148,U+14A-151,U+154-17E,U+192,U+1FC-1FF,U+218-219,U+2C7,U+2DD,U+1E80-1E85,U+1EF2-1EF3,U+2020,U+20B9,U+2113}
+@font-face{font-family:"Rozha One";font-weight:400;font-display:swap;src:url(fonts/rozha-one-latin-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-A9,U+AB-AC,U+AE-B9,U+BB-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+200B,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212}
 @font-face{font-family:"Mukta";font-weight:400;font-display:swap;src:url(fonts/mukta-devanagari-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+900-977,U+979-97F,U+1CD0-1CF4,U+200C-200D,U+2044,U+20A8,U+20B9,U+25CC,U+A8FB}
 @font-face{font-family:"Mukta";font-weight:600;font-display:swap;src:url(fonts/mukta-devanagari-600.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+900-977,U+979-97F,U+1CD0-1CF4,U+200C-200D,U+2044,U+20A8,U+20B9,U+25CC,U+A8FB}
 @font-face{font-family:"Mukta";font-weight:700;font-display:swap;src:url(fonts/mukta-devanagari-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+900-977,U+979-97F,U+1CD0-1CF4,U+200C-200D,U+2044,U+20A8,U+20B9,U+25CC,U+A8FB}
@@ -20,119 +23,101 @@
 @font-face{font-family:"Mukta Vaani";font-weight:400;font-display:swap;src:url(fonts/mukta-vaani-gujarati-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+964-965,U+A81-A83,U+A85-A8D,U+A8F-A91,U+A93-AA8,U+AAA-AB0,U+AB2-AB3,U+AB5-AB9,U+ABC-AC5,U+AC7-AC9,U+ACB-ACD,U+AD0,U+AE0-AE3,U+AE6-AF1,U+AF9,U+200C-200D,U+20B9,U+25CC}
 @font-face{font-family:"Mukta Vaani";font-weight:600;font-display:swap;src:url(fonts/mukta-vaani-gujarati-600.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+964-965,U+A81-A83,U+A85-A8D,U+A8F-A91,U+A93-AA8,U+AAA-AB0,U+AB2-AB3,U+AB5-AB9,U+ABC-AC5,U+AC7-AC9,U+ACB-ACD,U+AD0,U+AE0-AE3,U+AE6-AF1,U+AF9,U+200C-200D,U+20B9,U+25CC}
 @font-face{font-family:"Mukta Vaani";font-weight:700;font-display:swap;src:url(fonts/mukta-vaani-gujarati-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+964-965,U+A81-A83,U+A85-A8D,U+A8F-A91,U+A93-AA8,U+AAA-AB0,U+AB2-AB3,U+AB5-AB9,U+ABC-AC5,U+AC7-AC9,U+ACB-ACD,U+AD0,U+AE0-AE3,U+AE6-AF1,U+AF9,U+200C-200D,U+20B9,U+25CC}
-@font-face{font-family:"Baloo 2";font-weight:700;font-display:swap;src:url(fonts/baloo-2-devanagari-700.woff2) format("woff2");unicode-range:U+D,U+20,U+A0,U+2BC,U+900-97F,U+200B-200D,U+2044,U+20B9,U+25CC,U+A8FB}
-@font-face{font-family:"Baloo 2";font-weight:700;font-display:swap;src:url(fonts/baloo-2-latin-ext-700.woff2) format("woff2");unicode-range:U+D,U+20,U+A0,U+100-130,U+132-151,U+154-17E,U+18F,U+192,U+1A0-1A1,U+1AF-1B0,U+1C4-1DC,U+1E6-1E7,U+1EA-1EB,U+1FA-21B,U+22A-22D,U+230-233,U+237,U+251,U+259,U+261,U+2BC,U+2BE-2BF,U+2C7-2CC,U+2DD,U+300-301,U+303-304,U+308-309,U+323,U+1E08-1E09,U+1E0C-1E0F,U+1E14-1E17,U+1E1C-1E1D,U+1E20-1E21,U+1E24-1E25,U+1E2A-1E2B,U+1E2E-1E2F,U+1E36-1E3B,U+1E42-1E49,U+1E4C-1E53,U+1E5A-1E69,U+1E6C-1E6F,U+1E78-1E7B,U+1E80-1E85,U+1E8E-1E8F,U+1E92-1E93,U+1E97,U+1E9E,U+1EF2-1EF9,U+2020,U+20A1,U+20A3-20A4,U+20A6-20A7,U+20A9-20AB,U+20AD-20AE,U+20B1-20B2,U+20B5,U+20B9-20BA,U+20BC-20BD,U+2113}
-@font-face{font-family:"Baloo 2";font-weight:700;font-display:swap;src:url(fonts/baloo-2-latin-700.woff2) format("woff2");unicode-range:U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+1D5-1D8,U+1DB-1DC,U+1FA-1FB,U+22A-22D,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+300-304,U+308-30A,U+323,U+327,U+1E08-1E09,U+1E2E-1E2F,U+1E4C-1E4F,U+1EA0-1EA1,U+1EA4-1EAD,U+1EB8-1EB9,U+1EBE-1EC7,U+1ECC-1ECD,U+1ED0-1ED9,U+2009,U+200B,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2032-2033,U+2039-203A,U+2044,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
-#hi.home{margin-right:8px;cursor:pointer;border:0;font:inherit;font-weight:600}html[lang=hi] h1{margin-top:.22em}
-.check{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600;cursor:pointer}.check input{width:22px;height:22px;flex:none;margin:0;accent-color:#a00e3c}
-</style>
-<style>
-:root{color-scheme:light dark;--wall:light-dark(#c2185b,#5e0c2e);--onwall:#fff;--gold:#ffc93c;
---bg:light-dark(#fff,#1f0a14);--ink:light-dark(#2b0a18,#ffeaf1);--mute:light-dark(#75505f,#d3a9b8);--line:light-dark(#dcc3cd,#5c2f42);--card:light-dark(#fff,#2e1220);--hot:light-dark(#a8124c,#ffc93c);--onhot:light-dark(#fff,#2b0a18)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Mukta,"Mukta Vaani",system-ui,sans-serif;overflow-x:clip}
-h1,h2,legend{font-family:"Baloo 2",Mukta,sans-serif;font-weight:700;line-height:1.1;margin:0}
-h1{font-size:clamp(34px,6vw,50px)}h2,legend{font-size:25px}p{margin:0}
-.wall{background:var(--wall);color:var(--onwall);padding:clamp(18px,3vw,34px) max(5vw,16px)}
-.in{max-width:1160px;margin:auto}.wall p{max-width:56ch;margin-top:4px;font-size:18px}
-main{padding:26px max(5vw,16px) 50px}
-.two{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
-@media(min-width:900px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:start}.see{position:sticky;top:16px}}
-canvas{width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 6px 28px #0004;background:#fff}
-@media(min-width:900px){canvas{width:auto;max-width:100%;max-height:calc(100vh - 150px);margin:auto}}
-fieldset{border:0;padding:0;margin:0 0 26px}legend{padding:0;margin-bottom:8px}
-.g{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
-label{display:grid;gap:3px;font-weight:600;font-size:15px}
-input,select{font:400 16px/1.4 Mukta,"Mukta Vaani",sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;min-height:46px;width:100%}
-button{font:700 17px/1.1 Mukta,sans-serif;min-height:48px;padding:10px 18px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.go{background:var(--hot);color:var(--onhot);border-color:var(--hot)}
-.wall button{background:var(--gold);color:#2b0a18;border-color:var(--gold);margin-top:14px}
-:is(button,input,select):focus-visible{outline:3px solid var(--gold);outline-offset:2px;box-shadow:0 0 0 2px var(--ink)}
-.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}.row button{flex:1 1 150px}
-.note{font-size:14.5px;color:var(--mute);margin-top:8px}.note:empty{display:none}
-.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.pick label{position:relative;border:2.5px solid var(--line);border-radius:12px;padding:10px;text-align:center;cursor:pointer;justify-items:center}
-.pick input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}.pick i{width:100%;max-width:70px;height:44px;border-radius:6px;display:block}
-.pick label:has(:checked){border-color:var(--hot)}.pick label:has(:focus-visible){outline:3px solid var(--gold)}
-#looks{min-height:196px}#fields:empty{min-height:1750px}
-@media(min-width:900px){#fields:empty{min-height:900px}}
-.priv{border-top:1.5px solid var(--line);margin-top:30px;padding-top:6px}.priv summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline}.priv summary:focus-visible{outline:3px solid currentColor;outline-offset:2px}.priv p{max-width:68ch;margin-bottom:10px}
+:root{color-scheme:dark;--room:#7c0a35;--deep:#3d0219;--ink:#fff4ea;--mute:#f3cfd0;--gold:#ffc94d;--line:#ffffff5c}
+*{box-sizing:border-box;min-width:0}html{background:var(--deep);scroll-padding:calc(46svh + 50px) 0 90px}
+body{margin:0;color:var(--ink);font:17px/1.5 Mukta,"Mukta Vaani",system-ui,sans-serif;overflow-x:clip;background:var(--deep);transition:background-color .9s}
+h1,h2,legend{font-family:"Rozha One",Mukta,"Mukta Vaani",serif;font-weight:400;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,5.4vw,84px);letter-spacing:-.012em}h2,legend{font-size:clamp(32px,3vw,44px)}p{margin:0}
+.stage{position:sticky;top:0;height:46svh;z-index:3;box-shadow:0 10px 30px #0006;overflow:hidden;background:radial-gradient(circle at 50% 40%,var(--room),var(--deep) 95%);transition:background-color .9s}
+#card3d{position:absolute;inset:0;width:100%;height:100%;display:none;touch-action:pan-y;cursor:grab}#card3d.hold{cursor:grabbing}.live #card3d{display:block;animation:up .8s both}@keyframes up{from{opacity:0}}
+#page{position:absolute;inset:0;margin:auto;height:90%;width:auto;max-width:90%;object-fit:contain;border-radius:4px;box-shadow:0 14px 44px #0008}.live #page{opacity:0;pointer-events:none}.flat #page{opacity:1;pointer-events:auto;z-index:2}
+nav{position:absolute;z-index:5;top:max(12px,env(safe-area-inset-top));left:max(5vw,16px);display:flex;gap:6px}
+.home{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;color:#fff;font:600 16px/1.1 Mukta,sans-serif;text-decoration:none;background:#0000;border:0;cursor:pointer;text-shadow:0 1px 6px #0009}.home:hover{text-decoration:underline;text-underline-offset:5px}
+main{position:relative;z-index:2;padding:30px max(5vw,16px) 120px;background:var(--deep);transition:background-color .9s}
+.sec{margin:0 0 64px}.hero p{font-size:19px;max-width:40ch;margin-top:16px;color:var(--mute)}
+fieldset{border:0;padding:0}legend{padding:0;margin-bottom:18px;float:left;width:100%}legend+*{clear:both}.lead{color:var(--mute);margin:-8px 0 18px;max-width:46ch}
+.g{display:grid;gap:18px 22px;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}
+label{display:grid;gap:2px;font-weight:600;font-size:15px;color:var(--mute);align-content:end}
+input,select{font:400 19px/1.3 Mukta,"Mukta Vaani",sans-serif;color:var(--ink);background:#0003;border:0;border-bottom:2px solid var(--line);border-radius:6px 6px 0 0;padding:9px 10px;min-height:48px;width:100%;transition:border-color .2s,background-color .2s}
+select option{color:#222;background:#fff}input:focus,select:focus{outline:0;border-color:var(--gold);background:#0006;box-shadow:0 2px 0 var(--gold)}
+button{font:700 17px/1.1 Mukta,sans-serif;min-height:52px;padding:12px 22px;border-radius:999px;border:2px solid #ffffff8c;background:#0002;color:#fff;cursor:pointer;transition:transform .16s,background-color .2s}button:hover{background:#ffffff22}button:active{transform:scale(.96)}
+.go{background:var(--gold);color:#2c0a12;border-color:var(--gold)}.go:hover{background:#ffdc86}
+:is(button,a,summary,.check input):focus-visible{outline:3px solid #fff;outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;align-items:center}.note{font-size:15px;color:var(--mute);margin-top:12px;max-width:54ch}.note:empty{display:none}#msg{font-size:18px;font-weight:600;color:#fff;min-height:28px}
+#looks{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:18px 14px}
+#looks label{position:relative;text-align:center;justify-items:center;cursor:pointer;color:#fff;gap:8px}#looks input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;min-height:0}
+#looks i{display:block;width:72px;aspect-ratio:1/1.35;border-radius:4px;background:var(--c);box-shadow:0 8px 16px #0006,inset 0 0 0 1px #ffffff30;transition:transform .35s cubic-bezier(.2,1.5,.4,1);position:relative;overflow:hidden}
+#looks i canvas{width:100%;height:100%;display:block}#looks label:hover i{transform:translateY(-6px) rotate(-2deg)}#looks label:has(:checked) i{transform:translateY(-6px) scale(1.08);box-shadow:0 0 0 3px var(--gold),0 14px 24px #0008}#looks label:has(:focus-visible) i{outline:3px solid #fff;outline-offset:4px}
+::file-selector-button{font:700 15px/1 Mukta,sans-serif;background:var(--gold);color:#2c0a12;border:0;border-radius:99px;padding:10px 14px;margin-right:11px;cursor:pointer}input[type=file]{padding:6px;font-size:15px}
+.check{display:flex;align-items:center;gap:12px;min-height:44px;font-size:17px;color:#fff;cursor:pointer}.check input{width:24px;height:24px;min-height:0;flex:none;margin:0;accent-color:var(--gold)}
+#peek{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:9;background:var(--gold);color:#2c0a12;border-color:var(--gold);box-shadow:0 8px 24px #0008;transition:transform .3s}#peek.off{transform:translateY(100px);visibility:hidden}
+.priv{border-top:1px solid var(--line);margin-top:40px}.priv summary{cursor:pointer;min-height:52px;display:flex;align-items:center;font-weight:600;text-decoration:underline;text-underline-offset:4px}.priv p{max-width:62ch;margin-bottom:12px;color:var(--mute)}
+[hidden]{display:none!important}html[lang=hi] :is(h1,h2,legend){line-height:1.22}
+@media(min-width:900px){html{scroll-padding:30vh 0}.stage{position:fixed;inset:0;height:100svh;z-index:1;box-shadow:none}nav{left:calc(max(5vw,40px) - 14px)}#page{left:40%;height:84%}
+main{background:linear-gradient(90deg,var(--deep) 58%,#0000);width:min(60vw,1000px);padding:0 16vw 0 max(5vw,40px);pointer-events:none}main>*{pointer-events:none}main :is(input,select,button,label,summary,p,a){pointer-events:auto}
+.sec{margin:0;padding:15svh 0 0;min-height:74svh}.hero{min-height:100svh;padding:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}#send{min-height:100svh}.hero button{width:auto}main{max-width:none}.priv{padding-bottom:60px}}
 @view-transition{navigation:auto}@keyframes vopen{from{clip-path:circle(0 at 50% 60%)}to{clip-path:circle(140% at 50% 60%)}}::view-transition-new(root){animation:vopen .75s cubic-bezier(.6,0,.2,1)}::view-transition-old(root){animation:none}
-.home{display:inline-flex;align-items:center;min-height:44px;padding:9px 15px;border-radius:10px;background:#16130d;color:#fff;font-weight:600;text-decoration:none;position:relative;z-index:3}.home:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.wall{position:relative;overflow:hidden;padding-top:112px;background:radial-gradient(circle at 78% 120%,#ff5c97 0,transparent 46%),var(--wall)}
-.wall .in{position:relative;z-index:1}.wall h1{line-height:.9;margin-top:14px}.wall h1 b{display:inline-block;font-size:clamp(76px,17vw,178px);line-height:.86;letter-spacing:-.02em;color:#ffc93c;text-shadow:0 .035em 0 #7a0c37,0 .07em 0 #7a0c37}.wall h1 span{font-size:clamp(24px,4vw,42px)}
-.stage{perspective:1300px;background:radial-gradient(circle at 50% 0,#ff7aa9,#b3134f 62%);border-radius:18px;padding:clamp(14px,3vw,30px);position:relative;overflow:hidden}.stage::before{content:"";position:absolute;inset:-60%;background:repeating-conic-gradient(#ffffff17 0 8deg,transparent 8deg 20deg);animation:spin 70s linear infinite}@keyframes spin{to{transform:rotate(1turn)}}
-#tilt{position:relative;transition:transform .35s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}#tilt::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:6px;background:radial-gradient(circle at var(--gx,20%) var(--gy,0%),#ffffff55,transparent 45%);mix-blend-mode:soft-light}
-#petals{position:fixed;inset:0;width:100%;height:100%;max-height:none;margin:0;background:none;box-shadow:none;pointer-events:none;z-index:20}
-@media(min-width:900px){.stage canvas{max-height:calc(100vh - 230px)}}
-.pick label{transition:transform .25s cubic-bezier(.2,1.6,.4,1)}.pick label:hover{transform:translateY(-4px)}.pick label:has(:checked){transform:scale(1.04)}button{transition:transform .15s}button:active{transform:scale(.96)}
-::file-selector-button{font:700 15px/1 Mukta,sans-serif;background:var(--hot);color:var(--onhot);border:0;border-radius:7px;padding:9px 13px;margin-right:11px;cursor:pointer}input[type=file]{padding:5px}
-#peek{display:none}@media(max-width:899px){#peek{display:block;position:fixed;right:14px;bottom:14px;z-index:9;background:var(--gold);color:#2b0a18;border:0;box-shadow:0 6px 20px #0007;transition:transform .3s}#peek.off{transform:translateY(90px);visibility:hidden}}
-@media(max-width:600px){.wall{padding-top:92px}.wall h1 span{display:block}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}@view-transition{navigation:none}}
-[hidden]{display:none!important}
-#hi.home{margin-right:8px;cursor:pointer;border:0;font:inherit;font-weight:600}html[lang=hi] h1{margin-top:.22em}
 </style>
-<link rel="stylesheet" href="cover.css">
 </head>
 <body>
-<header class="cover" data-air="petals" style="--room:#a00e3c;--shade:#6d0629;--mw:7.4em;--dz:.74;--fs:13.4vw;--mh:206vw"><picture aria-hidden="true"><source media="(max-width:760px)" srcset="film/cover/1_tall.webp"><img src="film/cover/1_wide.webp" width="1600" height="900" alt="" fetchpriority="high"></picture><div class="in"><div class="navs"><a class="home" href="index.html">All tools</a></div><h1>Your biodata, ready tonight</h1><p>Fill what you want to share. Leave the rest empty and it won't show. Nothing is uploaded, it all stays on this phone.</p><button id="fresh" type="button">Clear the sample and start mine</button></div></header>
-<main><div class="in two">
+<div class="stage" id="stage"><canvas id="page" width="1240" height="1754" role="img" aria-label="Preview of the biodata"></canvas><canvas id="card3d" aria-hidden="true"></canvas></div>
+<nav><a class="home" href="index.html">All tools</a></nav>
+<main>
+  <header class="sec hero"><h1>Your biodata, ready tonight</h1><p>Type, and watch it appear on the card. Leave anything empty and it won't show. Nothing is uploaded.</p><div class="row"><button class="go" id="fresh" type="button">Clear the sample and start mine</button></div><p class="note" id="fake" hidden>This person is made up. Clear the sample and put yourself in.</p></header>
   <form id="form" autocomplete="off">
-    <fieldset><legend>Look and language</legend>
-      <div class="pick" id="looks"></div>
-      <div class="g" style="margin-top:12px">
-        <label for="lang">Language of the headings<select id="lang"><option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option><option value="gu">ગુજરાતી</option></select></label>
-        <label for="bless">Line at the top<select id="bless"><option value="">Nothing</option><option>॥ श्री गणेशाय नमः ॥</option><option>॥ ૐ શ્રી ગણેશાય નમઃ ॥</option><option value="elders">With the blessings of our elders</option><option value="own">Write my own</option></select></label>
+    <fieldset class="sec" data-part="look"><legend>Pick the card</legend><div id="looks"></div></fieldset>
+    <fieldset class="sec" data-part="top"><legend>Language and photo</legend><div class="g"><label for="lang">Language of the headings<select id="lang"><option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option><option value="gu">ગુજરાતી</option></select></label><label for="bless">Line at the top<select id="bless"><option value="">Nothing</option><option>॥ श्री गणेशाय नमः ॥</option><option>॥ ૐ શ્રી ગણેશાય નમઃ ॥</option><option value="elders">With the blessings of our elders</option><option value="own">Write my own</option></select></label>
         <label for="own" id="ownl" hidden>Your line<input id="own" maxlength="60"></label>
-        <label for="photo">Photo, if you want one<input id="photo" type="file" accept="image/*"></label>
-      </div>
+        <label for="photo">Photo, if you want one<input id="photo" type="file" accept="image/*"></label></div>
       <div class="row" id="prow" hidden><button type="button" id="nophoto">Remove the photo</button></div>
-      <p class="note">The headings change with the language. What you type stays as you typed it.</p>
-    </fieldset>
+      <p class="note">The headings change with the language. What you type stays as you typed it.</p></fieldset>
     <div id="fields"></div>
-    <label class="check" for="stay"><input id="stay" type="checkbox">Keep this on my phone so I can change it tomorrow</label>
-    <p class="note" id="stayn">Leave it off on a shared phone. Anyone who opens this page here would see it.</p>
-  </form>
-  <section class="see" aria-label="Your biodata">
-    <div class="stage"><div id="tilt"><canvas id="page" width="1240" height="1754" role="img" aria-label="Preview of the biodata"></canvas></div></div>
-    <div class="row"><button class="go" id="png" type="button">Save picture for WhatsApp</button><button id="pdf" type="button">Save PDF</button><button id="words" type="button">Copy as a WhatsApp message</button></div>
-    <p class="note" id="fake" hidden>This person is made up. Clear the sample and put yourself in.</p>
-    <p class="note" id="msg" role="status"></p>
-    <p class="note">Send it only to people you know. Think twice before putting your full address or income on a page that gets forwarded.</p>
-  </section>
-</div><div class="in"><details class="priv" id="priv"><summary>What happens to what I type</summary>
+    <fieldset class="sec" id="send" data-part="send"><legend>Send it</legend>
+      <label class="check" for="first"><input id="first" type="checkbox">First look only. Hide phone, address and income</label>
+      <p class="note" style="margin-top:0">Good for the first round of families. Send the full one once you are talking.</p>
+      <div class="g" style="margin-top:18px"><label for="to">Who is this copy for?<input id="to" maxlength="40" placeholder="Sharma family, Pune"></label></div>
+      <p class="note">It is printed small at the bottom. If the card gets passed around, you know whose copy it was.</p>
+      <div class="row"><button class="go" id="png" type="button">Save picture for WhatsApp</button><button id="pdf" type="button">Save PDF</button><button id="words" type="button">Copy as a WhatsApp message</button></div>
+      <p class="note" id="msg" role="status"></p>
+      <label class="check" for="stay" style="margin-top:16px"><input id="stay" type="checkbox">Keep this on my phone so I can change it tomorrow</label>
+      <p class="note" id="stayn">Leave it off on a shared phone. Anyone who opens this page here would see it.</p>
+      <details class="priv" id="priv"><summary>What happens to what I type</summary>
   <p>It stays on this phone. The page makes the biodata here, in your browser. It has no server to send your details to, and it is blocked from sending anything out.</p>
   <p>It doesn't keep a copy unless you tick “Keep this on my phone”. Without the tick, close the page and what you typed is gone. With it, your words stay in this browser until you take the tick off or press Clear everything. The photo is never kept, so you add that again.</p>
   <p>Once you send that file to someone, they can forward it. If you type another person's details, ask them first.</p>
-  <p>The place that hosts this page may note that a visit happened, like any website does. It never sees your biodata.</p></details></div></main>
-<button type="button" id="peek">See my page</button>
-<canvas id="petals" aria-hidden="true"></canvas>
+  <p>The place that hosts this page may note that a visit happened, like any website does. It never sees your biodata.</p></details></fieldset>
+  </form>
+</main>
+<button type="button" id="peek">Send it</button>
 <script>
 {
 const $=i=>document.getElementById(i);
 const W={ // headings: English, Hindi, Marathi, Gujarati
 title:["Marriage Biodata","विवाह बायोडाटा","विवाह बायोडाटा","લગ્ન બાયોડેટા"],elders:["With the blessings of our elders","बड़ों के आशीर्वाद से","मोठ्यांच्या आशीर्वादाने","વડીલોના આશીર્વાદથી"],me:["About me","परिचय","परिचय","પરિચય"],fam:["Family","परिवार","कुटुंब","પરિવાર"],con:["Contact","संपर्क","संपर्क","સંપર્ક"],
-name:["Name","नाम","नाव","નામ"],dob:["Date of birth","जन्म तिथि","जन्मतारीख","જન્મ તારીખ"],tob:["Time of birth","जन्म समय","जन्मवेळ","જન્મ સમય"],pob:["Place of birth","जन्म स्थान","जन्मस्थळ","જન્મ સ્થળ"],height:["Height","कद","उंची","ઊંચાઈ"],edu:["Education","शिक्षा","शिक्षण","અભ્યાસ"],work:["Work","काम","नोकरी, व्यवसाय","નોકરી, વ્યવસાય"],income:["Income","आय","उत्पन्न","આવક"],comm:["Community","समाज","समाज","સમાજ"],gotra:["Gotra","गोत्र","गोत्र","ગોત્ર"],rashi:["Rashi","राशि","रास","રાશિ"],like:["Interests","रुचि","आवड","શોખ"],
+name:["Name","नाम","नाव","નામ"],dob:["Date of birth","जन्म तिथि","जन्मतारीख","જન્મ તારીખ"],tob:["Time of birth","जन्म समय","जन्मवेळ","જન્મ સમય"],pob:["Place of birth","जन्म स्थान","जन्मस्थळ","જન્મ સ્થળ"],height:["Height","कद","उंची","ઊંચાઈ"],edu:["Education","शिक्षा","शिक्षण","અભ્યાસ"],work:["Work","काम","नोकरी, व्यवसाय","નોકરી, વ્યવસાય"],income:["Income","आय","उत्पन्न","આવક"],comm:["Community","समाज","समाज","સમાજ"],gotra:["Gotra","गोत्र","गोत्र","ગોત્ર"],rashi:["Rashi","राशि","रास","રાશિ"],naksh:["Nakshatra","नक्षत्र","नक्षत्र","નક્ષત્ર"],mang:["Manglik","मांगलिक","मंगळ","માંગલિક"],want:["Looking for","अपेक्षाएँ","अपेक्षा","અપેક્ષા"],like:["Interests","रुचि","आवड","શોખ"],
 father:["Father","पिता का नाम","वडिलांचे नाव","પિતાનું નામ"],fwork:["Father's work","पिता का काम","वडिलांचा व्यवसाय","પિતાનો વ્યવસાય"],mother:["Mother","माता का नाम","आईचे नाव","માતાનું નામ"],mwork:["Mother's work","माता का काम","आईचा व्यवसाय","માતાનો વ્યવસાય"],sib:["Brothers and sisters","भाई बहन","भाऊ बहीण","ભાઈ બહેન"],native:["Home town","मूल स्थान","मूळ गाव","મૂળ વતન"],
 phone:["Phone","फ़ोन","फोन","ફોન"],who:["Speak to","किससे बात करें","कोणाशी बोलावे","કોની સાથે વાત કરવી"],addr:["City or address","शहर या पता","शहर किंवा पत्ता","શહેર અથવા સરનામું"]};
-const SEC={me:["name","dob","tob","pob","height","edu","work","income","comm","gotra","rashi","like"],fam:["father","fwork","mother","mwork","sib","native"],con:["who","phone","addr"]};
+const SEC={me:["name","dob","tob","pob","height","edu","work","income","comm","gotra","rashi","naksh","mang","like","want"],fam:["father","fwork","mother","mwork","sib","native"],con:["who","phone","addr"]};
 const LG=["en","hi","mr","gu"],LOC=["en-IN","hi-IN","mr-IN","gu-IN"];
-const LOOKS={rani:{n:"Queen",bg:"#fff6f9",a:"#b3134f",b:"#f2a900",ink:"#35101f",css:"linear-gradient(#b3134f 30%,#fff6f9 30%)"},genda:{n:"Marigold",bg:"#fffdf3",a:"#c25100",b:"#f5b301",ink:"#3a1c05",css:"linear-gradient(#f5b301 30%,#fffdf3 30%)"},saada:{n:"Plain",bg:"#ffffff",a:"#1f3a5f",b:"#9fb3c8",ink:"#16202c",css:"linear-gradient(#1f3a5f 8%,#ffffff 8%)"},
-mor:{n:"Peacock",bg:"#f3fbf8",a:"#0a6464",b:"#c98f1c",ink:"#0d2b2b",top:136,css:"radial-gradient(circle at 0 0,#123f8a 0 16%,#0e9a8a 17% 32%,transparent 33%),radial-gradient(circle at 100% 0,#123f8a 0 16%,#0e9a8a 17% 32%,transparent 33%),#f3fbf8"},
-jaali:{n:"Lattice",bg:"#fbf9ee",a:"#1c5b3e",b:"#b98a2c",ink:"#1b2a20",top:166,css:"repeating-linear-gradient(45deg,#fff5 0 3px,transparent 3px 8px),linear-gradient(#1c5b3e 34%,#fbf9ee 34%)"},
-raat:{n:"Night",bg:"#141d3d",a:"#ffd27a",b:"#d9a441",ink:"#f6f1e3",top:140,css:"radial-gradient(circle at 78% 34%,#ffe6ae 0 15%,transparent 16%),#141d3d"}};
+const LOOKS={ // paper, lettering, foil, ink, then the cover, the room behind it and how its flower is cut
+rani:{n:"Queen",bg:"#fff6f3",a:"#a3123f",b:"#d9a02c",ink:"#35101f",cover:"#a50f2f",room:"#8a0d3c",deep:"#42041d",m:[12,8,16]},genda:{n:"Marigold",bg:"#fffaeb",a:"#b04a00",b:"#e29a14",ink:"#3a1c05",cover:"#d2600a",room:"#a84a08",deep:"#4a1c02",m:[16,16,24]},
+mor:{n:"Peacock",bg:"#f3fbf8",a:"#0a6464",b:"#c98f1c",ink:"#0d2b2b",top:136,cover:"#07595f",room:"#075057",deep:"#02262b",m:[9,18,27]},raat:{n:"Night",bg:"#141d3d",a:"#ffd27a",b:"#d9a441",ink:"#f6f1e3",top:140,cover:"#141d46",room:"#17235c",deep:"#070c26",m:[8,8,32]},
+jaali:{n:"Lattice",bg:"#fbf9ee",a:"#1c5b3e",b:"#b98a2c",ink:"#1b2a20",top:166,cover:"#17553a",room:"#14503a",deep:"#052317",m:[8,16,8]},noor:{n:"Noor",bg:"#fbfaf2",a:"#075c4e",b:"#bd9130",ink:"#0f2a25",top:132,low:130,cover:"#06493f",room:"#0a5a4c",deep:"#02241e",m:[8,16,24],star:1},
+banaras:{n:"Banarasi",bg:"#fff7ec",a:"#7b1230",b:"#c8922a",ink:"#33101a",top:140,low:150,cover:"#5f0d26",room:"#6b1431",deep:"#2c0412",m:[14,14,28]},kamal:{n:"Lotus",bg:"#fff8f7",a:"#a8345a",b:"#d39a52",ink:"#3b1522",top:130,low:200,cover:"#b2496b",room:"#96395a",deep:"#48102a",m:[10,10,20]},
+kolam:{n:"Kolam",bg:"#fffaf2",a:"#99301a",b:"#cf8d2b",ink:"#33150d",top:136,low:130,cover:"#8a2a17",room:"#8b3018",deep:"#3c0f05",m:[8,16,16]},neel:{n:"Blue pottery",bg:"#f7fbff",a:"#174a9c",b:"#c79a3a",ink:"#10213f",top:136,low:130,cover:"#174a9c",room:"#1a4c98",deep:"#071d47",m:[12,12,24]},
+chapel:{n:"Olive",bg:"#fdfcf6",a:"#4b5b3a",b:"#b8954a",ink:"#262b1e",top:130,low:130,cover:"#51613f",room:"#566847",deep:"#20291a",m:[6,12,18]},saada:{n:"Plain",bg:"#ffffff",a:"#1f3a5f",b:"#9fb3c8",ink:"#16202c",cover:"#27405f",room:"#33506f",deep:"#111d2c",m:[0,0,0]}};
 const SAMPLE={name:"Ananya Kulkarni",dob:"1999-08-14",tob:"6:40 in the morning",pob:"Nashik",height:"5 ft 4 in",edu:"BSc Nursing, Pune",work:"Staff nurse at a city hospital",comm:"",like:"Old Hindi songs, badminton, making pickles with Aaji",father:"Mr Suresh Kulkarni",fwork:"Retired school teacher",mother:"Mrs Medha Kulkarni",mwork:"Runs a tiffin service",sib:"One younger brother, studying engineering",native:"Sinnar, near Nashik",who:"Mr Suresh Kulkarni, father",phone:"98 555 01234",addr:"Nashik"};
-let S={v:{...SAMPLE},lang:"en",look:"rani",bless:"elders",own:"",sample:true},img=null,dl=null;
+let S={v:{...SAMPLE},lang:"en",look:"rani",bless:"elders",own:"",to:"",first:false,sample:true},rows={},live=null,img=null,dl=null;
 
-$("looks").innerHTML=Object.entries(LOOKS).map(([k,l])=>`<label><i style="background:${l.css};border:1px solid ${l.a}"></i>${l.n}<input type="radio" name="look" id="look_${k}" value="${k}"></label>`).join("");
-$("fields").innerHTML=Object.entries(SEC).map(([s,f])=>`<fieldset><legend>${W[s][0]}</legend><div class="g">${f.map(k=>`<label for="f_${k}">${W[k][0]}<input id="f_${k}" maxlength="${k==="phone"?30:140}" ${k==="dob"?'type="date" max="2015-12-31" min="1930-01-01"':k==="phone"?'type="tel"':'type="text"'}></label>`).join("")}</div></fieldset>`).join("");
+$("looks").innerHTML=Object.entries(LOOKS).map(([k,l])=>`<label for="look_${k}"><i style="--c:${l.cover}"><canvas width="144" height="194" data-k="${k}"></canvas></i>${l.n}<input type="radio" name="look" id="look_${k}" value="${k}"></label>`).join("");
+$("fields").innerHTML=Object.entries(SEC).map(([s,f])=>`<fieldset class="sec" data-part="${s}"><legend>${W[s][0]}</legend><div class="g">${f.map(k=>`<label for="f_${k}">${W[k][0]}<input id="f_${k}" maxlength="${k==="phone"?30:140}" ${k==="dob"?'type="date" max="2015-12-31" min="1930-01-01"':k==="phone"?'type="tel"':'type="text"'}></label>`).join("")}</div></fieldset>`).join("");
 
-const FONT='Mukta,"Mukta Vaani",sans-serif',HEAD='"Baloo 2",Mukta,"Mukta Vaani",sans-serif';
+const FONT='Mukta,"Mukta Vaani",sans-serif',HEAD='"Rozha One",Mukta,"Mukta Vaani",serif';
 function lines(c,t,w){const out=[];let l="";for(let x of t.split(/\s+/)){while(c.measureText(x).width>w){let n=x.length;while(n>1&&c.measureText(x.slice(0,n)).width>w)n--;if(l){out.push(l);l=""}out.push(x.slice(0,n));x=x.slice(n)}
   const y=l?l+" "+x:x;if(c.measureText(y).width>w){out.push(l);l=x}else l=y}if(l)out.push(l);return out}
-function value(k){const v=(S.v[k]||"").trim();if(k!=="dob"||!/^\d{4}-\d\d-\d\d$/.test(v))return v;const[y,m,d]=v.split("-").map(Number);return new Date(y,m-1,d).toLocaleDateString(LOC[LG.indexOf(S.lang)],{day:"numeric",month:"long",year:"numeric"})}
+const HIDE=["phone","addr","income"];
+function value(k){if(S.first&&HIDE.includes(k))return"";const v=(S.v[k]||"").trim();if(k!=="dob"||!/^\d{4}-\d\d-\d\d$/.test(v))return v;const[y,m,d]=v.split("-").map(Number);return new Date(y,m-1,d).toLocaleDateString(LOC[LG.indexOf(S.lang)],{day:"numeric",month:"long",year:"numeric"})}
 function arch(c,x,y,w,h){c.beginPath();c.moveTo(x,y+h);c.lineTo(x,y+h*.38);c.quadraticCurveTo(x,y+h*.12,x+w/2,y);c.quadraticCurveTo(x+w,y+h*.12,x+w,y+h*.38);c.lineTo(x+w,y+h);c.closePath()}
 function flower(c,x,y,r,a,b){c.fillStyle=a;for(let i=0;i<10;i++){const t=i*Math.PI/5;c.beginPath();c.arc(x+Math.cos(t)*r*.6,y+Math.sin(t)*r*.6,r*.42,0,7);c.fill()}c.fillStyle=b;c.beginPath();c.arc(x,y,r*.5,0,7);c.fill()}
 function frame(c,L,w,h){c.fillStyle=L.bg;c.fillRect(0,0,w,h);
@@ -152,6 +137,14 @@ function frame(c,L,w,h){c.fillStyle=L.bg;c.fillRect(0,0,w,h);
   if(S.look==="raat"){let q=7;const r=()=>(q=q*16807%2147483647)/2147483647;for(let i=0;i<150;i++){const x=r()*w,y=r()*h,e=Math.min(x,w-x,y,h-y);if(e>90)continue;c.fillStyle=`rgba(255,240,205,${.35+r()*.6})`;c.beginPath();c.arc(x,y,1+r()*2.6,0,7);c.fill()}
     c.fillStyle="#ffe6ae";c.beginPath();c.arc(w-150,126,52,0,7);c.fill();c.fillStyle=L.bg;c.beginPath();c.arc(w-172,112,46,0,7);c.fill();c.strokeStyle=L.b;c.lineWidth=3;c.strokeRect(36,36,w-72,h-72);c.lineWidth=1.2;c.strokeRect(46,46,w-92,h-92);
     for(const x of[180,250]){const l=70+(x%4)*26;c.strokeStyle=L.b;c.lineWidth=2;c.beginPath();c.moveTo(x-90,46);c.lineTo(x-90,46+l);c.stroke();c.fillStyle="#ffb43a";c.beginPath();c.ellipse(x-90,64+l,13,18,0,0,7);c.fill();c.fillStyle="#fff2cf";c.beginPath();c.ellipse(x-90,66+l,5,9,0,0,7);c.fill()}}
+  if(S.look==="noor"){c.strokeStyle=L.b;c.lineWidth=4;c.strokeRect(30,30,w-60,h-60);c.fillStyle=L.a;for(const y of[42,h-104])c.fillRect(42,y,w-84,62);c.strokeStyle="#e8c877";c.lineWidth=2.4;for(let i=0;i<18;i++)for(const y of[73,h-73]){const x=42+(i+.5)*(w-84)/18;for(const t of[0,Math.PI/4]){c.save();c.translate(x,y);c.rotate(t);c.strokeRect(-18,-18,36,36);c.restore()}}
+    c.strokeStyle=L.b;c.lineWidth=2;c.strokeRect(42,42,w-84,h-84)}
+  if(S.look==="banaras"){c.fillStyle=L.a;c.fillRect(0,0,w,104);c.fillRect(0,h-104,w,104);const but=(x,y,s,f)=>{c.save();c.translate(x,y);c.scale(s,f?-s:s);c.beginPath();c.moveTo(0,34);c.bezierCurveTo(-34,30,-30,-12,-4,-22);c.bezierCurveTo(12,-28,20,-40,12,-48);c.bezierCurveTo(34,-38,36,24,0,34);c.fillStyle=L.b;c.fill();c.beginPath();c.arc(0,10,9,0,7);c.fillStyle=L.a;c.fill();c.beginPath();c.arc(0,10,4,0,7);c.fillStyle=L.b;c.fill();c.restore()};
+    for(let i=0;i<16;i++){but((i+.5)*w/16,56,.9);but((i+.5)*w/16,h-52,.9,1)}c.fillStyle=L.b;for(const y of[104,112,h-112,h-118])c.fillRect(0,y,w,4);for(const x of[30,w-34])c.fillRect(x,116,4,h-232)}
+  if(S.look==="kamal"){c.strokeStyle=L.b;c.lineWidth=3;c.strokeRect(38,38,w-76,h-76);const lot=(x,y,s)=>{c.save();c.translate(x,y);c.scale(s,s);for(const[a,k]of[[-1.15,"#e9a9bd"],[1.15,"#e9a9bd"],[-.75,"#dd8aa5"],[.75,"#dd8aa5"],[-.36,"#cf6b8c"],[.36,"#cf6b8c"],[0,"#c25379"]]){c.save();c.rotate(a);c.beginPath();c.moveTo(0,0);c.quadraticCurveTo(-26,-50,0,-104);c.quadraticCurveTo(26,-50,0,0);c.fillStyle=k;c.fill();c.strokeStyle=L.b;c.lineWidth=2;c.stroke();c.restore()}c.restore()};lot(w/2,h-52,1.15);lot(w/2-190,h-46,.8);lot(w/2+190,h-46,.8);lot(w/2-340,h-42,.55);lot(w/2+340,h-42,.55);for(const x of[78,w-78])lot(x,106,.5)}
+  if(S.look==="kolam"){c.strokeStyle=L.a;c.lineWidth=4;const kn=(x,y,n)=>{for(let i=0;i<n;i++)for(let j=0;j<n-i;j++){const X=x[0]+x[1]*i*34,Y=y[0]+y[1]*j*34;c.fillStyle=L.b;c.beginPath();c.arc(X,Y,5,0,7);c.fill();c.beginPath();c.arc(X,Y,20,0,7);c.stroke()}};kn([62,1],[62,1],4);kn([w-62,-1],[62,1],4);kn([62,1],[h-62,-1],4);kn([w-62,-1],[h-62,-1],4);c.strokeStyle=L.b;c.lineWidth=3;c.strokeRect(28,28,w-56,h-56)}
+  if(S.look==="neel"){c.fillStyle=L.a;c.fillRect(0,0,w,100);c.fillRect(0,h-100,w,100);for(let i=0;i<14;i++)for(const y of[50,h-50]){const x=(i+.5)*w/14;c.fillStyle="#fff";for(let t=0;t<8;t++){c.save();c.translate(x,y);c.rotate(t*Math.PI/4);c.beginPath();c.ellipse(0,-20,7,16,0,0,7);c.fill();c.restore()}c.fillStyle="#36b3b8";c.beginPath();c.arc(x,y,9,0,7);c.fill()}c.fillStyle=L.b;c.fillRect(0,100,w,6);c.fillRect(0,h-106,w,6)}
+  if(S.look==="chapel"){c.strokeStyle=L.b;c.lineWidth=2.5;c.strokeRect(54,54,w-108,h-108);const sp=(x,y,a)=>{c.save();c.translate(x,y);c.rotate(a);c.strokeStyle="#6e7f58";c.lineWidth=3;c.beginPath();c.moveTo(0,0);c.quadraticCurveTo(120,-26,250,0);c.stroke();for(let i=0;i<9;i++)for(const d of[-1,1]){c.save();c.translate(20+i*26,-3-Math.sin(i/8.5*Math.PI)*12);c.rotate(d*.75);c.beginPath();c.ellipse(20,0,20,6.5,0,0,7);c.fillStyle=(i+d)%3?"#7d8f63":"#a3b08a";c.fill();c.restore()}c.restore()};for(const[x,y,a,b]of[[54,54,.05,Math.PI/2-.05],[w-54,54,Math.PI-.05,Math.PI/2+.05],[54,h-54,-.05,-Math.PI/2+.05],[w-54,h-54,Math.PI+.05,-Math.PI/2-.05]]){sp(x,y,a);sp(x,y,b)}}
   if(S.look==="saada"){c.fillStyle=L.a;c.fillRect(0,0,w,26);c.strokeStyle=L.b;c.lineWidth=2;c.strokeRect(46,66,w-92,h-112)}}
 function paint(c,k,dry){ // draws at size k, returns where the text ends
   const L=LOOKS[S.look],w=1240,h=1754,g=LG.indexOf(S.lang),x0=120,x1=w-120;let y=L.top||(S.look==="genda"?150:120);
@@ -160,20 +153,38 @@ function paint(c,k,dry){ // draws at size k, returns where the text ends
   c.textBaseline="alphabetic";c.textAlign="center";
   const bless=S.bless==="own"?S.own.trim():S.bless==="elders"?W.elders[g]:S.bless;
   if(bless){c.fillStyle=L.a;c.font=`600 ${32*k}px ${FONT}`;y+=30*k;text(bless,w/2,y);y+=22*k}
-  c.fillStyle=L.a;c.font=`700 ${62*k}px ${HEAD}`;y+=62*k;text(W.title[g],w/2,y);y+=30*k;
+  c.fillStyle=L.a;c.font=`400 ${70*k}px ${HEAD}`;y+=62*k;text(W.title[g],w/2,y);y+=30*k;
   const top=y;let pw=0;
   if(img){pw=300*k;const ph=380*k,px=x1-pw,py=top+16*k;if(!dry){c.save();arch(c,px,py,pw,ph);c.clip();const s=Math.max(pw/img.width,ph/img.height);c.drawImage(img,px+(pw-img.width*s)/2,py+(ph-img.height*s)*.25,img.width*s,img.height*s);c.restore();arch(c,px,py,pw,ph);c.strokeStyle=L.b;c.lineWidth=7;c.stroke()}}
   const pend=top+16*k+380*k;c.textAlign="left";
+  if(!dry)rows={top:[0,Math.max(y,img?pend:0)+20]};
   for(const[s,f]of Object.entries(SEC)){const on=f.filter(q=>value(q));if(!on.length)continue;
     if(s!=="me"&&img&&y<pend)y=pend;
-    y+=52*k;c.fillStyle=L.a;c.font=`700 ${38*k}px ${HEAD}`;text(W[s][g],x0,y);y+=14*k;
+    y+=52*k;const s0=y-44*k;c.fillStyle=L.a;c.font=`400 ${43*k}px ${HEAD}`;text(W[s][g],x0,y);y+=14*k;
     if(!dry){c.fillStyle=L.b;c.fillRect(x0,y,(img&&y<pend?x1-pw-40:x1)-x0,3)}y+=10*k;
     for(const q of on){const lx=x0+330*k,room=(img&&y<pend+10?x1-pw-40:x1)-lx;
       c.font=`400 ${31*k}px ${FONT}`;const vs=lines(c,value(q),room);c.font=`600 ${31*k}px ${FONT}`;const ls=lines(c,W[q][g],310*k);
       c.fillStyle=L.a;ls.forEach((t,i)=>text(t,x0,y+(i+1)*41*k));c.fillStyle=L.ink;c.font=`400 ${31*k}px ${FONT}`;vs.forEach((t,i)=>text(t,lx,y+(i+1)*41*k));
-      y+=Math.max(vs.length,ls.length)*41*k+8*k}}
+      const y0=y;y+=Math.max(vs.length,ls.length)*41*k+8*k;if(!dry)rows[q]=[y0+6*k,y+4*k]}if(!dry)rows[s]=[s0,y]}
   return y}
-function draw(){const c=$("page").getContext("2d");let k=1.18;while(k>.5&&paint(c,k,true)>1754-(S.look==="genda"?90:S.look==="jaali"?112:S.look==="mor"?172:100))k-=.02;paint(c,k);$("ownl").hidden=S.bless!=="own";$("prow").hidden=!img}
+const low=()=>LOOKS[S.look].low||{genda:90,jaali:112,mor:172}[S.look]||100;
+function draw(){const c=$("page").getContext("2d"),end=1754-low()-(S.to.trim()?44:0);let k=1.18;while(k>.5&&paint(c,k,true)>end)k-=.02;paint(c,k);if(S.to.trim()){c.textAlign="center";c.fillStyle=LOOKS[S.look].a;c.font=`600 24px ${FONT}`;c.fillText(S.to.trim(),620,1754-low()-4)}$("ownl").hidden=S.bless!=="own";$("prow").hidden=!img;live?.page()}
+/* The outside of the card, in foil. Drawn twice: once as colour, once as where the metal is. */
+function mandala(x,cx,cy,r,m,ink){const ring=(n,a,b,w,fill)=>{for(let i=0;i<n;i++){x.save();x.translate(cx,cy);x.rotate(i*2*Math.PI/n);x.beginPath();x.moveTo(0,-a);x.bezierCurveTo(-w,-(a+(b-a)*.35),-w*.7,-(a+(b-a)*.75),0,-b);x.bezierCurveTo(w*.7,-(a+(b-a)*.75),w,-(a+(b-a)*.35),0,-a);fill?x.fill():x.stroke();x.restore()}},dots=(n,d,q)=>{for(let i=0;i<n;i++){const t=(i+.5)*2*Math.PI/n;x.beginPath();x.arc(cx+Math.cos(t-Math.PI/2)*d,cy+Math.sin(t-Math.PI/2)*d,q,0,7);x.fill()}},circ=(d,w)=>{x.lineWidth=w;x.beginPath();x.arc(cx,cy,d,0,7);x.stroke()};
+  x.fillStyle=x.strokeStyle=ink;x.lineWidth=r*.013;x.beginPath();x.arc(cx,cy,r*.06,0,7);x.fill();ring(m[0],r*.10,r*.34,r*.075,true);ring(m[0]*2,r*.33,r*.46,r*.03,false);circ(r*.49,r*.014);circ(r*.52,r*.006);ring(m[1],r*.55,r*.80,r*.085,false);ring(m[1],r*.60,r*.74,r*.04,true);dots(m[1],r*.80,r*.018);circ(r*.86,r*.008);ring(m[2],r*.88,r,r*.05,true)}
+function star8(x,cx,cy,r,ink){x.strokeStyle=ink;for(const[q,w]of[[1,.02],[.82,.010],[.5,.016]])for(const t of[0,Math.PI/4]){x.save();x.translate(cx,cy);x.rotate(t);x.lineWidth=r*w;const a=r*q*1.35;x.strokeRect(-a/2,-a/2,a,a);x.restore()}}
+function cover(x,w,h,base,ink,inside,plain){const L=LOOKS[S.look],u=w/860;x.fillStyle=base;x.fillRect(0,0,w,h);if(!plain){const g=x.createRadialGradient(w*.4,h*.3,0,w*.5,h*.5,h*.8);g.addColorStop(0,"#ffffff1c");g.addColorStop(1,"#00000038");x.fillStyle=g;x.fillRect(0,0,w,h)}
+  x.strokeStyle=x.fillStyle=ink;x.lineWidth=5*u;x.strokeRect(34*u,34*u,w-68*u,h-68*u);x.lineWidth=2*u;x.strokeRect(48*u,48*u,w-96*u,h-96*u);
+  const n=17,m=23;for(let i=0;i<=n;i++)for(const y of[62*u,h-62*u]){x.beginPath();x.arc(62*u+i*(w-124*u)/n,y,(i%2?4:7)*u,0,7);x.fill()}for(let i=1;i<m;i++)for(const X of[62*u,w-62*u]){x.beginPath();x.arc(X,62*u+i*(h-124*u)/m,(i%2?4:7)*u,0,7);x.fill()}
+  if(inside){if(L.m[0])for(let i=0;i<4;i++)for(let j=0;j<6;j++)L.star?star8(x,(i+.5)*(w-190*u)/4+95*u,(j+.5)*(h-190*u)/6+95*u,62*u,ink):mandala(x,(i+.5)*(w-190*u)/4+95*u,(j+.5)*(h-190*u)/6+95*u,72*u,[8,8,16],ink);return}
+  const cy=h*.40,R=265*u;if(L.m[0]){L.star?(star8(x,w/2,cy,R,ink),mandala(x,w/2,cy,R*.52,L.m,ink)):mandala(x,w/2,cy,R,L.m,ink);if(!L.star)for(const[a,b]of[[0,0],[1,0],[0,1],[1,1]]){x.save();x.beginPath();x.rect(78*u,78*u,w-156*u,h-156*u);x.clip();mandala(x,a?w-78*u:78*u,b?h-78*u:78*u,138*u,L.m,ink);x.restore()}}
+  x.fillStyle=ink;x.textAlign="center";x.textBaseline="alphabetic";const g=LG.indexOf(S.lang),t=W.title[g];let z=92*u;do{x.font=`400 ${z}px ${HEAD}`;z*=.95}while(x.measureText(t).width>w-250*u);x.fillText(t,w/2,L.m[0]?h*.745:h*.46);
+  const nm=value("name");if(nm){z=46*u;do{x.font=`400 ${z}px ${HEAD}`;z*=.94}while(z>9*u&&x.measureText(nm).width>w-300*u);x.fillText(nm,w/2,L.m[0]?h*.815:h*.54)}}
+const API={get page(){return $("page")},
+  cover(a,b,inside){const L=LOOKS[S.look];cover(a.getContext("2d"),a.width,a.height,L.cover,"#f0c15a",inside);cover(b.getContext("2d"),b.width,b.height,"#40bc00","#ff4cff",inside,true)},
+  foil(c){const L=LOOKS[S.look],x=c.getContext("2d",{willReadFrequently:true}),w=c.width,h=c.height;x.save();x.scale(w/1240,h/1754);frame(x,L,1240,1754);x.restore();const d=x.getImageData(0,0,w,h),p=d.data,n=parseInt(L.b.slice(1),16),r=n>>16,g=n>>8&255,b=n&255;for(let i=0;i<p.length;i+=4){const q=Math.abs(p[i]-r)+Math.abs(p[i+1]-g)+Math.abs(p[i+2]-b)<64&&S.look!=="genda";p[i]=q?255:128;p[i+1]=q?84:206;p[i+2]=q?225:0}x.putImageData(d,0,0)}};
+function dress(){const L=LOOKS[S.look],r=document.documentElement.style;r.setProperty("--room",L.room);r.setProperty("--deep",L.deep);live?.look(L)}
+function minis(){const was=S.look;for(const c of document.querySelectorAll("#looks canvas")){S.look=c.dataset.k;cover(c.getContext("2d"),c.width,c.height,LOOKS[S.look].cover,"#f3cd74")}S.look=was}
 
 const blob=t=>new Promise(r=>$("page").toBlob(r,t,.92));
 async function pdf(){ // one A4 page holding the picture
@@ -183,22 +194,22 @@ async function pdf(){ // one A4 page holding the picture
   const at=n;add("xref\n0 6\n0000000000 65535 f \n"+[1,2,3,4,5].map(i=>String(off[i]).padStart(10,"0")+" 00000 n \n").join("")+`trailer<</Size 6/Root 1 0 R>>\nstartxref\n${at}\n%%EOF`);return new Blob(parts,{type:"application/pdf"})}
 // Fetch only the letters this biodata uses, so an English one doesn't download Hindi and Gujarati.
 const letters=()=>{const all=W.title[LG.indexOf(S.lang)]+S.bless+S.own+Object.values(S.v).join(""),t="A"+(/[\u0900-\u097f]/.test(all)?"नाम॥":"")+(all.includes("₹")?"₹":""),g=/[\u0a80-\u0aff]/.test(all);
-  return Promise.all(["700 40px 'Baloo 2'","400 30px Mukta","600 30px Mukta"].map(f=>document.fonts.load(f,t)).concat(g?["400 30px 'Mukta Vaani'","600 30px 'Mukta Vaani'","700 30px 'Mukta Vaani'"].map(f=>document.fonts.load(f,"નામ")):[]))};
+  return Promise.all(["400 40px 'Rozha One'","400 30px Mukta","600 30px Mukta"].map(f=>document.fonts.load(f,t)).concat(g?["400 30px 'Mukta Vaani'","600 30px 'Mukta Vaani'","700 30px 'Mukta Vaani'"].map(f=>document.fonts.load(f,"નામ")):[]))};
 async function save(ext){const b=$("png"),d=$("pdf"),m=$("msg");if(S.sample){m.textContent="This is still the sample person. Press Clear the sample first, then fill in yours.";return}
   if(!value("name")){m.textContent="Add a name first.";$("f_name").focus();return}
   b.disabled=d.disabled=true;m.textContent="Getting it ready.";
   try{await letters().catch(()=>{});draw();const f=ext==="pdf"?await pdf():await blob("image/png"),name="biodata."+ext;
     if(dl)await dl.save({filename:name,data:f});else if(window.claude)throw 0;else{const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4e3)}
-    m.textContent="Done. Look in your downloads.";shower(90)}
-  catch{m.textContent="It did not save here. You can press and hold the picture, or take a screenshot."}
+    m.textContent="Done. Look in your downloads.";shower(60)}
+  catch{document.documentElement.classList.add("flat");m.textContent="It did not save here. You can press and hold the picture, or take a screenshot."}
   b.disabled=d.disabled=false}
 
-function fill(){for(const k of Object.values(SEC).flat())$("f_"+k).value=S.v[k]||"";$("lang").value=S.lang;$("bless").value=S.bless;$("own").value=S.own;$("look_"+S.look).checked=true;$("fresh").textContent=S.sample?"Clear the sample and start mine":"Clear everything";$("fake").hidden=!S.sample}
+function fill(){for(const k of Object.values(SEC).flat())$("f_"+k).value=S.v[k]||"";$("lang").value=S.lang;$("bless").value=S.bless;$("own").value=S.own;$("look_"+S.look).checked=true;$("to").value=S.to;$("first").checked=S.first;$("fresh").textContent=S.sample?"Clear the sample and start mine":"Clear everything";$("fake").hidden=!S.sample}
 let sure=0;
 $("fresh").onclick=()=>{if(!S.sample&&Date.now()-sure>4e3){sure=Date.now();$("fresh").textContent="Press again to clear everything";setTimeout(fill,4e3);return}
-  sure=0;S.v={};S.sample=false;if($("stay").checked)stay();img=null;$("photo").value="";$("msg").textContent="";fill();draw();shower(40);$("f_name").focus()};
+  sure=0;S.v={};S.sample=false;S.to="";S.first=false;if($("stay").checked)stay();img=null;$("photo").value="";$("msg").textContent="";fill();draw();shower(40);$("f_name").focus()};
 $("form").onsubmit=e=>e.preventDefault();
-$("form").oninput=e=>{const i=e.target.id;if(i.startsWith("f_")){const k=i.slice(2),v=e.target.value;if(S.sample){S.v={[k]:v};S.sample=false;fill();$("msg").textContent="You started yours, so the sample details are gone."}else S.v[k]=v}else if(e.target.name==="look"){S.look=e.target.value;turn();const q=e.target.getBoundingClientRect();shower(26,q.left+q.width/2,q.top)}else if(i==="lang"){S.lang=e.target.value;turn()}else if(i==="bless")S.bless=e.target.value;else if(i==="own")S.own=e.target.value;if($("stay").checked)stay();draw()};
+$("form").oninput=e=>{const i=e.target.id;if(i.startsWith("f_")){const k=i.slice(2),v=e.target.value;if(S.sample){S.v={[k]:v};S.sample=false;fill();$("msg").textContent="You started yours, so the sample details are gone."}else S.v[k]=v;if(k==="name")live?.cover()}else if(e.target.name==="look"){S.look=e.target.value;dress();live?.turn();shower(14)}else if(i==="lang"){S.lang=e.target.value;letters().then(()=>{draw();minis();live?.cover()});live?.turn()}else if(i==="to")S.to=e.target.value;else if(i==="first")S.first=e.target.checked;else if(i==="bless")S.bless=e.target.value;else if(i==="own")S.own=e.target.value;if($("stay").checked)stay();draw();aim(e.target)};
 $("photo").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{img=await createImageBitmap(f);$("msg").textContent=""}catch{img=null;$("msg").textContent="That file did not open as a photo. Try a JPG or PNG."}draw()};
 $("nophoto").onclick=()=>{img=null;$("photo").value="";draw()};
 /* The same details as plain words. Stars make bold on WhatsApp. */
@@ -207,26 +218,27 @@ $("words").onclick=async()=>{const m=$("msg");if(S.sample){m.textContent="This i
   const t=words();try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement("textarea");a.value=t;a.style.cssText="position:fixed;opacity:0";document.body.append(a);a.select();const ok=document.execCommand("copy");a.remove();if(!ok){m.textContent="It did not copy here. Save the picture instead.";return}}m.textContent="Copied. Open WhatsApp and paste it.";shower(30)};
 $("png").onclick=()=>save("png");$("pdf").onclick=()=>save("pdf");
 
-/* The show: petals when you change something, and a card that turns. None of it runs for people who ask for less movement. */
+/* The card follows you: the line you are typing swings up to your eyes. None of it runs for people who ask for less movement. */
 const calm=matchMedia("(prefers-reduced-motion: reduce)");
-let P=[],pon=false;
-function shower(n,x,y){if(calm.matches)return;const cv=$("petals"),k=Math.min(devicePixelRatio||1,2);if(!pon){cv.width=innerWidth*k;cv.height=innerHeight*k}for(let i=0;i<n;i++)P.push({x:x??Math.random()*innerWidth,y:y??-20-Math.random()*260,vx:(Math.random()-.5)*(x?300:60),vy:x?-120-Math.random()*220:60+Math.random()*90,r:5+Math.random()*7,a:Math.random()*7,s:(Math.random()-.5)*7,c:["#ffc21a","#ff7a1a","#ff4f8b","#ffd9e6"][i%4]});if(pon)return;pon=true;let l=performance.now();const c=cv.getContext("2d");const go=t=>{const d=Math.min(.033,(t-l)/1000);l=t;c.setTransform(k,0,0,k,0,0);c.clearRect(0,0,innerWidth,innerHeight);P=P.filter(p=>p.y<innerHeight+30);for(const p of P){p.vy+=(130-p.vy)*d*1.3;p.vx*=1-d;p.x+=(p.vx+Math.sin(t/400+p.a)*32)*d;p.y+=p.vy*d;p.a+=p.s*d;c.save();c.translate(p.x,p.y);c.rotate(p.a);c.scale(1,.45+.5*Math.abs(Math.sin(p.a*1.4)));c.fillStyle=p.c;c.beginPath();c.moveTo(0,-p.r);c.quadraticCurveTo(p.r*1.1,0,0,p.r);c.quadraticCurveTo(-p.r*1.1,0,0,-p.r);c.fill();c.restore()}if(P.length)requestAnimationFrame(go);else{pon=false;c.clearRect(0,0,innerWidth,innerHeight)}};requestAnimationFrame(go)}
-$("peek").onclick=()=>{document.querySelector(".see").scrollIntoView({behavior:calm.matches?"auto":"smooth"});$("png").focus({preventScroll:true})};new IntersectionObserver(e=>$("peek").classList.toggle("off",e[0].isIntersecting)).observe(document.querySelector(".see"));
-function turn(){const t=$("tilt");if(calm.matches||!t.animate)return;t.animate([{transform:"rotateY(-88deg) scale(.94)"},{transform:"rotateY(12deg)",offset:.7},{transform:"none"}],{duration:620,easing:"cubic-bezier(.2,.8,.2,1)"})}
-{const s=document.querySelector(".stage"),t=$("tilt");s.addEventListener("pointermove",e=>{if(calm.matches||e.pointerType!=="mouse")return;const b=s.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;t.style.transform=`rotateY(${x*13}deg) rotateX(${-y*9}deg)`;t.style.setProperty("--gx",x*100+50+"%");t.style.setProperty("--gy",y*100+50+"%")});s.addEventListener("pointerleave",()=>t.style.transform="")}
+function shower(n){live?.petals(n)}
+function aim(t){if(!live)return;const i=t?.id||"",k=i.slice(2);if(i.startsWith("f_"))live.focus(rows[k]||rows[Object.keys(SEC).find(s=>SEC[s].includes(k))]||null);else if(["lang","bless","own","photo"].includes(i))live.focus(rows.top);else live.focus(null)}
+$("form").addEventListener("focusin",e=>aim(e.target));$("form").addEventListener("focusout",e=>{if(!e.relatedTarget)setTimeout(()=>{if(!document.activeElement?.closest?.("#form"))aim()},250)});
+$("peek").onclick=()=>{$("send").scrollIntoView({behavior:calm.matches?"auto":"smooth"});$("png").focus({preventScroll:true})};new IntersectionObserver(e=>$("peek").classList.toggle("off",e[0].isIntersecting),{rootMargin:"0px 0px -30% 0px"}).observe($("send"));
+/* The 3D arrives after the words. If it can't, the flat card stays and everything still works. */
+function wake(){if(calm.matches||live)return;const j=document.createElement("script");j.src="biodata3d.js";j.onload=()=>{try{const a=Card3D($("card3d"),API);live=a;document.documentElement.classList.add("live");dress();live.page();window.__card=a;setTimeout(()=>a.open(1),850)}catch{live=null;document.documentElement.classList.remove("live")}};document.body.append(j)}
+if(document.readyState==="complete")setTimeout(wake,60);else addEventListener("load",()=>setTimeout(wake,60));
 
 /* Kept only when they ask. The photo is left out, because it is the one thing you don't want found later. */
 const KEY="biodata-v1";function stay(){try{if($("stay").checked&&!S.sample)localStorage.setItem(KEY,JSON.stringify(S));else localStorage.removeItem(KEY)}catch{$("stay").checked=false;$("msg").textContent="This browser is not keeping anything right now. Save the picture instead."}}
 $("stay").onchange=()=>{stay();$("msg").textContent=!$("stay").checked?"Taken off. Nothing is kept now.":S.sample?"It will keep your details once you start typing.":"Kept on this phone."};
-function start(d){if(d&&d.v)S={...S,...d};else try{const k=JSON.parse(localStorage.getItem(KEY));if(k&&k.v&&typeof k.v==="object"&&!k.sample){const v={};for(const f of Object.values(SEC).flat())if(typeof k.v[f]==="string")v[f]=k.v[f].slice(0,300);S.v=v;S.sample=false;for(const f of["lang","bless","own","look"])if(typeof k[f]==="string"&&(f==="own"||(f==="look"?$("look_"+k[f]):[...$(f).options].some(o=>o.value===k[f]))))S[f]=k[f].slice(0,60);$("stay").checked=true}}catch{}
-  fill();draw();
+function start(d){if(d&&d.v)S={...S,...d};else try{const k=JSON.parse(localStorage.getItem(KEY));if(k&&k.v&&typeof k.v==="object"&&!k.sample){const v={};for(const f of Object.values(SEC).flat())if(typeof k.v[f]==="string")v[f]=k.v[f].slice(0,300);S.v=v;S.sample=false;S.first=k.first===true;if(typeof k.to==="string")S.to=k.to.slice(0,40);for(const f of["lang","bless","own","look"])if(typeof k[f]==="string"&&(f==="own"||(f==="look"?$("look_"+k[f]):[...$(f).options].some(o=>o.value===k[f]))))S[f]=k[f].slice(0,60);$("stay").checked=true}}catch{}
+  fill();draw();minis();dress();
   letters().then(draw,()=>{})}
-document.fonts.addEventListener("loadingdone",draw);
+document.fonts.addEventListener("loadingdone",()=>{draw();minis();live?.cover()});
 const hot=window.claude?.hot;hot?.snapshot?.(()=>S);if(hot?.ready)hot.ready(start);else start(hot?.data??{});
 window.claude?.use?.("downloads")?.then(d=>dl=d,()=>{});
 }
 </script>
 <script src="hindi.js"></script>
-<script src="cover.js"></script>
 </body>
 </html>
