@@ -1,5 +1,7 @@
 # Launch record: First Chai
 
+**Parked on 28 December 2026.** It works, but the hard part is finding news every morning and the page can't do that. Nothing more gets built unless someone asks to run one.
+
 Test version, 28 December 2026. File: `business/tools/chai.html`. No login, no payment, no server. It is our small take on 6AM City.
 
 **In one line.** Write a one page morning letter about your own city in one sitting, and send it on WhatsApp before people leave for work.

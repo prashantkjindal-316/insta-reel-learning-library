@@ -40,8 +40,8 @@ Test version, 27 December 2026. File: `business/tools/kahani.html`. No login, no
 | Price | Free. The thing to try selling is a printed book |
 | Monthly fixed cost | ₹0 on free hosting |
 | Main number | Families that finish five stories. We can't count it, because the page sends nothing out |
-| Target | Three of five people get one story by 3 January 2027 |
+| Target | Five of ten people get one real story within seven days of getting the page |
 | Support and roll back | Prashant, unless he names someone |
 | Launch dates | Not set. Gate 1 comes first |
 
-**Kill rule.** If three of five people say it is a lovely idea and then never ask one question, park it.
+**Kill rule.** If fewer than five of ten come back with one real story in seven days, park it. "Lovely idea" does not count.

@@ -26,7 +26,7 @@ One free site for young Indians filling forms, looking for work and getting marr
 | Jobs from company sites | Read company job pages each morning, drop repeats, send matches | Job seekers, for early alerts | Not worked out. The board itself is built: `tools/jobs.html` |
 | Hindi videos | One script, one take, one link | Nobody, it brings people | Your time |
 | Sales practice for teams | Meet the owner, one week of practice, show marks before and after | The owner of the institute or firm | Same AI cost, plus your hours |
-| City morning letter | Collect six small things, name who told you, send one page | A local shop, for the line at the bottom | Nothing in money, about an hour every morning. That hour is a guess |
+| City morning letter | Collect one to six small things, name who told you, send one page. Parked on 28 December | A local shop, for the line at the bottom | Nothing in money, about an hour every morning. That hour is a guess |
 
 ## The money, honestly
 
@@ -38,19 +38,29 @@ Even one free practice each is too much. If 5 people in 100 buy after a free try
 
 Before the first rupee, check two things with someone who knows. Can Prashant earn from this on his current papers where he lives, and what tax applies in India and there.
 
+## What goes first
+
+Decided on 28 December 2026, after the product check. Prashant left the choice to Claude, and he can change it.
+
+And Then What goes in front of people first. Almost everyone has a parent or a grandparent they could ask tonight, and not everyone has a form due this week. We don't count who says it is lovely. We count who gets one real story in seven days. Under five of ten, it gets parked.
+
+First Chai is parked. It works and it stays on the wall, but nothing more gets built. WhatsApp already sends messages, and the hard part is finding news every morning, which the page can't do.
+
+Right Size, biodata and practice carry on with the five talks below, as planned.
+
 ## Two weeks, about an hour a day
 
 | Day | Do this |
 |---|---|
-| Mon 28 Dec | Send the first message below to ten people you know who filled an exam form or sat for an interview this year |
+| Mon 28 Dec | Send the first message below to ten people. Pick some who live away from their parents, and some who filled a form or sat for an interview this year |
 | Tue 29 Dec to Thu 31 Dec | Talk to five of them. Ask about the last time it happened. Don't show the tools yet. The questions are in `talks/README.md` |
 | Fri 1 Jan | Write down what they said, in their words, without names. Drop any tool nobody had a story for |
-| Sat 2 Jan and Sun 3 Jan | Give the pages to three people and stay quiet while they use them on their own phones |
+| Sat 2 Jan and Sun 3 Jan | Give the pages to three people and stay quiet while they use them on their own phones. Give And Then What to ten, and write down the date |
 | Mon 4 Jan | Fix the place where most of them stopped |
 | Tue 5 Jan and Wed 6 Jan | Film and post the first two videos |
 | Thu 7 Jan | Ask five people who liked practice to pay ₹49 for three more |
 | Fri 8 Jan | Message five small institutes about a practice week for their team |
-| Sat 9 Jan | Film the third video |
+| Sat 9 Jan | Film the third video. Ask the ten if they got a story from their parent. Count only the ones who did |
 | Sun 10 Jan | Read the notes and pick one product to carry on with. Park the other two |
 
 Stop rule for all of it. If by 10 January fewer than three of the five had the problem on their own, or nobody pays ₹49, we stop building and go back to the list.
@@ -60,6 +70,10 @@ Stop rule for all of it. If by 10 January fewer than three of the five had the p
 To someone you know:
 
 > Hey, quick one. When you last filled an exam form or made a biodata, what was the most annoying part? I'm trying to understand it properly. Ten minutes on call this week?
+
+To someone who lives away from their parents:
+
+> Hey, odd question. When did your mum or dad last tell you a story from before you were born? Did you keep it anywhere? I'm trying to understand this properly. Ten minutes on call this week?
 
 To someone who used the practice page:
 

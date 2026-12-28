@@ -1,6 +1,6 @@
 # The five talks
 
-This is Gate 1 for all three products. Only Prashant can do it. It needs five people, about ten minutes each.
+This is Gate 1 for And Then What and the three form and interview tools. Only Prashant can do it. It needs five people, about ten minutes each.
 
 Pick people who filled an exam form, sat for an interview or made a biodata in the last year. Two or three of them should not be close friends, because friends are kind.
 
@@ -25,6 +25,8 @@ Then stay quiet. When they stop, use one of these.
 
 **For interviews, also ask** what language the interview was in, and who they practised with.
 
+**For parents' stories, start with this instead.** "When did your mum or dad last tell you something from before you were born?" Then ask if they kept it anywhere, if they ever meant to record one and didn't, and what stopped them.
+
 **End with this.** "Who else should I talk to?"
 
 Don't ask "would you use an app that does this?" Everybody says yes.
@@ -48,6 +50,7 @@ Use their words, not yours. No names, no phone numbers, no company names. This r
 | Biodata maker | of 5 | of 5 | |
 | Form signature and photo | of 5 | of 5 | |
 | Interview practice | of 5 | of 5 | |
+| Parents' stories | of 5 | of 5 | |
 
 **Pass** if three of the five raised it on their own and could tell you about the last time.
 

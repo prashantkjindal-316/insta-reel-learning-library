@@ -34,8 +34,8 @@ On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already po
 | 4 | Job Junction, jobs straight from company sites | 77.6 | Test version works: `tools/jobs.html`, 747 real jobs from 35 companies |
 | 5 | Short videos in Hindi | 76.8 | Three scripts written |
 | 16 | Pick Up, sales practice for small teams, like Hyperbound | 66.2 | Test version works: `tools/phone.html` |
-| US list | And Then What, a parent's stories made into a book, like Storyworth | 64.4 | Test version works: `tools/kahani.html` |
-| US list | First Chai, a one page morning letter for one city, like 6AM City | 67.6 | Test version works: `tools/chai.html` |
+| US list | And Then What, a parent's stories made into a book, like Storyworth | 64.4 | Goes in front of people first. Test version works: `tools/kahani.html` |
+| US list | First Chai, a one page morning letter for one city, like 6AM City | 67.6 | Works, and parked on 28 December. `PLAN.md` says why: `tools/chai.html` |
 
 ## What is where
 

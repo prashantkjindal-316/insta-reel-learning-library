@@ -38,7 +38,7 @@ The marks against rivals are mostly a guess from our own notes. Nobody opened th
 
 **What it found, and what changed.** Right Size stamped "JUST RIGHT" on a signature so small it was a speck. Now it finds the ink, cuts to it, and holds the stamp back if the signature is too small or missing. In Pick Up the longest answer was the right one in 37 of 40 turns, so anyone could score 100 without reading. The answers are rewritten and a test now stops that coming back. Biodata forgot everything when you closed it, so there is a tick to keep it, off until you want it. Say It First had a Start button that did nothing outside Claude, and now that button copies the prompt. Job Junction says up front that it is mostly Bengaluru and Delhi NCR and wants experience.
 
-**What it said to do.** Put And Then What in front of ten people first. Stop First Chai, because WhatsApp already sends messages and finding the news is the hard part. That one is for Prashant to decide.
+**What it said to do.** Put And Then What in front of ten people first. Stop First Chai, because WhatsApp already sends messages and finding the news is the hard part. Prashant left it to Claude, and Claude did both.
 
 **Still not done.** No real phone has opened any of this. Proof that people want it is still 0 for all seven.
 
