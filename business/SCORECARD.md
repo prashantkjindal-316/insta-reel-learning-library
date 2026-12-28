@@ -1,5 +1,22 @@
 # How good are the seven tools, honestly
 
+## 28 December 2026, later, after 1 out of 10
+
+Prashant went through every page and gave the visuals, the movement and the speed 1 out of 10. So the front page and six tools were built again. First Chai was not, because it is parked.
+
+Every object on them is now live. You pull the trunk open, lift the phone, and the stamp only falls when your file fits. The slow part was simple. The pages waited for heavy pictures before showing any words. Now the words come first and the 3D comes in after.
+
+| Page | First main words on a slowed down phone setting |
+|---|---|
+| The Tool Lane | 0.45 seconds |
+| Pick Up | 0.56 seconds, it was 3.4 |
+| Job Junction | 0.51 seconds |
+| Biodata, Right Size, Say It First, And Then What | about 0.5 seconds |
+
+These are from our own machine. We could not measure how smooth the 3D runs, because this machine has no graphics card. A cheap Android will tell us, and nobody has tried one yet.
+
+He has not marked the new pages. The marks below are for the older versions.
+
 ## 28 December 2026, after the pictures were thrown out
 
 Prashant looked at the old pictures and gave them minus 10 out of 10. He was right. They were drawings made of code. Every one has been replaced by a scene modelled and lit in Blender, and every page is now English first, with Hindi behind a switch. He has not marked the new ones yet, so there is no mark for looks here. We won't write one for him.

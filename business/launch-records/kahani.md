@@ -8,6 +8,8 @@ Test version, 27 December 2026. File: `business/tools/kahani.html`. No login, no
 
 **Not in version one.** Turning voice into text by itself, a printed book sent home, a person who does the interview, logins, a copy kept online, reminders on WhatsApp.
 
+**Rebuilt on 28 December.** New: a 3D trunk you pull open, one file for the family with the voices inside, five questions from an old photo, words typed while they talk where the browser allows it, and a calendar file with a question every Sunday. The gates have not moved. No stranger has used it.
+
 | Gate | State | Evidence |
 |---|---|---|
 | 1. Problem | Open | No conversations yet. Needs five people who have a parent or grandparent with stories |

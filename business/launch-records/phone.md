@@ -8,6 +8,8 @@ Test version, 27 December 2026. File: `business/tools/phone.html`. No login, no 
 
 **Not in version one.** A customer who answers freely, listening to real calls, logins, a company dashboard, connecting to their sales software.
 
+**Rebuilt on 28 December.** New: a 3D phone you lift by dragging, twelve callers, answers in your own words, three retries of the moment you lost, and a page where the owner sees the whole team. The gates have not moved. No stranger has used it.
+
 | Gate | State | Evidence |
 |---|---|---|
 | 1. Problem | Open | No conversations yet. Needs five people who run or train a small sales team |
@@ -18,7 +20,7 @@ Test version, 27 December 2026. File: `business/tools/phone.html`. No login, no 
 | 6. Launch | Not started | |
 | 7. Learn | Not started | |
 
-**Say this honestly to a buyer.** The customer has fixed lines. You mark yourself by picking the closest one. The version with an AI customer is Say It First, and it needs a paid key before the public can use it. A bill can be faked by anyone who tries.
+**Say this honestly to a buyer.** The customer has fixed lines. You can say it your own way, and outside Claude the page only matches your words to the closest line, so it can get you wrong. The version with an AI customer is Say It First, and it needs a paid key before the public can use it. A bill can be faked by anyone who tries.
 
 **Main risk.** It feels like a quiz after the third call. If a team does not come back in the second week, that is why.
 

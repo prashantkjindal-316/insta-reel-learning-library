@@ -8,6 +8,8 @@ Test version, 27 December 2026. File: `business/tools/biodata.html`. It is a sim
 
 **Not in version one.** Ten languages, kundli, matching, logins, saved profiles, a link instead of a file, paid designs.
 
+**Rebuilt on 28 December.** New: a 3D card that opens and fills in as you type, twelve designs, optional rashi and gotra lines, a first look copy with no phone or address, and the name of the family it was sent to at the bottom. The gates have not moved. No stranger has used it.
+
 | Gate | State | Evidence |
 |---|---|---|
 | 1. Problem | Open | No conversations yet. Needs five. Questions are in `talks/README.md` |

@@ -8,6 +8,8 @@ Test version, 27 December 2026. File: `business/tools/formphoto.html`. It is a s
 
 **Not in version one.** Ready made settings for each exam, PDF tools, background removal, changing a face.
 
+**Rebuilt on 28 December.** New: a 3D desk where the stamp falls only when the file fits, ready sizes for IBPS, UPSC, SSC and railway forms, a thumb print, a declaration, a photo and signature joiner, drawing your signature, and a check list. This changes the older line below that says there are no exam sizes. Exam rules still change, so check your own notice. The gates have not moved. No stranger has used it.
+
 | Gate | State | Evidence |
 |---|---|---|
 | 1. Problem | Open | No conversations yet. Questions are in `talks/README.md`. Large rivals show people search for it, but that is not five conversations |

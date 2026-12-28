@@ -8,6 +8,8 @@ Test version, 27 December 2026. File: `business/tools/practice.html`. An AI talk
 
 **Not in version one.** Voice calls, video, logins, payments, resume reading, a coach's dashboard.
 
+**Rebuilt on 28 December.** New: a free round that needs no account, a 3D microphone that moves with your voice, counts of pauses and filler words, and ten questions from a job post you paste. The gates have not moved. No stranger has used it.
+
 | Gate | State | Evidence |
 |---|---|---|
 | 1. Problem | Open | No conversations yet. Needs five. Questions are in `talks/README.md` |

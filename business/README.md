@@ -20,11 +20,15 @@ Use the branch claude/business-gate-work. Read CLAUDE.md, then business/README.m
 
 ## What is left
 
-The film frames for the phone, the trunk and the First Chai table are being rendered at full size. The ones in `tools/film` now are small trial shots wherever a page still looks soft. The scripts are in `tools/src/film`. The interview page used to have cartoon faces. Now each person is shown by what is on their desk, `tools/src/film/desk.py`. After that, try every page on a real cheap Android and a real iPhone, which nobody has done yet. Then the next build comes from `ideas/us-startups.md`. The talks in `talks/README.md` matter more than any of this.
+Six tools and the front page were rebuilt on 28 December with live 3D. First Chai is parked and still has its old look. `plan/UPGRADES.csv` has every change we planned, what rivals do, and what is done.
+
+Three things are left there. The biodata needs more languages, and each one has to be read by someone who speaks it. In And Then What, family members should be able to send questions that land in the same trunk. The job list should refresh by itself each morning, and that needs hosting.
+
+Then try every page on a real cheap Android and a real iPhone, which nobody has done yet. The next build comes from `ideas/us-startups.md`. The talks in `talks/README.md` matter more than any of this.
 
 ## What happened
 
-On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already popular, big volume and a simple process carried more than half the weight, because those are what Prashant asked for. Then we built test versions of the top four. After that we took three US startups from the list and built small Indian versions. All seven sit on one wall, `tools/index.html`, called The Tool Lane. You walk along an old blue lane at dusk, and a lamp comes on over each tool. Nobody outside has used any of it yet.
+On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already popular, big volume and a simple process carried more than half the weight, because those are what Prashant asked for. Then we built test versions of the top four. After that we took three US startups from the list and built small Indian versions. All seven sit in one lane, `tools/index.html`, called The Tool Lane. It asks what you need tonight and walks you down a wet bazaar lane to the right stall. Nobody outside has used any of it yet.
 
 | Rank | Idea | Score | Where it stands |
 |---|---|---|---|
@@ -106,16 +110,46 @@ node business/tests/privacy.test.js
 ```
 
 ```bash
+node business/tests/booth.test.js
+```
+
+```bash
+node business/tests/biodata3d.test.js
+```
+
+```bash
+node business/tests/formphoto3d.test.js
+```
+
+```bash
+node business/tests/kahani3d.test.js
+```
+
+```bash
+node business/tests/station3d.test.js
+```
+
+```bash
+node business/tests/phone3d.test.js
+```
+
+```bash
+node business/tests/lane3d.test.js
+```
+
+```bash
 node business/tests/speed.test.js
 ```
 
-Run the speed one alone. The others can run together.
+Run the speed one alone. The ones with 3d in the name are slow without a graphics card, so run two at a time.
 
 `tests/practice.live.js` runs 20 practice cases on the real Claude. It uses up some of your plan each time.
 
 Private copies also sit in the Claude account that made them. Those are the older version now. The files here are the ones to keep. Copy the whole `tools` folder together, because the pages share letters, pictures and the job list.
 
-The pictures in `tools/film` are rendered in Blender. `tools/src/film/README.md` says how to make them again. To get fresh jobs, run this.
+The live 3D is in `tools/src/3d`, one file per tool, made with three.js. After you change one, run `sh src/3d/build.sh <any empty folder>` from the `tools` folder. It writes the `3d.js` file the page loads. If the 3D can't start, the page still works without it.
+
+The still pictures in `tools/film` are rendered in Blender. `tools/src/film/README.md` says how to make them again. To get fresh jobs, run this.
 
 ```bash
 node business/jobs/collect.js

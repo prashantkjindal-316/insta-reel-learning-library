@@ -8,6 +8,8 @@ Test version, 27 December 2026. File: `business/tools/jobs.html`. Prashant asked
 
 **Not in version one.** Alerts, resumes, applying for you, logins, every company in India.
 
+**Rebuilt on 28 December.** New: a live station with a flipping board and a train of matching companies, more filters, one switch that hides old posts, and tickets that remember if you heard back. The gates have not moved. No stranger has used it.
+
 | Gate | State | Evidence |
 |---|---|---|
 | 1. Problem | Open | No conversations yet. Needs five |
