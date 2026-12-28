@@ -5,7 +5,7 @@ import json,os,re,shutil,sys
 T=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));O=sys.argv[1];U=json.load(open(sys.argv[2])) if len(sys.argv)>2 and os.path.exists(sys.argv[2]) else {}
 ALL=['index','biodata','formphoto','practice','jobs','kahani','phone','chai']
 # pictures whose names are put together while the page runs
-FILM=dict(index=['lane'],practice=['desk'],jobs=['cover/5_'],kahani=['things','floor','cass','hub'],phone=['phone'],chai=['dawn'])
+FILM=dict(index=['lane'],practice=['desk'],kahani=['things','floor','cass','hub'],phone=['phone'],chai=['dawn'])
 def link(s):
     for k,u in U.items():s=re.sub(r'href="%s\.html"'%k,f'href="{u}" target="_blank" rel="noopener"',s)
     return s
