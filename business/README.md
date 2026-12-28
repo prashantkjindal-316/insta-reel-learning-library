@@ -20,7 +20,7 @@ Use the branch claude/business-gate-work. Read CLAUDE.md, then business/README.m
 
 ## What is left
 
-The film frames for the phone, the trunk and the First Chai table are being rendered at full size. The ones in `tools/film` now are small trial shots wherever a page still looks soft. The scripts are in `tools/src/film`. After that, try every page on a real cheap Android and a real iPhone, which nobody has done yet. Then the next build comes from `ideas/us-startups.md`. The talks in `talks/README.md` matter more than any of this.
+The film frames for the phone, the trunk and the First Chai table are being rendered at full size. The ones in `tools/film` now are small trial shots wherever a page still looks soft. The scripts are in `tools/src/film`. The interview page still has drawn cartoon faces, and those should go too. After that, try every page on a real cheap Android and a real iPhone, which nobody has done yet. Then the next build comes from `ideas/us-startups.md`. The talks in `talks/README.md` matter more than any of this.
 
 ## What happened
 
