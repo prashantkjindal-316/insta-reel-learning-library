@@ -1,0 +1,14 @@
+{
+  "name": "prashant-library",
+  "owner": {
+    "name": "Prashant"
+  },
+  "plugins": [
+    {
+      "name": "my-library",
+      "source": "./plugin",
+      "description": "Picks the right guide, skills and saved reels for each request."
+    }
+  ],
+  "description": "Guides, skills and notes made from saved Instagram reels."
+}

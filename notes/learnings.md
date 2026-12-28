@@ -176,3 +176,11 @@ Careful with
 - 33 lines in `data/self_reel_codes.txt` had lost their date, which made the build crash on a fresh copy. 28 dates were put back from the older sheet. Five skipped reels say `unknown`.
 - Made 12 guide files in `guides/`, a prompts sheet, and `tools/import_chats.py`, which finds new reels in an Instagram export.
 - A private email section was taken out of this file.
+
+## 28 Dec 2026
+
+- Went back through the saved reels for channels, video, repos and skills. No new reels were read yet.
+- Added 11 YouTube channel skills (MIT, scripts read first, they never go online) and 3 working habits skills from superpowers (MIT).
+- New guide: `guides/build-a-channel.md`.
+- Filled in licence, last update and contents for 44 repos that were blank or thin. Read from each repo, nothing was installed.
+- New `plugin/`: picks the guide, skills and reels for each request.

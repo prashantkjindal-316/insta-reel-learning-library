@@ -1,0 +1,14 @@
+{
+  "name": "my-library",
+  "version": "1.0.0",
+  "description": "Picks the right guide, skills and saved reels from the public Instagram learning library for each request. It only suggests. It never installs, posts or pays.",
+  "repository": "https://github.com/prashantkjindal-316/insta-reel-learning-library",
+  "author": {
+    "name": "Prashant"
+  },
+  "network": {
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

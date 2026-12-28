@@ -1,6 +1,6 @@
 # What is in this repo
 
-Updated 27 December 2026. If you want to do something, open `guides/README.md`. This page only says where things are.
+Updated 28 December 2026. If you want to do something, open `guides/README.md`. This page only says where things are.
 
 | Where | What it is |
 |---|---|
@@ -11,8 +11,9 @@ Updated 27 December 2026. If you want to do something, open `guides/README.md`. 
 | data/reel_notes.txt | One line per reel, 581 of them. 319 are technical and 262 were skipped, with the reason |
 | data/self_reel_codes.txt | Reel code, reel or post, date, and where it came from |
 | files/web/ | Saved copies of the pages and newsletters behind the reels |
-| skills/ | 149 skills, listed in SKILLS.md. Copy a folder into ~/.claude/skills to use it |
+| skills/ | 163 skills, listed in SKILLS.md. Copy a folder into ~/.claude/skills to use it |
 | skills/saved-learnings/ | The skill that lets Claude use all of this while it works |
+| plugin/ | The my-library plugin that picks the right guide and skills by itself. README.md says how to add it |
 | skill-library/ | More skills kept aside, with a searchable index |
 | weekly-plan.md and .csv | 269 items ranked on 19 December. The 50 newest reels are not in it |
 | notes/learnings.md | The diary of each update |

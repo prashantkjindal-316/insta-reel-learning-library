@@ -6,6 +6,7 @@ Start here when you want to do something, not just look something up. Each guide
 |---|---|
 | Find out if an idea is worth building | [test-an-idea.md](test-an-idea.md) |
 | Get a first paying client | [first-client.md](first-client.md) |
+| Start a YouTube channel or a page | [build-a-channel.md](build-a-channel.md) |
 | Make reels and posts | [content-and-reels.md](content-and-reels.md) |
 | Build a website that does not look AI made | [website.md](website.md) |
 | Build an agent that does a real job | [build-an-agent.md](build-an-agent.md) |

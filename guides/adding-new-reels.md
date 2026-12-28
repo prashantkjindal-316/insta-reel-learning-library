@@ -8,7 +8,7 @@ The easy way works on your phone. In Instagram open Settings, then Accounts Cent
 
 Then attach the zip in the Claude chat as it is. Do not put it in this repo. It holds all your chats.
 
-If you only have a few, paste the links into a text file. That works too. On the Mac, with Chrome signed in to Instagram, `tools/export_snippet.js` does the same job.
+If Claude is open in your Chrome side panel on Instagram, ask it to list the links you sent yourself since the last date above, then paste that list here. If you only have a few, paste the links into a text file. That works too. On the Mac, with Chrome signed in to Instagram, `tools/export_snippet.js` does the same job.
 
 ## 2. See what is new
 
@@ -45,7 +45,15 @@ python3 -I tools/build_skill_reference.py skills/saved-learnings/references
 ```
 
 ```bash
+python3 -I tools/build_plugin.py
+```
+
+```bash
 python3 tools/tests/test_guides.py
+```
+
+```bash
+python3 tools/tests/test_plugin.py
 ```
 
 If a new reel changes the advice in a guide, change the guide. If it only repeats what is there, leave it alone. That is what keeps these files short.
