@@ -2,6 +2,14 @@
    A line that is not here stays in English, so nothing can go blank. What people type, their stories and the calls are never touched. */
 {
 const T={
+"What do you need tonight?":"आज रात क्या चाहिए?",
+"A marriage biodata":"शादी का बायोडाटा",
+"A signature the form will take":"ऐसा सिग्नेचर जो फ़ॉर्म मान ले",
+"Practice for an interview":"इंटरव्यू की प्रैक्टिस",
+"My parents' stories, kept":"माँ पापा की कहानियाँ, सँभालकर",
+"A job from the company itself":"सीधे कंपनी से नौकरी",
+"A way to face a tough customer":"मुश्किल ग्राहक से बात करने का तरीक़ा",
+"To write to my city":"अपने शहर को चिट्ठी",
 "Tiles broke on the way":"रास्ते में टाइल टूट गई",
 "Too scared to come":"आने से डर लगता है",
 "Another caterer is cheaper":"दूसरा कैटरर सस्ता है",
