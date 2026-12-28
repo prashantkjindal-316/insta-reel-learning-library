@@ -49,7 +49,8 @@ window.claude={use:async n=>n==='sample'?sample:null};`;
  await p.click('#m_sell');assert.equal(await p.locator('#people label').count(),6);assert.match(await p.locator('#prompt').textContent(),/Sunita/);
  await p.check('#scene_guarantee',{force:true});await p.selectOption('#lang','hindi');await p.click('#start');assert.match(await p.locator('#log').innerText(),/गारंटी/);
  // no Claude: says so, does not pretend
- let q=await page(390,800,{bare:1});assert.match(await q.locator('#err').innerText(),/practice prompt/);
+ let q=await page(390,800,{bare:1});assert.match(await q.locator('#err').innerText(),/practice prompt/); // outside Claude the big button copies the prompt, and says what to do with it
+ await q.evaluate(()=>{window.__c='';Object.defineProperty(navigator,'clipboard',{value:{writeText:async t=>{window.__c=t}}})});assert.equal(await q.locator('#start').innerText(),'Copy the practice prompt');await q.click('#start');await q.waitForTimeout(250);assert.match(await q.locator('#err').innerText(),/^Copied/);assert((await q.evaluate(()=>__c)).length>300);
  for(const w of [360,390,720,1200]){for(const dark of [0,1]){q=await page(w,820,{dark});assert.equal(await q.evaluate(()=>document.documentElement.scrollWidth-innerWidth),0,'sideways scroll at '+w);if(shots&&(w===390||w===720))await q.screenshot({path:`${shots}/practice-${w}-${dark?'dark':'light'}.png`,fullPage:true})}}
  assert.deepEqual(errs,[]);console.log('practice: all checks passed');await b.close();
 })().catch(e=>{console.error(e);process.exit(1)});

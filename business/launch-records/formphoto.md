@@ -4,7 +4,7 @@ Test version, 27 December 2026. File: `business/tools/formphoto.html`. It is a s
 
 **In one line.** When someone fills an exam or job form near the last date, the site rejects the photo or signature for its size, and they need it right in a minute.
 
-**Version one does this.** Pick a picture, type the size and KB from the notice, move it, save a JPG that fits. It can whiten the paper behind a signature and print a name and date under a photo. Done means the saved file is accepted by a real form.
+**Version one does this.** Pick a picture, type the size and KB from the notice, move it, save a JPG that fits. It finds the signature on a photo of the whole page, cuts to it, whitens the paper behind it and print a name and date under a photo. Done means the saved file is accepted by a real form.
 
 **Not in version one.** Ready made settings for each exam, PDF tools, background removal, changing a face.
 

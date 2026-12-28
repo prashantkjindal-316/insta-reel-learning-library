@@ -85,6 +85,7 @@ button{transition:transform .15s}button:active{transform:scale(.97)}
       <div class="stage"><canvas id="c" width="350" height="150" tabindex="0" role="img" aria-label="Your picture inside the box. Drag it, or use the arrow keys."></canvas><i id="scan" aria-hidden="true"></i><i id="ok" aria-hidden="true">JUST RIGHT</i></div>
       <svg id="dial" viewBox="0 0 320 214" aria-hidden="true"><path d="M50 160a110 110 0 0 1 220 0" class="tr"/><path id="zone" class="zn"/><g id="ticks"></g><g id="needle"><path d="M155 160 160 66l5 94z"/></g><circle cx="160" cy="160" r="13" class="hub"/><text id="kb" x="160" y="208" text-anchor="middle"></text></svg>
       <label for="zoom" style="margin-top:12px">Closer or further<input id="zoom" type="range" min="0.3" max="4" step="0.01" value="1"></label>
+      <label class="check" id="cropl" for="crop" hidden><input id="crop" type="checkbox">Find my signature and cut to it</label>
       <label class="check" id="cleanl" for="clean" hidden><input id="clean" type="checkbox">Make the paper white and the ink dark</label>
       <label class="check" id="stampl" for="stamp"><input id="stamp" type="checkbox">Print my name and photo date at the bottom</label>
       <div class="g" id="stampf" hidden><label for="nm">Name<input id="nm" maxlength="40"></label><label for="dt">Photo date<input id="dt" type="date"></label></div>
@@ -101,13 +102,34 @@ button{transition:transform .15s}button:active{transform:scale(.97)}
 <script>
 {
 const $=i=>document.getElementById(i),c=$("c"),x=c.getContext("2d",{willReadFrequently:true});
-const FRESH=()=>({kind:"sign",photo:{w:350,h:450,unit:"px",dpi:200,min:20,max:50,zoom:1,x:0,y:0},sign:{w:350,h:150,unit:"px",dpi:200,min:10,max:20,zoom:1,x:0,y:0,clean:true},stamp:false,nm:"",dt:""});
+const FRESH=()=>({kind:"sign",photo:{w:350,h:450,unit:"px",dpi:200,min:20,max:50,zoom:1,x:0,y:0},sign:{w:350,h:150,unit:"px",dpi:200,min:10,max:20,zoom:1,x:0,y:0,clean:true,crop:true},stamp:false,nm:"",dt:""});
 /* The scale. The needle shows the real size of every try while the page looks for the right one. */
 const NS="http://www.w3.org/2000/svg",ang=(v,top)=>Math.PI*(1-Math.min(1,Math.max(0,v/top))),pt=(a,r)=>[160+Math.cos(a)*r,160-Math.sin(a)*r].map(n=>n.toFixed(1)).join(" ");
 let dialAt="";function scale(v,ok){const r=R(),mx=r.max>0?r.max:20,mn=Math.min(r.min||0,mx),top=mx*1.6,key=mn+"/"+mx;if(key!==dialAt){dialAt=key;$("zone").setAttribute("d",`M${pt(ang(mn,top),110)}A110 110 0 0 1 ${pt(ang(mx,top),110)}`);$("ticks").replaceChildren(...[0,mn,mx].filter((n,i,a)=>a.indexOf(n)===i).map(n=>{const t=document.createElementNS(NS,"text"),[x,y]=pt(ang(n,top),139).split(" ");t.setAttribute("x",x);t.setAttribute("y",+y+(n?6:-2));t.setAttribute("text-anchor","middle");t.textContent=n;return t}))}
   $("needle").style.transform=`rotate(${v==null?-90:Math.min(1,v/top)*180-90}deg)`;$("kb").textContent=v==null?"KB":v.toFixed(v<100?1:0)+" KB";$("dial").dataset.ok=ok==null?"":ok?1:0;$("ok").classList.toggle("on",!!ok)}
-let S=FRESH(),pic={photo:null,sign:null},made=null,run=0,dl=null;
+let S=FRESH(),pic={photo:null,sign:null},ink=null,made=null,run=0,dl=null;
 const R=()=>S[S.kind];
+/* Finds the ink on a photo of a signed page. It works on a small copy: paper brightness is measured in squares, so a shadow across
+   the page doesn't look like ink, and dark things that run off the edge (the table, a thumb) are thrown away. Gives back a box, or null. */
+function findInk(im){const k=Math.min(1,900/Math.max(im.width,im.height)),w=Math.max(1,Math.round(im.width*k)),h=Math.max(1,Math.round(im.height*k)),a=document.createElement("canvas");a.width=w;a.height=h;
+  const y=a.getContext("2d",{willReadFrequently:true});y.fillStyle="#fff";y.fillRect(0,0,w,h);y.imageSmoothingQuality="high";y.drawImage(im,0,0,w,h);const g=grey(y.getImageData(0,0,w,h).data),bg=paper(g,w,h,24),n=w*h;
+  const sorted=Array.from(g).sort((p,q)=>p-q),light=sorted[n*.9|0],dark=new Uint8Array(n),out=new Uint8Array(n),q=[];for(let i=0;i<n;i++)dark[i]=g[i]<bg[i]*.8&&bg[i]-g[i]>18?1:0;
+  const walk=(seed,ok,seen,each)=>{q.length=0;q.push(seed);seen[seed]=1;while(q.length){const i=q.pop(),cx=i%w,cy=i/w|0;each(i,cx,cy);for(let dy=-1;dy<2;dy++)for(let dx=-1;dx<2;dx++){const X=cx+dx,Y=cy+dy,j=Y*w+X;if(X>=0&&Y>=0&&X<w&&Y<h&&!seen[j]&&ok(j)){seen[j]=1;q.push(j)}}}};
+  const find=lim=>{out.fill(0);for(let i=0;i<n;i++){const cx=i%w,cy=i/w|0;if((!cx||!cy||cx===w-1||cy===h-1)&&!out[i]&&(g[i]<lim||dark[i]))walk(i,j=>g[j]<lim||dark[j],out,()=>{})}
+    const seen=out.slice(),parts=[];for(let i=0;i<n;i++)if(dark[i]&&!seen[i]){const b={n:0,l:w,t:h,r:0,b:0};walk(i,j=>dark[j],seen,(_,cx,cy)=>{b.n++;b.l=Math.min(b.l,cx);b.r=Math.max(b.r,cx);b.t=Math.min(b.t,cy);b.b=Math.max(b.b,cy)});if(b.n>5)parts.push(b)}
+    if(!parts.length)return null;parts.sort((p,q)=>q.n-p.n);const m=parts.shift();if(m.n<25)return null;
+    for(let more=true;more;){more=false;const gap=Math.max(m.r-m.l,m.b-m.t)*.25+6;for(let i=parts.length;i--;){const b=parts[i];if(b.l<m.r+gap&&b.r>m.l-gap&&b.t<m.b+gap&&b.b>m.t-gap){m.l=Math.min(m.l,b.l);m.r=Math.max(m.r,b.r);m.t=Math.min(m.t,b.t);m.b=Math.max(m.b,b.b);m.n+=b.n;parts.splice(i,1);more=true}}}return m};
+  let m=find(light*.72)||find(light*.5);
+  // a picture already cut so tight that the ink runs off its edge
+  if(!m&&out.reduce((a,v)=>a+v,0)<n*.15){let l=w,t=h,r=-1,b=-1,c=0;for(let i=0;i<n;i++)if(dark[i]){c++;const X=i%w,Y=i/w|0;l=Math.min(l,X);r=Math.max(r,X);t=Math.min(t,Y);b=Math.max(b,Y)}if(c>25)m={l,t,r,b}}
+  if(!m)return null;const p=Math.max(m.r-m.l,m.b-m.t)*.06+3;
+  const x0=Math.max(0,m.l-p)/k,y0=Math.max(0,m.t-p)/k;return{x:x0,y:y0,w:Math.min(im.width,(m.r+1+p)/k)-x0,h:Math.min(im.height,(m.b+1+p)/k)-y0}}
+const grey=p=>{const g=new Float32Array(p.length/4);for(let i=0;i<g.length;i++)g[i]=p[i*4]*.3+p[i*4+1]*.59+p[i*4+2]*.11;return g};
+// The brightness of the bare paper at every point, smoothed between squares.
+function paper(g,w,h,size){const W=Math.max(1,Math.ceil(w/size)),H=Math.max(1,Math.ceil(h/size)),t=new Float32Array(W*H);for(let Y=0;Y<H;Y++)for(let X=0;X<W;X++){const v=[];for(let y=Y*size;y<Math.min(h,(Y+1)*size);y+=1)for(let x=X*size;x<Math.min(w,(X+1)*size);x+=1)v.push(g[y*w+x]);v.sort((a,b)=>a-b);t[Y*W+X]=v[v.length*.85|0]}
+  const o=new Float32Array(w*h),at=(X,Y)=>t[Math.min(H-1,Math.max(0,Y))*W+Math.min(W-1,Math.max(0,X))];for(let y=0;y<h;y++)for(let x=0;x<w;x++){const u=x/size-.5,v=y/size-.5,X=Math.floor(u),Y=Math.floor(v),a=u-X,b=v-Y;o[y*w+x]=(at(X,Y)*(1-a)+at(X+1,Y)*a)*(1-b)+(at(X,Y+1)*(1-a)+at(X+1,Y+1)*a)*b}return o}
+/* How much of the box the ink fills, the bigger of across and down. No ink gives 0. */
+let fills=1;
 const px=()=>{const r=R(),k=r.unit==="cm"?r.dpi/2.54:1;return[Math.round(r.w*k),Math.round(r.h*k)]};
 function wrong(){const r=R(),[w,h]=px();
   if(!(w>=20&&h>=20&&w<=3000&&h<=3000))return"Check the width and height. They should come to between 20 and 3000 pixels.";
@@ -115,12 +137,13 @@ function wrong(){const r=R(),[w,h]=px();
 function paint(){const r=R(),im=pic[S.kind],[w,h]=px();if(c.width!==w)c.width=w;if(c.height!==h)c.height=h;
   x.fillStyle="#fff";x.fillRect(0,0,w,h);if(!im)return;
   const band=S.kind==="photo"&&S.stamp&&(S.nm||S.dt)?Math.round(h*.15):0,H=h-band;
-  const s=(S.kind==="photo"?Math.max(w/im.width,H/im.height):Math.min(w/im.width,H/im.height))*r.zoom,iw=im.width*s,ih=im.height*s;
-  x.save();x.beginPath();x.rect(0,0,w,H);x.clip();x.imageSmoothingQuality="high";x.drawImage(im,(w-iw)/2+r.x*w,(H-ih)/2+r.y*H,iw,ih);x.restore();
-  if(S.kind==="sign"&&r.clean){const d=x.getImageData(0,0,w,h),p=d.data,n=[];for(let i=0;i<p.length;i+=4)n.push(p[i]*.3+p[i+1]*.59+p[i+2]*.11);
-    const so=n.filter(v=>v<254).sort((a,b)=>a-b);if(so.length){const paper=so[so.length*.6|0],ink=so[so.length*.01|0],lo=ink+(paper-ink)*.15,hi=ink+(paper-ink)*.7;
-      if(paper-ink>25)for(let i=0;i<n.length;i++){const t=Math.max(0,Math.min(1,(n[i]-lo)/(hi-lo)));for(let j=0;j<3;j++)p[i*4+j]=Math.min(255,p[i*4+j]*(1-t)*.6+255*t)}
-      x.putImageData(d,0,0)}}
+  const cut=S.kind==="sign"&&r.crop&&ink||{x:0,y:0,w:im.width,h:im.height},s=(S.kind==="photo"?Math.max(w/cut.w,H/cut.h):Math.min(w/cut.w,H/cut.h))*r.zoom,iw=im.width*s,ih=im.height*s;
+  x.save();x.beginPath();x.rect(0,0,w,H);x.clip();x.imageSmoothingQuality="high";x.drawImage(im,w/2-(cut.x+cut.w/2)*s+r.x*w,H/2-(cut.y+cut.h/2)*s+r.y*H,iw,ih);x.restore();
+  if(S.kind==="sign"){// only the picture itself, so its own edge against the white box is never taken for ink
+    const L=Math.max(0,Math.ceil(w/2-(cut.x+cut.w/2)*s+r.x*w)),T=Math.max(0,Math.ceil(H/2-(cut.y+cut.h/2)*s+r.y*H)),pw=Math.min(w,Math.floor(w/2-(cut.x+cut.w/2)*s+r.x*w+iw))-L,ph=Math.min(H,Math.floor(H/2-(cut.y+cut.h/2)*s+r.y*H+ih))-T;fills=0;if(pw<4||ph<4)return;
+    const d=x.getImageData(L,T,pw,ph),p=d.data,n=grey(p),bg=paper(n,pw,ph,Math.max(8,Math.round(Math.max(w,h)/12))),dip=n.map((v,i)=>bg[i]-v),top=Float32Array.from(dip).sort()[dip.length*.995|0];
+    if(ink){const X=w/2-(cut.x+cut.w/2)*s+r.x*w,Y=H/2-(cut.y+cut.h/2)*s+r.y*H,on=(a,b,m)=>Math.max(0,Math.min(m,b)-Math.max(0,a))/m;fills=Math.max(on(X+ink.x*s,X+(ink.x+ink.w)*s,w),on(Y+ink.y*s,Y+(ink.y+ink.h)*s,h))}
+    if(r.clean&&top>25){for(let i=0;i<n.length;i++){const k=Math.max(0,Math.min(1,(top*.75-dip[i])/(top*.55)));for(let j=0;j<3;j++)p[i*4+j]=Math.min(255,p[i*4+j]*(1-k)*.6+255*k)}x.putImageData(d,L,T)}}
   if(band){x.fillStyle="#fff";x.fillRect(0,H,w,band);x.fillStyle="#000";x.textAlign="center";x.textBaseline="middle";
     const t=[S.nm.trim(),S.dt?S.dt.split("-").reverse().join("/"):""].filter(Boolean);let f=band/(t.length*1.25);
     for(;f>6;f--){x.font=`700 ${f}px Mukta,sans-serif`;if(t.every(v=>x.measureText(v).width<w*.95))break}
@@ -136,20 +159,21 @@ async function make(){const me=++run,o=$("out"),r=R();made=null;$("save").disabl
   const top=r.max*1000-200,low=r.min?r.min*1024+100:0;let best=null,lo=.05,hi=.95;const first=await jpg(.95);if(me!==run)return;scale(first.size/1024);
   if(first.size<=top)best=first;else for(let i=0;i<7;i++){const q=(lo+hi)/2,b=await jpg(q);if(me!==run)return;scale(b.size/1024);if(b.size<=top){best=b;lo=q}else hi=q}
   if(!best){scale(r.max*1.6,false);o.dataset.ok=0;o.textContent=`At this width and height, the picture can't go under ${r.max} KB. Check both against your notice.`;return}
-  const goal=Math.min(low,top);const f=await finish(best,r.unit==="cm"?r.dpi:200,goal);if(me!==run)return;made=f;$("save").disabled=false;scale(f.size/1024,true);
-  o.dataset.ok=1;o.textContent=`Fits. ${c.width} by ${c.height} pixels, ${(f.size/1024).toFixed(1)} KB, JPG.`}
+  const goal=Math.min(low,top);const f=await finish(best,r.unit==="cm"?r.dpi:200,goal);if(me!==run)return;made=f;$("save").disabled=false;
+  const is=`${c.width} by ${c.height} pixels, ${(f.size/1024).toFixed(1)} KB, JPG.`,small=S.kind==="sign"&&fills<.55;scale(f.size/1024,small?null:true);o.dataset.ok=small?0:1;
+  o.textContent=!small?"Fits. "+is:fills?"The size fits, but your signature is too small in the box. Move the slider to bring it closer.":"No ink found in this picture. Try a darker pen, or a closer photo in daylight."}
 let t;const soon=()=>{clearTimeout(t);if(!wrong())paint();$("save").disabled=true;t=setTimeout(make,160)};
 function show(){const r=R();for(const k of["w","h","unit","dpi","min","max","zoom"])$(k).value=r[k];$("dpil").hidden=r.unit!=="cm";
   for(const k of["photo","sign"])$("k_"+k).setAttribute("aria-pressed",k===S.kind);const s=S.kind==="sign";
-  $("cleanl").hidden=!s;$("stampl").hidden=s;$("stampf").hidden=s||!S.stamp;$("clean").checked=S.sign.clean;$("stamp").checked=S.stamp;$("nm").value=S.nm;$("dt").value=S.dt;
+  $("cleanl").hidden=!s;$("cropl").hidden=!s;$("crop").checked=S.sign.crop;$("stampl").hidden=s;$("stampf").hidden=s||!S.stamp;$("clean").checked=S.sign.clean;$("stamp").checked=S.stamp;$("nm").value=S.nm;$("dt").value=S.dt;
   $("flabel").textContent=s?"A photo of your signature":"Your photo";$("tip").textContent=s?"Sign with a black pen on plain white paper. Shoot it in daylight, from straight above, with no shadow.":"A clear face, looking straight, plain light background. Use a real photo. Don't change your face, forms get rejected for it. Some forms, SSC and railway NTPC among them, now take the photo live on camera, so read your notice first.";soon()}
 for(const k of["photo","sign"])$("k_"+k).onclick=()=>{S.kind=k;$("file").value="";$("msg").textContent="";show()};
 for(const k of["w","h","dpi","min","max","zoom"])$(k).oninput=e=>{R()[k]=parseFloat(e.target.value)||0;soon()};
 $("unit").onchange=e=>{const r=R(),k=r.dpi/2.54;if(e.target.value!==r.unit){const f=e.target.value==="cm"?v=>+(v/k).toFixed(2):v=>Math.round(v*k);r.w=f(r.w);r.h=f(r.h);r.unit=e.target.value}show()};
-$("clean").onchange=e=>{S.sign.clean=e.target.checked;soon()};$("stamp").onchange=e=>{S.stamp=e.target.checked;show()};
+$("crop").onchange=e=>{Object.assign(S.sign,{crop:e.target.checked,zoom:1,x:0,y:0});show()};$("clean").onchange=e=>{S.sign.clean=e.target.checked;soon()};$("stamp").onchange=e=>{S.stamp=e.target.checked;show()};
 $("nm").oninput=e=>{S.nm=e.target.value;soon()};$("dt").oninput=e=>{S.dt=e.target.value;soon()};
 $("file").onchange=async e=>{const f=e.target.files[0],k=S.kind;if(!f)return;try{let im=await createImageBitmap(f);const m=Math.max(im.width,im.height);if(m>4000){const s=4000/m;im=await createImageBitmap(im,{resizeWidth:Math.round(im.width*s),resizeHeight:Math.round(im.height*s),resizeQuality:"high"})}
-    pic[k]=im;Object.assign(S[k],{zoom:1,x:0,y:0});show();const sc=$("scan");sc.classList.remove("on");void sc.offsetWidth;sc.classList.add("on")}catch{$("out").dataset.ok=0;$("out").textContent="That file did not open as a picture. Try a JPG or PNG."}};
+    pic[k]=im;if(k==="sign")ink=findInk(im);Object.assign(S[k],{zoom:1,x:0,y:0});show();const sc=$("scan");sc.classList.remove("on");void sc.offsetWidth;sc.classList.add("on")}catch{$("out").dataset.ok=0;$("out").textContent="That file did not open as a picture. Try a JPG or PNG."}};
 let drag=null;c.onpointerdown=e=>{if(!pic[S.kind])return;c.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,R().x,R().y]};
 c.onpointermove=e=>{if(!drag)return;const b=c.getBoundingClientRect(),r=R();r.x=Math.max(-2,Math.min(2,drag[2]+(e.clientX-drag[0])/b.width));r.y=Math.max(-2,Math.min(2,drag[3]+(e.clientY-drag[1])/b.height));soon()};c.onpointerup=c.onpointercancel=()=>drag=null;
 c.onkeydown=e=>{const d={ArrowLeft:[-.02,0],ArrowRight:[.02,0],ArrowUp:[0,-.02],ArrowDown:[0,.02]}[e.key];if(!d)return;e.preventDefault();R().x+=d[0];R().y+=d[1];soon()};

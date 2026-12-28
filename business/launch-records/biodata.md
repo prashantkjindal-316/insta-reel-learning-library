@@ -20,7 +20,7 @@ Test version, 27 December 2026. File: `business/tools/biodata.html`. It is a sim
 
 **Still to do for Gate 5.** Ask someone who reads Marathi and someone who reads Gujarati to check the headings. Claude wrote them. Try it on a real cheap Android and an iPhone. Check the name.
 
-**Done on 27 December.** The page has a privacy note. The letters now come from our own folder and not from Google, so nothing about the visitor goes to anyone else. The page is also blocked from sending anything out, and `tests/privacy.test.js` checks that. It used to jump while loading and pull 609 KB. Now it stays still and pulls 271 KB.
+**Done on 27 December.** The page has a privacy note. The letters now come from our own folder and not from Google, so nothing about the visitor goes to anyone else. The page is also blocked from sending anything out, and `tests/privacy.test.js` checks that. It used to jump while loading and pull 609 KB. Now it stays still and pulls about 500 KB, because the new cover picture came later.
 
 **Also on 27 December.** New look, three more designs, a WhatsApp message, and a button on the phone that jumps to your page. `SCORECARD.md` has the marks.
 

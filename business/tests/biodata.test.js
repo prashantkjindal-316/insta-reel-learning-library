@@ -30,4 +30,11 @@ const url='file://'+path.resolve(__dirname,'../tools/biodata.html'),shots=proces
  const seen=new Set();for(const k of['rani','genda','saada','mor','jaali','raat']){await p.locator('#look_'+k).check({force:true});seen.add(await p.evaluate(()=>document.querySelector('#page').toDataURL('image/png').length))}assert.equal(seen.size,6);
  await p.click('#words');assert.match(await p.locator('#msg').innerText(),/sample/);assert.equal(await p.evaluate(()=>__c),'');
  await p.click('#fresh');await p.fill('#f_name','Meena Rao');await p.fill('#f_edu','BCom');await p.selectOption('#lang','hi');await p.click('#words');const c=await p.evaluate(()=>__c);assert(c.includes('*विवाह बायोडाटा*')&&c.includes('नाम: Meena Rao')&&c.includes('शिक्षा: BCom')&&!c.includes('Kulkarni'),c)}
+ // nothing is kept unless they tick, the tick brings the words back tomorrow, and taking it off empties the browser. Broken or nasty kept data does no harm
+ {const c=await b.newContext({viewport:{width:390,height:844}}),go=async()=>{const p=await c.newPage();p.on('pageerror',e=>errs.push(e.message));await p.goto(url);await p.waitForTimeout(400);return p},kept=p=>p.evaluate(()=>localStorage.getItem('biodata-v1'));
+  let p=await go();await p.fill('#f_name','Farah Khan');assert.equal(await kept(p),null);p=await go();assert.notEqual(await p.inputValue('#f_name'),'Farah Khan');
+  await p.fill('#f_name','Farah Khan');await p.check('#stay');await p.fill('#f_edu','BSc');await p.selectOption('#lang','hi');await p.locator('#look_mor').check({force:true});p=await go();assert.equal(await p.inputValue('#f_name'),'Farah Khan');assert.equal(await p.inputValue('#f_edu'),'BSc');assert.equal(await p.inputValue('#lang'),'hi');assert(await p.isChecked('#look_mor'));assert(await p.isChecked('#stay'));assert(await p.isHidden('#fake'));
+  await p.uncheck('#stay');assert.equal(await kept(p),null);
+  for(const bad of['{','null','{"v":5}','{"v":{"name":{"a":1}},"look":"x","lang":"<b>","bless":7}']){await p.evaluate(x=>localStorage.setItem('biodata-v1',x),bad);p=await go();assert(await p.isVisible('#f_name'))}await c.close()}
+ assert.deepEqual(errs,[]);
  console.log('biodata: all checks passed');await b.close()})().catch(e=>{console.error(e);process.exit(1)});

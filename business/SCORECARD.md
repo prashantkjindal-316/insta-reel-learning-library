@@ -22,6 +22,24 @@ Two fresh checkers who had not built any of it went through the pages. These are
 
 All of these are fixed, and the First Chai and stories ones have their own tests now, `tests/chai-rules.test.js` and `tests/kahani-send.test.js`. The same people have not marked it again. The code is still hard to read, that 3 is fair and it has not been fixed.
 
+**Then a product check, the same day.** A third checker used all seven on a phone sized screen, the way a stranger would. These marks are from before the fixes below.
+
+| Tool | Real problem | Clear in ten seconds | Gets you there | Better than the rival | Ready for strangers |
+|---|---|---|---|---|---|
+| Biodata | 8 | 9 | 8 | 4 | 6 |
+| Right Size | 8 | 7 | 4 | 6 | 3 |
+| Say It First, outside Claude | 7 | 7 | 1 | 3 | 1 |
+| Job Junction | 6 | 6 | 6 | 4 | 4 |
+| And Then What | 6 | 8 | 7 | 6 | 6 |
+| Pick Up | 5 | 8 | 6 | 4 | 3 |
+| First Chai | 3 | 6 | 7 | 3 | 3 |
+
+The marks against rivals are mostly a guess from our own notes. Nobody opened the rivals side by side.
+
+**What it found, and what changed.** Right Size stamped "JUST RIGHT" on a signature so small it was a speck. Now it finds the ink, cuts to it, and holds the stamp back if the signature is too small or missing. In Pick Up the longest answer was the right one in 37 of 40 turns, so anyone could score 100 without reading. The answers are rewritten and a test now stops that coming back. Biodata forgot everything when you closed it, so there is a tick to keep it, off until you want it. Say It First had a Start button that did nothing outside Claude, and now that button copies the prompt. Job Junction says up front that it is mostly Bengaluru and Delhi NCR and wants experience.
+
+**What it said to do.** Put And Then What in front of ten people first. Stop First Chai, because WhatsApp already sends messages and finding the news is the hard part. That one is for Prashant to decide.
+
 **Still not done.** No real phone has opened any of this. Proof that people want it is still 0 for all seven.
 
 ---

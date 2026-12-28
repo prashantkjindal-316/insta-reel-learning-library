@@ -20,7 +20,7 @@ Test version, 27 December 2026. File: `business/tools/kahani.html`. No login, no
 
 **What went wrong on the way.** Four checkers looked at the first version. The engineer found ten ways a recorded story could be lost, like a second tap on Record or a full phone. Those are fixed. The product checker found that opening your sister's file replaced your own book. That is fixed and tested. The Hindi was edited line by line. Then Prashant saw the pictures and gave them minus 10 out of 10, and he was right. The toy trunk is gone. The new one is a real rendered scene, played as film.
 
-**Main risk.** The stories live in one browser on one phone. If that is cleared, they go. The page says so, and asks for a saved copy after every story. An iPhone can clear a page that nobody opened for a week. This is the first thing to test on a real one.
+**Main risk.** The stories live in one browser on one phone. If that is cleared, they go. The page says so, and asks for a saved copy when a story is only on this phone. An iPhone can clear a page that nobody opened for a week. This is the first thing to test on a real one.
 
 **Still to do for Gate 5.** Record a real ten minute story on a cheap Android and on an iPhone. Take a phone call in the middle. Send the saved file on WhatsApp and open it on another phone. Print one book at a shop. Ask someone over sixty to read the Hindi questions.
 

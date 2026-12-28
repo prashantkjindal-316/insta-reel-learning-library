@@ -6,6 +6,8 @@ const at='file://'+path.resolve(__dirname,'../tools/phone.html'),MIC=['--use-fak
  // want 0 is the good answer each time, 2 is the one that loses them
  const play=async(p,want)=>{for(let i=0;i<9;i++){await p.waitForFunction(()=>document.querySelector('#bill').open||document.querySelector('#opts button:not([disabled])'));if(await p.evaluate(()=>document.querySelector('#bill').open))return;await p.locator(`#opts button[data-n="${want}"]`).click();await p.waitForFunction(()=>document.querySelector('#bill').open||!document.querySelector('#opts button[disabled]'))}};
  const send=async p=>decodeURIComponent((await p.getAttribute('#send','href')).split('text=')[1]);
+ // nobody should win by tapping the longest answer, or the shortest, or the one in the middle
+ {global.window={};require(path.resolve(__dirname,'../tools/phone-calls.js'));for(const l of['h','e']){const n=[0,0,0];let all=0;for(const c of window.CALLS)for(const s of c.steps){all++;const L=s.o.map(o=>o[2][l].length);assert(new Set(L).size===3,c.id+' '+s.k+' '+l+' has two answers of one length');n[L.filter(x=>x<L[0]).length]++}for(const x of n)assert(x<=all*.45,l+' the good answer can be guessed by its length, '+n)}}
  await Promise.all([
  (async()=>{ // every customer can be won with the good answers, in both languages, and lost with the bad ones
   const p=await open();const ids=await p.$$eval('#who input',e=>e.map(x=>x.value));assert(ids.length>=4);

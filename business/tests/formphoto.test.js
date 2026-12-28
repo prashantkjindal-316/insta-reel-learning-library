@@ -20,6 +20,13 @@ const info=f=>execFileSync('python3',['-I','-c','import sys\nfrom PIL import Ima
  // impossible and silly rules are refused in words
  await set({w:2500,h:3000,min:0,max:5});assert(await p.locator('#save').isDisabled());assert.match(await p.locator('#out').innerText(),/can't go under/);
  await set({w:350,h:450,min:60,max:50});assert.match(await p.locator('#out').innerText(),/less than/);await set({w:0,min:20,max:50});assert.match(await p.locator('#out').innerText(),/width and height/);
+ // a phone photo of a whole page. The ink is found and fills the box. A page with no ink, or a speck, never gets the stamp
+ {const q=await page(390,844),more=await q.evaluate(()=>{const mk=f=>{const c=document.createElement('canvas');c.width=1500;c.height=2000;f(c.getContext('2d'));return c.toDataURL('image/png').split(',')[1]},sheet=x=>{x.fillStyle='#5c3a24';x.fillRect(0,0,1500,2000);x.save();x.translate(750,1000);x.rotate(.1);const g=x.createLinearGradient(-500,0,500,0);g.addColorStop(0,'#e8e4da');g.addColorStop(1,'#96938c');x.fillStyle=g;x.fillRect(-520,-700,1040,1400)};
+   return{page:mk(x=>{sheet(x);x.strokeStyle='#1b2456';x.lineWidth=6;x.beginPath();x.moveTo(-160,0);for(let i=0;i<9;i++)x.quadraticCurveTo(-140+i*36,i%2?50:-60,-120+i*36,0);x.stroke();x.restore()}),blank:mk(x=>{sheet(x);x.restore()})}});
+  const put=async b64=>{await q.setInputFiles('#file',{name:'s.png',mimeType:'image/png',buffer:Buffer.from(b64,'base64')});await q.waitForTimeout(400);await q.waitForFunction(()=>!document.getElementById('save').disabled,null,{timeout:15000});return q.locator('#out').innerText()},stamp=()=>q.evaluate(()=>document.getElementById('ok').classList.contains('on'));
+  assert.match(await put(more.page),/^Fits/);assert(await stamp());const[ink,grey]=await q.evaluate(()=>{const c=document.getElementById('c'),d=c.getContext('2d').getImageData(0,0,c.width,c.height).data;let l=1e9,r=0,g=0;for(let i=0;i<d.length;i+=4){if(d[i]<120){const x=i/4%c.width;l=Math.min(l,x);r=Math.max(r,x)}else if(d[i]<235)g++}return[(r-l)/c.width,g/(d.length/4)]});assert(ink>.7,'the ink fills only '+ink);assert(grey<.06,'the paper stayed grey '+grey);
+  await q.uncheck('#crop');await q.waitForTimeout(400);await q.waitForFunction(()=>!document.getElementById('save').disabled);assert.match(await q.locator('#out').innerText(),/too small/);assert(!await stamp());await q.check('#crop');
+  assert.match(await put(more.blank),/No ink/);assert(!await stamp());await q.context().close()}
  // centimetres
  await set({w:350,h:450,min:20,max:50});await p.selectOption('#unit','cm');await set({w:3.5,h:4.5,dpi:200});{const[f]=await save();assert.equal(info(f),'JPEG 276 354 200')}
  await p.selectOption('#unit','px');await set({w:350,h:450});

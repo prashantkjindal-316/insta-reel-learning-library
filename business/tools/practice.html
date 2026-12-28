@@ -315,7 +315,7 @@ ${offerText(S.kind)}`};
 
 const WHY={not_granted:"Claude was not allowed on this page, so the live practice can't run. Reload to be asked again, or use the practice prompt below.",sampling_disabled:"Claude is not available on this account here. The practice prompt below still works in a chat.",rate_limited:"Too many calls just now, or your Claude limit is reached. Wait a little and try again.",session_expired:"You have been signed out. Sign in and try again.",refused:"Claude would not answer that line. Change it and try again.",invalid_json:"The scorecard came back broken. Press End and score me once more."};
 const why=e=>WHY[e&&e.code]||"That did not go through. Your words are safe. Try again.";
-const noClaude="Claude can't be reached from this copy of the page, so the live practice won't run here. Copy the practice prompt below and paste it into any Claude chat.";
+const noClaude="This copy of the page can't talk to Claude by itself. Copy the practice prompt, paste it into any Claude chat, and it plays the same person there.";
 
 const mine=()=>S.turns.filter(t=>t.r==="me").length;
 let heard=0,showed=null;
@@ -331,7 +331,7 @@ function draw(){
   $("box").disabled=off;$("send").disabled=off||!!busy||wait;$("hint").disabled=off||!!busy||wait;$("mic").disabled=off||!!busy;
   $("end").disabled=S.sample||S.care||!!busy||!!S.score||mine()<(S.ended?1:2);$("end").title=mine()<2?"Say at least two things first":"";
   $("stop").hidden=!busy;$("again").hidden=!(wait&&!busy);
-  $("start").textContent=S.sample||S.ended?"Start":"Start again";
+  $("start").textContent=ready&&!ask?"Copy the practice prompt":S.sample||S.ended?"Start":"Start again";
   drawCard();
 }
 function drawCard(){
@@ -398,7 +398,7 @@ function begin(){heard=0;run++;ctl?.abort();busy=null;hush();voice?.stop?.();
   $("err").textContent=ready&&!ask?noClaude:"";draw();$("box").focus({preventScroll:innerWidth>=940})}
 async function hush(){if(listening)try{await mic.stop()}catch{}}
 
-$("start").onclick=begin;$("send").onclick=say;$("again").onclick=reply;
+$("start").onclick=()=>{if(!ready||ask)return begin();$("copy").click();setTimeout(()=>{$("err").textContent=/^Copied/.test($("copied").textContent)?"Copied. Open a Claude chat and paste it. It will play the person you picked.":"Copy was blocked. Open Read it first, lower on this page, and copy it from there."},120)};$("send").onclick=say;$("again").onclick=reply;
 $("end").onclick=()=>{hush();score()};
 $("stop").onclick=()=>ctl?.abort();
 $("hint").onclick=()=>work("hint",async signal=>{const{text}=await ask(hintAsk(),{cache:false,signal});return()=>{setTimeout(()=>{$("info").textContent="A nudge: "+text.trim()})}});
@@ -435,7 +435,7 @@ if(hot?.ready)hot.ready(start);else start(hot?.data??{});
     d.onFinal(({text})=>{const b=$("box");b.value=S.draft=(b.value.trim()+" "+text.trim()).trim()});
     d.onState(({state})=>{listening=state==="listening";$("mic").textContent=listening?"Stop listening":"Use the mic"})});
   ask=await use("sample");ready=true;
-  if(!ask)$("err").textContent=S.sample?noClaude:$("err").textContent||noClaude;
+  if(!ask){draw();$("err").textContent=S.sample?noClaude:$("err").textContent||noClaude}
   else if($("err").textContent.startsWith("Still"))$("err").textContent="";
 })();
 }

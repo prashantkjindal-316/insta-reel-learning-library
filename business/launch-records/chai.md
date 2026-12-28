@@ -4,7 +4,7 @@ Test version, 28 December 2026. File: `business/tools/chai.html`. No login, no p
 
 **In one line.** Write a one page morning letter about your own city in one sitting, and send it on WhatsApp before people leave for work.
 
-**Version one does this.** You fill six small boxes and the page appears next to them. Every piece of news needs the name of who told you, or none of the four buttons will send it. A photo turns into newspaper dots. It goes out as a WhatsApp message, a picture, an email or a link. Tomorrow's page keeps your city and your name. Done means one person sends seven letters in seven mornings and somebody asks for the eighth.
+**Version one does this.** You fill one story, or up to nineteen small fields, and the page appears beside them, or below them on a phone. Every piece of news needs the name of who told you, or none of the four buttons will send it. A photo turns into newspaper dots. It goes out as a WhatsApp message, a picture, an email or a link. Tomorrow's page keeps your city and your name. Done means one person sends seven letters in seven mornings and somebody asks for the eighth.
 
 **Not in version one.** Finding the news, a list of readers, sending by itself, payments from shops, counting who opened it.
 

@@ -30,7 +30,7 @@ On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already po
 |---|---|---|---|
 | 1 | Biodata, a marriage biodata maker | 82.4 | Test version works: `tools/biodata.html` |
 | 2 | Right Size, signature and photo for exam forms | 81.2 | Test version works: `tools/formphoto.html` |
-| 3 | Say It First, interview practice in English and Hindi | 78.2 | Test version works: `tools/practice.html` |
+| 3 | Say It First, interview practice in English and Hindi | 78.2 | Works inside Claude. The copy you download gives you a prompt to paste into a Claude chat: `tools/practice.html` |
 | 4 | Job Junction, jobs straight from company sites | 77.6 | Test version works: `tools/jobs.html`, 747 real jobs from 35 companies |
 | 5 | Short videos in Hindi | 76.8 | Three scripts written |
 | 16 | Pick Up, sales practice for small teams, like Hyperbound | 66.2 | Test version works: `tools/phone.html` |

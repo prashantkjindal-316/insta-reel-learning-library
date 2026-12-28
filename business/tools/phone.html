@@ -232,7 +232,7 @@ const code=r=>{const s=b64(new TextEncoder().encode(JSON.stringify([$("#nm").val
 const STAMP={win:"THEY SAID YES",ok:"MAYBE",lose:"LINE CUT"};
 function showBill(r){
  const p=$("#paper"),row=(a,b)=>{const d=el("div");d.append(el("dt","",a),el("dd","",b));return d},hr=()=>el("hr");p.replaceChildren(el("h2","","PICK UP"),el("p","c",new Date(r.when).toLocaleString("en-IN",{day:"numeric",month:"short",year:"numeric",hour:"numeric",minute:"2-digit"})),hr());
- const d=el("dl");d.append(row("CUSTOMER",r.c.name.toUpperCase()),row("TIME, ROUGHLY",mmss(r.time)),row("YOU TALKED, ABOUT",Math.round(r.b/(r.a+r.b||1)*100)+"%"));if(r.rec)d.append(row("SAID OUT LOUD",mmss(r.rec)),row("LONGEST ANSWER",mmss(r.long)));d.append(row("TRUST AT THE END",r.trust+" / 10"));p.append(d,hr());
+ const d=el("dl");d.append(row("CUSTOMER",r.c.name.toUpperCase()),row("TIME, ROUGHLY",mmss(r.time)));if(r.rec)d.append(row("SAID OUT LOUD",mmss(r.rec)),row("LONGEST ANSWER",mmss(r.long)));d.append(row("TRUST AT THE END",r.trust+" / 10"));p.append(d,hr());
  const m=el("dl");for(const k of KEYS)if(k in r.marks){const x=row(SKILLS[k].toUpperCase(),r.marks[k]+" / 10"),i=el("i");i.style.setProperty("--w",r.marks[k]*10);x.append(i);m.append(x)}p.append(m,hr());
  const t=el("div","tot");t.append(el("span","","TOTAL"),el("b","",r.total));p.append(t,el("div","st",r.cut?"YOU HUNG UP":STAMP[r.end]),hr());
  p.append(el("p","s","WHAT "+r.c.name.toUpperCase()+" WAS NOT SAYING"),el("p","",r.c.secret));
