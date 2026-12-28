@@ -127,7 +127,7 @@ button{transition:transform .15s}button:active{transform:scale(.96)}.home{margin
 <body>
 <header class="hall"><canvas id="mic3d" aria-hidden="true"></canvas><div class="hin">
 <nav class="navs"><a class="home" href="index.html">All tools</a></nav>
-<div class="lead"><h1>Say It First</h1><p>Say it here once before you say it for real. Press, answer out loud, and hear yourself. No sign up, and your voice stays on this phone.</p>
+<div class="lead"><h1>Say It First</h1><p>Say it here once before you say it for real. Press, answer out loud, and hear yourself. No sign up. Your recording stays on this phone unless you save it and send it.</p>
 <div class="tabs" role="group" aria-label="What to practise"><button type="button" id="m_job" aria-pressed="true">Job interview</button><button type="button" id="m_sell" aria-pressed="false">Admission sales call</button></div></div>
 <section id="booth" aria-label="Say it out loud"><p id="bwho"></p><h2 id="bq"></h2>
 <div class="brow"><button type="button" class="go big" id="rec" aria-pressed="false">Start talking</button><span id="clock" role="timer">0:00</span><button type="button" class="plain" id="hear" hidden>Hear yourself</button><a class="plain" id="take" hidden>Keep the recording</a><button type="button" class="plain" id="nextq">Another question</button><button type="button" class="plain" id="bback" hidden>Back to the interviewer</button></div>
@@ -140,7 +140,7 @@ button{transition:transform .15s}button:active{transform:scale(.96)}.home{margin
 <div class="opts">
     <label for="lang">Language<select id="lang"><option value="english">English</option><option value="hinglish">Hinglish</option><option value="hindi">हिन्दी</option></select></label>
     <label for="mood">How hard<select id="mood"><option value="easy">Friendly</option><option value="normal">Like a real day</option><option value="tough">Tough</option></select></label>
-    <button class="go" id="start" type="button">Start</button>
+    <p class="note">Your answers go to Claude, an AI, through your own account.</p><button class="go" id="start" type="button">Start</button>
   </div>
 </div></section>
 
@@ -186,7 +186,7 @@ button{transition:transform .15s}button:active{transform:scale(.96)}.home{margin
     <div class="row" style="margin-top:12px"><button id="copy" type="button">Copy the practice prompt</button><span class="note" id="copied" role="status"></span></div></div>
 </div><div class="in"><details class="priv" id="priv"><summary>What happens to what I say</summary>
   <p>Your answers and the details you fill above go to Claude, an AI made by a company called Anthropic, so it can reply and mark you. It runs through your own Claude account, and Anthropic's rules decide how long it is kept.</p>
-  <p>We have no server and we get no copy. If you use Hear it or Speak, treat that the same way.</p>
+  <p>We have no server and we get no copy. Hear it and Use the mic also go through Claude when you open this there. If you tick Count my words, some browsers send the sound to Google or Apple.</p>
   <p>Your last 20 scores stay in this browser. It keeps the number, who you spoke to, the date and whether you disagreed, never your words. Clear my scores deletes them.</p>
   <p>Leave out phone numbers, ID numbers, health matters and other people's names. If you copy the practice prompt, it carries the details you typed above, so read it before you share it.</p></details></div></section>
 </main>
@@ -357,7 +357,7 @@ function draw(){
   if(busy==="reply")log.append(el("li","them wait",c.name+" is thinking..."));
   if(grew&&!S.sample&&log.lastElementChild)log.lastElementChild.classList.add("pop");
   log.scrollTop=S.sample?0:log.scrollHeight;
-  $("info").textContent=S.sample?"This is a sample, written by hand, so you can see how it works.":S.ended?"This one is over.":S.care?"The practice has stopped and nothing will be marked. You can keep typing. In India, Tele MANAS on 14416 is free, day and night. In an emergency call 112.":busy==="score"?"Marking you. This can take up to a minute.":busy==="hint"?"Finding you a nudge.":"";
+  $("info").textContent=S.sample?"This is a made up sample, so you can see how it works.":S.ended?"This one is over.":S.care?"The practice has stopped and nothing will be marked. You can keep typing. In India, Tele MANAS on 14416 is free, day and night. In an emergency call 112.":busy==="score"?"Marking you. This can take up to a minute.":busy==="hint"?"Finding you a nudge.":"";
   const off=S.sample||S.ended,wait=!off&&last&&last.r==="me";
   $("box").disabled=off;$("send").disabled=off||!!busy||wait;$("hint").disabled=off||!!busy||wait;$("mic").disabled=off||!!busy;
   $("end").disabled=S.sample||S.care||!!busy||!!S.score||mine()<(S.ended?1:2);$("end").title=mine()<2?"Say at least two things first":"";
@@ -370,7 +370,7 @@ function drawCard(){
   if(!r){box.append(el("h2","", "Your scorecard"));const p=el("p","note","Talk to "+by(S.call.scene).name+" first, then press End and score me. You need at least two answers.");p.style.marginTop="8px";box.append(p);
     const u=el("div");u.style.marginTop="14px";for(const[,n]of sk)u.append(bar(n,null));box.append(u);return}
   const total=2*sk.reduce((a,[k])=>a+r.s[k],0),m=el("div","mark");const big=el("b","");[...String(total)].forEach((d,i)=>{const q=el("span","",d);q.style.setProperty("--i",i);big.append(q)});m.append(big);const sm=el("span","mood");sm.append(desk(S.call.scene));m.append(sm);box.classList.toggle("reveal",showed!==r);showed=r;
-  const w=el("div");w.append(el("h2","",S.sample?"Sample scorecard":"Your scorecard"),el("p","note",S.sample?"out of 100, written by hand":"out of 100, marked by an AI. Useful, not final."));m.append(w);box.append(m,el("p","",r.sum));
+  const w=el("div");w.append(el("h2","",S.sample?"Sample scorecard":"Your scorecard"),el("p","note",S.sample?"out of 100, made up":"out of 100, marked by an AI. Useful, not final."));m.append(w);box.append(m,el("p","",r.sum));
   const bars=el("div");bars.style.marginTop="12px";for(const[k,n]of sk)bars.append(bar(n,r.s[k]));box.append(bars);
   const sec=(h,...k)=>{const s=el("section");s.append(el("h3","",h),...k);box.append(s)};
   if(r.best[0])sec("Your best line",el("blockquote","",r.best[0]),el("p","",r.best[1]));
