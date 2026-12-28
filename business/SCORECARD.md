@@ -1,6 +1,34 @@
-# How good are the four tools, honestly
+# How good are the seven tools, honestly
 
-Claude marked these on 27 December 2026, out of 10, three times: once as an engineer, once as a UX designer and once as a product manager. The first number is how it was that morning. The second is now. Claude built them too, so take a point off if you like. Five real people will tell you more than this page.
+## 28 December 2026, after the pictures were thrown out
+
+Prashant looked at the old pictures and gave them minus 10 out of 10. He was right. They were drawings made of code. Every one has been replaced by a scene modelled and lit in Blender, and every page is now English first, with Hindi behind a switch. He has not marked the new ones yet, so there is no mark for looks here. We won't write one for him.
+
+Two fresh checkers who had not built any of it went through the pages. These are their marks, before the fixes.
+
+| Who checked | What | Mark out of 10 |
+|---|---|---|
+| Engineer | Keeps your data safe | 3 |
+| Engineer | Does what it says | 5 |
+| Engineer | Security | 8 |
+| Engineer | Works for everyone | 5 |
+| Engineer | Easy to fix later | 3 |
+| Editor | English on Right Size, the stories and First Chai | 8 |
+| Editor | English on Biodata, Job Junction and Pick Up | 7 |
+| Editor | English on the front page and Say It First | 6 |
+| Editor | Hindi | 6 |
+
+**What was behind the low marks.** On the stories page you could save Maa's book, open Papa's, press Send, and Maa's book would go out with Papa's name on it. That is about as bad as a bug gets on a page like that. In First Chai, two open tabs could wipe a letter, three dots passed as a source, and a photo could go out with nobody behind it. Pick Up printed guessed times as if it had measured them. The front page said no sign up, while the interview page needs a Claude account.
+
+All of these are fixed, and the First Chai and stories ones have their own tests now, `tests/chai-rules.test.js` and `tests/kahani-send.test.js`. The same people have not marked it again. The code is still hard to read, that 3 is fair and it has not been fixed.
+
+**Still not done.** No real phone has opened any of this. Proof that people want it is still 0 for all seven.
+
+---
+
+# The marks from 27 December, before the new pictures
+
+These are for the first four tools and the old front page, so the parts about looks are out of date. Claude marked them on 27 December 2026, out of 10, three times: once as an engineer, once as a UX designer and once as a product manager. The first number is how it was that morning. The second is now. Claude built them too, so take a point off if you like. Five real people will tell you more than this page.
 
 ## As an engineer
 

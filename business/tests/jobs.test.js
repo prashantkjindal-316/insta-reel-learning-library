@@ -17,7 +17,7 @@ const w={};new Function('window',fs.readFileSync(root+'/jobs-data.js','utf8'))(w
  await p.click('#clear');await p.selectOption('#city','Mumbai');assert.equal(await n(),J.jobs.filter(j=>j.cities.includes('Mumbai')).length);
  await p.click('#clear');await p.click('[data-f=start]');assert.equal(await n(),J.jobs.filter(j=>j.level==='starter').length);
  await p.click('#clear');const old=J.jobs.filter(j=>j.date&&(Date.parse(J.taken)-Date.parse(j.date))/864e5>90).length;assert.match(await p.locator('#count').textContent(),new RegExp(', '+old+' running late'));await p.click('[data-f=nolate]');assert.equal(await n(),J.jobs.length-old);
- await p.click('#clear');await p.fill('#q','zzzz');await p.clock.runFor(300);assert.match(await p.locator('#rows').innerText(),/No train/i);
+ await p.click('#clear');await p.fill('#q','zzzz');await p.clock.runFor(300);assert.match(await p.locator('#rows').innerText(),/No jobs match/i);
  // open one, apply, and the ticket is there after a reload
  await p.click('#clear');await p.locator('.row').first().click();assert.equal(await p.locator('.more a').getAttribute('href'),J.jobs[0].url);assert.equal(await p.locator('.more a').getAttribute('rel'),'noopener noreferrer');
  await p.locator('.more button').click();assert.equal(await p.locator('.tik').count(),1);await p.reload();await p.clock.runFor(2000);assert.equal(await p.locator('.tik').count(),1);assert.match(await p.locator('.tik').innerText(),/Applied on/);await p.locator('.tik button').click();assert.equal(await p.locator('.tik').count(),0);
