@@ -138,6 +138,10 @@ node business/tests/lane3d.test.js
 ```
 
 ```bash
+node business/tests/customer.test.js
+```
+
+```bash
 node business/tests/speed.test.js
 ```
 

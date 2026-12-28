@@ -126,7 +126,7 @@ fieldset{border:0;margin:0;padding:0}legend{padding:0;margin-bottom:6px}#room le
 <a class="home" href="index.html">All tools</a>
 <div id="ask0"><h1>And then what?</h1>
 <p>Your parents and grandparents have stories you have never asked about. Ask, keep the answers in their own voice, and turn them into a book. Free, no sign up. The stories stay on your phone.</p>
-<div class="pickers"><fieldset id="who"><legend>Whose trunk is this?</legend><div class="chips"></div><input type="text" id="other" maxlength="24" aria-label="Their name, or what you call them" placeholder="What do you call them?" hidden></fieldset>
+<div class="pickers"><fieldset id="who"><legend>Whose trunk is this?</legend><div class="chips"></div><input type="text" id="other" maxlength="24" aria-label="Their name, or what you call them" placeholder="What do you call them?" hidden><button type="button" id="ren" hidden>Fix the spelling</button></fieldset>
 <fieldset id="lang"><legend>Ask the questions in</legend><div class="chips"></div></fieldset></div>
 <p class="err" id="err0" role="alert" hidden></p>
 <div class="openrow"><button type="button" id="open">Open the trunk</button></div></div>
@@ -197,12 +197,13 @@ const D={who:"",name:"",lang:"en"};
 $("#who .chips").innerHTML=Object.entries(REL).map(([k,v])=>`<label><input type="radio" name="who" value="${k}"><span>${v[1]}</span></label>`).join("")+'<label><input type="radio" name="who" value="other"><span>Someone else</span></label>';
 $("#lang .chips").innerHTML=Object.entries(LANG).map(([k,v])=>`<label><input type="radio" name="lang" value="${k}"${k==="en"?" checked":""}><span${k==="hi"?' lang="hi"':""}>${v}</span></label>`).join("");
 const G=()=>window.Sandook;
-function paint(){const t=trunkOf(B||{who:D.who||"none",name:D.name,lang:D.lang});G()&&G().paint(t||"And then what?");$("#open").textContent=B&&count()?`Open ${uiName()}’s trunk again`:nameIn({...D},"en")?`Open ${nameIn({...D},"en")}’s trunk`:"Open the trunk"}
+function paint(){const t=trunkOf(B||{who:D.who||"none",name:D.name,lang:D.lang});G()&&G().paint(t||"And then what?");$("#ren").hidden=!(B&&B.who==="other"&&count()&&!$("#other").hidden);$("#open").textContent=B&&count()?`Open ${uiName()}’s trunk again`:nameIn({...D},"en")?`Open ${nameIn({...D},"en")}’s trunk`:"Open the trunk"}
 function pickWho(){D.who=($("#who input:checked")||{}).value||"";D.lang=$("#lang input:checked").value;const o=D.who==="other";$("#other").hidden=!o;D.name=o?$("#other").value.trim():"";$("#err0").hidden=true;
  // go back to their trunk if there is one. Never rename a trunk that already has stories in it
- const same=b=>b&&b.who===D.who&&(D.who!=="other"||b.name===D.name);if(D.who&&!same(B)){const old=Object.values(ST.books).find(same);if(old){B=old;D.lang=B.lang;$(`#lang input[value="${B.lang}"]`).checked=true}else if(B&&(count(B)||B.own.length)){if(D.who!=="other"||D.name)B=null}else if(B&&(D.who!=="other"||D.name)){B.who=D.who;B.name=D.name}}
+ if(ren&&B&&B.who==="other"&&o&&D.name){B.name=D.name;persist();paint();shelf();return}ren=false;const same=b=>b&&b.who===D.who&&(D.who!=="other"||b.name===D.name);if(D.who&&!same(B)){const old=Object.values(ST.books).find(same);if(old){B=old;D.lang=B.lang;$(`#lang input[value="${B.lang}"]`).checked=true}else if(B&&(count(B)||B.own.length)){if(D.who!=="other"||D.name)B=null}else if(B&&(D.who!=="other"||D.name)){B.who=D.who;B.name=D.name}}
  if(B)B.lang=D.lang;if(B)persist();paint();shelf()}
 $("#who").addEventListener("change",e=>{pickWho();if(D.who==="other"&&e.target.type==="radio")$("#other").focus()});$("#lang").addEventListener("change",pickWho);let ot;$("#other").addEventListener("input",()=>{clearTimeout(ot);ot=setTimeout(pickWho,260)});
+let ren=false;$("#ren").onclick=()=>{ren=true;$("#other").focus();$("#other").select()};$("#other").addEventListener("blur",()=>setTimeout(()=>ren=false,400));
 function syncFront(){if(B){const w=$(`#who input[value="${B.who}"]`);if(w)w.checked=true;$("#other").hidden=B.who!=="other";$("#other").value=B.who==="other"?B.name:"";$(`#lang input[value="${B.lang}"]`).checked=true;Object.assign(D,{who:B.who,name:B.name,lang:B.lang})}paint();shelf()}
 function openTrunk(now){clearTimeout(ot);pickWho();if(!D.who||D.who==="other"&&!D.name){const e=$("#err0");e.textContent=D.who?"Write what you call them first. It goes on the trunk.":"Pick whose trunk it is first.";e.hidden=false;(D.who?$("#other"):$("#who input")).focus();return}
  if(!B){B=fresh(D.who,D.name,D.lang);persist()}paint();shelf();$("#tt").textContent=trunkOf(B);$("#tt").lang=B.lang==="hi"?"hi":"en-IN";
@@ -253,8 +254,8 @@ $("#left").addEventListener("click",async e=>{const t=e.target.closest("button")
  if(t.id==="delp"){const bk=B,k=key(),s=cur(),p=s.p;s.p="";(bk.trash||(bk.trash=[])).push(p);await changed();await one();const tm=setTimeout(()=>empty(bk),10000);toast("Photo removed.",async()=>{clearTimeout(tm);bk.trash=bk.trash.filter(x=>x!==p);(bk.s[k]||(bk.s[k]={t:"",a:[],p:""})).p=p;await changed();if(at.v==="one")one()})}});
 async function empty(b){const t=b.trash||[];if(!t.length)return;b.trash=[];for(const k of t)await DB.del(k);await DB.set("state",ST)}
 async function changed(){$("#send").hidden=true;B.n++;for(const k in B.s)if(!has(B.s[k]))delete B.s[k];return persist()}
-let ts,dirty=null;$("#txt").addEventListener("input",()=>{const k=key(),b=B,v=$("#txt").value;dirty=()=>{(b.s[k]||(b.s[k]={t:"",a:[],p:""})).t=v};$("#saved").textContent="";clearTimeout(ts);ts=setTimeout(flush,500)});
-async function flush(){clearTimeout(ts);if(!dirty)return;dirty();dirty=null;const ok=await changed().catch(()=>false);if(at.v==="one"){$("#saved").textContent=ok?"Kept in this browser":"Not kept. Save a copy";$("#del").hidden=!has(B.s[key()])}}
+let ts,dirty=null;$("#txt").addEventListener("input",()=>{const k=key(),b=B,v=$("#txt").value;dirty=()=>{(b.s[k]||(b.s[k]={t:"",a:[],p:""})).t=v};try{localStorage.setItem("kahani.draft",JSON.stringify({b:b.id,k,v}))}catch{}$("#saved").textContent="";clearTimeout(ts);ts=setTimeout(flush,500)});
+async function flush(){clearTimeout(ts);if(!dirty)return;dirty();dirty=null;const ok=await changed().catch(()=>false);if(ok!==false&&!dirty)try{localStorage.removeItem("kahani.draft")}catch{}if(at.v==="one"){$("#saved").textContent=ok?"Kept in this browser":"Not kept. Save a copy";$("#del").hidden=!has(B.s[key()])}}
 addEventListener("pagehide",flush);document.addEventListener("visibilitychange",()=>{if(document.hidden)flush()});
 /* photos are made smaller here, on the phone */
 async function keepPhoto(f,b){const im=await createImageBitmap(f,{imageOrientation:"from-image"}),r=Math.min(1,1400/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.max(1,Math.round(im.width*r));c.height=Math.max(1,Math.round(im.height*r));c.getContext("2d").drawImage(im,0,0,c.width,c.height);const bl=await new Promise(r=>c.toBlob(r,"image/jpeg",.86)),id="p:"+b.id+":"+Date.now().toString(36);await DB.set(id,bl);return id}
@@ -411,8 +412,11 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-do]"
 $("#ownd").addEventListener("close",async()=>{const t=$("#ownt").value.trim().replace(/\s+/g," ");if($("#ownd").returnValue!=="ok"||!t)return;B.own.push(t);await changed();shelf();nav(`#q-own-${B.own.length}`)});
 
 $("#home").inert=true;
-(async()=>{shelf();const hold=()=>new Promise(y=>navigator.locks.request("phir-kya-hua",{ifAvailable:true},l=>{y(!!l);return l?new Promise(()=>{}):null}).catch(()=>y(true)));let mine=!navigator.locks;for(let i=0;!mine&&i<6;i++){mine=await hold();if(!mine)await wait(300)}if(!mine){document.body.innerHTML='<main style="padding:20vh 8vw"><h1>This is open in another tab</h1><p>Go back to that one, or close it and open this page again. Two at once could lose a story.</p></main>';return}
- const s=await DB.get("state").catch(()=>null);if(s&&s.books){ST=s;B=ST.books[ST.cur]||null;for(const b of Object.values(ST.books))empty(b).catch(()=>{})}const msg=await rescue().catch(()=>{});$("#home").inert=false;syncFront();dF=new Flip($("#demo"),$("#dp"),$("#dn"),$("#do"));const go=()=>{demoFit()};document.fonts.ready.then(go);
+(async()=>{shelf();const hold=()=>new Promise(y=>navigator.locks.request("phir-kya-hua",{ifAvailable:true},l=>{y(!!l);return l?new Promise(()=>{}):null}).catch(()=>y(true)));let mine=!navigator.locks;for(let i=0;!mine&&i<6;i++){mine=await hold();if(!mine)await wait(300)}if(!mine){document.body.innerHTML='<main style="padding:20vh 8vw"><h1>This is open in another tab</h1><p>Go back to that one, or close it and open this page again. Two at once could lose a story.</p><p><button type="button" onclick="location.reload()">Try again here</button> <a href="index.html">All tools</a></p></main>';return}
+ const s=await DB.get("state").catch(()=>null);if(s&&s.books){ST=s;B=ST.books[ST.cur]||null;for(const b of Object.values(ST.books))empty(b).catch(()=>{})}
+ /* words typed just before the page closed */
+ try{const d=JSON.parse(localStorage.getItem("kahani.draft")),b=d&&ST.books[d.b];if(b&&typeof d.v==="string"&&typeof d.k==="string"){(b.s[d.k]||(b.s[d.k]={t:"",a:[],p:""})).t=d.v;if(!has(b.s[d.k]))delete b.s[d.k];b.n++;await DB.set("state",ST)}localStorage.removeItem("kahani.draft")}catch{}
+ const msg=await rescue().catch(()=>{});$("#home").inert=false;syncFront();dF=new Flip($("#demo"),$("#dp"),$("#dn"),$("#do"));const go=()=>{demoFit()};document.fonts.ready.then(go);
  // letters for the book arrive late. Set the pages again once they are here
  Promise.all([document.fonts.load('17px "Tiro Devanagari Hindi"',"कAa"),document.fonts.load('30px "Rozha One"',"कAa")]).then(()=>{dl="";demoFit()}).catch(()=>{});
  if(location.hash.length>1)await route();if(msg)toast(msg)})();

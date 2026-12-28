@@ -15,7 +15,7 @@ const url='file://'+path.resolve(__dirname,'../tools/biodata.html'),shots=proces
  // empty name stops the save
  await p.fill('#f_name','');await p.click('#png');assert.match(await p.locator('#msg').innerText(),/name/);
  // clear needs two presses, then empties the page
- await p.fill('#f_name','X');await p.click('#fresh');assert.equal(await p.inputValue('#f_name'),'X');await p.click('#fresh');assert.equal(await p.inputValue('#f_name'),'');
+ await p.fill('#f_name','X');await p.click('#fresh');assert.equal(await p.inputValue('#f_name'),'X');await p.waitForTimeout(800);await p.click('#fresh');assert.equal(await p.inputValue('#f_name'),'');
  // a bad photo is refused in plain words, a good one is used
  await p.setInputFiles('#photo',{name:'a.jpg',mimeType:'image/jpeg',buffer:Buffer.from('nope')});await p.waitForTimeout(200);assert.match(await p.locator('#msg').innerText(),/did not open/);
  const png=await p.evaluate(()=>{const c=document.createElement('canvas');c.width=600;c.height=800;const x=c.getContext('2d');x.fillStyle='#8ab';x.fillRect(0,0,600,800);x.fillStyle='#a76';x.beginPath();x.arc(300,300,150,0,7);x.fill();return c.toDataURL().split(',')[1]});

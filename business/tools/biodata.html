@@ -66,6 +66,8 @@ main{background:linear-gradient(90deg,var(--deep) 58%,#0000);width:min(60vw,1000
 <main>
   <header class="sec hero"><h1>Your biodata, ready tonight</h1><p>Type, and watch it appear on the card. Leave anything empty and it won't show. Nothing is uploaded.</p><div class="row"><button class="go" id="fresh" type="button">Clear the sample and start mine</button></div><p class="note" id="fake" hidden>This person is made up. Clear the sample and put yourself in.</p></header>
   <form id="form" autocomplete="off">
+    <div class="sec"><label class="check" for="stay"><input id="stay" type="checkbox">Keep this on my phone so I can change it tomorrow</label>
+      <p class="note" id="stayn">Without this, a refresh clears what you typed. Leave it off on a shared phone, because anyone who opens this page here would see it.</p></div>
     <fieldset class="sec" data-part="look"><legend>Pick the card</legend><div id="looks"></div></fieldset>
     <fieldset class="sec" data-part="top"><legend>Language and photo</legend><div class="g"><label for="lang">Language of the headings<select id="lang"><option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option><option value="gu">ગુજરાતી</option></select></label><label for="bless">Line at the top<select id="bless"><option value="">Nothing</option><option>॥ श्री गणेशाय नमः ॥</option><option>॥ ૐ શ્રી ગણેશાય નમઃ ॥</option><option>Bismillah</option><option>Waheguru Ji Ki Kirpa Naal</option><option>With God’s blessings</option><option value="elders">With the blessings of our elders</option><option value="own">Write my own</option></select></label>
         <label for="own" id="ownl" hidden>Your line<input id="own" maxlength="60"></label>
@@ -80,8 +82,6 @@ main{background:linear-gradient(90deg,var(--deep) 58%,#0000);width:min(60vw,1000
       <p class="note">It is printed small at the bottom. If the card gets passed around, you know whose copy it was.</p>
       <div class="row"><button class="go" id="png" type="button">Save picture for WhatsApp</button><button id="pdf" type="button">Save PDF</button><button id="words" type="button">Copy as a WhatsApp message</button></div>
       <p class="note" id="msg" role="status"></p>
-      <label class="check" for="stay" style="margin-top:16px"><input id="stay" type="checkbox">Keep this on my phone so I can change it tomorrow</label>
-      <p class="note" id="stayn">Leave it off on a shared phone. Anyone who opens this page here would see it.</p>
       <details class="priv" id="priv"><summary>What happens to what I type</summary>
   <p>It stays on this phone. The page makes the biodata here, in your browser. It has no server to send your details to, and it is blocked from sending anything out.</p>
   <p>It doesn't keep a copy unless you tick “Keep this on my phone”. Without the tick, close the page and what you typed is gone. With it, your words stay in this browser until you take the tick off or press Clear everything. The photo is never kept, so you add that again.</p>
@@ -201,16 +201,16 @@ async function save(ext){const b=$("png"),d=$("pdf"),m=$("msg");if(S.sample){m.t
   b.disabled=d.disabled=true;m.textContent="Getting it ready.";
   try{await letters().catch(()=>{});draw();const f=ext==="pdf"?await pdf():await blob("image/png"),name="biodata."+ext;
     if(dl)await dl.save({filename:name,data:f});else if(window.claude)throw 0;else{const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4e3)}
-    m.textContent="Done. Look in your downloads.";shower(60)}
+    m.textContent="Done. Look in your downloads.";loose=false;shower(60)}
   catch{document.documentElement.classList.add("flat");m.textContent="It did not save here. You can press and hold the picture, or take a screenshot."}
   b.disabled=d.disabled=false}
 
 function fill(){for(const k of Object.values(SEC).flat())$("f_"+k).value=S.v[k]||"";$("lang").value=S.lang;$("bless").value=S.bless;$("own").value=S.own;$("look_"+S.look).checked=true;$("to").value=S.to;$("first").checked=S.first;$("fresh").textContent=S.sample?"Clear the sample and start mine":"Clear everything";$("fake").hidden=!S.sample}
 let sure=0;
-$("fresh").onclick=()=>{if(!S.sample&&Date.now()-sure>4e3){sure=Date.now();$("fresh").textContent="Press again to clear everything";setTimeout(fill,4e3);return}
+$("fresh").onclick=()=>{if(!S.sample&&Date.now()-sure<700)return;if(!S.sample&&Date.now()-sure>4e3){sure=Date.now();$("fresh").textContent="Press again to clear everything";setTimeout(fill,4e3);return}
   sure=0;S.v={};S.sample=false;S.to="";S.first=false;S.own="";S.bless="elders";if($("stay").checked)stay();img=null;$("photo").value="";$("msg").textContent="";fill();draw();shower(40);$("f_name").focus()};
 $("form").onsubmit=e=>e.preventDefault();
-$("form").oninput=e=>{const i=e.target.id;if(i.startsWith("f_")){const k=i.slice(2),v=e.target.value;if(S.sample){S.v={[k]:v};S.sample=false;fill();$("msg").textContent="You started yours, so the sample details are gone."}else S.v[k]=v;if(k==="name")live?.cover()}else if(e.target.name==="look"){S.look=e.target.value;dress();live?.turn();shower(14)}else if(i==="lang"){S.lang=e.target.value;letters().then(()=>{draw();minis();live?.cover()});live?.turn()}else if(i==="to")S.to=e.target.value;else if(i==="first")S.first=e.target.checked;else if(i==="bless")S.bless=e.target.value;else if(i==="own")S.own=e.target.value;if($("stay").checked)stay();draw();aim(e.target)};
+$("form").oninput=e=>{loose=true;const i=e.target.id;if(i.startsWith("f_")){const k=i.slice(2),v=e.target.value;if(S.sample){S.v={[k]:v};S.sample=false;fill();$("msg").textContent="You started yours, so the sample details are gone."}else S.v[k]=v;if(k==="name")live?.cover()}else if(e.target.name==="look"){S.look=e.target.value;dress();live?.turn();shower(14)}else if(i==="lang"){S.lang=e.target.value;letters().then(()=>{draw();minis();live?.cover()});live?.turn()}else if(i==="to")S.to=e.target.value;else if(i==="first")S.first=e.target.checked;else if(i==="bless")S.bless=e.target.value;else if(i==="own")S.own=e.target.value;if(i!=="stay"&&$("stay").checked)stay();draw();aim(e.target)};
 $("photo").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{img=await createImageBitmap(f);$("msg").textContent=""}catch{img=null;$("msg").textContent="That file did not open as a photo. Try a JPG or PNG."}draw()};
 $("nophoto").onclick=()=>{img=null;$("photo").value="";draw()};
 /* The same details as plain words. Stars make bold on WhatsApp. */
@@ -230,8 +230,9 @@ function wake(){if(calm.matches||live)return;const j=document.createElement("scr
 if(document.readyState==="complete")setTimeout(wake,60);else addEventListener("load",()=>setTimeout(wake,60));
 
 /* Kept only when they ask. The photo is left out, because it is the one thing you don't want found later. */
-const KEY="biodata-v1";function stay(){try{if($("stay").checked&&!S.sample)localStorage.setItem(KEY,JSON.stringify(S));else localStorage.removeItem(KEY)}catch{$("stay").checked=false;$("msg").textContent="This browser is not keeping anything right now. Save the picture instead."}}
-$("stay").onchange=()=>{stay();$("msg").textContent=!$("stay").checked?"Taken off. Nothing is kept now.":S.sample?"It will keep your details once you start typing.":"Kept on this phone."};
+const KEY="biodata-v1";let loose=false;addEventListener("beforeunload",e=>{if(loose&&!S.sample&&!$("stay").checked)e.preventDefault()});
+function stay(){try{if($("stay").checked&&!S.sample)localStorage.setItem(KEY,JSON.stringify(S));else localStorage.removeItem(KEY);return true}catch{$("stay").checked=false;$("msg").textContent="This browser is not keeping anything right now. Save the picture instead.";$("stayn").textContent=$("msg").textContent}}
+$("stay").onchange=()=>{if(!stay())return;$("msg").textContent=!$("stay").checked?"Taken off. Nothing is kept now.":S.sample?"It will keep your details once you start typing.":"Kept on this phone."};
 function start(d){if(d&&d.v)S={...S,...d};else try{const k=JSON.parse(localStorage.getItem(KEY));if(k&&k.v&&typeof k.v==="object"&&!k.sample){const v={};for(const f of Object.values(SEC).flat())if(typeof k.v[f]==="string")v[f]=k.v[f].slice(0,300);S.v=v;S.sample=false;S.first=k.first===true;if(typeof k.to==="string")S.to=k.to.slice(0,40);for(const f of["lang","bless","own","look"])if(typeof k[f]==="string"&&(f==="own"||(f==="look"?$("look_"+k[f]):[...$(f).options].some(o=>o.value===k[f]))))S[f]=k[f].slice(0,60);$("stay").checked=true}}catch{}
   fill();draw();minis();dress();
   letters().then(draw,()=>{})}

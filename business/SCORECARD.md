@@ -17,6 +17,8 @@ These are from our own machine. We could not measure how smooth the 3D runs, bec
 
 He has not marked the new pages. The marks below are for the older versions.
 
+Then two new checkers went through all seven. One read every word, one used every tool like a customer. They found 26 problems in the words and 14 in the tools. The worst ones were bad. Biodata took a birth date from 2015. Pick Up gave 100 out of 100 to five insults. Right Size said "Fits" on a photo with white bars all round. Job Junction showed 7 jobs for Bangalore and 405 for Bengaluru. These are fixed, and `tests/customer.test.js` checks the ones about the tools. They did not give marks out of 10, so there are none here.
+
 ## 28 December 2026, after the pictures were thrown out
 
 Prashant looked at the old pictures and gave them minus 10 out of 10. He was right. They were drawings made of code. Every one has been replaced by a scene modelled and lit in Blender, and every page is now English first, with Hindi behind a switch. He has not marked the new ones yet, so there is no mark for looks here. We won't write one for him.
