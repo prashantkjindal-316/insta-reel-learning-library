@@ -76,6 +76,7 @@ def marigold(par,loc,r,m,R):
                 for sd in(-1,1):x=rr*u;v.append((c*x-q*w*ww*sd*.5,q*x+c*w*ww*sd*.5,zz+h*r))
             f+=[(n0+2*j,n0+2*j+1,n0+2*j+3,n0+2*j+2) for j in range(3)]
     o=mesh('genda',v,f);setmat(o,m);o.parent=par;o.location=loc;o.rotation_euler=(R.uniform(.9,1.9),R.uniform(-.5,.5),R.uniform(-1,1));return o
+from genda import marigold
 def t1():
     g=E0(1.);R=random.Random(3);k=E(par=g,loc=(-.02,.12,.475),rot=(math.radians(80),0,.10));pic('g_card',.64,.914,k,(0,0,.006),(0,0,0),.55,coat=.25,bend=.004);box(.65,.924,.01,mat('back',color=(.32,.02,.05),rough=.6),k,(0,0,-.007),r=.003)
     o1=mat('g1',color=(.85,.24,.012),rough=.75,sss=.15);o2=mat('g2',color=(.90,.45,.015),rough=.75,sss=.15);T=[]
@@ -163,6 +164,6 @@ for part in(('wall','in','thing') if PART=='each' else (PART,)):
             for q in L_:
                 try:q.visible_camera=nm==part
                 except ReferenceError:pass
-    p_=os.path.abspath('g/%d_%s_%s.png'%(I,part,MODE))
+    p_=os.path.abspath(('g2' if os.environ.get('G2') else 'g')+'/%d_%s_%s.png'%(I,part,MODE))
     if PART=='each' and os.path.exists(p_):continue
-    shoot(os.path.abspath('g/%d_%s_%s.png'%(I,part,MODE)));print('lane',I,part,MODE,flush=True)
+    shoot(p_);print('lane',I,part,MODE,flush=True)

@@ -5,7 +5,7 @@
 <title>Marriage biodata maker</title>
 <meta name="claude:search" content="A free marriage biodata maker for Indian families. You fill a short form, add a photo if you like, pick a design and one of four languages, and see the finished page change as you type. Save it as a picture for WhatsApp or as a PDF. Nothing is uploaded. Looks like a bright pink and marigold wedding card. Also known as a shaadi biodata, vivah biodata or marriage resume.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Make a marriage biodata on your phone. English, Hindi, Marathi and Gujarati headings, three designs, a picture for WhatsApp or a PDF. Free, no login, nothing uploaded.">
+<meta name="description" content="Make a marriage biodata on your phone. English, Hindi, Marathi and Gujarati headings, six designs, a picture for WhatsApp or a PDF. Free, no login, nothing uploaded.">
 <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; img-src 'self' file: data: blob:; font-src 'self' file:">
 <style>
 @font-face{font-family:"Mukta";font-weight:400;font-display:swap;src:url(fonts/mukta-devanagari-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+900-977,U+979-97F,U+1CD0-1CF4,U+200C-200D,U+2044,U+20A8,U+20B9,U+25CC,U+A8FB}
@@ -95,11 +95,12 @@ button{font:700 17px/1.1 Mukta,sans-serif;min-height:48px;padding:10px 18px;bord
   <section class="see" aria-label="Your biodata">
     <div class="stage"><div id="tilt"><canvas id="page" width="1240" height="1754" role="img" aria-label="Preview of the biodata"></canvas></div></div>
     <div class="row"><button class="go" id="png" type="button">Save picture for WhatsApp</button><button id="pdf" type="button">Save PDF</button><button id="words" type="button">Copy as a WhatsApp message</button></div>
+    <p class="note" id="fake" hidden>This person is made up. Clear the sample and put yourself in.</p>
     <p class="note" id="msg" role="status"></p>
     <p class="note">Send it only to people you know. Think twice before putting your full address or income on a page that gets forwarded.</p>
   </section>
 </div><div class="in"><details class="priv" id="priv"><summary>What happens to what I type</summary>
-  <p>It stays on this phone. The page makes the biodata here, in your browser. It has no server to send your details to, and it is set to refuse sending them anywhere.</p>
+  <p>It stays on this phone. The page makes the biodata here, in your browser. It has no server to send your details to, and it is blocked from sending anything out.</p>
   <p>It doesn't keep a copy either. Close the page and what you typed is gone. Only the picture or PDF you save stays, in your own downloads.</p>
   <p>Once you send that file to someone, they can forward it. If you type another person's details, ask them first.</p>
   <p>The place that hosts this page may note that a visit happened, like any website does. It never sees your biodata.</p></details></div></main>
@@ -189,7 +190,7 @@ async function save(ext){const b=$("png"),d=$("pdf"),m=$("msg");if(S.sample){m.t
   catch{m.textContent="It did not save here. You can press and hold the picture, or take a screenshot."}
   b.disabled=d.disabled=false}
 
-function fill(){for(const k of Object.values(SEC).flat())$("f_"+k).value=S.v[k]||"";$("lang").value=S.lang;$("bless").value=S.bless;$("own").value=S.own;$("look_"+S.look).checked=true;$("fresh").textContent=S.sample?"Clear the sample and start mine":"Clear everything"}
+function fill(){for(const k of Object.values(SEC).flat())$("f_"+k).value=S.v[k]||"";$("lang").value=S.lang;$("bless").value=S.bless;$("own").value=S.own;$("look_"+S.look).checked=true;$("fresh").textContent=S.sample?"Clear the sample and start mine":"Clear everything";$("fake").hidden=!S.sample}
 let sure=0;
 $("fresh").onclick=()=>{if(!S.sample&&Date.now()-sure>4e3){sure=Date.now();$("fresh").textContent="Press again to clear everything";setTimeout(fill,4e3);return}
   sure=0;S.v={};S.sample=false;img=null;$("photo").value="";$("msg").textContent="";fill();draw();shower(40);$("f_name").focus()};

@@ -14,4 +14,5 @@
 .cover p{font-size:clamp(17.5px,1.5vw,21px)!important;line-height:1.45;max-width:27em!important;color:#fff6e6!important;margin:0 0 22px!important;text-wrap:pretty}
 html[lang=hi] .cover h1{line-height:1.12!important;letter-spacing:0!important}
 @media(max-width:760px){.cover{min-height:min(100svh,var(--mh,176vw))}.cover picture img{object-position:50% 100%}.cover::before{background:linear-gradient(var(--shade) 8%,color-mix(in srgb,var(--shade) 55%,#0000) 34%,#0000 52%,#0000 80%,color-mix(in srgb,var(--shade) 60%,#0000))}.cover h1{font-size:clamp(46px,var(--fs,18.5vw),110px)!important;margin-top:10px!important}.cover .navs{margin-bottom:0}}
+@media(max-height:500px) and (min-aspect-ratio:5/4){.cover{min-height:100svh}.cover h1{font-size:clamp(38px,15.5vh,60px)!important;max-width:min(var(--sw,8.5em),50vw);margin:8px 0 .2em!important}.cover p{font-size:16px!important;max-width:min(24em,50vw)!important;margin:0 0 14px!important;line-height:1.38}.cover .in{padding-bottom:18px!important}.cover h1 span{font-size:19px!important}}
 @media(prefers-reduced-motion:reduce){.cover picture img{animation:none}}

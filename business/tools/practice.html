@@ -108,7 +108,7 @@ button{transition:transform .15s}button:active{transform:scale(.96)}.home{margin
 <link rel="stylesheet" href="cover.css">
 </head>
 <body>
-<header class="cover" data-air="spot" style="--room:#c78208;--shade:#5b3303"><picture aria-hidden="true"><source media="(max-width:760px)" srcset="film/cover/3_tall.webp"><img src="film/cover/3_wide.webp" width="1600" height="900" alt="" fetchpriority="high"></picture><div class="in"><div class="navs"><a class="home" href="index.html">All tools</a></div><h1>Say It First</h1><p>Say it here once before you say it for real. Pick who you will face. An AI plays them, and an AI marks you.</p><div class="tabs" role="group" aria-label="What to practise"><button type="button" id="m_job" aria-pressed="true">Job interview</button><button type="button" id="m_sell" aria-pressed="false">Admission sales call</button></div></div></header>
+<header class="cover" data-air="spot" style="--room:#c78208;--shade:#5b3303"><picture aria-hidden="true"><source media="(max-width:760px)" srcset="film/cover/3_tall.webp"><img src="film/cover/3_wide.webp" width="1600" height="900" alt="" fetchpriority="high"></picture><div class="in"><div class="navs"><a class="home" href="index.html">All tools</a></div><h1>Say It First</h1><p>Say it here once before you say it for real. Pick who you will face. Claude, an AI, plays them and marks you. Your answers go to it through your own Claude account.</p><div class="tabs" role="group" aria-label="What to practise"><button type="button" id="m_job" aria-pressed="true">Job interview</button><button type="button" id="m_sell" aria-pressed="false">Admission sales call</button></div></div></header>
 <section class="band wall pick" aria-label="Who and how"><div class="in">
 <fieldset class="people" id="people" aria-label="Who you will face"></fieldset>
 <div class="opts">
@@ -129,12 +129,12 @@ button{transition:transform .15s}button:active{transform:scale(.96)}.home{margin
       <label for="box" class="note">Your answer, as you would say it out loud</label>
       <textarea id="box" rows="2" maxlength="1500"></textarea>
       <div class="row">
-        <button id="mic" type="button" hidden>Speak</button>
+        <button id="mic" type="button" hidden>Use the mic</button>
         <button id="hint" type="button">I'm stuck</button>
         <button id="stop" type="button" hidden>Stop</button>
         <button id="again" type="button" hidden>Get their reply</button>
         <button id="end" type="button">End and score me</button>
-        <button id="send" type="button" class="go">Say it</button>
+        <button id="send" type="button" class="go">Send</button>
       </div>
     </div>
   </section>
@@ -433,7 +433,7 @@ if(hot?.ready)hot.ready(start);else start(hot?.data??{});
     voice={speak:t=>new Promise(r=>{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t),s=document.querySelector(".who");u.voice=of();u.lang=u.voice.lang;u.rate=.96;u.onstart=()=>{s.classList.remove("talk");void s.offsetWidth;s.style.setProperty("--n",400);s.classList.add("talk")};u.onend=u.onerror=()=>{s.classList.remove("talk");r()};speechSynthesis.speak(u)}),stop:()=>speechSynthesis.cancel()};draw()};pickv();speechSynthesis.addEventListener?.("voiceschanged",pickv)}
   use("dictation")?.then(d=>{mic=d;if(!d)return;$("mic").hidden=false;
     d.onFinal(({text})=>{const b=$("box");b.value=S.draft=(b.value.trim()+" "+text.trim()).trim()});
-    d.onState(({state})=>{listening=state==="listening";$("mic").textContent=listening?"Stop listening":"Speak"})});
+    d.onState(({state})=>{listening=state==="listening";$("mic").textContent=listening?"Stop listening":"Use the mic"})});
   ask=await use("sample");ready=true;
   if(!ask)$("err").textContent=S.sample?noClaude:$("err").textContent||noClaude;
   else if($("err").textContent.startsWith("Still"))$("err").textContent="";

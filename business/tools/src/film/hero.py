@@ -3,6 +3,7 @@
 import sys,os
 K=int(sys.argv[1]);SH=sys.argv[2];SA=sys.argv[3];WD=int(sys.argv[4]);sys.argv=['lane.py',str(K),SA,str(WD),'lit','thing']
 src=open('lane.py').read();exec(compile(src[:src.index('\nmark(wall,mkwall)')],'lane.py','exec'))
+from genda import marigold
 s.render.film_transparent=False;s.render.resolution_y=round(WD*(9/16 if SH=='wide' else 1.72)/2)*2;s.view_settings.exposure=.1
 bg.inputs[1].default_value=.05
 globals()['t%d'%K]();W3=SH=='wide';o=(cx,.1,NZ)

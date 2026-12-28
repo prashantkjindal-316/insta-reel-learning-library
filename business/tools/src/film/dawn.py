@@ -58,7 +58,7 @@ tea=mat('tea',color=(.54,.235,.075),rough=.25,emit=(.5,.2,.05),es=.03);o=loft('t
 # two rusks, a pen, and marigold heads off the gate
 ru=noise_rough(mat('rusk',color=(.52,.27,.09),rough=.9),.8,1.,14,10,.6,bump=.9,bscale=22);rp=E(loc=(1.10,-.42,0) if WI else (-.55,1.28,0),rot=(0,0,.5));box(.42,.17,.07,ru,rp,(0,0,0),r=.03);box(.42,.17,.07,ru,rp,(.05,.03,.07),(.05,.03,.35),r=.03)
 pe=E(loc=(-1.02,-.35,.017) if WI else (.62,-1.12,.017),rot=(math.pi/2,0,.35));L([(0,-.30),(.0025,-.298),(.004,-.285),(.012,-.255),(.0125,.20),(0,.20)],mat('pen',color=(.75,.76,.74),coat=.6,rough=.25),pe,N=6);L([(0,.19),(.016,.19),(.0165,.20),(.0165,.32),(.012,.335),(0,.337)],mat('cap',color=(.01,.05,.42),coat=.8,rough=.2),pe,N=24);box(.007,.004,.12,mat('clip',color=(.01,.05,.42),coat=.8,rough=.2),pe,(0,.020,.20),r=.0015)
-src=open('lane.py').read();a=src.index('def marigold');exec(src[a:src.index('def t1()')])
+from genda import marigold
 R=random.Random(5);mg=[mat('m1',color=(.85,.24,.012),rough=.75,sss=.15),mat('m2',color=(.90,.45,.015),rough=.75,sss=.15)]
 for i,(x,y) in enumerate(((-1.25,.62),(-1.48,.40),(-1.12,.92),(1.75,.75)) if WI else ((-.72,-1.25),(-.55,-1.45),(.1,1.62),(-.72,1.75))):marigold(g,(x,y,.045),.075,mg[i%2],R)
 # the window you can't see: iron bars with one curl, and leaves outside

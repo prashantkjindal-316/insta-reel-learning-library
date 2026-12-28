@@ -20,11 +20,11 @@ Use the branch claude/business-gate-work. Read CLAUDE.md, then business/README.m
 
 ## What is left
 
-Finish the rendered film for the trunk and the phone, and the full size pictures for the front wall. The scripts are in `tools/src/film`. Add the Hindi switch to the other pages. Have fresh eyes check every page again. After that, the next build is a morning letter for one city, like 6AM City.
+The film frames for the phone, the trunk and the First Chai table are being rendered at full size. The ones in `tools/film` now are small trial shots wherever a page still looks soft. The scripts are in `tools/src/film`. After that, try every page on a real cheap Android and a real iPhone, which nobody has done yet. Then the next build comes from `ideas/us-startups.md`. The talks in `talks/README.md` matter more than any of this.
 
 ## What happened
 
-On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already popular, big volume and a simple process carried more than half the weight, because those are what Prashant asked for. Then we built test versions of the top four. After that we took two US startups from the list and built small Indian versions. All six sit on one wall, `tools/index.html`, called The Tool Lane. You walk along an old blue lane at dusk, and a lamp comes on over each tool. Nobody outside has used any of it yet.
+On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already popular, big volume and a simple process carried more than half the weight, because those are what Prashant asked for. Then we built test versions of the top four. After that we took three US startups from the list and built small Indian versions. All seven sit on one wall, `tools/index.html`, called The Tool Lane. You walk along an old blue lane at dusk, and a lamp comes on over each tool. Nobody outside has used any of it yet.
 
 | Rank | Idea | Score | Where it stands |
 |---|---|---|---|
@@ -35,6 +35,7 @@ On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already po
 | 5 | Short videos in Hindi | 76.8 | Three scripts written |
 | 16 | Pick Up, sales practice for small teams, like Hyperbound | 66.2 | Test version works: `tools/phone.html` |
 | US list | And Then What, a parent's stories made into a book, like Storyworth | 64.4 | Test version works: `tools/kahani.html` |
+| US list | First Chai, a one page morning letter for one city, like 6AM City | 67.6 | Test version works: `tools/chai.html` |
 
 ## What is where
 
@@ -81,6 +82,18 @@ node business/tests/phone.test.js
 ```
 
 ```bash
+node business/tests/chai.test.js
+```
+
+```bash
+node business/tests/chai-rules.test.js
+```
+
+```bash
+node business/tests/kahani-send.test.js
+```
+
+```bash
 node business/tests/street.test.js
 ```
 
@@ -110,7 +123,7 @@ node business/jobs/collect.js
 
 ## For Claude
 
-Follow `skills/launch-checklist/SKILL.md`. Gate 1 and Gate 2 are open on all six products. Only real people can close them, so never tick them from a guess. The rule is no new features before five people have used what is here. Prashant set it aside on 27 December, when he asked for more tools and better design. It comes back the day he says stop building. This repo is public, so keep out private details, career facts and customer names. When Prashant comes back with notes from people, write what they said into the launch record without names, then fix the thing most of them got stuck on.
+Follow `skills/launch-checklist/SKILL.md`. Gate 1 and Gate 2 are open on all seven products. Only real people can close them, so never tick them from a guess. The rule is no new features before five people have used what is here. Prashant set it aside on 27 December, when he asked for more tools and better design. It comes back the day he says stop building. This repo is public, so keep out private details, career facts and customer names. When Prashant comes back with notes from people, write what they said into the launch record without names, then fix the thing most of them got stuck on.
 
 ## Putting it online for free
 

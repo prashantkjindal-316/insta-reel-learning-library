@@ -26,6 +26,7 @@ One free site for young Indians filling forms, looking for work and getting marr
 | Jobs from company sites | Read company job pages each morning, drop repeats, send matches | Job seekers, for early alerts | Not worked out. The board itself is built: `tools/jobs.html` |
 | Hindi videos | One script, one take, one link | Nobody, it brings people | Your time |
 | Sales practice for teams | Meet the owner, one week of practice, show marks before and after | The owner of the institute or firm | Same AI cost, plus your hours |
+| City morning letter | Collect six small things, name who told you, send one page | A local shop, for the line at the bottom | Nothing in money, about an hour every morning. That hour is a guess |
 
 ## The money, honestly
 

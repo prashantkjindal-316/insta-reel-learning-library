@@ -21,13 +21,13 @@ let af=0;const tick=n=>{requestAnimationFrame(tick);if(!seen||document.hidden||S
 const goTo=i=>scrollTo({top:stop(i),behavior:"smooth"});
 addEventListener("scroll",aim,{passive:true});new ResizeObserver(size).observe(eye);eye.addEventListener("pointermove",e=>{if(e.pointerType!=="touch")mx=(.5-e.clientX/W)*2});new IntersectionObserver(e=>seen=e[0].isIntersecting).observe(eye);
 document.addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;const h=a.getAttribute("href");if(h&&h.startsWith("#s-")){e.preventDefault();goTo(segs.findIndex(s=>"#"+s.id===h));return}
- if(!a.classList.contains("go")||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();S.in=true;const c=S.x+shift(S.x),i=segs.indexOf(a.closest(".seg")),X=W/2+(i-c)*sw,Y=H*.47;eye.style.transformOrigin=`${X}px ${Y}px`;eye.animate([{transform:"none"},{transform:"scale(2.6)"}],{duration:620,easing:"cubic-bezier(.6,0,.2,1)",fill:"forwards"});$("#dark").animate([{opacity:0},{opacity:0,offset:.35},{opacity:1}],{duration:600,fill:"forwards"});setTimeout(()=>location.href=a.href,560)});
+ if(!a.classList.contains("go")||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();S.in=true;const c=S.x+shift(S.x),i=segs.indexOf(a.closest(".seg")),X=W/2+(i-c)*sw,Y=H*.47;eye.style.transformOrigin=`${X}px ${Y}px`;eye.animate([{transform:"none"},{transform:"scale(2.6)"}],{duration:620,easing:"cubic-bezier(.6,0,.2,1)",fill:"forwards"});$("#dark").animate([{opacity:0},{opacity:0,offset:.35},{opacity:1}],{duration:600,fill:"forwards"});setTimeout(()=>{location.href=a.href;setTimeout(lift,3500)},560)});
 /* keys. Tab to a tool and the wall comes to you */
 strip.addEventListener("focusin",e=>{if(!e.target.matches(":focus-visible"))return;const i=segs.indexOf(e.target.closest(".seg"));if(i>=0&&Math.abs(S.to-i)>.3)scrollTo({top:stop(i),behavior:"instant"})});
 addEventListener("keydown",e=>{if(e.altKey||e.ctrlKey||e.metaKey||!seen)return;const d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(d){e.preventDefault();goTo(Math.min(N-1,Math.max(0,Math.round(S.to)+d)))}});
 /* swipe sideways on a phone also walks */
 let sx=0,sy=0;eye.addEventListener("touchstart",e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});eye.addEventListener("touchend",e=>{const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>46&&Math.abs(dx)>Math.abs(dy)*1.6)goTo(Math.min(N-1,Math.max(0,Math.round(S.to)+(dx<0?1:-1))))},{passive:true});
-addEventListener("pageshow",e=>{if(e.persisted){S.in=false;for(const x of[eye,$("#dark")])for(const a of x.getAnimations())a.cancel()}});
+const lift=()=>{S.in=false;for(const x of[eye,$("#dark")])for(const a of x.getAnimations())a.cancel()};addEventListener("pageshow",e=>{if(e.persisted)lift()});
 size();const h=segs.findIndex(s=>"#"+s.id===location.hash);if(h>0)scrollTo(0,stop(h));requestAnimationFrame(tick);
 }
 window.Lane=S;

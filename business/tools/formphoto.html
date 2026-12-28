@@ -94,7 +94,7 @@ button{transition:transform .15s}button:active{transform:scale(.97)}
     </div>
   </div>
   <details class="priv" id="priv"><summary>What happens to my photo</summary>
-  <p>It stays on this phone. The resizing happens here, in your browser. The page has no server to send your photo to, and it is set to refuse sending it anywhere.</p>
+  <p>It stays on this phone. The resizing happens here, in your browser. The page has no server to send your photo to, and it is blocked from sending anything out.</p>
   <p>It doesn't keep a copy either. Close the page and the photo, signature and name are gone. Only the JPG you save stays, in your own downloads.</p>
   <p>The place that hosts this page may note that a visit happened, like any website does. It never sees your photo.</p></details>
 </div></main>
@@ -135,7 +135,7 @@ async function make(){const me=++run,o=$("out"),r=R();made=null;$("save").disabl
   if(e){o.dataset.ok=0;o.textContent=e;return}paint();if(!pic[S.kind]){delete o.dataset.ok;o.textContent="Pick a picture to begin.";return}
   const top=r.max*1000-200,low=r.min?r.min*1024+100:0;let best=null,lo=.05,hi=.95;const first=await jpg(.95);if(me!==run)return;scale(first.size/1024);
   if(first.size<=top)best=first;else for(let i=0;i<7;i++){const q=(lo+hi)/2,b=await jpg(q);if(me!==run)return;scale(b.size/1024);if(b.size<=top){best=b;lo=q}else hi=q}
-  if(!best){scale(r.max*1.6,false);o.dataset.ok=0;o.textContent=`This size can't go under ${r.max} KB. Check the width and height again.`;return}
+  if(!best){scale(r.max*1.6,false);o.dataset.ok=0;o.textContent=`At this width and height, the picture can't go under ${r.max} KB. Check both against your notice.`;return}
   const goal=Math.min(low,top);const f=await finish(best,r.unit==="cm"?r.dpi:200,goal);if(me!==run)return;made=f;$("save").disabled=false;scale(f.size/1024,true);
   o.dataset.ok=1;o.textContent=`Fits. ${c.width} by ${c.height} pixels, ${(f.size/1024).toFixed(1)} KB, JPG.`}
 let t;const soon=()=>{clearTimeout(t);if(!wrong())paint();$("save").disabled=true;t=setTimeout(make,160)};

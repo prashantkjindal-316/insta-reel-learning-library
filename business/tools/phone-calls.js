@@ -6,7 +6,7 @@ window.CALLS=[
 {id:"imran",name:"Imran",tag:"Too busy to talk",about:"Runs a grocery shop. You are calling him cold.",dir:"You are calling him",colour:"#1f8a70",
  sell:"A billing app for small shops",
  facts:["₹299 a month, the first month is free","He can take out all his data as an Excel file whenever he likes","It works on his own phone","You can't promise that data will never be lost"],
- secret:"He tried an app two years ago. He changed his phone and lost every udhaar entry, ₹24,000 in all. He will say it only if you ask what he has tried before.",
+ secret:"He tried an app two years ago. He changed his phone and lost every credit entry, ₹24,000 in all. He will say it only if you ask what he has tried before.",
  steps:[
  {k:"listen",say:{h:"Haan, boliye. Jaldi boliye, dukaan pe bheed hai.",e:"Yes, tell me. Be quick, the shop is full."},o:[
   [10,2,{h:"Bheed hai toh baad mein call kar lein? Bas ek sawaal, udhaar ka hisaab abhi kahan likhte hain?",e:"Should we call later, if it is busy? Just one question. Where do you write down who owes you money?"},{h:"Nahi, abhi bolo. Udhaar? Copy mein. Poora mohalla udhaar pe hi chalta hai.",e:"No, say it now. Who owes me? In a notebook. The whole area runs on credit."},"You gave him a way out and asked about his day, not your app. That is why he stayed on the line."],
