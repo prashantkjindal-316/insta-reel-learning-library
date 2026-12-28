@@ -3,11 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>Form signature and photo</title>
-<meta name="claude:search" content="A free tool that gets a photo or a signature ready for exam and job forms in India. You pick the picture, type the size and KB limits from your notice, move it inside the box, and save a JPG that fits. It can clean a signature shot on paper and print a name and date under a photo. Nothing is uploaded. Looks like a blue and white exam hall form. Also known as a photo resizer, signature resizer or compress to 20 KB.">
+<meta name="claude:search" content="A free tool that gets a photo or a signature ready for exam and job forms in India. You pick the picture, type the size and KB limits from your notice, move it inside the box, and save a JPG that fits. It can clean a signature shot on paper and print a name and date under a photo. Nothing is uploaded. It has ready sizes for IBPS, UPSC, SSC and railway forms, a thumb print and declaration maker, a photo and signature joiner, and a check list. A 3D wooden stamp falls on the form when the file fits. Looks like an old office desk with a buff file. Also known as a photo resizer, signature resizer or compress to 20 KB.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Get your signature and photo to the exact size and KB your exam or job form asks for. Free, no login, nothing uploaded.">
 <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; img-src 'self' file: data: blob:; font-src 'self' file:">
 <style>
+@font-face{font-family:"Rozha One";font-weight:400;font-display:swap;src:url(fonts/rozha-one-devanagari-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+901-903,U+905-939,U+93C-94D,U+950-954,U+958-961,U+964-970,U+972,U+97D,U+200B-200D,U+2044,U+20B9,U+25CC}
+@font-face{font-family:"Rozha One";font-weight:400;font-display:swap;src:url(fonts/rozha-one-latin-ext-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+100-107,U+10A-123,U+125-130,U+132-137,U+139-148,U+14A-151,U+154-17E,U+192,U+1FC-1FF,U+218-219,U+2C7,U+2DD,U+1E80-1E85,U+1EF2-1EF3,U+2020,U+20B9,U+2113}
+@font-face{font-family:"Rozha One";font-weight:400;font-display:swap;src:url(fonts/rozha-one-latin-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-A9,U+AB-AC,U+AE-B9,U+BB-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+200B,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212}
 @font-face{font-family:"Mukta";font-weight:400;font-display:swap;src:url(fonts/mukta-devanagari-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+900-977,U+979-97F,U+1CD0-1CF4,U+200C-200D,U+2044,U+20A8,U+20B9,U+25CC,U+A8FB}
 @font-face{font-family:"Mukta";font-weight:600;font-display:swap;src:url(fonts/mukta-devanagari-600.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+900-977,U+979-97F,U+1CD0-1CF4,U+200C-200D,U+2044,U+20A8,U+20B9,U+25CC,U+A8FB}
 @font-face{font-family:"Mukta";font-weight:700;font-display:swap;src:url(fonts/mukta-devanagari-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+900-977,U+979-97F,U+1CD0-1CF4,U+200C-200D,U+2044,U+20A8,U+20B9,U+25CC,U+A8FB}
@@ -17,60 +20,62 @@
 @font-face{font-family:"Mukta";font-weight:400;font-display:swap;src:url(fonts/mukta-latin-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}
 @font-face{font-family:"Mukta";font-weight:600;font-display:swap;src:url(fonts/mukta-latin-600.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}
 @font-face{font-family:"Mukta";font-weight:700;font-display:swap;src:url(fonts/mukta-latin-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}
-#hi.home{margin-right:8px;cursor:pointer;border:0;font:inherit;font-weight:600}html[lang=hi] h1{margin-top:.22em}
-</style>
-<style>
-:root{color-scheme:light dark;--wall:light-dark(#1546a0,#0b2556);--bg:light-dark(#f4f8ff,#0a1220);--card:light-dark(#fff,#142038);--ink:light-dark(#0c1b38,#e7eefc);--mute:light-dark(#4d5d7c,#a7b6d3);--line:light-dark(#b9c9e6,#34476d);--hot:light-dark(#1546a0,#8db6ff);--onhot:light-dark(#fff,#0a1220);--good:light-dark(#0d6b3c,#7fdcaa);--bad:light-dark(#a51d1d,#ffaaa0)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Mukta,system-ui,sans-serif;overflow-x:clip}
-h1,h2{line-height:1.12;margin:0;font-weight:700}h1{font-size:clamp(31px,5.6vw,46px)}h2{font-size:23px;margin-bottom:10px}p{margin:0}
-.wall{background:var(--wall);color:#fff;padding:clamp(18px,3vw,32px) max(5vw,16px)}.in{max-width:1080px;margin:auto}.wall p{max-width:58ch;margin-top:4px;font-size:18px}
-main{padding:26px max(5vw,16px) 50px}
-.two{display:grid;gap:26px;grid-template-columns:minmax(0,1fr)}@media(min-width:860px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
-.box{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:18px;margin-bottom:18px}
-.g{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
-label{display:grid;gap:3px;font-weight:600;font-size:15px}
-input,select{font:400 16px/1.4 Mukta,sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:9px;padding:9px 11px;min-height:46px;width:100%}
-input[type=range]{padding:0;accent-color:var(--hot)}
-button{font:700 17px/1.1 Mukta,sans-serif;min-height:48px;padding:10px 18px;border-radius:9px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-button:disabled{opacity:.5;cursor:default}.go{background:var(--hot);color:var(--onhot);border-color:var(--hot);width:100%}
-.tabs{display:flex;gap:8px;margin-bottom:18px}.tabs button{flex:1}.tabs [aria-pressed=true]{background:var(--hot);color:var(--onhot);border-color:var(--hot)}
-:is(button,input,select,canvas):focus-visible{outline:3px solid light-dark(#e08a00,#ffc65c);outline-offset:2px}
-.check{display:flex;gap:10px;align-items:center;min-height:44px}.check input{width:22px;min-height:22px;flex:none}
-.stage{display:grid;place-items:center;background:light-dark(#dfe8f7,#0c1629);border-radius:9px;padding:16px;min-height:260px}
-canvas{max-width:100%;max-height:360px;background:#fff;touch-action:none;cursor:grab;box-shadow:0 2px 14px #0003}
-.note{font-size:14.5px;color:var(--mute);margin-top:8px}.note:empty{display:none}
-#out{font-weight:700;margin:12px 0}#out[data-ok="1"]{color:var(--good)}#out[data-ok="0"]{color:var(--bad)}
-.priv{border-top:1.5px solid var(--line);margin-top:30px;padding-top:6px}.priv summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline}.priv summary:focus-visible{outline:3px solid currentColor;outline-offset:2px}.priv p{max-width:68ch;margin-bottom:10px}
+@font-face{font-family:"Mukta Vaani";font-weight:400;font-display:swap;src:url(fonts/mukta-vaani-gujarati-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+964-965,U+A81-A83,U+A85-A8D,U+A8F-A91,U+A93-AA8,U+AAA-AB0,U+AB2-AB3,U+AB5-AB9,U+ABC-AC5,U+AC7-AC9,U+ACB-ACD,U+AD0,U+AE0-AE3,U+AE6-AF1,U+AF9,U+200C-200D,U+20B9,U+25CC}
+@font-face{font-family:"Mukta Vaani";font-weight:600;font-display:swap;src:url(fonts/mukta-vaani-gujarati-600.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+964-965,U+A81-A83,U+A85-A8D,U+A8F-A91,U+A93-AA8,U+AAA-AB0,U+AB2-AB3,U+AB5-AB9,U+ABC-AC5,U+AC7-AC9,U+ACB-ACD,U+AD0,U+AE0-AE3,U+AE6-AF1,U+AF9,U+200C-200D,U+20B9,U+25CC}
+@font-face{font-family:"Mukta Vaani";font-weight:700;font-display:swap;src:url(fonts/mukta-vaani-gujarati-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+964-965,U+A81-A83,U+A85-A8D,U+A8F-A91,U+A93-AA8,U+AAA-AB0,U+AB2-AB3,U+AB5-AB9,U+ABC-AC5,U+AC7-AC9,U+ACB-ACD,U+AD0,U+AE0-AE3,U+AE6-AF1,U+AF9,U+200C-200D,U+20B9,U+25CC}
+:root{color-scheme:light;--room:#6b3d20;--deep:#e2c08a;--ink:#26160a;--mute:#573d20;--gold:#a51712;--line:#26160a70;--good:#0b5a30;--bad:#94100c}
+*{box-sizing:border-box;min-width:0}html{background:var(--deep);scroll-padding:calc(46svh + 50px) 0 90px}
+body{margin:0;color:var(--ink);font:17px/1.5 Mukta,"Mukta Vaani",system-ui,sans-serif;overflow-x:clip;background:var(--deep);transition:background-color .9s}
+h1,h2,legend{font-family:"Rozha One",Mukta,"Mukta Vaani",serif;font-weight:400;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,5.4vw,84px);letter-spacing:-.012em}h2,legend{font-size:clamp(32px,3vw,44px)}p{margin:0}
+.stage{position:sticky;top:0;height:46svh;z-index:3;box-shadow:0 10px 30px #0006;overflow:hidden;background:radial-gradient(circle at 50% 40%,var(--room),var(--deep) 95%);transition:background-color .9s}
+#desk3d{position:absolute;inset:0;width:100%;height:100%;display:none;touch-action:pan-y;cursor:grab}#desk3d.hold{cursor:grabbing}.live #desk3d{display:block;animation:up .8s both}@keyframes up{from{opacity:0}}
+nav{position:absolute;z-index:5;top:max(12px,env(safe-area-inset-top));left:max(5vw,16px);display:flex;gap:6px}
+.home{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;color:var(--ink);font:600 16px/1.1 Mukta,sans-serif;text-decoration:none;background:#0000;border:0;cursor:pointer}.home:hover{text-decoration:underline;text-underline-offset:5px}
+main{position:relative;z-index:2;padding:30px max(5vw,16px) 120px;background:var(--deep);transition:background-color .9s}
+.sec{margin:0 0 64px}.hero p{font-size:19px;max-width:40ch;margin-top:16px;color:var(--mute)}
+fieldset{border:0;padding:0}legend{padding:0;margin-bottom:18px;float:left;width:100%}legend+*{clear:both}.lead{color:var(--mute);margin:-8px 0 18px;max-width:46ch}
+.g{display:grid;gap:18px 22px;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}
+label{display:grid;gap:2px;font-weight:600;font-size:15px;color:var(--mute);align-content:end}
+input,select{font:400 19px/1.3 Mukta,"Mukta Vaani",sans-serif;color:var(--ink);background:#fff8;border:0;border-bottom:2px solid var(--line);border-radius:6px 6px 0 0;padding:9px 10px;min-height:48px;width:100%;transition:border-color .2s,background-color .2s}
+select option{color:#222;background:#fff}input:focus,select:focus{outline:0;border-color:var(--gold);background:#fffd;box-shadow:0 2px 0 var(--gold)}
+button{font:700 17px/1.1 Mukta,sans-serif;min-height:52px;padding:12px 22px;border-radius:999px;border:2px solid #26160a;background:#0000;color:var(--ink);cursor:pointer;transition:transform .16s,background-color .2s}button:hover{background:#26160a18}button:active{transform:scale(.96)}
+.go{background:var(--gold);color:#fff;border-color:var(--gold)}.go:hover{background:#7d0f0b}
+:is(button,a,summary,.check input):focus-visible{outline:3px solid #0d3f8f;outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;align-items:center}.note{font-size:15px;color:var(--mute);margin-top:12px;max-width:54ch}.note:empty{display:none}#msg{font-size:18px;font-weight:600;min-height:28px}
+::file-selector-button{font:700 15px/1 Mukta,sans-serif;background:var(--gold);color:#fff;border:0;border-radius:99px;padding:10px 14px;margin-right:11px;cursor:pointer}input[type=file]{padding:6px;font-size:15px}
+.check{display:flex;align-items:center;gap:12px;min-height:44px;font-size:17px;color:var(--ink);cursor:pointer}.check input{width:24px;height:24px;min-height:0;flex:none;margin:0;accent-color:var(--gold)}
+#peek{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:9;background:var(--gold);color:#fff;border-color:var(--gold);box-shadow:0 8px 24px #0008;transition:transform .3s}#peek.off{transform:translateY(100px);visibility:hidden}
+.priv{border-top:1px solid var(--line);margin-top:40px}.priv summary{cursor:pointer;min-height:52px;display:flex;align-items:center;font-weight:600;text-decoration:underline;text-underline-offset:4px}.priv p{max-width:62ch;margin-bottom:12px;color:var(--mute)}
+[hidden]{display:none!important}html[lang=hi] :is(h1,h2,legend){line-height:1.22}
+@media(min-width:900px){html{scroll-padding:30vh 0}.stage{position:fixed;inset:0;height:100svh;z-index:1;box-shadow:none}nav{left:calc(max(5vw,40px) - 14px)}
+main{width:45vw;padding:0 44px 0 max(5vw,40px);box-shadow:14px 0 50px #1a0a0299;pointer-events:none}main>*{pointer-events:none}main :is(input,select,button,label,summary,p,a){pointer-events:auto}
+.sec{margin:0;padding:15svh 0 0;min-height:74svh}.hero{min-height:100svh;padding:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}#send{min-height:100svh}.hero button{width:auto}main{max-width:none}.priv{padding-bottom:60px}}
 @view-transition{navigation:auto}@keyframes vopen{from{clip-path:circle(0 at 50% 60%)}to{clip-path:circle(140% at 50% 60%)}}::view-transition-new(root){animation:vopen .75s cubic-bezier(.6,0,.2,1)}::view-transition-old(root){animation:none}
-.home{display:inline-flex;align-items:center;min-height:44px;padding:9px 15px;border-radius:10px;background:#16130d;color:#fff;font-weight:600;text-decoration:none;position:relative;z-index:3}.home:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.wall{position:relative;overflow:hidden;background:repeating-linear-gradient(90deg,#ffffff0d 0 2px,transparent 2px 74px),repeating-linear-gradient(#ffffff0d 0 2px,transparent 2px 74px),var(--wall)}.wall .in{position:relative;z-index:1}
-.wall h1{margin-top:16px;line-height:.95}.wall h1 b{display:block;font-size:clamp(64px,13vw,142px);line-height:.92;letter-spacing:-.035em;color:#ffe04a;text-shadow:0 .04em 0 #0a2a66,0 .08em 0 #0a2a66}.wall h1 span{font-size:clamp(22px,3.4vw,34px)}
-.dori{position:absolute;right:-10px;top:0;width:min(56vw,620px);z-index:0}.pr{animation:sway 3.4s ease-in-out infinite alternate}@keyframes sway{from{transform:rotate(-5deg)}to{transform:rotate(6deg)}}
-.box{border-width:0;border-radius:18px;box-shadow:0 1px 0 var(--line),0 14px 34px -22px #0b2556}.stage{position:relative;overflow:hidden;background:repeating-conic-gradient(light-dark(#dfe8f7,#0c1629) 0 25%,light-dark(#eef3fc,#111d35) 0 50%) 0 0/26px 26px}
-#scan{position:absolute;left:0;right:0;top:0;height:46%;opacity:0;background:linear-gradient(transparent,#27d8ff88 96%,#fff);pointer-events:none}#scan.on{animation:scan 1.15s ease-in-out 2 alternate}@keyframes scan{0%{opacity:1;transform:translateY(-100%)}100%{opacity:1;transform:translateY(218%)}}
-#ok{position:absolute;right:14px;bottom:12px;font:700 25px/1 Mukta;color:#0d6b3c;background:#fffffff2;border:4px solid;border-radius:8px;padding:9px 12px 6px;transform:rotate(-9deg) scale(0);opacity:0}#ok.on{opacity:1;transform:rotate(-9deg);animation:land .42s cubic-bezier(.3,1.5,.5,1)}@keyframes land{from{transform:rotate(16deg) scale(2.8);opacity:0}}
-#dial{display:block;width:min(100%,330px);margin:14px auto 0;aspect-ratio:320/214}#dial .tr,#dial .zn{fill:none;stroke-width:24}#dial .tr{stroke:light-dark(#dbe4f4,#2a3a5c)}#dial .zn{stroke:light-dark(#17a05a,#4fd08c)}#needle{transform-origin:160px 160px;transform:rotate(-90deg);transition:transform .55s cubic-bezier(.2,1.7,.4,1);fill:light-dark(#c4231c,#ff8d7e)}.hub{fill:var(--ink)}#dial text{font:700 17px Mukta;fill:var(--ink)}#kb{font-size:31px!important;paint-order:stroke;stroke:var(--card);stroke-width:7px}
-.flash::after{content:"";position:fixed;inset:0;background:#fff;pointer-events:none;animation:fl .7s both;z-index:30}@keyframes fl{0%{opacity:.95}100%{opacity:0;visibility:hidden}}
-button{transition:transform .15s}button:active{transform:scale(.97)}
-::file-selector-button{font:700 15px/1 Mukta,sans-serif;background:var(--hot);color:var(--onhot);border:0;border-radius:7px;padding:9px 13px;margin-right:11px;cursor:pointer}input[type=file]{padding:5px}
-@media(max-width:700px){.dori{width:320px;right:-150px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}@view-transition{navigation:none}}
-[hidden]{display:none!important}
-#hi.home{margin-right:8px;cursor:pointer;border:0;font:inherit;font-weight:600}html[lang=hi] h1{margin-top:.22em}
+
+html{scroll-padding:calc(38svh + 40px) 0 90px}@media(max-width:899px){.home{color:#fff;text-shadow:0 1px 5px #000}}.stage{height:38svh}.tabs{display:flex;flex-wrap:wrap;gap:6px 22px;margin-bottom:6px}.tabs button{border:0;border-radius:0;padding:6px 0;min-height:46px;font:400 25px/1 "Rozha One",Mukta,serif;background:linear-gradient(var(--gold),var(--gold)) 0 92%/0 3px no-repeat;transition:background-size .35s;color:var(--mute)}.tabs [aria-pressed=true]{background-size:100% 3px;color:var(--ink)}.tabs button:hover{color:var(--ink)}
+.crop{position:relative;display:grid;place-items:center;overflow:hidden;background:#26160a;border-radius:6px;padding:18px;min-height:200px}#c{max-width:100%;max-height:340px;background:#fff;touch-action:none;cursor:grab;box-shadow:0 6px 24px #000a}#c:focus-visible{outline:3px solid #fff;outline-offset:3px}
+input[type=range]{padding:0;accent-color:var(--gold);background:none;border:0}#ok{display:none}#out{font-weight:700;font-size:19px;margin:16px 0 0}#out[data-ok="1"]{color:var(--good)}#out[data-ok="0"]{color:var(--bad)}
+#checks{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:2px}#checks li{display:flex;gap:10px;min-height:34px;align-items:center}#checks svg{width:24px;height:24px;flex:none;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke:var(--mute)}#checks .y svg{stroke:var(--good)}#checks .n{color:var(--bad);font-weight:600}#checks .n svg{stroke:var(--bad)}#checks .y path{stroke-dasharray:30;animation:tick .4s both}@keyframes tick{from{stroke-dashoffset:30}}
+#src a{color:inherit;text-underline-offset:3px}button:disabled{opacity:.45;cursor:default}dialog{border:0;border-radius:10px;padding:22px;width:min(640px,94vw);background:var(--deep);color:var(--ink)}dialog::backdrop{background:#1a0a02b3}#pad{display:block;width:100%;aspect-ratio:7/3;background:#fffdf6;border-radius:6px;touch-action:none;cursor:crosshair;box-shadow:inset 0 0 0 2px var(--line)}.sec{margin-bottom:44px}
+@media(min-width:900px){.stage{height:100svh}html{scroll-padding:40px 0 60px}.sec{min-height:0;padding:9svh 0 0;margin:0}.hero{min-height:58svh;padding-top:70px}#three{padding-bottom:9svh}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-<link rel="stylesheet" href="cover.css">
 </head>
 <body>
-<header class="cover" data-air="dust" style="--room:#1d4a9c;--shade:#0b2a66"><picture aria-hidden="true"><source media="(max-width:760px)" srcset="film/cover/2_tall.webp"><img src="film/cover/2_wide.webp" width="1600" height="900" alt="" fetchpriority="high"></picture><div class="in"><div class="navs"><a class="home" href="index.html">All tools</a></div><h1>Right Size <span>signature and photo for forms</span></h1><p>Get your signature and photo to the exact size your form asks for. Nothing is uploaded, it all happens on this phone.</p></div></header>
-<main><div class="in">
-  <div class="tabs" role="group" aria-label="What you are preparing"><button type="button" id="k_sign" aria-pressed="true">Signature</button><button type="button" id="k_photo" aria-pressed="false">Photo</button></div>
-  <div class="two">
-    <div>
-      <div class="box"><h2>1. Pick the picture</h2><label for="file"><span id="flabel">Your photo</span><input id="file" type="file" accept="image/*"></label><p class="note" id="tip"></p></div>
-      <div class="box"><h2>2. Copy the rule from your notice</h2>
-        <div class="g">
+<div class="stage" id="stage"><canvas id="desk3d" aria-hidden="true"></canvas></div>
+<nav><a class="home" href="index.html">All tools</a></nav>
+<main>
+<header class="sec hero"><h1>Right Size</h1><p>Your photo, signature, thumb print or declaration, at the exact size the form asks for. The stamp only falls when it fits. Nothing is uploaded.</p></header>
+<section class="sec" id="one"><h2>What do you need?</h2>
+<div class="tabs" role="group" aria-label="What you are preparing" style="margin-top:14px"><button type="button" id="k_sign" aria-pressed="true">Signature</button><button type="button" id="k_photo" aria-pressed="false">Photo</button><button type="button" id="k_thumb" aria-pressed="false">Thumb print</button><button type="button" id="k_decl" aria-pressed="false">Declaration</button><button type="button" id="k_both" aria-pressed="false">Photo and signature in one</button></div>
+<div class="g" style="margin-top:16px"><label for="file" id="filel"><span id="flabel">Your photo</span><input id="file" type="file" accept="image/*"></label></div>
+<div class="row" id="drawrow" style="margin-top:14px"><button type="button" id="draw">Sign on the screen instead</button></div>
+<p class="note" id="tip"></p></section>
+<section class="sec" id="two"><h2>Which form is it for?</h2>
+<div class="g" style="margin:16px 0 12px"><label for="exam">Form<select id="exam"></select></label></div><p class="note" id="src" style="margin:0 0 18px"></p>
+<div class="g">
           <label for="w">Width<input id="w" type="number" inputmode="decimal" min="0.5" max="3000" step="any"></label>
           <label for="h">Height<input id="h" type="number" inputmode="decimal" min="0.5" max="3000" step="any"></label>
           <label for="unit">Measured in<select id="unit"><option value="px">Pixels</option><option value="cm">Centimetres</option></select></label>
@@ -78,36 +83,35 @@ button{transition:transform .15s}button:active{transform:scale(.97)}
           <label for="min">Smallest KB<input id="min" type="number" inputmode="numeric" min="0" max="5000"></label>
           <label for="max">Largest KB<input id="max" type="number" inputmode="numeric" min="3" max="5000"></label>
         </div>
-        <p class="note">The numbers here are only a starting point. Every exam has its own, and they change. Read your notice and type what it says.</p>
-      </div>
-    </div>
-    <div class="box"><h2>3. Set it and save</h2>
-      <div class="stage"><canvas id="c" width="350" height="150" tabindex="0" role="img" aria-label="Your picture inside the box. Drag it, or use the arrow keys."></canvas><i id="scan" aria-hidden="true"></i><i id="ok" aria-hidden="true">JUST RIGHT</i></div>
-      <svg id="dial" viewBox="0 0 320 214" aria-hidden="true"><path d="M50 160a110 110 0 0 1 220 0" class="tr"/><path id="zone" class="zn"/><g id="ticks"></g><g id="needle"><path d="M155 160 160 66l5 94z"/></g><circle cx="160" cy="160" r="13" class="hub"/><text id="kb" x="160" y="208" text-anchor="middle"></text></svg>
-      <label for="zoom" style="margin-top:12px">Closer or further<input id="zoom" type="range" min="0.3" max="4" step="0.01" value="1"></label>
-      <label class="check" id="cropl" for="crop" hidden><input id="crop" type="checkbox">Find my signature and cut to it</label>
-      <label class="check" id="cleanl" for="clean" hidden><input id="clean" type="checkbox">Make the paper white and the ink dark</label>
-      <label class="check" id="stampl" for="stamp"><input id="stamp" type="checkbox">Print my name and photo date at the bottom</label>
-      <div class="g" id="stampf" hidden><label for="nm">Name<input id="nm" maxlength="40"></label><label for="dt">Photo date<input id="dt" type="date"></label></div>
-      <p id="out" role="status">Pick a picture to begin.</p>
-      <button class="go" id="save" type="button" disabled>Save the JPG</button>
-      <p class="note" id="msg" role="status"></p>
-    </div>
-  </div>
-  <details class="priv" id="priv"><summary>What happens to my photo</summary>
+<p class="note">Rules change every year. Read your own notice once and fix any number that is different.</p></section>
+<section class="sec" id="three"><h2>Set it and save</h2>
+<div class="crop" style="margin-top:16px"><canvas id="c" width="350" height="150" tabindex="0" role="img" aria-label="Your picture inside the box. Drag it, or use the arrow keys."></canvas><i id="ok" aria-hidden="true"></i></div>
+<label for="zoom" style="margin-top:14px">Closer or further<input id="zoom" type="range" min="0.3" max="4" step="0.01" value="1"></label>
+<label class="check" id="cropl" for="crop" hidden><input id="crop" type="checkbox"><span id="cropt">Find my signature and cut to it</span></label>
+<label class="check" id="cleanl" for="clean" hidden><input id="clean" type="checkbox">Make the paper white and the ink dark</label>
+<label class="check" id="stampl" for="stamp"><input id="stamp" type="checkbox">Print my name and photo date at the bottom</label>
+<div class="g" id="stampf" hidden><label for="nm">Name<input id="nm" maxlength="40"></label><label for="dt">Photo date<input id="dt" type="date"></label></div>
+<p id="out" role="status">Pick a picture to begin.</p><ul id="checks" hidden></ul>
+<div class="row"><button class="go" id="save" type="button" disabled>Save the JPG</button></div><p class="note" id="msg" role="status"></p>
+<details class="priv" id="priv"><summary>What happens to my photo</summary>
   <p>It stays on this phone. The resizing happens here, in your browser. The page has no server to send your photo to, and it is blocked from sending anything out.</p>
   <p>It doesn't keep a copy either. Close the page and the photo, signature and name are gone. Only the JPG you save stays, in your own downloads.</p>
-  <p>The place that hosts this page may note that a visit happened, like any website does. It never sees your photo.</p></details>
-</div></main>
+  <p>The place that hosts this page may note that a visit happened, like any website does. It never sees your photo.</p></details></section></main>
+<dialog id="padd" aria-labelledby="padh"><h2 id="padh">Sign here</h2><p class="note" style="margin:8px 0 14px">Many forms want black pen on white paper, and IBPS and UPSC both say so. Use this only if your notice allows it.</p><canvas id="pad" width="1400" height="600"></canvas><div class="row"><button class="go" type="button" id="padok">Use this</button><button type="button" id="padre">Start again</button><button type="button" id="padno">Cancel</button></div></dialog>
 <script>
 {
 const $=i=>document.getElementById(i),c=$("c"),x=c.getContext("2d",{willReadFrequently:true});
-const FRESH=()=>({kind:"sign",photo:{w:350,h:450,unit:"px",dpi:200,min:20,max:50,zoom:1,x:0,y:0},sign:{w:350,h:150,unit:"px",dpi:200,min:10,max:20,zoom:1,x:0,y:0,clean:true,crop:true},stamp:false,nm:"",dt:""});
+const FRESH=()=>({kind:"sign",photo:{w:350,h:450,unit:"px",dpi:200,min:20,max:50,zoom:1,x:0,y:0},sign:{w:350,h:150,unit:"px",dpi:200,min:10,max:20,zoom:1,x:0,y:0,clean:true,crop:true},thumb:{w:240,h:240,unit:"px",dpi:200,min:20,max:50,zoom:1,x:0,y:0,clean:true,crop:true},decl:{w:800,h:400,unit:"px",dpi:200,min:50,max:100,zoom:1,x:0,y:0,clean:true,crop:true},both:{w:350,h:600,unit:"px",dpi:200,min:20,max:100,zoom:1,x:0,y:0},exam:"own",stamp:false,nm:"",dt:""}),KINDS=["sign","photo","thumb","decl","both"],INK=k=>k==="sign"||k==="thumb"||k==="decl";
+/* Ready sizes. "own" is true only where we read the rule on the exam body's own site. The rest came from coaching sites, and the page says so. */
+const EXAMS={own:{n:"Another form, I will type the size"},
+ibps:{n:"IBPS bank exams",own:true,at:"ibpsreg.ibps.in",u:"https://ibpsreg.ibps.in/snccflapr26/uploads/loadpdf.php?file=k7m5p+fQ15e7yM7Wx9XG2tuYoJS+pdGTpaeV6Kqlcg==&t=1LHArOLA2di0yczXwNDa083LmNWypw==",photo:[200,230,20,50],sign:[140,60,10,20],thumb:[240,240,20,50],decl:[800,400,50,100]},
+upsc:{n:"UPSC",own:true,at:"upsconline.nic.in",u:"https://upsconline.nic.in/caf/assets/PDF/Instructions%20for%20uploading%20documents-new-2.pdf",photo:[400,500,20,200],sign:[350,500,20,100],say:"UPSC gives the KB for the photo but no width and height, so 400 by 500 is our pick. Name the files photo and signature. Coaching sites say the 2026 signature is three signs, one below the other."},
+ssc:{n:"SSC CGL",at:"practicemock.com",u:"https://www.practicemock.com/blog/ssc-cgl-signature-size-and-photo-rules/",sign:[6,2,10,20,"cm"],say:"The photo is taken live on camera. The notice says 6 by 2 cm in one place and 4 by 2 cm in another, so check yours."},
+rrb:{n:"Railway NTPC",at:"pw.live",u:"https://www.pw.live/railway/exams/rrb-ntpc-photo-and-signature-size",sign:[350,150,30,49],say:"The photo is taken live on camera. The signature must be at least 140 by 60 pixels."}};
+let faults=[];
 /* The scale. The needle shows the real size of every try while the page looks for the right one. */
-const NS="http://www.w3.org/2000/svg",ang=(v,top)=>Math.PI*(1-Math.min(1,Math.max(0,v/top))),pt=(a,r)=>[160+Math.cos(a)*r,160-Math.sin(a)*r].map(n=>n.toFixed(1)).join(" ");
-let dialAt="";function scale(v,ok){const r=R(),mx=r.max>0?r.max:20,mn=Math.min(r.min||0,mx),top=mx*1.6,key=mn+"/"+mx;if(key!==dialAt){dialAt=key;$("zone").setAttribute("d",`M${pt(ang(mn,top),110)}A110 110 0 0 1 ${pt(ang(mx,top),110)}`);$("ticks").replaceChildren(...[0,mn,mx].filter((n,i,a)=>a.indexOf(n)===i).map(n=>{const t=document.createElementNS(NS,"text"),[x,y]=pt(ang(n,top),139).split(" ");t.setAttribute("x",x);t.setAttribute("y",+y+(n?6:-2));t.setAttribute("text-anchor","middle");t.textContent=n;return t}))}
-  $("needle").style.transform=`rotate(${v==null?-90:Math.min(1,v/top)*180-90}deg)`;$("kb").textContent=v==null?"KB":v.toFixed(v<100?1:0)+" KB";$("dial").dataset.ok=ok==null?"":ok?1:0;$("ok").classList.toggle("on",!!ok)}
-let S=FRESH(),pic={photo:null,sign:null},ink=null,made=null,run=0,dl=null;
+let desk=null;function scale(v,ok){const r=R();desk?.weigh({kb:v,min:r.min||0,max:r.max>0?r.max:20});$("ok").classList.toggle("on",!!ok);if(ok!==undefined||v==null)desk?.pass(!!ok)}
+let S=FRESH(),pic={},inks={},ink=null,shots={},made=null,run=0,dl=null;
 const R=()=>S[S.kind];
 /* Finds the ink on a photo of a signed page. It works on a small copy: paper brightness is measured in squares, so a shadow across
    the page doesn't look like ink, and dark things that run off the edge (the table, a thumb) are thrown away. Gives back a box, or null. */
@@ -134,12 +138,16 @@ const px=()=>{const r=R(),k=r.unit==="cm"?r.dpi/2.54:1;return[Math.round(r.w*k),
 function wrong(){const r=R(),[w,h]=px();
   if(!(w>=20&&h>=20&&w<=3000&&h<=3000))return"Check the width and height. They should come to between 20 and 3000 pixels.";
   if(!(r.max>=3))return"Type the largest KB your notice allows.";if(r.min>=r.max)return"The smallest KB should be less than the largest.";return""}
-function paint(){const r=R(),im=pic[S.kind],[w,h]=px();if(c.width!==w)c.width=w;if(c.height!==h)c.height=h;
+const has=k=>k==="both"?!!(pic.photo&&pic.sign):!!pic[k];
+function paint(){const[w,h]=px(),k=S.kind;if(c.width!==w)c.width=w;if(c.height!==h)c.height=h;
+  if(k==="both"){x.fillStyle="#fff";x.fillRect(0,0,w,h);const t=document.createElement("canvas"),y=t.getContext("2d",{willReadFrequently:true}),b=Math.round(h*.76);if(pic.photo){t.width=w;t.height=b;one(y,w,b,"photo",S.photo);x.drawImage(t,0,0)}if(pic.sign){t.width=w;t.height=h-b;ink=inks.sign;one(y,w,h-b,"sign",S.sign);x.drawImage(t,0,b)}return}
+  ink=inks[k];one(x,w,h,k,R());if(pic[k]){const t=shots[k]||(shots[k]=document.createElement("canvas")),q=Math.min(1,700/Math.max(w,h));t.width=w*q;t.height=h*q;t.getContext("2d").drawImage(c,0,0,t.width,t.height)}desk?.form()}
+function one(x,w,h,kind,r){const im=pic[kind],sg=INK(kind);
   x.fillStyle="#fff";x.fillRect(0,0,w,h);if(!im)return;
-  const band=S.kind==="photo"&&S.stamp&&(S.nm||S.dt)?Math.round(h*.15):0,H=h-band;
-  const cut=S.kind==="sign"&&r.crop&&ink||{x:0,y:0,w:im.width,h:im.height},s=(S.kind==="photo"?Math.max(w/cut.w,H/cut.h):Math.min(w/cut.w,H/cut.h))*r.zoom,iw=im.width*s,ih=im.height*s;
+  const band=kind==="photo"&&S.stamp&&(S.nm||S.dt)?Math.round(h*.15):0,H=h-band;
+  const cut=sg&&r.crop&&ink||{x:0,y:0,w:im.width,h:im.height},s=(!sg?Math.max(w/cut.w,H/cut.h):Math.min(w/cut.w,H/cut.h))*r.zoom,iw=im.width*s,ih=im.height*s;
   x.save();x.beginPath();x.rect(0,0,w,H);x.clip();x.imageSmoothingQuality="high";x.drawImage(im,w/2-(cut.x+cut.w/2)*s+r.x*w,H/2-(cut.y+cut.h/2)*s+r.y*H,iw,ih);x.restore();
-  if(S.kind==="sign"){// only the picture itself, so its own edge against the white box is never taken for ink
+  if(sg){// only the picture itself, so its own edge against the white box is never taken for ink
     const L=Math.max(0,Math.ceil(w/2-(cut.x+cut.w/2)*s+r.x*w)),T=Math.max(0,Math.ceil(H/2-(cut.y+cut.h/2)*s+r.y*H)),pw=Math.min(w,Math.floor(w/2-(cut.x+cut.w/2)*s+r.x*w+iw))-L,ph=Math.min(H,Math.floor(H/2-(cut.y+cut.h/2)*s+r.y*H+ih))-T;fills=0;if(pw<4||ph<4)return;
     const d=x.getImageData(L,T,pw,ph),p=d.data,n=grey(p),bg=paper(n,pw,ph,Math.max(8,Math.round(Math.max(w,h)/12))),dip=n.map((v,i)=>bg[i]-v),top=Float32Array.from(dip).sort()[dip.length*.995|0];
     if(ink){const X=w/2-(cut.x+cut.w/2)*s+r.x*w,Y=H/2-(cut.y+cut.h/2)*s+r.y*H,on=(a,b,m)=>Math.max(0,Math.min(m,b)-Math.max(0,a))/m;fills=Math.max(on(X+ink.x*s,X+(ink.x+ink.w)*s,w),on(Y+ink.y*s,Y+(ink.y+ink.h)*s,h))}
@@ -155,38 +163,56 @@ async function finish(b,dpi,min){const a=new Uint8Array(await b.arrayBuffer());i
   const pads=[];while(need>0){const n=Math.min(65000,Math.max(4,need)),u=new Uint8Array(n).fill(32);u[0]=0xff;u[1]=0xfe;u[2]=(n-2)>>8;u[3]=(n-2)&255;pads.push(u);need-=n}
   return new Blob([a.subarray(0,20),...pads,a.subarray(20)],{type:"image/jpeg"})}
 async function make(){const me=++run,o=$("out"),r=R();made=null;$("save").disabled=true;$("msg").textContent="";scale(null);const e=wrong();
-  if(e){o.dataset.ok=0;o.textContent=e;return}paint();if(!pic[S.kind]){delete o.dataset.ok;o.textContent="Pick a picture to begin.";return}
+  if(e){o.dataset.ok=0;o.textContent=e;return}paint();tell();if(!has(S.kind)){delete o.dataset.ok;o.textContent=S.kind==="both"?"Pick a photo and a signature first, in their own tabs.":"Pick a picture to begin.";return}
   const top=r.max*1000-200,low=r.min?r.min*1024+100:0;let best=null,lo=.05,hi=.95;const first=await jpg(.95);if(me!==run)return;scale(first.size/1024);
   if(first.size<=top)best=first;else for(let i=0;i<7;i++){const q=(lo+hi)/2,b=await jpg(q);if(me!==run)return;scale(b.size/1024);if(b.size<=top){best=b;lo=q}else hi=q}
   if(!best){scale(r.max*1.6,false);o.dataset.ok=0;o.textContent=`At this width and height, the picture can't go under ${r.max} KB. Check both against your notice.`;return}
   const goal=Math.min(low,top);const f=await finish(best,r.unit==="cm"?r.dpi:200,goal);if(me!==run)return;made=f;$("save").disabled=false;
-  const is=`${c.width} by ${c.height} pixels, ${(f.size/1024).toFixed(1)} KB, JPG.`,small=S.kind==="sign"&&fills<.55;scale(f.size/1024,small?null:true);o.dataset.ok=small?0:1;
-  o.textContent=!small?"Fits. "+is:fills?"The size fits, but your signature is too small in the box. Move the slider to bring it closer.":"No ink found in this picture. Try a darker pen, or a closer photo in daylight."}
+  const is=`${c.width} by ${c.height} pixels, ${(f.size/1024).toFixed(1)} KB, JPG.`,small=INK(S.kind)&&fills<.55;scale(f.size/1024,!small);tell(f);o.dataset.ok=small?0:1;
+  o.textContent=!small?"Fits. "+is:fills?S.kind==="sign"?"The size fits, but your signature is too small in the box. Move the slider to bring it closer.":"The size fits, but the ink is too small in the box. Move the slider to bring it closer.":"No ink found in this picture. Try a darker pen, or a closer photo in daylight."}
+/* The check list looks at the finished picture, not at what we hoped to make. */
+const YES='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>',NO='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+function tell(f){const u=$("checks"),k=S.kind,r=R();u.hidden=!f;if(!f)return;const w=c.width,h=c.height,p=x.getImageData(0,0,w,h).data,g=grey(p),L=[["The width and height match",true],["The KB is inside the limit",f.size<=r.max*1000&&f.size>=(r.min||0)*1024]];
+  if(INK(k)){let e=0,wh=0,dk=255;for(let i=0;i<g.length;i++){const X=i%w,Y=i/w|0;if(g[i]>240)wh++;dk=Math.min(dk,g[i]);if((X<2||Y<2||X>w-3||Y>h-3)&&g[i]<120)e++}L.push(["The paper looks white",wh/g.length>.45],["The ink is dark enough to read",fills>0&&dk<110],["Nothing is cut off at the edge",e<Math.max(4,(w+h)*.01)],["It fills the box well",fills>=.55])}
+  else{const s=k==="both"?S.photo:r,im=pic.photo,z=im?Math.min(im.width,im.height):0;L.push(["The photo is sharp enough for this size",z*1.05>=Math.min(w,h)*s.zoom]);let gap=0;const q=[0,w-1];for(const X of q)for(let Y=0;Y<h*(k==="both"?.7:S.stamp?.8:1);Y+=4)if(g[Y*w+X]>253&&s.zoom<1)gap++;L.push(["No empty white bars at the sides",gap<h*.05])}
+  u.innerHTML=L.map(([t,y])=>`<li class="${y?"y":"n"}">${y?YES:NO}<span>${t}</span></li>`).join("")}
 let t;const soon=()=>{clearTimeout(t);if(!wrong())paint();$("save").disabled=true;t=setTimeout(make,160)};
-function show(){const r=R();for(const k of["w","h","unit","dpi","min","max","zoom"])$(k).value=r[k];$("dpil").hidden=r.unit!=="cm";
-  for(const k of["photo","sign"])$("k_"+k).setAttribute("aria-pressed",k===S.kind);const s=S.kind==="sign";
-  $("cleanl").hidden=!s;$("cropl").hidden=!s;$("crop").checked=S.sign.crop;$("stampl").hidden=s;$("stampf").hidden=s||!S.stamp;$("clean").checked=S.sign.clean;$("stamp").checked=S.stamp;$("nm").value=S.nm;$("dt").value=S.dt;
-  $("flabel").textContent=s?"A photo of your signature":"Your photo";$("tip").textContent=s?"Sign with a black pen on plain white paper. Shoot it in daylight, from straight above, with no shadow.":"A clear face, looking straight, plain light background. Use a real photo. Don't change your face, forms get rejected for it. Some forms, SSC and railway NTPC among them, now take the photo live on camera, so read your notice first.";soon()}
-for(const k of["photo","sign"])$("k_"+k).onclick=()=>{S.kind=k;$("file").value="";$("msg").textContent="";show()};
+const TX={sign:["A photo of your signature","Sign with a black pen on plain white paper. Shoot it in daylight, from straight above, with no shadow."],photo:["Your photo","A clear face, looking straight, plain light background. Use a real photo. Don't change your face, forms get rejected for it. Some forms, SSC and railway NTPC among them, now take the photo live on camera, so read your notice first."],thumb:["A photo of your thumb print","Left thumb, black or blue ink, on plain white paper. Roll it once and lift. If the lines are smudged, do it again."],decl:["A photo of your declaration","Write it yourself, in black ink on white paper. IBPS does not accept it in capital letters. Copy the exact words from your notice."],both:["","This puts your photo on top and your signature below it, in one JPG. Set each one in its own tab first."]};
+const rule=()=>{const e=EXAMS[S.exam],q=$("src");q.replaceChildren();if(!e.u)return;const a=document.createElement("a");a.href=e.u;a.target="_blank";a.rel="noopener noreferrer";a.textContent=e.at;const has=e[S.kind];q.append(has?(e.own?"From the exam body's own page, ":"We could not open the official notice. This is from a coaching site, "):"We found no size for this one here. Type what your notice says. Source, ",a,". Checked on 28 December 2026. ",e.say||"")};
+function show(){const r=R(),k=S.kind,s=INK(k);for(const f of["w","h","unit","dpi","min","max","zoom"])$(f).value=r[f];$("dpil").hidden=r.unit!=="cm";for(const q of KINDS)$("k_"+q).setAttribute("aria-pressed",q===k);
+  $("cleanl").hidden=!s;$("cropl").hidden=!s;$("cropt").textContent=k==="sign"?"Find my signature and cut to it":"Find the ink and cut to it";$("crop").checked=!!r.crop;$("clean").checked=!!r.clean;$("stampl").hidden=s;$("stampf").hidden=s||!S.stamp;$("stamp").checked=S.stamp;$("nm").value=S.nm;$("dt").value=S.dt;$("filel").hidden=k==="both";$("drawrow").hidden=k!=="sign";$("zoom").parentElement.hidden=k==="both";$("exam").value=S.exam;
+  $("flabel").textContent=TX[k][0];$("tip").textContent=TX[k][1];rule();desk?.form();soon()}
+for(const k of KINDS)$("k_"+k).onclick=()=>{S.kind=k;$("file").value="";$("msg").textContent="";desk?.pass(false);desk?.near(1);show()};
+$("exam").replaceChildren(...Object.entries(EXAMS).map(([k,e])=>new Option(e.n,k)));
+$("exam").onchange=e=>{S.exam=e.target.value;const q=EXAMS[S.exam];for(const k of KINDS)if(q[k]){const[w,h,min,max,unit="px"]=q[k];Object.assign(S[k],{w,h,min,max,unit,dpi:200})}show()};
+/* sign with a finger */
+{const p=$("pad"),y=p.getContext("2d");let on=null,any=false;const wipe=()=>{y.fillStyle="#fff";y.fillRect(0,0,1400,600);any=false},at=e=>{const b=p.getBoundingClientRect();return[(e.clientX-b.left)*1400/b.width,(e.clientY-b.top)*600/b.height]};
+$("draw").onclick=()=>{wipe();$("padd").showModal()};$("padre").onclick=wipe;$("padno").onclick=()=>$("padd").close();p.onpointerdown=e=>{p.setPointerCapture(e.pointerId);on=[...at(e),11];y.fillStyle="#0b0b12";y.beginPath();y.arc(on[0],on[1],5,0,7);y.fill()};
+p.onpointermove=e=>{if(!on)return;for(const q of e.getCoalescedEvents?.()||[e]){const[a,b]=at(q),d=Math.hypot(a-on[0],b-on[1]);if(d<1.5)continue;const w=on[2]+(Math.max(6,15-d*.22)-on[2])*.3;y.strokeStyle="#0b0b12";y.lineCap="round";y.lineWidth=w;y.beginPath();y.moveTo(on[0],on[1]);y.lineTo(a,b);y.stroke();on=[a,b,w];any=true}};p.onpointerup=p.onpointercancel=()=>on=null;
+$("padok").onclick=async()=>{if(any){const im=await createImageBitmap(p);pic.sign=im;inks.sign=findInk(im);Object.assign(S.sign,{zoom:1,x:0,y:0});show()}$("padd").close()}}
 for(const k of["w","h","dpi","min","max","zoom"])$(k).oninput=e=>{R()[k]=parseFloat(e.target.value)||0;soon()};
 $("unit").onchange=e=>{const r=R(),k=r.dpi/2.54;if(e.target.value!==r.unit){const f=e.target.value==="cm"?v=>+(v/k).toFixed(2):v=>Math.round(v*k);r.w=f(r.w);r.h=f(r.h);r.unit=e.target.value}show()};
-$("crop").onchange=e=>{Object.assign(S.sign,{crop:e.target.checked,zoom:1,x:0,y:0});show()};$("clean").onchange=e=>{S.sign.clean=e.target.checked;soon()};$("stamp").onchange=e=>{S.stamp=e.target.checked;show()};
+$("crop").onchange=e=>{Object.assign(R(),{crop:e.target.checked,zoom:1,x:0,y:0});show()};$("clean").onchange=e=>{R().clean=e.target.checked;soon()};$("stamp").onchange=e=>{S.stamp=e.target.checked;show()};
 $("nm").oninput=e=>{S.nm=e.target.value;soon()};$("dt").oninput=e=>{S.dt=e.target.value;soon()};
 $("file").onchange=async e=>{const f=e.target.files[0],k=S.kind;if(!f)return;try{let im=await createImageBitmap(f);const m=Math.max(im.width,im.height);if(m>4000){const s=4000/m;im=await createImageBitmap(im,{resizeWidth:Math.round(im.width*s),resizeHeight:Math.round(im.height*s),resizeQuality:"high"})}
-    pic[k]=im;if(k==="sign")ink=findInk(im);Object.assign(S[k],{zoom:1,x:0,y:0});show();const sc=$("scan");sc.classList.remove("on");void sc.offsetWidth;sc.classList.add("on")}catch{$("out").dataset.ok=0;$("out").textContent="That file did not open as a picture. Try a JPG or PNG."}};
+    pic[k]=im;if(INK(k))inks[k]=findInk(im);Object.assign(S[k],{zoom:1,x:0,y:0});desk?.near(1);show()}catch{$("out").dataset.ok=0;$("out").textContent="That file did not open as a picture. Try a JPG or PNG."}};
 let drag=null;c.onpointerdown=e=>{if(!pic[S.kind])return;c.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,R().x,R().y]};
 c.onpointermove=e=>{if(!drag)return;const b=c.getBoundingClientRect(),r=R();r.x=Math.max(-2,Math.min(2,drag[2]+(e.clientX-drag[0])/b.width));r.y=Math.max(-2,Math.min(2,drag[3]+(e.clientY-drag[1])/b.height));soon()};c.onpointerup=c.onpointercancel=()=>drag=null;
 c.onkeydown=e=>{const d={ArrowLeft:[-.02,0],ArrowRight:[.02,0],ArrowUp:[0,-.02],ArrowDown:[0,.02]}[e.key];if(!d)return;e.preventDefault();R().x+=d[0];R().y+=d[1];soon()};
-$("save").onclick=async()=>{if(!made)return;const f=made,name=S.kind==="sign"?"signature.jpg":"photo.jpg",m=$("msg");
-  try{if(dl)await dl.save({filename:name,data:f});else if(window.claude)throw 0;else{const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4e3)}m.textContent="Done. Look in your downloads for "+name+".";document.body.classList.remove("flash");void document.body.offsetWidth;document.body.classList.add("flash")}
+$("save").onclick=async()=>{if(!made)return;const f=made,name={sign:"signature",photo:"photo",thumb:"thumb",decl:"declaration",both:"photo-signature"}[S.kind]+".jpg",m=$("msg");
+  try{if(dl)await dl.save({filename:name,data:f});else if(window.claude)throw 0;else{const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4e3)}m.textContent="Done. Look in your downloads for "+name+".";}
   catch{m.textContent="It did not save here. Open this page in your normal browser and try again."}};
 function start(d){if(d&&d.photo)S={...S,...d};show();document.fonts.load("700 20px Mukta","A"+S.nm).then(soon,()=>{})}
-document.fonts.addEventListener("loadingdone",soon);
+document.fonts.addEventListener("loadingdone",()=>{soon();desk?.form()});
+/* The desk arrives after the words. Without it, the page still works. */
+const L0={title:"Application Form",sub:"Read your notice before you fill this",rows:["Name","Father's name","Mother's name","Date of birth","Address","Town and PIN","Email","Roll number"],decl:"Declaration in your own hand",thumb:"Left thumb",photo:"Photo",sign:"Sign here",here:"Write here",ok:"JUST RIGHT"},L1={title:"आवेदन पत्र",sub:"भरने से पहले अपना नोटिस पढ़ लीजिए",rows:["नाम","पिता का नाम","माता का नाम","जन्म तारीख","पता","शहर और पिन","ईमेल","रोल नंबर"],decl:"अपने हाथ से घोषणा",thumb:"बायाँ अँगूठा",photo:"फ़ोटो",sign:"यहाँ साइन कीजिए",here:"यहाँ लिखिए",ok:"एकदम सही"};
+const API={still:matchMedia("(prefers-reduced-motion: reduce)").matches,kind:()=>S.kind,pic:k=>pic[k]?shots[k]:null,labels:()=>document.documentElement.lang==="hi"?L1:L0};
+function wake(){const j=document.createElement("script");j.src="formphoto3d.js";j.onload=()=>{try{desk=Desk3D($("desk3d"),API);window.__desk=desk;document.documentElement.classList.add("live");make()}catch{desk=null;document.documentElement.classList.remove("live")}};document.body.append(j)}
+if(document.readyState==="complete")setTimeout(wake,60);else addEventListener("load",()=>setTimeout(wake,60));new MutationObserver(()=>desk?.form()).observe(document.documentElement,{attributeFilter:["lang"]});new IntersectionObserver(e=>desk?.near(e[0].isIntersecting?0:1),{threshold:.3}).observe(document.querySelector(".hero"));
 const hot=window.claude?.hot;hot?.snapshot?.(()=>S);if(hot?.ready)hot.ready(start);else start(hot?.data??{});
 window.claude?.use?.("downloads")?.then(d=>dl=d,()=>{});
 }
 </script>
 <script src="hindi.js"></script>
-<script src="cover.js"></script>
 </body>
 </html>
