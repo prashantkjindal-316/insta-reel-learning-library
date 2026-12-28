@@ -9,7 +9,7 @@ sample.json=async(i,o)=>{__log.push(i);if(__mode==='badscore')return{s:{}};if(__
 window.claude={use:async n=>n==='sample'?sample:null};`;
 (async()=>{
  const b=await chromium.launch(),errs=[];
- const page=async(w,h,opt={})=>{const c=await b.newContext({viewport:{width:w,height:h},colorScheme:opt.dark?'dark':'light'}),p=await c.newPage();p.on('pageerror',e=>errs.push(e.message));if(!opt.bare)await p.addInitScript(mock);await p.goto(url);await p.waitForTimeout(300);return p};
+ const page=async(w,h,opt={})=>{const c=await b.newContext({viewport:{width:w,height:h},colorScheme:opt.dark?'dark':'light'}),p=await c.newPage();p.on('pageerror',e=>errs.push(e.message));await p.route('**/mic3d.js',r=>r.abort());if(!opt.bare)await p.addInitScript(mock);await p.goto(url);await p.waitForTimeout(300);return p};
  let p=await page(1200,900);
  if(shots)await p.screenshot({path:shots+'/practice-wide.png',fullPage:true});
  assert.match(await p.locator('#info').innerText(),/sample/);assert(await p.locator('#send').isDisabled());
@@ -22,7 +22,11 @@ window.claude={use:async n=>n==='sample'?sample:null};`;
  const sent=await p.evaluate(()=>__log.at(-1));assert.deepEqual(sent.map(m=>m.role),['user','assistant','user','assistant','user']);assert.match(sent[0].content,/Meera/);
  // double click on score marks once
  await p.dblclick('#end');await p.waitForTimeout(300);assert.equal(await p.locator('.mark b').innerText(),'70');assert.equal(await p.locator('#past li').count(),1);
- assert.equal(await p.evaluate(()=>window.__xss),undefined);assert.equal(await p.locator('#card img').count(),0);
+ // you can say the marks are wrong: the list remembers it, and the note holds the talk only if you ask
+ await p.click('#odd');assert.match(await p.locator('#past li').innerText(),/you disagreed/);await p.fill('#oddwhy','Too hard on my example');
+ await p.evaluate(()=>{window.__copy=[];Object.defineProperty(navigator,'clipboard',{value:{writeText:async t=>{__copy.push(t)}}})});
+ await p.click('#oddcopy');await p.check('#oddtalk');await p.click('#oddcopy');const notes=await p.evaluate(()=>__copy);assert.match(notes[0],/70 of 100[^]*Too hard on my example/);assert(!notes[0].includes('Pehla jawab'));assert(notes[1].includes('Me: Pehla jawab'));
+ assert.equal(await p.evaluate(()=>window.__xss),undefined);assert.equal(await p.locator('#card img:not([src^="film/desk/"])').count(),0);
  // scores survive a reload, and can be cleared
  await p.reload();await p.waitForTimeout(200);assert.equal(await p.locator('#past li').count(),1);await p.click('#clear');assert.equal(await p.locator('#past li').count(),0);
  // a failure keeps the words and offers a retry
@@ -45,7 +49,8 @@ window.claude={use:async n=>n==='sample'?sample:null};`;
  await p.click('#m_sell');assert.equal(await p.locator('#people label').count(),6);assert.match(await p.locator('#prompt').textContent(),/Sunita/);
  await p.check('#scene_guarantee',{force:true});await p.selectOption('#lang','hindi');await p.click('#start');assert.match(await p.locator('#log').innerText(),/गारंटी/);
  // no Claude: says so, does not pretend
- let q=await page(390,800,{bare:1});assert.match(await q.locator('#err').innerText(),/practice prompt/);
+ let q=await page(390,800,{bare:1});assert.match(await q.locator('#err').innerText(),/practice prompt/); // outside Claude the big button copies the prompt, and says what to do with it
+ await q.evaluate(()=>{window.__c='';Object.defineProperty(navigator,'clipboard',{value:{writeText:async t=>{window.__c=t}}})});assert.equal(await q.locator('#start').innerText(),'Copy the practice prompt');await q.click('#start');await q.waitForTimeout(250);assert.match(await q.locator('#err').innerText(),/^Copied/);assert((await q.evaluate(()=>__c)).length>300);
  for(const w of [360,390,720,1200]){for(const dark of [0,1]){q=await page(w,820,{dark});assert.equal(await q.evaluate(()=>document.documentElement.scrollWidth-innerWidth),0,'sideways scroll at '+w);if(shots&&(w===390||w===720))await q.screenshot({path:`${shots}/practice-${w}-${dark?'dark':'light'}.png`,fullPage:true})}}
  assert.deepEqual(errs,[]);console.log('practice: all checks passed');await b.close();
 })().catch(e=>{console.error(e);process.exit(1)});

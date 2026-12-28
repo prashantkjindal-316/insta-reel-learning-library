@@ -2,19 +2,28 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Bolke Dekho practice</title>
+<title>Say It First practice</title>
 <meta name="claude:search" content="A practice room for job interviews and admission sales calls in India. You pick who you will face, such as an HR interviewer or a parent worried about fees, and answer in Hinglish, Hindi or English while Claude plays them. Then you get a scorecard with your best line and the line to fix. Bright yellow painted wall look. Also known as a mock interview, AI interview coach or sales roleplay bot.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Khand:wght@600;700&family=Mukta:wght@400;600;700&display=swap">
+<meta name="description" content="Practise a job interview or an admission call in Hinglish, Hindi or English. An AI plays the other person and marks you.">
 <style>
-:root{color-scheme:light dark;
---wall:light-dark(#ffcf1a,#6d1016);--onwall:light-dark(#1d1208,#fff3dc);
---bg:light-dark(#ffffff,#1c0d0b);--ink:light-dark(#1d1208,#fff3dc);--mute:light-dark(#66564a,#cdb6a3);
---card:light-dark(#ffffff,#2b1613);--line:light-dark(#d9cdbd,#573630);
---them:light-dark(#fff1bd,#4a1d1c);--me:light-dark(#1d1208,#fff3dc);--onme:light-dark(#ffffff,#1d1208);
---hot:light-dark(#b8141a,#ffcf1a);--onhot:light-dark(#ffffff,#1d1208);--track:light-dark(#efe6d8,#45241f)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@font-face{font-family:"Mukta";font-weight:400;font-display:swap;src:url(fonts/mukta-devanagari-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+900-977,U+979-97F,U+1CD0-1CF4,U+200C-200D,U+2044,U+20A8,U+20B9,U+25CC,U+A8FB}
+@font-face{font-family:"Mukta";font-weight:600;font-display:swap;src:url(fonts/mukta-devanagari-600.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+900-977,U+979-97F,U+1CD0-1CF4,U+200C-200D,U+2044,U+20A8,U+20B9,U+25CC,U+A8FB}
+@font-face{font-family:"Mukta";font-weight:700;font-display:swap;src:url(fonts/mukta-devanagari-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+900-977,U+979-97F,U+1CD0-1CF4,U+200C-200D,U+2044,U+20A8,U+20B9,U+25CC,U+A8FB}
+@font-face{font-family:"Mukta";font-weight:400;font-display:swap;src:url(fonts/mukta-latin-ext-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+100-130,U+132-137,U+139-151,U+154-17E,U+192,U+1FC-1FF,U+218-21B,U+2C7,U+2C9,U+2DD,U+1E0C-1E0D,U+1E24-1E25,U+1E36-1E3B,U+1E42-1E49,U+1E5A-1E5F,U+1E62-1E63,U+1E6C-1E6F,U+1E80-1E85,U+1E8E-1E8F,U+1EF2-1EF3,U+2020,U+20A8,U+20B9,U+2113}
+@font-face{font-family:"Mukta";font-weight:600;font-display:swap;src:url(fonts/mukta-latin-ext-600.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+100-130,U+132-137,U+139-151,U+154-17E,U+192,U+1FC-1FF,U+218-21B,U+2C7,U+2C9,U+2DD,U+1E0C-1E0D,U+1E24-1E25,U+1E36-1E3B,U+1E42-1E49,U+1E5A-1E5F,U+1E62-1E63,U+1E6C-1E6F,U+1E80-1E85,U+1E8E-1E8F,U+1EF2-1EF3,U+2020,U+20A8,U+20B9,U+2113}
+@font-face{font-family:"Mukta";font-weight:700;font-display:swap;src:url(fonts/mukta-latin-ext-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+100-130,U+132-137,U+139-151,U+154-17E,U+192,U+1FC-1FF,U+218-21B,U+2C7,U+2C9,U+2DD,U+1E0C-1E0D,U+1E24-1E25,U+1E36-1E3B,U+1E42-1E49,U+1E5A-1E5F,U+1E62-1E63,U+1E6C-1E6F,U+1E80-1E85,U+1E8E-1E8F,U+1EF2-1EF3,U+2020,U+20A8,U+20B9,U+2113}
+@font-face{font-family:"Mukta";font-weight:400;font-display:swap;src:url(fonts/mukta-latin-400.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}
+@font-face{font-family:"Mukta";font-weight:600;font-display:swap;src:url(fonts/mukta-latin-600.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}
+@font-face{font-family:"Mukta";font-weight:700;font-display:swap;src:url(fonts/mukta-latin-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}
+@font-face{font-family:"Khand";font-weight:700;font-display:swap;src:url(fonts/khand-devanagari-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+901-903,U+905-939,U+93C-94D,U+950-954,U+958-961,U+964-970,U+972,U+97D,U+200B-200D,U+2044,U+20B9,U+25CC}
+@font-face{font-family:"Khand";font-weight:700;font-display:swap;src:url(fonts/khand-latin-ext-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20,U+A0,U+100-107,U+10C-113,U+116-11B,U+11E-11F,U+122-123,U+12A-12B,U+12E-130,U+136-137,U+139-13E,U+141-148,U+14C-14D,U+150-151,U+154-15B,U+15E-165,U+16A-16B,U+16E-173,U+178-17E,U+192,U+218-21B,U+2C7,U+2C9,U+2DD,U+2020,U+20B9,U+2113}
+@font-face{font-family:"Khand";font-weight:700;font-display:swap;src:url(fonts/khand-latin-700.woff2) format("woff2");unicode-range:U+0,U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+200B,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}
+#hi.home{margin-right:8px;cursor:pointer;border:0;font:inherit;font-weight:600}html[lang=hi] h1{margin-top:.22em}.top h1{margin-bottom:.16em}
+</style>
+<style>
+:root{color-scheme:dark;
+--wall:#6d1016;--onwall:#fff3dc;--bg:#2a1503;--ink:#fff3dc;--mute:#dcc4a4;--card:#3f240a;--line:#7a5224;--them:#54310e;--me:#fff3dc;--onme:#1d1208;--hot:#ffcf1a;--onhot:#1d1208;--track:#4c2d0e}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Khand,"Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0}
@@ -27,7 +36,7 @@ p{margin:0}a{color:inherit}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.tabs [aria-pressed=true]{background:var(--onwall);color:var(--wall);border-color:var(--onwall)}
 .people{display:flex;gap:10px;overflow-x:auto;margin:18px 0 0;padding:4px 4px 20px;border:0;scroll-snap-type:x proximity}
 .people label{flex:0 0 168px;scroll-snap-align:start;background:var(--card);color:var(--ink);border-radius:14px;padding:12px;cursor:pointer;border:3px solid transparent;position:relative;display:grid;gap:4px;align-content:start}
-.people svg{width:56px;height:56px}.people b{font:700 21px/1.05 Khand,sans-serif}.people span{font-size:14px;line-height:1.3;color:var(--mute)}
+.people b{font:700 21px/1.05 Khand,sans-serif}.people span{font-size:14px;line-height:1.3;color:var(--mute)}
 .people input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
 .people label:has(:checked){border-color:var(--hot)}
 .people label:has(:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
@@ -43,7 +52,7 @@ button:disabled{opacity:.5;cursor:default}
 @media(min-width:940px){.two{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:start}}
 .call{border:1.5px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden}
 .who{display:flex;gap:12px;align-items:center;padding:12px 16px;border-bottom:1.5px solid var(--line)}
-.who svg{width:52px;height:52px;flex:none}.who p{font-size:14px;color:var(--mute);line-height:1.3}
+.who p{font-size:14px;color:var(--mute);line-height:1.3}
 .who div{flex:1}
 #log{list-style:none;margin:0;padding:16px;display:grid;gap:10px;max-height:460px;min-height:230px;overflow-y:auto;align-content:start}
 #log li{max-width:84%;padding:9px 13px;border-radius:14px;white-space:pre-wrap;overflow-wrap:anywhere}
@@ -68,23 +77,73 @@ blockquote{margin:4px 0;padding:8px 12px;background:var(--them);border-radius:10
 #past b{font:700 30px/1 Khand,sans-serif;color:var(--hot)}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Mukta,sans-serif;background:var(--them);padding:14px;border-radius:12px;max-height:280px;overflow:auto;margin:12px 0}
 summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline}
+.people:empty{min-height:257px}.call{min-height:560px}#face{flex:none}
+@media(max-width:480px){.tabs{flex-wrap:nowrap}.tabs button{padding:10px 12px}}
+.priv{border-top:1.5px solid var(--line);margin-top:30px;padding-top:6px}.priv summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline}.priv summary:focus-visible{outline:3px solid currentColor;outline-offset:2px}.priv p{max-width:68ch;margin-bottom:10px}
+@view-transition{navigation:auto}@keyframes vopen{from{clip-path:circle(0 at 50% 60%)}to{clip-path:circle(140% at 50% 60%)}}::view-transition-new(root){animation:vopen .75s cubic-bezier(.6,0,.2,1)}::view-transition-old(root){animation:none}
+.home{display:inline-flex;align-items:center;min-height:44px;padding:9px 15px;border-radius:10px;background:#16130d;color:#fff;font-weight:600;text-decoration:none;position:relative;z-index:3}.home:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.wall{position:relative;overflow:hidden}.wall .in{position:relative;z-index:1}.rays{position:absolute;left:70%;top:20%;width:180vmax;height:180vmax;margin:-90vmax;background:repeating-conic-gradient(light-dark(#ffb800,#7f151c) 0 7deg,transparent 7deg 15deg);animation:spin 90s linear infinite}@keyframes spin{to{transform:rotate(1turn)}}
+.top{margin-top:14px}.wall h1{font-size:clamp(68px,15vw,172px);line-height:.8;letter-spacing:-.02em;color:light-dark(#b8141a,#ffcf1a);text-shadow:.018em .03em 0 light-dark(#fff,#1d0a0a),.03em .055em 0 light-dark(#1d1208,#1d0a0a)}
+.people label{flex-basis:186px;transition:transform .3s cubic-bezier(.2,1.7,.4,1);padding:14px;border-radius:18px}.people img{width:calc(100% + 28px);height:auto;aspect-ratio:1.12;object-fit:cover;margin:-14px -14px 10px;border-radius:15px 15px 0 0;transition:scale .5s cubic-bezier(.16,1,.3,1)}.people label{overflow:hidden}.people label:hover img,.people label:has(:checked) img{scale:1.06}.people label:hover{transform:translateY(-6px)}.people label:has(:checked){transform:translateY(-4px)}.people{padding-top:12px;margin-right:calc(-1*max(5vw,16px));scrollbar-width:thin}.people:empty{min-height:340px}
+.who{position:relative;overflow:hidden;padding:0 20px 0 0;background:#2b1804;min-height:172px;border-bottom:0;gap:20px;align-items:center}.who p{font-size:16px;color:#ffe6c0}.who h2{font-size:42px;color:#fff6e2}
+#face{align-self:stretch;width:190px;height:auto;min-height:172px;position:relative;overflow:hidden}.who #face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+/* while they speak, the lamp on the desk breathes with the words. While they think, the camera leans in. */
+#face::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,#fff3cf,transparent 62%);opacity:0;mix-blend-mode:soft-light}.talk #face::after{animation:glow .26s calc(var(--n)*1) alternate both}@keyframes glow{to{opacity:.85}}.talk #face img{animation:lean calc(var(--n)*.26s) cubic-bezier(.16,1,.3,1)}@keyframes lean{from{transform:scale(1.12)}to{transform:none}}
+.think #face img{animation:think 2.4s ease-in-out infinite alternate}@keyframes think{to{transform:scale(1.1)}}
+#log .pop{animation:pop .4s cubic-bezier(.2,1.5,.4,1) both}#log .them.pop{transform-origin:0 100%}#log .me.pop{transform-origin:100% 100%}@keyframes pop{from{transform:scale(.4) translateY(14px);opacity:0}}
+.mark{align-items:center}.mark b{font-size:132px;line-height:.86;display:inline-block;overflow:hidden;white-space:nowrap}.mark b span{display:inline-block}.reveal .mark b span{animation:roll .7s cubic-bezier(.2,1.3,.4,1) calc(var(--i)*130ms) both}@keyframes roll{from{transform:translateY(105%)}}.mood img{width:104px;height:104px;border-radius:14px;display:block}.reveal .mood{animation:pop .5s .35s both}.mark{flex-wrap:wrap}.mark>div{flex:1 1 170px}
+.bar i{height:13px;border-radius:7px}.bar i::after{border-radius:7px;transform-origin:0 0}.reveal .bar i::after{animation:grow .8s .25s cubic-bezier(.2,.9,.2,1) both}@keyframes grow{from{transform:scaleX(0)}}
+button{transition:transform .15s}button:active{transform:scale(.96)}.home{margin-bottom:4px}
+@media(max-width:480px){.people label{flex-basis:164px}.who h2{font-size:34px}#face{width:128px}.mark b{font-size:112px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}@view-transition{navigation:none}}
 [hidden]{display:none!important}
 @media(max-width:480px){.row .go{flex:1}.people label{flex-basis:150px}}
+#hi.home{margin-right:8px;cursor:pointer;border:0;font:inherit;font-weight:600}html[lang=hi] h1{margin-top:.22em}.top h1{margin-bottom:.16em}
+</style>
+<style>
+.hall{position:relative;min-height:max(100svh,700px);background:radial-gradient(circle at 72% 40%,#f0a41c,#b56a08 38%,#5b3303 78%);color:#fff6e6;overflow:clip;isolation:isolate;display:flex}
+#mic3d{position:absolute;inset:0;width:100%;height:100%;z-index:-2;opacity:0;transition:opacity .9s}.live #mic3d{opacity:1}
+.hall::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#3a1d02f2 0,#3a1d02cc 32%,#3a1d0266 48%,#0000 62%)}
+.hin{width:100%;padding:18px max(4vw,18px) 34px;display:flex;flex-direction:column}.navs{display:flex;gap:18px}
+.hall .home{background:none!important;color:#fff6e6!important;border:0;padding:8px 2px;margin:0;font:600 17px/1.2 Mukta,sans-serif;text-decoration:underline;text-decoration-color:#fff6;text-underline-offset:6px;min-height:44px}
+.lead{margin-top:auto;max-width:560px}.lead h1{font-size:clamp(60px,min(9vw,17vh),148px);line-height:.86;letter-spacing:-.02em;color:#fff6e6}.lead p{font-size:18px;margin-top:14px;max-width:46ch}
+.hall .tabs{gap:22px}.hall .tabs button{background:none;border:0;border-bottom:3px solid #0000;border-radius:0;color:#ffe9c4;padding:8px 0}.hall .tabs [aria-pressed=true]{background:none;color:#fff;border-color:#ffcf1a}
+#booth{max-width:600px;margin-top:26px;padding-top:22px;border-top:1.5px solid #fff4}#bwho{font-size:16px;color:#ffdf9c}#bq{font-size:clamp(28px,3vw,42px);line-height:1.1;margin:4px 0 16px;min-height:2.2em;text-wrap:balance}#bq:lang(hi){line-height:1.25}
+.brow{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}.big{font-size:20px;min-height:60px;padding:14px 30px;border-radius:60px;background:#ffcf1a!important;color:#1d1208!important;border:0!important}.rec .big{background:#e0160c!important;color:#fff!important}
+#clock{font:700 34px/1 Khand,sans-serif;font-variant-numeric:tabular-nums;min-width:2.1em}.plain{background:none;border:0;color:#fff6e6;padding:8px 0;min-height:44px;font:600 16.5px/1.2 Mukta,sans-serif;text-decoration:underline;text-underline-offset:5px;text-decoration-color:#fff7;display:inline-flex;align-items:center;cursor:pointer}.plain:disabled{opacity:.4}
+.hall :is(button,a,input):focus-visible{outline:3px solid #fff;outline-offset:3px}#bmsg{margin-top:12px;font-weight:600}#bmsg:empty,#lean:empty{display:none}
+#bout{margin-top:18px}#nums{display:flex;flex-wrap:wrap;gap:10px 34px}#nums b{display:block;font:700 46px/1 Khand,sans-serif;color:#ffcf1a}#nums span{font-size:15px}#tip{font-size:18px;margin-top:12px;max-width:44ch}#lean{margin-top:6px;color:#ffe9c4}
+#countrow{display:flex;gap:12px;align-items:flex-start;margin-top:18px;font-size:15px;line-height:1.4;color:#ffe9c4;max-width:52ch;cursor:pointer;padding:6px 0}#countrow input{width:22px;height:22px;flex:none;margin:0;accent-color:#ffcf1a}
+.pick{padding-top:34px}.ph{font-size:44px}.lede{max-width:60ch;margin:8px 0 16px}#postband h2,.chatband h2{font-size:clamp(34px,4vw,48px)}.chatband{padding-bottom:0}.chatband .lede{margin-bottom:0}
+#tenlist{margin:0;padding:0;list-style:none;counter-reset:n}#tenlist li{display:grid;grid-template-columns:2ch 1fr auto;gap:14px;align-items:center;padding:12px 0;border-bottom:1.5px solid var(--line);counter-increment:n}#tenlist li::before{content:counter(n);font:700 30px/1 Khand,sans-serif;color:var(--hot)}#tenlist .eg{opacity:.72}#tenlist p{font-size:18px;line-height:1.3}#tenlist small{color:var(--mute);font-size:14.5px}
+@media(max-width:820px){.hall{min-height:0}#mic3d{height:min(52svh,440px)}.hall::before{background:linear-gradient(#3a1d0288,#0000 90px,#0000 min(34svh,290px),#3a1d02 min(52svh,440px))}.lead{margin-top:min(33svh,280px)}.hall{background:#3a1d02}.lead h1{font-size:clamp(58px,19vw,88px)}.big{flex:1 1 200px}}
 </style>
 </head>
 <body>
-<header class="band wall"><div class="in">
-  <div class="top"><h1>Bolke Dekho</h1><p>Say it here once before you say it for real. Pick who you will face. An AI plays them, and an AI marks you.</p></div>
-  <div class="tabs" role="group" aria-label="What to practise"><button type="button" id="m_job" aria-pressed="true">Job interview</button><button type="button" id="m_sell" aria-pressed="false">Admission sales call</button></div>
-  <fieldset class="people" id="people" aria-label="Who you will face"></fieldset>
-  <div class="opts">
-    <label for="lang">Language<select id="lang"><option value="hinglish">Hinglish</option><option value="hindi">हिन्दी</option><option value="english">English</option></select></label>
+<header class="hall"><canvas id="mic3d" aria-hidden="true"></canvas><div class="hin">
+<nav class="navs"><a class="home" href="index.html">All tools</a></nav>
+<div class="lead"><h1>Say It First</h1><p>Say it here once before you say it for real. Press, answer out loud, and hear yourself. No sign up. Your recording stays on this phone unless you save it and send it.</p>
+<div class="tabs" role="group" aria-label="What to practise"><button type="button" id="m_job" aria-pressed="true">Job interview</button><button type="button" id="m_sell" aria-pressed="false">Admission sales call</button></div></div>
+<section id="booth" aria-label="Say it out loud"><p id="bwho"></p><h2 id="bq"></h2>
+<div class="brow"><button type="button" class="go big" id="rec" aria-pressed="false">Start talking</button><span id="clock" role="timer">0:00</span><button type="button" class="plain" id="hear" hidden>Hear yourself</button><a class="plain" id="take" hidden>Keep the recording</a><button type="button" class="plain" id="nextq">Another question</button><button type="button" class="plain" id="bback" hidden>Back to the interviewer</button></div>
+<p id="bmsg" role="alert"></p>
+<div id="bout" role="status" hidden><div id="nums"></div><p id="tip"></p><p id="lean"></p></div>
+<label id="countrow" hidden><input type="checkbox" id="count"><span>Count my words too. Your browser does this, and some browsers send the sound to Google or Apple for it.</span></label>
+</section></div></header>
+<section class="band wall pick" aria-label="Who and how"><div class="in"><h2 class="ph">Who will you face?</h2>
+<fieldset class="people" id="people" aria-label="Who you will face"></fieldset>
+<div class="opts">
+    <label for="lang">Language<select id="lang"><option value="english">English</option><option value="hinglish">Hinglish</option><option value="hindi">हिन्दी</option></select></label>
     <label for="mood">How hard<select id="mood"><option value="easy">Friendly</option><option value="normal">Like a real day</option><option value="tough">Tough</option></select></label>
-    <button class="go" id="start" type="button">Start</button>
+    <p class="note">Your answers go to Claude, an AI, through your own account.</p><button class="go" id="start" type="button">Start</button>
   </div>
-</div></header>
+</div></section>
 
-<main class="band"><div class="in two">
+<main>
+<section class="band" id="postband"><div class="in two"><div><h2>Have the job post? Get ten questions</h2><p class="lede">Paste it here. The page finds words it knows and picks what they are likely to ask. It is simple matching done on your phone, not magic, so use it as a start.</p>
+<label for="post" class="note">The job post</label><textarea id="post" rows="7" maxlength="12000"></textarea><div class="row" style="margin-top:12px"><button type="button" class="go" id="ten" style="margin:0">Get ten questions</button><span class="note" id="tenmsg" role="status"></span></div></div><ol id="tenlist"><li class="eg"><div><p>What was your last target, and how close did you get?</p><small>if the post says target</small></div></li><li class="eg"><div><p>What have you really built in Excel?</p><small>if the post says Excel</small></div></li><li class="eg"><div><p>Two things are due today and you can finish one. What do you do?</p><small>if the post says deadline</small></div></li></ol></div></section>
+<div class="band chatband"><div class="in"><h2>Let it talk back</h2><p class="lede">Claude, an AI, plays the person you picked and marks you. Your typed answers go to it through your own Claude account.</p></div></div>
+<div class="band"><div class="in two">
   <section class="call" aria-label="The conversation">
     <div class="who"><span id="face"></span><div><h2 id="name"></h2><p id="about"></p></div></div>
     <ol id="log" aria-live="polite" tabindex="0" aria-label="What has been said"></ol>
@@ -94,23 +153,23 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weig
       <label for="box" class="note">Your answer, as you would say it out loud</label>
       <textarea id="box" rows="2" maxlength="1500"></textarea>
       <div class="row">
-        <button id="mic" type="button" hidden>Speak</button>
+        <button id="mic" type="button" hidden>Use the mic</button>
         <button id="hint" type="button">I'm stuck</button>
         <button id="stop" type="button" hidden>Stop</button>
         <button id="again" type="button" hidden>Get their reply</button>
         <button id="end" type="button">End and score me</button>
-        <button id="send" type="button" class="go">Say it</button>
+        <button id="send" type="button" class="go">Send</button>
       </div>
     </div>
   </section>
   <section aria-label="Scorecard" id="card"></section>
-</div></main>
+</div></div>
 
 <section class="band"><div class="in">
   <h2 id="ftitle"></h2>
   <p class="note" id="fnote"></p>
   <div class="f" id="fields"></div>
-  <p class="note">Your answers go to Claude so it can reply and mark you. We keep no copy. Please leave out phone numbers, ID numbers and other people's names.</p>
+  <p class="note">Your answers go to Claude so it can reply and mark you. We keep no copy. Please leave out phone numbers, ID numbers and other people's names. More about this is at the bottom of the page.</p>
 </div></section>
 
 <section class="band"><div class="in two">
@@ -120,8 +179,14 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weig
   <div><h2>Practise in a normal Claude chat</h2><p>Copy this and paste it into any Claude chat, on any account. It runs the same practice with the person and language you picked above.</p>
     <details><summary>Read it first</summary><pre id="prompt"></pre></details>
     <div class="row" style="margin-top:12px"><button id="copy" type="button">Copy the practice prompt</button><span class="note" id="copied" role="status"></span></div></div>
-</div></section>
+</div><div class="in"><details class="priv" id="priv"><summary>What happens to what I say</summary>
+  <p>Your answers and the details you fill above go to Claude, an AI made by a company called Anthropic, so it can reply and mark you. It runs through your own Claude account, and Anthropic's rules decide how long it is kept.</p>
+  <p>We have no server and we get no copy. Hear it and Use the mic also go through Claude when you open this there. If you tick Count my words, some browsers send the sound to Google or Apple.</p>
+  <p>Your last 20 scores stay in this browser. It keeps the number, who you spoke to, the date and whether you disagreed, never your words. Clear my scores deletes them.</p>
+  <p>Leave out phone numbers, ID numbers, health matters and other people's names. If you copy the practice prompt, it carries the details you typed above, so read it before you share it.</p></details></div></section>
+</main>
 
+<script src="say-booth.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -129,53 +194,53 @@ const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=nu
 
 /* The people you can face. "secret" is what they hide, shown only after the practice. */
 const SELLERS=[
-{id:"fees",name:"Sunita",tag:"Fees are too high",about:"Mother of a class 11 student. Another institute quoted less.",f:{skin:"#c98a5b",hair:"#2a1a14",wear:"#1f8a70",long:1,bindi:1},
+{id:"fees",name:"Sunita",tag:"Fees are too high",about:"Mother of a class 11 student. Another institute quoted less.",
  want:"You are Sunita, the mother of a class 11 student. An institute near home quoted you 80,000 rupees a year. You say the fee here is too high.",
  secret:"The fee is not the real worry. Sunita's son did badly in his last school test and she is scared he will feel lost in a fast batch, like his cousin did. She will also not decide before talking to her husband on Sunday.",
  open:{hinglish:"Haan ji, main Sunita bol rahi hoon. Aapke yahan ki fees dekhi maine. Bahut zyada hai. Ghar ke paas wala toh assi hazaar mein kara raha hai.",hindi:"हाँ जी, मैं सुनीता बोल रही हूँ। आपके यहाँ की फीस देखी मैंने। बहुत ज़्यादा है। घर के पास वाला तो अस्सी हज़ार में करा रहा है।",english:"Hello, this is Sunita. I saw your fees. It is too much. The one near our house is doing it for eighty thousand."}},
-{id:"guarantee",name:"Rakesh",tag:"Wants a guarantee",about:"Father of a class 12 student. Wants selection in writing.",f:{skin:"#b57748",hair:"#3b332e",wear:"#2c5aa0",tache:1,glasses:1},
+{id:"guarantee",name:"Rakesh",tag:"Wants a guarantee",about:"Father of a class 12 student. Wants selection in writing.",
  want:"You are Rakesh, the father of a class 12 student. You run a hardware shop. You want a guarantee of selection, in writing. You push for it at least twice.",
  secret:"Rakesh knows nobody can guarantee a rank. He is testing whether the counsellor will lie. An honest no, with what the institute does do every week, wins him over. A guarantee makes him polite and he never picks up again.",
  open:{hinglish:"Seedhi baat karta hoon. Itna paisa de raha hoon toh selection ki guarantee doge? Likh ke doge?",hindi:"सीधी बात करता हूँ। इतना पैसा दे रहा हूँ तो सिलेक्शन की गारंटी दोगे? लिख के दोगे?",english:"I will talk straight. If I am paying this much, will you guarantee selection? Will you give it in writing?"}},
-{id:"silent",name:"Aman",tag:"Went quiet after the demo",about:"Student. Came to the demo class, then stopped replying.",f:{skin:"#d39a6a",hair:"#17110e",wear:"#e0662b",spike:1},
+{id:"silent",name:"Aman",tag:"Went quiet after the demo",about:"Student. Came to the demo class, then stopped replying.",
  want:"You are Aman, a class 11 student. You came for a demo class last week and stopped answering messages. You are polite, short and vague. You keep saying you will think about it.",
  secret:"Aman liked the class but did not follow one physics topic and felt slow in front of the others. He is embarrassed to say it. He opens up only if someone asks about the class itself, gently, and does not push the fee.",
  open:{hinglish:"Hello, haan bhaiya, demo achha tha. Main sochke batata hoon.",hindi:"हेलो, हाँ, डेमो अच्छा था। मैं सोचके बताता हूँ।",english:"Hello, yes, the demo was good. I will think and tell you."}},
-{id:"burnt",name:"Farida",tag:"Lost money before",about:"Mother. Paid another institute and never got the refund.",f:{skin:"#dba678",hair:"#4a2b52",wear:"#4a2b52",scarf:1},
+{id:"burnt",name:"Farida",tag:"Lost money before",about:"Mother. Paid another institute and never got the refund.",
  want:"You are Farida, the mother of a class 10 student. Another coaching centre took 45,000 rupees, changed the teacher in the second month and never gave a refund. You are sharp and you do not trust anyone in this trade.",
  secret:"Farida wants two things: the refund rule in writing before she pays, and to meet the teacher who will really take the class. If both are offered plainly she softens. If the counsellor defends the trade, she gets angrier.",
  open:{hinglish:"Dekhiye, pehle wale ne pentalees hazaar le liye aur refund aaj tak nahi diya. Aap log sab ek jaise ho. Aap mein kya alag hai?",hindi:"देखिए, पहले वाले ने पैंतालीस हज़ार ले लिए और रिफंड आज तक नहीं दिया। आप लोग सब एक जैसे हो। आप में क्या अलग है?",english:"See, the last one took forty five thousand and never gave the refund. You people are all the same. What is different about you?"}},
-{id:"app",name:"Joseph",tag:"The app is cheaper",about:"Father. A learning app costs a few thousand a year.",f:{skin:"#9c6239",hair:"#1d1613",wear:"#7a2e5c",beard:1},
+{id:"app",name:"Joseph",tag:"The app is cheaper",about:"Father. A learning app costs a few thousand a year.",
  want:"You are Joseph, the father of a class 11 student. You found a learning app that costs 4,000 rupees for the whole year. You ask why anyone would pay for a classroom.",
  secret:"Joseph already bought an app last year. His daughter opened it for three weeks and stopped. He feels foolish about it and will say so only if asked whether they have tried an app before.",
  open:{hinglish:"Ek baat batao, app pe poora course chaar hazaar mein mil raha hai. Phir main aapko itna kyun doon?",hindi:"एक बात बताओ, ऐप पे पूरा कोर्स चार हज़ार में मिल रहा है। फिर मैं आपको इतना क्यों दूँ?",english:"Tell me one thing. The full course is four thousand on an app. Then why should I pay you so much?"}},
-{id:"job",name:"Neha",tag:"Wants a sure job",about:"Working in accounts at 26. Wants a course that leads to a job.",f:{skin:"#e0ad80",hair:"#5a2f1c",wear:"#c4342d",long:1,glasses:1},
+{id:"job",name:"Neha",tag:"Wants a sure job",about:"Working in accounts at 26. Wants a course that leads to a job.",
  want:"You are Neha, 26, working in accounts for 22,000 rupees a month. You want to change to a better job through a course. You ask for the placement rate and whether a job is one hundred percent sure.",
  secret:"Neha would pay from her own savings, about 60,000 rupees, and cannot leave her job for daytime classes. She asks about placement but timing decides it. She respects a counsellor who says what is not promised.",
  open:{hinglish:"Hi, mujhe course ke baare mein poochna tha. Placement hundred percent hai na? Matlab job pakki?",hindi:"हाय, मुझे कोर्स के बारे में पूछना था। प्लेसमेंट सौ प्रतिशत है ना? मतलब जॉब पक्की?",english:"Hi, I wanted to ask about the course. Placement is one hundred percent, right? So the job is sure?"}}
 ];
 const JOBS=[
-{id:"hr",name:"Meera",tag:"First job, HR round",about:"HR at a mid sized company. Has seven more people to meet today.",f:{skin:"#c98a5b",hair:"#2a1a14",wear:"#1f5f8a",long:1,glasses:1},
+{id:"hr",name:"Meera",tag:"First job, HR round",about:"HR at a mid sized company. Has seven more people to meet today.",
  want:"You are Meera, an HR manager interviewing a fresher. You start with tell me about yourself, then ask why this job, then ask about one thing on their record that is weak.",
  secret:"Meera has heard the same speech about being hardworking and a quick learner seven times today. One small true story with a real detail is all it takes to be remembered. She writes down only examples.",
  open:{hinglish:"Hi, aaiye, baithiye. Main Meera. Chaliye, apne baare mein bataiye.",hindi:"आइए, बैठिए। मैं मीरा। चलिए, अपने बारे में बताइए।",english:"Hi, please sit. I am Meera. So, tell me about yourself."}},
-{id:"gap",name:"Vikram",tag:"Asks about your gap",about:"Team manager. Has seen the empty year on your resume.",f:{skin:"#b57748",hair:"#17110e",wear:"#7a2e5c",beard:1},
+{id:"gap",name:"Vikram",tag:"Asks about your gap",about:"Team manager. Has seen the empty year on your resume.",
  want:"You are Vikram, a team manager. The candidate has a one year gap on the resume. You ask about it early, and once more if the answer is vague.",
  secret:"Vikram does not mind the gap. He once took a year off himself. What worries him is a person who hides things, because he was burnt by that last year. A plain one line reason and what they did with the time settles it.",
  open:{hinglish:"Resume dekha maine. Yeh ek saal ka gap kya hai? Kya kar rahe the aap?",hindi:"रिज़्यूमे देखा मैंने। यह एक साल का गैप क्या है? क्या कर रहे थे आप?",english:"I have read your resume. What is this one year gap? What were you doing?"}},
-{id:"pen",name:"Kabir",tag:"Sales job, sell me this",about:"Sales head. Puts a pen on the table and waits.",f:{skin:"#d39a6a",hair:"#17110e",wear:"#e0662b",spike:1},
+{id:"pen",name:"Kabir",tag:"Sales job, sell me this",about:"Sales head. Puts a pen on the table and waits.",
  want:"You are Kabir, a sales head hiring for a field sales job. You ask the candidate to sell you your own pen. You play a buyer who already has three pens.",
  secret:"Kabir does not care about the pen. He wants to see if the candidate asks him even one question before pitching. He signs papers all day and his hand hurts, and he will say so only if asked how he uses a pen.",
  open:{hinglish:"Sales mein aana hai na? Yeh pen lo. Mujhe becho.",hindi:"सेल्स में आना है ना? यह पेन लो। मुझे बेचो।",english:"You want to be in sales, right? Take this pen. Sell it to me."}},
-{id:"angry",name:"Anita",tag:"Call centre, angry customer",about:"Interviewer who plays an angry customer to test you.",f:{skin:"#e0ad80",hair:"#5a2f1c",wear:"#c4342d",long:1},
+{id:"angry",name:"Anita",tag:"Call centre, angry customer",about:"Interviewer who plays an angry customer to test you.",
  want:"You are Anita, an interviewer for a customer support job. You are playing an angry customer whose order has come late twice. You raise your voice a little and interrupt.",
  secret:"Anita is not listening for the perfect solution. She is watching whether the candidate says sorry once, repeats the problem back, and says what happens next with a time. Long explanations make her angrier on purpose.",
  open:{hinglish:"Doosri baar order late aaya hai! Mujhe abhi manager se baat karni hai. Bolo, kya karoge?",hindi:"दूसरी बार ऑर्डर लेट आया है! मुझे अभी मैनेजर से बात करनी है। बोलो, क्या करोगे?",english:"My order is late for the second time! I want your manager now. Tell me, what will you do?"}},
-{id:"bank",name:"Mr Rao",tag:"Bank interview panel",about:"Senior officer. Quiet, formal, gives nothing away.",f:{skin:"#9c6239",hair:"#8f8a86",wear:"#2f3a56",tache:1,glasses:1},
+{id:"bank",name:"Mr Rao",tag:"Bank interview panel",about:"Senior officer. Quiet, formal, gives nothing away.",
  want:"You are Mr Rao, a senior officer on a bank recruitment panel. You are polite and formal. You ask why banking, then a simple question on how a bank earns money, then what the candidate would do if a customer asked for a small favour against the rules.",
  secret:"Mr Rao does not want textbook lines. If the candidate does not know something, he wants to hear a calm I do not know, sir. Someone who bluffs is out. The rules question matters most to him.",
  open:{hinglish:"Good morning. Baithiye. Toh bataiye, banking hi kyun?",hindi:"नमस्कार। बैठिए। तो बताइए, बैंकिंग ही क्यों?",english:"Good morning. Please be seated. So tell us, why banking?"}},
-{id:"salary",name:"Pooja",tag:"The salary talk",about:"HR. Likes you, and wants to settle the number today.",f:{skin:"#dba678",hair:"#3b2417",wear:"#1f8a70",long:1,bindi:1},
+{id:"salary",name:"Pooja",tag:"The salary talk",about:"HR. Likes you, and wants to settle the number today.",
  want:"You are Pooja from HR. The team wants to hire this candidate. You ask what they expect, then say it is above the budget and offer a little less than their number.",
  secret:"Pooja has room to go about ten percent higher, but only if the candidate gives a reason. She can also offer a review after six months. She will not mention either unless asked. Being rude or giving up at once both lose the money.",
  open:{hinglish:"Team ko aap pasand aaye. Bas salary ki baat reh gayi. Aapki expectation kya hai?",hindi:"टीम को आप पसंद आए। बस सैलरी की बात रह गई। आपकी अपेक्षा क्या है?",english:"The team liked you. Only the salary is left to discuss. What are you expecting?"}}
@@ -201,23 +266,24 @@ const OFFER={};for(const k of Object.values(KINDS))for(const[i,,v]of k.fields)OF
 const kindOf=s=>JOBS.some(j=>j.id===s)?"job":"sell";
 
 const SAMPLE={turns:[
- {r:"them",t:JOBS[0].open.hinglish},
- {r:"me",t:"Ma'am, main BCom graduate hoon. Main hardworking hoon, quick learner hoon aur team player bhi hoon."},
- {r:"them",t:"Achha. Yeh sab toh sab bolte hain. Koi ek cheez batao jo aapne sach mein ki ho."},
- {r:"me",t:"Main ek phone shop mein part time kaam karta tha. Purane customers aana band ho gaye the. Maine ek ek ko call kiya aur 40 log wapas aaye."},
- {r:"them",t:"Yeh achha hai. Kya bola tha call pe unko?"}],
+ {r:"them",t:JOBS[0].open.english},
+ {r:"me",t:"Ma'am, I am a BCom graduate. I am hardworking, a quick learner and a team player."},
+ {r:"them",t:"Okay. Everyone says all of that. Tell me one thing you really did."},
+ {r:"me",t:"I worked part time in a phone shop. The old customers had stopped coming. I called each one, and 40 people came back."},
+ {r:"them",t:"That is good. What did you say to them on the call?"}],
  score:{s:{short:7,proof:8,point:5,calm:7,ask:5},sum:"The first answer could have been anyone's. Then you told her about the 40 customers and she leaned in. Start there next time.",
- best:["Purane customers aana band ho gaye the. Maine ek ek ko call kiya aur 40 log wapas aaye.","A real problem, what you did, and a number. She asked for more, which is what you want."],
- fix:["Main hardworking hoon, quick learner hoon aur team player bhi hoon.","Main BCom graduate hoon, aur pichhle saal ek phone shop ke 40 purane customers wapas laaya. Wahi kaam mujhe yahan karna hai.","Nobody writes down adjectives. Open with the thing you did."],
+ best:["The old customers had stopped coming. I called each one, and 40 people came back.","A real problem, what you did, and a number. She asked for more, which is what you want."],
+ fix:["I am hardworking, a quick learner and a team player.","I am a BCom graduate, and last year I brought 40 old customers back to a phone shop. I want to do the same work here.","Nobody writes down adjectives. Open with the thing you did."],
  bad:[],next:"Before the next interview, get your first answer under 30 seconds and put the 40 customers in it."}};
 
-let S={kind:"job",scene:"hr",lang:"hinglish",mood:"normal",offer:{...OFFER},turns:SAMPLE.turns.slice(),sample:true,ended:true,score:SAMPLE.score,draft:"",call:{scene:"hr",lang:"hinglish",mood:"normal"}};
+let S={kind:"job",scene:"hr",lang:"english",mood:"normal",offer:{...OFFER},turns:SAMPLE.turns.slice(),sample:true,ended:true,score:SAMPLE.score,draft:"",call:{scene:"hr",lang:"english",mood:"normal"}};
 let ask=null,ready=false,busy=null,ctl=null,run=0,voice=null,mic=null,listening=false;
 const now=()=>kindOf(S.call.scene);
 const by=i=>CALLERS.find(c=>c.id===i)||CALLERS[0];
 
 /* Faces are drawn from a few flat shapes. */
-function face(f){return `<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#ffe9a3"/>${f.long?`<path d="M14 58V28a18 18 0 0 1 36 0v30z" fill="${f.hair}"/>`:""}${f.scarf?`<path d="M11 64V30a21 21 0 0 1 42 0v34z" fill="${f.hair}"/>`:""}<path d="M10 64c0-13 10-17 22-17s22 4 22 17z" fill="${f.wear}"/><rect x="26" y="40" width="12" height="12" rx="6" fill="${f.skin}"/><ellipse cx="32" cy="31" rx="13" ry="15" fill="${f.skin}"/>${f.beard?`<path d="M19 32c0 12 5 17 13 17s13-5 13-17c-2 6-6 6-13 6s-11 0-13-6z" fill="${f.hair}"/>`:""}${f.scarf?`<path d="M18 28c2-11 26-11 28 0 2-16-6-17-14-17s-16 1-14 17z" fill="${f.hair}"/>`:f.spike?`<path d="M18 27l-1-11 7 3 4-7 5 6 7-4 1 6 6 1-2 9c-7-7-19-7-27-3z" fill="${f.hair}"/>`:`<path d="M18 29c-2-13 6-17 14-17s16 4 14 17c-3-8-7-10-14-10s-11 2-14 10z" fill="${f.hair}"/>`}<circle cx="27" cy="31" r="1.7" fill="#1d1208"/><circle cx="37" cy="31" r="1.7" fill="#1d1208"/>${f.glasses?`<g fill="none" stroke="#1d1208" stroke-width="1.5"><circle cx="27" cy="31" r="4.4"/><circle cx="37" cy="31" r="4.4"/></g>`:""}${f.bindi?`<circle cx="32" cy="24" r="1.7" fill="#b8141a"/>`:""}${f.tache?`<path d="M25 38c3-3 5-2 7 0 2-2 4-3 7 0-3 1-11 1-14 0z" fill="${f.hair}"/>`:`<path d="M28 39.500q4 3 8 0" fill="none" stroke="#1d1208" stroke-width="1.6" stroke-linecap="round"/>`}</svg>`}
+// What sits on their desk. No drawn faces and no invented people.
+function desk(id){const i=el("img");i.src="film/desk/"+id+".webp";i.width=i.height=400;i.alt="";i.decoding="async";return i}
 
 const offerText=k=>KINDS[k].fields.map(([i,n])=>n+": "+(S.offer[i]||"not given")).join("\n");
 const rules=c=>{const k=KINDS[kindOf(c.scene)];return `You are playing one person in a practice ${k.word} so that a real person in India can rehearse. The ${k.me}'s lines are the user turns.
@@ -275,29 +341,31 @@ ${offerText(S.kind)}`};
 
 const WHY={not_granted:"Claude was not allowed on this page, so the live practice can't run. Reload to be asked again, or use the practice prompt below.",sampling_disabled:"Claude is not available on this account here. The practice prompt below still works in a chat.",rate_limited:"Too many calls just now, or your Claude limit is reached. Wait a little and try again.",session_expired:"You have been signed out. Sign in and try again.",refused:"Claude would not answer that line. Change it and try again.",invalid_json:"The scorecard came back broken. Press End and score me once more."};
 const why=e=>WHY[e&&e.code]||"That did not go through. Your words are safe. Try again.";
-const noClaude="Claude can't be reached from this copy of the page, so the live practice won't run here. Copy the practice prompt below and paste it into any Claude chat.";
+const noClaude="This copy of the page can't talk to Claude by itself. Copy the practice prompt, paste it into any Claude chat, and it plays the same person there.";
 
 const mine=()=>S.turns.filter(t=>t.r==="me").length;
+let heard=0,showed=null;
 function draw(){
   const c=by(S.call.scene),last=S.turns[S.turns.length-1];
-  $("face").innerHTML=face(c.f);$("name").textContent=c.name;$("about").textContent=c.about;
+  const fresh=S.turns.length>heard&&last&&last.r==="them",grew=S.turns.length>heard;heard=S.turns.length;if($("face").dataset.w!==c.id){$("face").dataset.w=c.id;$("face").replaceChildren(desk(c.id))}if(fresh&&!S.sample){const st=document.querySelector(".who");st.classList.remove("talk");void st.offsetWidth;st.style.setProperty("--n",Math.min(26,Math.max(4,Math.round(last.t.length/9))));st.classList.add("talk")}document.querySelector(".who").classList.toggle("think",busy==="reply"||busy==="score");$("name").textContent=c.name;$("about").textContent=c.about;
   const log=$("log");log.replaceChildren(...S.turns.map(t=>{const li=el("li",t.r,t.t);if(t.r==="them"&&voice){const b=el("button","hear","Hear it");b.type="button";b.onclick=()=>voice.speak(t.t).catch(()=>{});li.append(b)}return li}));
   if(busy==="reply")log.append(el("li","them wait",c.name+" is thinking..."));
+  if(grew&&!S.sample&&log.lastElementChild)log.lastElementChild.classList.add("pop");
   log.scrollTop=S.sample?0:log.scrollHeight;
-  $("info").textContent=S.sample?"This is a sample, written by hand, so you can see how it works. Press Start to try your own.":S.ended?"This one is over.":S.care?"The practice has stopped and nothing will be marked. You can keep typing. In India, Tele MANAS on 14416 is free, day and night. In an emergency call 112.":busy==="score"?"Marking you. This can take up to a minute.":busy==="hint"?"Finding you a nudge.":"";
+  $("info").textContent=S.sample?"This is a made up sample, so you can see how it works.":S.ended?"This one is over.":S.care?"The practice has stopped and nothing will be marked. You can keep typing. In India, Tele MANAS on 14416 is free, day and night. In an emergency call 112.":busy==="score"?"Marking you. This can take up to a minute.":busy==="hint"?"Finding you a nudge.":"";
   const off=S.sample||S.ended,wait=!off&&last&&last.r==="me";
   $("box").disabled=off;$("send").disabled=off||!!busy||wait;$("hint").disabled=off||!!busy||wait;$("mic").disabled=off||!!busy;
   $("end").disabled=S.sample||S.care||!!busy||!!S.score||mine()<(S.ended?1:2);$("end").title=mine()<2?"Say at least two things first":"";
   $("stop").hidden=!busy;$("again").hidden=!(wait&&!busy);
-  $("start").textContent=S.sample||S.ended?"Start":"Start again";
+  $("start").textContent=ready&&!ask?"Copy the practice prompt":S.sample||S.ended?"Start":"Start again";
   drawCard();
 }
 function drawCard(){
   const box=$("card"),r=S.score,sk=KINDS[now()].skills;box.replaceChildren();
   if(!r){box.append(el("h2","", "Your scorecard"));const p=el("p","note","Talk to "+by(S.call.scene).name+" first, then press End and score me. You need at least two answers.");p.style.marginTop="8px";box.append(p);
     const u=el("div");u.style.marginTop="14px";for(const[,n]of sk)u.append(bar(n,null));box.append(u);return}
-  const total=2*sk.reduce((a,[k])=>a+r.s[k],0),m=el("div","mark");m.append(el("b","",total));
-  const w=el("div");w.append(el("h2","",S.sample?"Sample scorecard":"Your scorecard"),el("p","note",S.sample?"out of 100, written by hand":"out of 100, marked by an AI. Useful, not final."));m.append(w);box.append(m,el("p","",r.sum));
+  const total=2*sk.reduce((a,[k])=>a+r.s[k],0),m=el("div","mark");const big=el("b","");[...String(total)].forEach((d,i)=>{const q=el("span","",d);q.style.setProperty("--i",i);big.append(q)});m.append(big);const sm=el("span","mood");sm.append(desk(S.call.scene));m.append(sm);box.classList.toggle("reveal",showed!==r);showed=r;
+  const w=el("div");w.append(el("h2","",S.sample?"Sample scorecard":"Your scorecard"),el("p","note",S.sample?"out of 100, made up":"out of 100, marked by an AI. Useful, not final."));m.append(w);box.append(m,el("p","",r.sum));
   const bars=el("div");bars.style.marginTop="12px";for(const[k,n]of sk)bars.append(bar(n,r.s[k]));box.append(bars);
   const sec=(h,...k)=>{const s=el("section");s.append(el("h3","",h),...k);box.append(s)};
   if(r.best[0])sec("Your best line",el("blockquote","",r.best[0]),el("p","",r.best[1]));
@@ -305,12 +373,24 @@ function drawCard(){
   if(r.bad.length)sec(KINDS[now()].badhead,...r.bad.flatMap(b=>[el("blockquote","",b[0]),el("p","",b[1])]));
   sec("What "+by(S.call.scene).name+" was not saying",el("p","",by(S.call.scene).secret));
   if(r.next)sec("Next time",el("p","",r.next));
+  if(!S.sample)wrong(r,total,sk);
 }
+/* The AI can mark you wrongly. You say so, your score list remembers it, and you can copy a note to send to whoever shared this page. Nothing is sent from here. */
+function wrong(r,total,sk){const box=$("card"),s=el("section");s.id="wrong";s.append(el("h3","","Do these marks look wrong?"));
+  if(!S.odd){const b=el("button","","Yes, they look wrong");b.type="button";b.id="odd";b.onclick=()=>{S.odd={why:"",talk:false};const a=past();if(a[0]){a[0].x=1;try{localStorage.setItem("bolke.past",JSON.stringify(a))}catch{}}drawPast();drawCard();$("oddwhy").focus()};
+    s.append(el("p","note","An AI gave them. It can be too hard, too soft or just mistaken."),b);box.append(s);return}
+  const l=el("label","","What did it get wrong?"),t=el("textarea");t.id="oddwhy";t.rows=2;t.maxLength=600;t.value=S.odd.why;t.oninput=()=>S.odd.why=t.value;l.append(t);l.style.cssText="display:grid;gap:4px;font-weight:600;font-size:15px";
+  const cl=el("label"),c=el("input");c.type="checkbox";c.id="oddtalk";c.checked=S.odd.talk;c.onchange=()=>S.odd.talk=c.checked;cl.append(c,el("span","","Put my whole practice in the note too"));cl.style.cssText="display:flex;gap:10px;align-items:center;min-height:44px";c.style.cssText="width:22px;height:22px;flex:none";
+  const b=el("button","","Copy the note"),m=el("span","note");b.type="button";b.id="oddcopy";m.setAttribute("role","status");m.id="oddmsg";
+  b.onclick=async()=>{const n=by(S.call.scene).name,x=["Marks that looked wrong on Say It First",`Practice: ${n}, ${by(S.call.scene).tag}, ${S.call.lang}, ${S.call.mood}`,`Marks: ${total} of 100. `+sk.map(([k,q])=>`${q} ${r.s[k]}`).join(", "),"What I think: "+(S.odd.why.trim()||"no reason given")];
+    if(S.odd.talk)x.push("",...S.turns.map(q=>(q.r==="me"?"Me: ":n+": ")+q.t));
+    try{await navigator.clipboard.writeText(x.join("\n"));m.textContent="Copied. Send it to the person who shared this page with you."}catch{m.textContent="Copy was blocked here. Take a screenshot instead."}};
+  const w=el("div","row");w.append(b,m);s.append(el("p","note","Noted in your scores as one you disagreed with. Trust your own sense of how it went."),l,cl,w);box.append(s)}
 function bar(n,v){const d=el("div","bar");d.append(el("span","",n),el("b","",v==null?"":v));const i=el("i");i.style.setProperty("--w",(v||0)*10+"%");d.append(i);return d}
 function past(){let a=[];try{a=JSON.parse(localStorage.getItem("bolke.past")||"[]")}catch{}return Array.isArray(a)?a:[]}
 function drawPast(){const a=past();$("nopast").hidden=!!a.length;$("clear").hidden=!a.length;
-  $("past").replaceChildren(...a.map(p=>{const li=el("li");li.append(el("b","",Number(p.t)||0),el("span","",by(p.s).name+", "+by(p.s).tag.toLowerCase()),el("span","note",new Date(p.d).toLocaleDateString(undefined,{day:"numeric",month:"short"})));return li}))}
-const promptNow=()=>{$("prompt").textContent=chatPrompt();$("copied").textContent=""};
+  $("past").replaceChildren(...a.map(p=>{const li=el("li");li.append(el("b","",Number(p.t)||0),el("span","",by(p.s).name+", "+by(p.s).tag.toLowerCase()+(p.x?" (you disagreed)":"")),el("span","note",new Date(p.d).toLocaleDateString(undefined,{day:"numeric",month:"short"})));return li}))}
+Booth.now=()=>[by(S.scene),S.lang];const promptNow=()=>{Booth.face(by(S.scene),S.lang);$("prompt").textContent=chatPrompt();$("copied").textContent=""};
 
 const str=x=>typeof x==="string"?x.trim():"";
 function clean(j){const n=k=>Math.max(0,Math.min(10,Math.round(Number(j&&j.s&&j.s[k]))));const s={};for(const[k]of KINDS[now()].skills){s[k]=n(k);if(Number.isNaN(s[k]))throw{code:"invalid_json"}}
@@ -339,12 +419,12 @@ const score=()=>work("score",async signal=>{const r=clean(await ask.json(scoreAs
 function say(){const t=$("box").value.trim(),last=S.turns[S.turns.length-1];if(!t||busy||S.ended||last.r==="me")return;
   if(!ask){work("reply");return}
   hush();S.turns.push({r:"me",t});$("box").value=S.draft="";reply()}
-function begin(){run++;ctl?.abort();busy=null;hush();voice?.stop?.();
-  S.call={scene:S.scene,lang:S.lang,mood:S.mood};S.turns=[{r:"them",t:by(S.scene).open[S.lang]}];S.sample=S.ended=S.care=false;S.score=null;S.draft=$("box").value="";
+function begin(){heard=0;run++;ctl?.abort();busy=null;hush();voice?.stop?.();
+  S.call={scene:S.scene,lang:S.lang,mood:S.mood};S.turns=[{r:"them",t:by(S.scene).open[S.lang]}];S.sample=S.ended=S.care=false;S.score=S.odd=null;S.draft=$("box").value="";
   $("err").textContent=ready&&!ask?noClaude:"";draw();$("box").focus({preventScroll:innerWidth>=940})}
 async function hush(){if(listening)try{await mic.stop()}catch{}}
 
-$("start").onclick=begin;$("send").onclick=say;$("again").onclick=reply;
+$("start").onclick=()=>{if(!ready||ask)return begin();$("copy").click();setTimeout(()=>{$("err").textContent=/^Copied/.test($("copied").textContent)?"Copied. Open a Claude chat and paste it. It will play the person you picked.":"Copy was blocked. Open Read it first, lower on this page, and copy it from there."},120)};$("send").onclick=say;$("again").onclick=reply;
 $("end").onclick=()=>{hush();score()};
 $("stop").onclick=()=>ctl?.abort();
 $("hint").onclick=()=>work("hint",async signal=>{const{text}=await ask(hintAsk(),{cache:false,signal});return()=>{setTimeout(()=>{$("info").textContent="A nudge: "+text.trim()})}});
@@ -357,7 +437,7 @@ $("mic").onclick=()=>{if(listening){hush();return}mic.start().catch(e=>{if(e&&e.
 
 function pick(){
   const k=KINDS[S.kind];for(const m in KINDS)$("m_"+m).setAttribute("aria-pressed",m===S.kind);
-  $("people").replaceChildren(...KINDS[S.kind].list.map(c=>{const l=el("label");l.innerHTML=face(c.f);const i=el("input");i.type="radio";i.name="scene";i.id="scene_"+c.id;i.checked=c.id===S.scene;i.onchange=()=>{S.scene=c.id;promptNow()};l.append(el("b","",c.tag),el("span","",c.about),i);return l}));
+  $("people").replaceChildren(...KINDS[S.kind].list.map(c=>{const l=el("label");l.append(desk(c.id));const i=el("input");i.type="radio";i.name="scene";i.id="scene_"+c.id;i.checked=c.id===S.scene;i.onchange=()=>{S.scene=c.id;promptNow()};l.append(el("b","",c.tag),el("span","",c.about),i);return l}));
   $("ftitle").textContent=k.title;$("fnote").textContent=k.note;
   $("fields").replaceChildren(...k.fields.map(([i,n])=>{const l=el("label","",n),x=el("input");x.type="text";x.id=i;x.maxLength=300;x.value=S.offer[i];x.oninput=()=>{S.offer[i]=x.value;promptNow()};l.append(x);return l}));
 }
@@ -374,14 +454,18 @@ if(hot?.ready)hot.ready(start);else start(hot?.data??{});
 (async()=>{
   const use=n=>window.claude?.use?window.claude.use(n).catch(()=>null):null;
   use("tts")?.then(v=>{voice=v;if(v)draw()});
+  /* Outside Claude, use a voice that lives on the phone itself. Voices that send the words away are skipped. */
+  if(!window.claude&&window.speechSynthesis){const pickv=()=>{if(voice)return;const v=speechSynthesis.getVoices().filter(v=>v.localService&&/^(hi|en)[-_]IN/i.test(v.lang)),of=()=>v.find(x=>/^hi/i.test(x.lang)===(S.call.lang!=="english"))||v[0];if(!v.length)return;
+    voice={speak:t=>new Promise(r=>{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t),s=document.querySelector(".who");u.voice=of();u.lang=u.voice.lang;u.rate=.96;u.onstart=()=>{s.classList.remove("talk");void s.offsetWidth;s.style.setProperty("--n",400);s.classList.add("talk")};u.onend=u.onerror=()=>{s.classList.remove("talk");r()};speechSynthesis.speak(u)}),stop:()=>speechSynthesis.cancel()};draw()};pickv();speechSynthesis.addEventListener?.("voiceschanged",pickv)}
   use("dictation")?.then(d=>{mic=d;if(!d)return;$("mic").hidden=false;
     d.onFinal(({text})=>{const b=$("box");b.value=S.draft=(b.value.trim()+" "+text.trim()).trim()});
-    d.onState(({state})=>{listening=state==="listening";$("mic").textContent=listening?"Stop listening":"Speak"})});
+    d.onState(({state})=>{listening=state==="listening";$("mic").textContent=listening?"Stop listening":"Use the mic"})});
   ask=await use("sample");ready=true;
-  if(!ask)$("err").textContent=S.sample?noClaude:$("err").textContent||noClaude;
+  if(!ask){draw();$("err").textContent=S.sample?noClaude:$("err").textContent||noClaude}
   else if($("err").textContent.startsWith("Still"))$("err").textContent="";
 })();
 }
 </script>
+<script src="hindi.js"></script>
 </body>
 </html>
