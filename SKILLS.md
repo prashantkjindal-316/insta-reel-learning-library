@@ -1,4 +1,4 @@
-# Skills in this repo (149)
+# Skills in this repo (163)
 
 Copy any folder from `skills/` into `~/.claude/skills/`. Skills other than saved-learnings and the gsap/animation set come from public plugin or marketplace packs; each belongs to its original author. Personal skills (resumes, cover letters, writing-voice, outreach, finance) are deliberately not included.
 
@@ -156,3 +156,6 @@ Copy any folder from `skills/` into `~/.claude/skills/`. Skills other than saved
 | book-to-skill | Converts books and documents into structured agent skills from local files (PDF, EPUB, DOCX, HTML, Markdown, TXT, RTF, MOBI/AZW) or remote MCP book search (`/book-to-skill search < | MIT |
 | launch-checklist | Prashant's own launch checklist, with seven gates and ten rules that stop a launch. Use it every time something is planned, built, changed or launched. | Prashant's own |
 | saad-outreach | Writes outreach, follow ups and cover letters, and gives sales advice, using a question led sales method. | as published by its author |
+| yt-script, yt-package, yt-edit, yt-shorts, yt-seo, yt-chapters | Make one YouTube video: script and hooks, title and thumbnail, cut list, Shorts, description, chapters. | MIT, Jake Schincariol |
+| yt-plan, yt-viral, yt-retention, yt-comment, yt-audit | Run the channel: weekly plan, what is working in a niche, where viewers leave, comment replies, full audit. | MIT, Jake Schincariol |
+| systematic-debugging, verification-before-completion, writing-plans | Find the real cause of a bug, prove work is done before saying so, plan a bigger job first. | MIT, Jesse Vincent (superpowers) |

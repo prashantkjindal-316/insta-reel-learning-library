@@ -5,7 +5,7 @@ Graphify-Labs/graphify|Turns a codebase with its docs and schemas into a graph a
 Jakeschincariol/arena-skill|Skill that runs many competing answers and keeps the strongest.|Skill already available in Claude Code
 Jakeschincariol/founder-skill|Set of free Claude skills that test a business idea before launch.|
 Jakeschincariol/linkedin-agent-skill|LinkedIn content agent skill.|
-Jakeschincariol/youtube-agent-skill|Set of YouTube production skills.|Related yt skills already available
+Jakeschincariol/youtube-agent-skill|Set of YouTube production skills.|Copied into skills/ (28 Dec 2026)
 JuliusBrussee/caveman|Makes coding agents answer tersely to save tokens; skill plus local proxy.|
 amanattar/caveman-claude-skill|Single-file terse-answer skill.|
 NVIDIA/SkillSpector|Security scanner for agent skills; useful before installing any third-party skill.|
@@ -65,3 +65,43 @@ h4ckf0r0day/obscura|Headless browser written in Rust for AI agents and scraping;
 debpalash/voicestudio|Local voice studio (formerly OmniVoice Studio): voice cloning, design, dubbing, dictation and transcription; AGPL-3.0, so check terms before shipping a product. Probable repo of reel DgUkOGfSGMN; its name was only given by comment.|
 NiazMorshed2007/reanimate|Free Claude skill that rebuilds any animation (link given by Nick Saraev reply); not yet reviewed or installed.|
 phone-harness/phone-harness|Free open-source tool that lets Claude Code control a phone (link given by Nick Saraev reply); not yet reviewed or installed.|
+Aaryan1524/Visualize|Makes a 3D cutaway or diagram with a guided explanation in one offline file.|
+AgriciDaniel/claude-ads|Audits paid ads on Google, Meta and others from exports or API data.|
+AgriciDaniel/claude-seo|Full SEO audit and action plan for a website.|
+alexsmedile/hormozi-skills|Offer, pricing, pitch and hook skills based on Alex Hormozi's books.|
+bmz404/ReelCue|Compares three music directions for an edit and scores the film.|
+browser-use/video-use|Edits raw footage by chat into a final video.|
+Butter-Creatives/wrap-anything|Turns your data into a Wrapped style vertical video.|
+cathrynlavery/diagram-design|Draws diagrams as one HTML and SVG file in your brand.|
+czlonkowski/n8n-skills|Skills for building n8n workflows through the n8n MCP server.|
+danielwh2/ply2d|Stacks sprites into fake 3D on a plain 2D canvas.|
+fahniazz/shorts-studio-skills|Four skills for captioned vertical shorts, including Minecraft and cartoon 3D styles.|
+FFmpeg/FFmpeg|The standard tool for cutting and converting video and audio.|
+ggml-org/whisper.cpp|Fast local speech to text.|
+google-labs-code/stitch-skills|Skills for Google Stitch, which designs app screens.|
+GoogleChrome/modern-web-guidance|Google's web best practices as skills.|
+Jaksenc/icon-design|Makes and fixes icons so they match an existing set.|
+JamesDimachkie/make-the-film|Short working method for a small film made fully in code.|
+jasonc00person/claude-copy-style|Studies one video and copies its editing style.|
+kajisho5/ffmpeg-skill|Edits video from plain instructions with FFmpeg and checks the result.|
+kernc/backtesting.py|Tests trading rules on past data.|
+lemomo-ai/lemo-opuscar|99 film styles made in code.|
+mankidev/antialgorithm|Makes the model name its first average idea, then move away from it.|
+michaelheina/threejs-cinematic-skill-for-agents|Turns a reference picture into a filmed looking three.js scene.|
+nateherkai/roast-room|Twelve AI advisors argue a business decision and score it.|
+nautechsystems/nautilus_trader|Professional trading engine and backtester.|
+OpenBB-finance/OpenBB|Open platform for financial data.|
+OpenMontageInc/OpenMontage|Full video production system run by an agent.|
+remotion-dev/skills|Official Remotion skills for video made in code.|
+scrolltide/ai-studio-skill|Scroll driven websites with one main moment. Its samples have a second licence.|
+stripe/ai|Official Stripe skills and plugins.|
+superdesigndev/treg|One paid gateway to many tool APIs.|
+tt-a1i/archify|Editable diagrams from ideas, docs or code.|
+Vincentwei1021/video-shotcraft|Shot by shot skill for promo videos.|
+virgiliojr94/book-to-skill|Turns a book or folder of documents into a skill.|
+VoltAgent/awesome-design-md|Collection of design system notes from well known sites.|
+wondelai/skills|Skills based on business, marketing and coding books.|
+xikhar/pixelcore|Pixel art scenes, sprites and loops.|
+yt-dlp/yt-dlp|Downloads video and audio from many sites. Check rights before use.|
+zemul/wifi-optimizer|Read first Wi-Fi diagnosis, then the smallest fix.|
+zubair-trabzada/geo-seo-claude|Checks how well AI search engines can find and quote a site.|
