@@ -43,7 +43,7 @@ window.Card3D=(cv,api)=>{
   fl[0].count=Math.ceil(used/2);fl[1].count=used>>1;fl.forEach(m=>{m.frustumCulled=false;sc.add(m)});
   const ps=[];{const g=new BufferGeometry(),v=[],f=[];for(let i=0;i<=4;i++)for(let j=0;j<=2;j++){const u=i/4,s=j-1;v.push((u-.5),s*.34*Math.sin(Math.PI*(.1+.8*u)),.22*(u-.5)**2*4*.4+.12*s*s);if(i<4&&j<2){const p=i*3+j;f.push(p,p+3,p+1,p+1,p+3,p+4)}}g.setAttribute('position',new Float32BufferAttribute(v,3));g.setIndex(f);g.computeVertexNormals();var pet=new InstancedMesh(g,new MeshStandardMaterial({roughness:.6,side:DoubleSide,emissive:'#6a1c00',emissiveIntensity:.4}),70);for(let i=0;i<70;i++){ps.push({x:0,y:-9,z:0,a:R()*6,s:.6+R(),live:i<9});pet.setColorAt(i,i%3?orange:gold)}pet.frustumCulled=false;sc.add(pet)}
   /* state */
-  let W=1,H=1,mx=0,my=0,px=0,py=0,drag=null,ry=.5,rx=0,ty=.5,tx=0,spin=0,open=0,want=0,dist=6,cy=0,cx=0,row=null,hot=0,top=1,off=0,flip=0,room=new Color('#7c0a35'),left=0,bounce=0;
+  let age=9,W=1,H=1,mx=0,my=0,px=0,py=0,drag=null,ry=.5,rx=0,ty=.5,tx=0,spin=0,open=0,want=0,dist=6,cy=0,cx=0,row=null,hot=0,top=1,off=0,flip=0,room=new Color('#7c0a35'),left=0,bounce=0;
   const place=(w,h)=>{W=w;H=h;cam.aspect=w/h;left=small()?0:Math.min(w*.205,360);cam.setViewOffset(w,h,-left,small()?-h*.03:0,w,h);cam.updateProjectionMatrix()};
   const fitH=(hh,ww)=>{const t=Math.tan(cam.fov*Math.PI/360),aw=(W-left*2)/H;return Math.max(hh/(2*t),ww/(2*t*Math.max(.3,aw)))};
   const pt=e=>{mx=clamp(e.clientX/innerWidth*2-1,-1,1);my=clamp(e.clientY/innerHeight*2-1,-1,1);if(drag){spin+=(e.clientX-drag.x)*.011;tx=clamp(tx+(e.clientY-drag.y)*.005,-.6,.6);drag={x:e.clientX,y:e.clientY}}};
@@ -53,10 +53,10 @@ window.Card3D=(cv,api)=>{
     px=damp(px,mx,4,dt);py=damp(py,my,4,dt);open=want>open?Math.min(want,open+dt/1.9):Math.max(want,open-dt/1.3);const o=ease(open);bend(o);const mid=Math.sin(o*Math.PI);
     flip=damp(flip,0,3.4,dt);bounce=damp(bounce,0,5,dt);ty=(row?.0:.10)*(1-o)+(row?.03:.09)*o+(1-o)*.42;ry=damp(ry,drag?ry:ty,5,dt);rx=damp(rx,tx,5,dt);const sp=damp(card.userData.sp||0,spin,drag?18:5,dt);card.userData.sp=sp;
     card.rotation.set(rx+py*(row?.02:.07)-.02,ry*.6+px*(row?.05:.16)+sp+flip*Math.PI*2,(1-o)*-.03);card.position.set(mid*.42,Math.sin(t*.9)*.008+bounce*.05,mid*-.2);
-    let d,ay=0,ax=0;if(row&&o>.6){const h=Math.max(.30,(row[1]-row[0])+.34);d=fitH(h,small()?1.05:1.17);d=Math.max(d,fitH(.3,small()?1.05:1.17));ay=clamp(.5-(row[0]+row[1])/2/PH,-.40,.40)*PH;const vis=2*d*Math.tan(cam.fov*Math.PI/360)/2;ay=clamp(ay,-Math.max(0,PH/2+.06-vis),Math.max(0,PH/2+.06-vis))}else d=fitH(small()?1.74:1.80,small()?1.24:1.35)*(1+.16*mid);
+    let d,ay=0,ax=0;if(row&&o>.6){const h=Math.max(.30,(row[1]-row[0])+.34);d=fitH(h,small()?1.05:1.17);d=Math.max(d,fitH(.3,small()?1.05:1.17));ay=clamp(.5-(row[0]+row[1])/2/PH,-.40,.40)*PH;const vis=2*d*Math.tan(cam.fov*Math.PI/360)/2;ay=clamp(ay,-Math.max(0,PH/2+.06-vis),Math.max(0,PH/2+.06-vis))}else{d=fitH(small()?1.74-.62*o:1.80,small()?1.24-.18*o:1.35)*(1+.16*mid);if(small()){const vis=2*d*Math.tan(cam.fov*Math.PI/360)/2;ay=Math.max(0,PH/2+.05-vis)*o}}
     dist=damp(dist,d,3.2,dt);cy=damp(cy,ay,3.6,dt);cam.position.set(px*.12,cy-py*.05,dist);cam.lookAt(0,cy,0);
     top=cy+Math.tan(cam.fov*Math.PI/360)*(dist+.1);const cs=Math.abs(Math.cos(card.rotation.y));shade.position.set(-.16-px*.08,-.17+cy*0,-.74);shade.scale.set(1.62*BW*(.35+.65*cs)+mid*1.1,1.62*BH,1);
-    hot=damp(hot,row&&o>.9?1:0,5,dt);line.material.opacity=hot*.55;if(row){const a=(row[0]+row[1])/2,h=row[1]-row[0];line.position.y=damp(line.position.y,PH/2-a,9,dt);line.scale.set(.86,damp(line.scale.y,h+.012,9,dt),1)}
+    age+=dt;hot=damp(hot,row&&o>.9&&age<1.3?1:0,5,dt);line.material.opacity=hot*.55;if(row){const a=(row[0]+row[1])/2,h=row[1]-row[0];line.position.y=damp(line.position.y,PH/2-a,9,dt);line.scale.set(.86,damp(line.scale.y,h+.012,9,dt),1)}
     const u=wm.uniforms;u.room.value.lerp(room,1-Math.exp(-2.6*dt));u.sh.value.set(px*.015+Math.sin(t*.17)*.012,py*.01+Math.cos(t*.13)*.01);
     /* strings hang from above the frame and swing a little */
     let i0=0,i1=0;const y0=Math.max(top,PH/2+.26)+.02;for(const s of S){const l=(s.i+.4)*.118,sw=Math.sin(t*.8+s.x*4)*.05+px*.05+bounce*.2;D.position.set(s.x+Math.sin(sw)*l*1.1,y0-l,s.z);D.rotation.set(-.25+s.e*.75,s.b*.95+px*.3,s.a);D.scale.set(.092,.092,.084);D.updateMatrix();s.k?fl[1].setMatrixAt(i1++,D.matrix):fl[0].setMatrixAt(i0++,D.matrix)}fl[0].instanceMatrix.needsUpdate=fl[1].instanceMatrix.needsUpdate=true;
@@ -68,6 +68,6 @@ window.Card3D=(cv,api)=>{
     foil(){api.foil(po);T.po.needsUpdate=true},
     look(l){room.set(l.room);api.cover(C[0],C[1],false);api.cover(CI[0],CI[1],true);for(const k of['cc','co','ic','io'])T[k].needsUpdate=true;board.material[4].color.set(l.cover);board.material[5].color.set(l.cover);A.foil()},
     cover(){api.cover(C[0],C[1],false);T.cc.needsUpdate=T.co.needsUpdate=true},
-    turn(){flip=1;bounce=1},focus(a){row=a&&a.map(v=>v/1240)},open(v=1){want=v},petals(k=40){let c=0;for(const p of ps)if(!p.live&&c++<k){p.live=p.once=true;p.fresh=1}bounce=1},
+    turn(){flip=1;bounce=1},focus(a){row=a&&a.map(v=>v/1240);age=0},open(v=1){want=v},petals(k=40){let c=0;for(const p of ps)if(!p.live&&c++<k){p.live=p.once=true;p.fresh=1}bounce=1},
     info:()=>({tris:r.info.render.triangles,calls:r.info.render.calls,open})};
   return A};

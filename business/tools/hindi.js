@@ -2,6 +2,9 @@
    A line that is not here stays in English, so nothing can go blank. What people type, their stories and the calls are never touched. */
 {
 const T={
+"if the post says target":"अगर पोस्ट में target लिखा हो",
+"if the post says Excel":"अगर पोस्ट में Excel लिखा हो",
+"if the post says deadline":"अगर पोस्ट में deadline लिखा हो",
 "Turn it":"घुमाइए",
 "Fix the spelling":"नाम ठीक कीजिए",
 "Try again here":"यहाँ फिर कोशिश कीजिए",
@@ -511,7 +514,8 @@ const T={
 "Do not print a private person's phone number, address or trouble without asking them.":"किसी का फ़ोन नंबर, पता या परेशानी उनसे पूछे बिना मत छापिए।",
 "Write one for your city":"अपने शहर के लिए लिखिए",
 "Somebody wrote this letter with this page and sent it to you. We have not checked it. Each line says who they heard it from.":"किसी ने इस पेज से ये चिट्ठी लिखकर आपको भेजी है। हमने इसे जाँचा नहीं है। हर लाइन के साथ लिखा है कि उन्हें किसने बताया।",
-"Write one page of morning news for your city.":"अपने शहर के लिए सुबह की ख़बरों का एक पन्ना लिखिए।",
+"The card":"कार्ड",
+"Write one page of morning news for your city. This one is still early.":"अपने शहर के लिए सुबह की ख़बरों का एक पन्ना लिखिए। यह अभी शुरुआती है।",
 "Write a letter":"चिट्ठी लिखिए",
 "JUST RIGHT":"सही है",
 "Pick up":"उठाइए",

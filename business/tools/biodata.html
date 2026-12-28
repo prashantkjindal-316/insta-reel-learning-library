@@ -50,7 +50,7 @@ button{font:700 17px/1.1 Mukta,sans-serif;min-height:52px;padding:12px 22px;bord
 #looks i canvas{width:100%;height:100%;display:block}#looks label:hover i{transform:translateY(-6px) rotate(-2deg)}#looks label:has(:checked) i{transform:translateY(-6px) scale(1.08);box-shadow:0 0 0 3px var(--gold),0 14px 24px #0008}#looks label:has(:focus-visible) i{outline:3px solid #fff;outline-offset:4px}
 ::file-selector-button{font:700 15px/1 Mukta,sans-serif;background:var(--gold);color:#2c0a12;border:0;border-radius:99px;padding:10px 14px;margin-right:11px;cursor:pointer}input[type=file]{padding:6px;font-size:15px}
 .check{display:flex;align-items:center;gap:12px;min-height:44px;font-size:17px;color:#fff;cursor:pointer}.check input{width:24px;height:24px;min-height:0;flex:none;margin:0;accent-color:var(--gold)}
-#peek{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:9;background:var(--gold);color:#2c0a12;border-color:var(--gold);box-shadow:0 8px 24px #0008;transition:transform .3s}#peek.off{transform:translateY(100px);visibility:hidden}
+#peek{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:9;background:var(--gold);color:#2c0a12;border-color:var(--gold);box-shadow:0 8px 24px #0008;transition:transform .3s}#peek.off,body:has(#form :is(input:not([type=radio],[type=checkbox]),select):focus) #peek{transform:translateY(100px);visibility:hidden}@media(max-width:899px){.stage::after{content:"";position:absolute;inset:0 0 auto;height:76px;background:linear-gradient(#14020acc,#14020a00);pointer-events:none}}
 .priv{border-top:1px solid var(--line);margin-top:40px}.priv summary{cursor:pointer;min-height:52px;display:flex;align-items:center;font-weight:600;text-decoration:underline;text-underline-offset:4px}.priv p{max-width:62ch;margin-bottom:12px;color:var(--mute)}
 [hidden]{display:none!important}html[lang=hi] :is(h1,h2,legend){line-height:1.22}
 @media(min-width:900px){html{scroll-padding:30vh 0}.stage{position:fixed;inset:0;height:100svh;z-index:1;box-shadow:none}nav{left:calc(max(5vw,40px) - 14px)}#page{left:40%;height:84%}
@@ -61,7 +61,7 @@ main{background:linear-gradient(90deg,var(--deep) 58%,#0000);width:min(60vw,1000
 </style>
 </head>
 <body>
-<div class="stage" id="stage"><canvas id="page" width="1240" height="1754" role="img" aria-label="Preview of the biodata"></canvas><canvas id="card3d" aria-hidden="true"></canvas></div>
+<div class="stage" id="stage" role="region" aria-label="The card"><canvas id="page" width="1240" height="1754" role="img" aria-label="Preview of the biodata"></canvas><canvas id="card3d" aria-hidden="true"></canvas></div>
 <nav><a class="home" href="index.html">All tools</a></nav>
 <main>
   <header class="sec hero"><h1>Your biodata, ready tonight</h1><p>Type, and watch it appear on the card. Leave anything empty and it won't show. Nothing is uploaded.</p><div class="row"><button class="go" id="fresh" type="button">Clear the sample and start mine</button></div><p class="note" id="fake" hidden>This person is made up. Clear the sample and put yourself in.</p></header>
@@ -164,8 +164,8 @@ function paint(c,k,dry){ // draws at size k, returns where the text ends
     y+=52*k;const s0=y-44*k;c.fillStyle=L.a;c.font=`400 ${43*k}px ${HEAD}`;text(W[s][g],x0,y);y+=14*k;
     if(!dry){c.fillStyle=L.b;c.fillRect(x0,y,(img&&y<pend?x1-pw-40:x1)-x0,3)}y+=10*k;
     for(const q of on){const lx=x0+330*k,room=(img&&y<pend+10?x1-pw-40:x1)-lx;
-      c.font=`400 ${31*k}px ${FONT}`;const vs=lines(c,value(q),room);c.font=`600 ${31*k}px ${FONT}`;const ls=lines(c,W[q][g],310*k);
-      c.fillStyle=L.a;ls.forEach((t,i)=>text(t,x0,y+(i+1)*41*k));c.fillStyle=L.ink;c.font=`400 ${31*k}px ${FONT}`;vs.forEach((t,i)=>text(t,lx,y+(i+1)*41*k));
+      c.font=`600 ${31*k}px ${FONT}`;const vs=lines(c,value(q),room);c.font=`400 ${31*k}px ${FONT}`;const ls=lines(c,W[q][g],310*k);
+      c.fillStyle=L.a;c.font=`400 ${31*k}px ${FONT}`;ls.forEach((t,i)=>text(t,x0,y+(i+1)*41*k));c.fillStyle=L.ink;c.font=`600 ${31*k}px ${FONT}`;vs.forEach((t,i)=>text(t,lx,y+(i+1)*41*k));
       const y0=y;y+=Math.max(vs.length,ls.length)*41*k+8*k;if(!dry)rows[q]=[y0+6*k,y+4*k]}if(!dry)rows[s]=[s0,y]}
   return y}
 const low=()=>LOOKS[S.look].low||{genda:90,jaali:112,mor:172}[S.look]||100;

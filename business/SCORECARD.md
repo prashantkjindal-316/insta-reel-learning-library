@@ -120,6 +120,22 @@ On looks and movement we are ahead of all three we opened. They look like normal
 
 Biodata went from 3 designs to 6, and can now copy the whole biodata as a WhatsApp message. We saw both on their site. Job Junction went from 9 companies to 35. The faces in Say It First can speak out loud if the phone has its own Indian voice.
 
+## What the looks checker said on 28 December
+
+A separate checker opened all seven pages at a laptop size and a phone size, and marked them out of 10. It is an AI too, so it is a second look, not a customer.
+
+| | Looks | Movement |
+|---|---|---|
+| The Tool Lane | 8 | 8 |
+| Biodata | 7 | 8 |
+| Right Size | 6 | 8 |
+| Say It First | 7 | 7 |
+| And Then What? | 8 | 8 |
+| Job Junction | 7 | 5 |
+| Pick Up | 7 | 7 |
+
+That is about 7, not 10. It gave us 20 things to fix. The worst was the station board, which could say NEWNNNN. On a phone, the customer's words sat on top of the red telephone. A UPSC signature went missing on the form. We have changed all 20 since, and looked at the main ones again in fresh pictures. Nobody has marked the pages again, so the numbers above stay as they are.
+
 ## The lowest marks, and who can fix them
 
 Proof is 0 everywhere. Only Prashant can fix that, with the five talks. Say It First can't go public until there is a paid AI key behind a small server. Job Junction has 12 beginner jobs out of 747, so it is not much use to a fresher yet. The street needs one try on a real cheap Android before anyone calls it smooth.
