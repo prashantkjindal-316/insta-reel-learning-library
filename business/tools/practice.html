@@ -106,7 +106,7 @@ button{transition:transform .15s}button:active{transform:scale(.96)}.home{margin
 </head>
 <body>
 <header class="band wall"><i class="rays" aria-hidden="true"></i><div class="in">
-  <a class="home" href="index.html">Back to the street</a>
+  <a class="home" href="index.html">All tools</a>
   <div class="top"><h1>Say It First</h1><p>Say it here once before you say it for real. Pick who you will face. An AI plays them, and an AI marks you.</p></div>
   <div class="tabs" role="group" aria-label="What to practise"><button type="button" id="m_job" aria-pressed="true">Job interview</button><button type="button" id="m_sell" aria-pressed="false">Admission sales call</button></div>
   <fieldset class="people" id="people" aria-label="Who you will face"></fieldset>
@@ -240,17 +240,17 @@ const OFFER={};for(const k of Object.values(KINDS))for(const[i,,v]of k.fields)OF
 const kindOf=s=>JOBS.some(j=>j.id===s)?"job":"sell";
 
 const SAMPLE={turns:[
- {r:"them",t:JOBS[0].open.hinglish},
- {r:"me",t:"Ma'am, main BCom graduate hoon. Main hardworking hoon, quick learner hoon aur team player bhi hoon."},
- {r:"them",t:"Achha. Yeh sab toh sab bolte hain. Koi ek cheez batao jo aapne sach mein ki ho."},
- {r:"me",t:"Main ek phone shop mein part time kaam karta tha. Purane customers aana band ho gaye the. Maine ek ek ko call kiya aur 40 log wapas aaye."},
- {r:"them",t:"Yeh achha hai. Kya bola tha call pe unko?"}],
+ {r:"them",t:JOBS[0].open.english},
+ {r:"me",t:"Ma'am, I am a BCom graduate. I am hardworking, a quick learner and a team player."},
+ {r:"them",t:"Okay. Everyone says all of that. Tell me one thing you really did."},
+ {r:"me",t:"I worked part time in a phone shop. The old customers had stopped coming. I called each one, and 40 people came back."},
+ {r:"them",t:"That is good. What did you say to them on the call?"}],
  score:{s:{short:7,proof:8,point:5,calm:7,ask:5},sum:"The first answer could have been anyone's. Then you told her about the 40 customers and she leaned in. Start there next time.",
- best:["Purane customers aana band ho gaye the. Maine ek ek ko call kiya aur 40 log wapas aaye.","A real problem, what you did, and a number. She asked for more, which is what you want."],
- fix:["Main hardworking hoon, quick learner hoon aur team player bhi hoon.","Main BCom graduate hoon, aur pichhle saal ek phone shop ke 40 purane customers wapas laaya. Wahi kaam mujhe yahan karna hai.","Nobody writes down adjectives. Open with the thing you did."],
+ best:["The old customers had stopped coming. I called each one, and 40 people came back.","A real problem, what you did, and a number. She asked for more, which is what you want."],
+ fix:["I am hardworking, a quick learner and a team player.","I am a BCom graduate, and last year I brought 40 old customers back to a phone shop. I want to do the same work here.","Nobody writes down adjectives. Open with the thing you did."],
  bad:[],next:"Before the next interview, get your first answer under 30 seconds and put the 40 customers in it."}};
 
-let S={kind:"job",scene:"hr",lang:"hinglish",mood:"normal",offer:{...OFFER},turns:SAMPLE.turns.slice(),sample:true,ended:true,score:SAMPLE.score,draft:"",call:{scene:"hr",lang:"hinglish",mood:"normal"}};
+let S={kind:"job",scene:"hr",lang:"english",mood:"normal",offer:{...OFFER},turns:SAMPLE.turns.slice(),sample:true,ended:true,score:SAMPLE.score,draft:"",call:{scene:"hr",lang:"english",mood:"normal"}};
 let ask=null,ready=false,busy=null,ctl=null,run=0,voice=null,mic=null,listening=false;
 const now=()=>kindOf(S.call.scene);
 const by=i=>CALLERS.find(c=>c.id===i)||CALLERS[0];
@@ -439,5 +439,6 @@ if(hot?.ready)hot.ready(start);else start(hot?.data??{});
 })();
 }
 </script>
+<script src="hindi.js"></script>
 </body>
 </html>

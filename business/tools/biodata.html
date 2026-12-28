@@ -112,10 +112,10 @@ father:["Father","पिता का नाम","वडिलांचे न�
 phone:["Phone","फ़ोन","फोन","ફોન"],who:["Speak to","किससे बात करें","कोणाशी बोलावे","કોની સાથે વાત કરવી"],addr:["City or address","शहर या पता","शहर किंवा पत्ता","શહેર અથવા સરનામું"]};
 const SEC={me:["name","dob","tob","pob","height","edu","work","income","comm","gotra","rashi","like"],fam:["father","fwork","mother","mwork","sib","native"],con:["who","phone","addr"]};
 const LG=["en","hi","mr","gu"],LOC=["en-IN","hi-IN","mr-IN","gu-IN"];
-const LOOKS={rani:{n:"Rani",bg:"#fff6f9",a:"#b3134f",b:"#f2a900",ink:"#35101f",css:"linear-gradient(#b3134f 30%,#fff6f9 30%)"},genda:{n:"Genda",bg:"#fffdf3",a:"#c25100",b:"#f5b301",ink:"#3a1c05",css:"linear-gradient(#f5b301 30%,#fffdf3 30%)"},saada:{n:"Saada",bg:"#ffffff",a:"#1f3a5f",b:"#9fb3c8",ink:"#16202c",css:"linear-gradient(#1f3a5f 8%,#ffffff 8%)"},
-mor:{n:"Mor",bg:"#f3fbf8",a:"#0a6464",b:"#c98f1c",ink:"#0d2b2b",top:136,css:"radial-gradient(circle at 0 0,#123f8a 0 16%,#0e9a8a 17% 32%,transparent 33%),radial-gradient(circle at 100% 0,#123f8a 0 16%,#0e9a8a 17% 32%,transparent 33%),#f3fbf8"},
-jaali:{n:"Jaali",bg:"#fbf9ee",a:"#1c5b3e",b:"#b98a2c",ink:"#1b2a20",top:166,css:"repeating-linear-gradient(45deg,#fff5 0 3px,transparent 3px 8px),linear-gradient(#1c5b3e 34%,#fbf9ee 34%)"},
-raat:{n:"Raat",bg:"#141d3d",a:"#ffd27a",b:"#d9a441",ink:"#f6f1e3",top:140,css:"radial-gradient(circle at 78% 34%,#ffe6ae 0 15%,transparent 16%),#141d3d"}};
+const LOOKS={rani:{n:"Queen",bg:"#fff6f9",a:"#b3134f",b:"#f2a900",ink:"#35101f",css:"linear-gradient(#b3134f 30%,#fff6f9 30%)"},genda:{n:"Marigold",bg:"#fffdf3",a:"#c25100",b:"#f5b301",ink:"#3a1c05",css:"linear-gradient(#f5b301 30%,#fffdf3 30%)"},saada:{n:"Plain",bg:"#ffffff",a:"#1f3a5f",b:"#9fb3c8",ink:"#16202c",css:"linear-gradient(#1f3a5f 8%,#ffffff 8%)"},
+mor:{n:"Peacock",bg:"#f3fbf8",a:"#0a6464",b:"#c98f1c",ink:"#0d2b2b",top:136,css:"radial-gradient(circle at 0 0,#123f8a 0 16%,#0e9a8a 17% 32%,transparent 33%),radial-gradient(circle at 100% 0,#123f8a 0 16%,#0e9a8a 17% 32%,transparent 33%),#f3fbf8"},
+jaali:{n:"Lattice",bg:"#fbf9ee",a:"#1c5b3e",b:"#b98a2c",ink:"#1b2a20",top:166,css:"repeating-linear-gradient(45deg,#fff5 0 3px,transparent 3px 8px),linear-gradient(#1c5b3e 34%,#fbf9ee 34%)"},
+raat:{n:"Night",bg:"#141d3d",a:"#ffd27a",b:"#d9a441",ink:"#f6f1e3",top:140,css:"radial-gradient(circle at 78% 34%,#ffe6ae 0 15%,transparent 16%),#141d3d"}};
 const SAMPLE={name:"Ananya Kulkarni",dob:"1999-08-14",tob:"6:40 in the morning",pob:"Nashik",height:"5 ft 4 in",edu:"BSc Nursing, Pune",work:"Staff nurse at a city hospital",comm:"",like:"Old Hindi songs, badminton, making pickles with Aaji",father:"Mr Suresh Kulkarni",fwork:"Retired school teacher",mother:"Mrs Medha Kulkarni",mwork:"Runs a tiffin service",sib:"One younger brother, studying engineering",native:"Sinnar, near Nashik",who:"Mr Suresh Kulkarni, father",phone:"98 555 01234",addr:"Nashik"};
 let S={v:{...SAMPLE},lang:"en",look:"rani",bless:"elders",own:"",sample:true},img=null,dl=null;
 
@@ -224,5 +224,6 @@ const hot=window.claude?.hot;hot?.snapshot?.(()=>S);if(hot?.ready)hot.ready(star
 window.claude?.use?.("downloads")?.then(d=>dl=d,()=>{});
 }
 </script>
+<script src="hindi.js"></script>
 </body>
 </html>

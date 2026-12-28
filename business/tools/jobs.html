@@ -69,7 +69,7 @@ input[type=search],select{width:100%;min-height:50px;border-radius:10px;border:2
 <body>
 <a class="skip" href="#rows">Skip to the jobs</a>
 <header>
-<div class="wrap bar"><a href="index.html">Back to the street</a><div id="clock" role="img" aria-label="The time now">10:05</div></div>
+<div class="wrap bar"><a href="index.html">All tools</a><div id="clock" role="img" aria-label="The time now">10:05</div></div>
 <div class="wrap"><div class="sign"><h1>JOB JUNCTION</h1><p>Jobs straight from company sites. No agents, no login.</p></div></div>
 <div class="track"><div id="train" role="group" aria-label="Pick a company"></div></div>
 </header>
@@ -124,5 +124,6 @@ train();tickets();draw();document.body.classList.add("live");$("#train").classLi
 addEventListener("storage",e=>{if(e.key===KEY)try{S.mine=JSON.parse(e.newValue).mine||[];tickets()}catch{}});
 }
 </script>
+<script src="hindi.js"></script>
 </body>
 </html>

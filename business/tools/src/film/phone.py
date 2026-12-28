@@ -35,7 +35,7 @@ def build(samples=48,w=1280,h=720):
         n=text(str((i+1)%10),B+'anek-latin-800.ttf',.082,ink,loc=(math.cos(a)*.325,math.sin(a)*.325,.0365));n.parent=f
         r=curve('rim',[(math.cos(a)*.325+.0625*math.cos(t/40*2*math.pi),math.sin(a)*.325+.0625*math.sin(t/40*2*math.pi),.1165) for t in range(40)],.0042,chrome,True);r.parent=wh
     cj=join(cut,'cut');bpy.context.view_layer.update();m=disc.modifiers.new('b','BOOLEAN');m.object=cj;m.operation='DIFFERENCE';m.solver='EXACT';cj.hide_render=True;cj.parent=wh;on(disc,chrome,wh)
-    on(lathe('hub',[(.158,.12),(.158,.142),(.152,.148),(.0,.15)],64),ivory,wh);c=text('फ़ोन',B+'anek-devanagari-800.ttf',.105,mat('redink',color=(.32,.008,.008),rough=.5),loc=(0,.012,.1515));c.parent=wh
+    on(lathe('hub',[(.158,.12),(.158,.142),(.152,.148),(.0,.15)],64),ivory,wh);c=text('HELLO',B+'anek-latin-800.ttf',.078,mat('redink',color=(.32,.008,.008),rough=.5),loc=(0,.012,.1515));c.parent=wh
     st=curve('stop',[(.47,-.2,.05),(.44,-.19,.13),(.375,-.165,.142),(.345,-.15,.13)],.014,chrome);st.parent=f
     # handset, moulded in one piece
     hs=[];N=40

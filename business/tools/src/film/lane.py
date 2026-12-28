@@ -24,6 +24,7 @@ def plaster(name,a,b2,c,peel=(.46,.40,.31),amt=.5):
     pn=noise(1.25,15,.74);pr=n.new('ShaderNodeMapRange');pr.inputs[1].default_value=.66-amt*.06;pr.inputs[2].default_value=.672-amt*.06;l.new(pn,pr.inputs[0]);px=n.new('ShaderNodeMix');px.data_type='RGBA';px.inputs[7].default_value=(*peel,1);l.new(pr.outputs[0],px.inputs[0]);l.new(mx.outputs[2],px.inputs[6]);l.new(px.outputs[2],b.inputs['Base Color'])
     b1=n.new('ShaderNodeBump');b1.inputs['Strength'].default_value=.75;b1.inputs['Distance'].default_value=.07;l.new(noise(1.7,15,.58),b1.inputs['Height']);bb=n.new('ShaderNodeBump');bb.inputs['Strength'].default_value=.8;bb.inputs['Distance'].default_value=.012;bb.invert=True;l.new(pr.outputs[0],bb.inputs['Height']);l.new(b1.outputs[0],bb.inputs['Normal']);l.new(bb.outputs[0],b.inputs['Normal']);return m
 BLUE=plaster('neel',(.030,.085,.20),(.060,.150,.32),(.17,.28,.42));INN=plaster('lime2',(.40,.34,.25),(.52,.45,.34),(.62,.56,.45),(.30,.24,.18),.2);DADO=plaster('geru',(.10,.022,.014),(.17,.040,.022),(.23,.07,.04),(.05,.12,.30),.35)
+if PART=='cream':BLUE=mat('cream',color=(.80,.74,.60),rough=.85)
 cx=I*P;hx=.80
 def arch(k=1.,n=98):
     """a cusped Indian arch, seen from the front"""
@@ -47,9 +48,10 @@ def mkwall():
     if I:
         # a stone sill
         st=noise_rough(mat('stone',color=(.30,.22,.15)),.6,.9,4,12,.5,bump=.5,bscale=26);box(hx*2+.34,.30,.085,st,None,(cx,-.09,NZ-.068),r=.018)
-    # the name, painted straight on the wall
-    w,h=(1.95,1.17) if I==0 else (1.42,.426);o=pic('g_n%d'%I,w,h,None,(cx,-.004,2.28 if I==0 else 2.80),(math.pi/2,0,0),.8);m=o.data.materials[0];n,l,b=nodes(m);t=[x for x in n if x.type=='TEX_IMAGE'][0]
+    # the names are laid on later by names.py, so they can change language
+    '''w,h=(1.95,1.17) if I==0 else (1.42,.426);o=pic('g_n%d'%I,w,h,None,(cx,-.004,2.28 if I==0 else 2.80),(math.pi/2,0,0),.8);m=o.data.materials[0];n,l,b=nodes(m);t=[x for x in n if x.type=='TEX_IMAGE'][0]
     g=n.new('ShaderNodeNewGeometry');x=n.new('ShaderNodeTexNoise');x.inputs['Scale'].default_value=5.5;x.inputs['Detail'].default_value=14;x.inputs['Roughness'].default_value=.72;l.new(g.outputs['Position'],x.inputs['Vector']);r=n.new('ShaderNodeMapRange');r.inputs[1].default_value=.335;r.inputs[2].default_value=.375;l.new(x.outputs[0],r.inputs[0]);k=n.new('ShaderNodeMath');k.operation='MULTIPLY';l.new(r.outputs[0],k.inputs[0]);l.new(t.outputs[1],k.inputs[1]);l.new(k.outputs[0],b.inputs['Alpha']);y=n.new('ShaderNodeBump');y.inputs['Strength'].default_value=.4;y.inputs['Distance'].default_value=.03;l.new(x.outputs[0],y.inputs['Height']);l.new(y.outputs[0],b.inputs['Normal'])
+    '''
     # one black cable along the whole lane, with clips
     R=random.Random(2);C([(cx+(i/40-.5)*P*4,-.03,3.235) for i in range(41)],.011,M['black'],None);[box(.03,.03,.045,M['iron'],None,(cx+d,-.02,3.212),r=.006) for d in(-4.2,-3,-1.8,-1.2,0,1.2,1.8,3,4.2)]
     # the lamp: an iron arm and a green tin shade
@@ -137,6 +139,7 @@ if MODE=='lit':
 d=bpy.data.cameras.new('c');d.lens=36*9/TOP;o=bpy.data.objects.new('c',d);bpy.context.collection.objects.link(o);o.location=(cx,-9,TOP/2);o.rotation_euler=(math.pi/2,0,0);s.camera=o
 os.makedirs('g',exist_ok=True)
 for part in(('wall','in','thing') if PART=='each' else (PART,)):
+    if part=='cream':shoot(os.path.abspath('g/cream_%s.png'%MODE));break
     if part!='wall' and not I:continue
     if part!='all':
         for nm,L_ in(('wall',wall),('in',inn),('thing',thing)):
