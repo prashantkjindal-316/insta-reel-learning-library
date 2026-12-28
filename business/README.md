@@ -22,7 +22,7 @@ Use the branch claude/business-gate-work. Read CLAUDE.md, then business/README.m
 
 Six tools and the front page were rebuilt on 28 December with live 3D. First Chai is parked and still has its old look. `plan/UPGRADES.csv` has every change we planned, what rivals do, and what is done.
 
-Three things are left there. The biodata needs more languages, and each one has to be read by someone who speaks it. In And Then What, family members should be able to send questions that land in the same trunk. The job list should refresh by itself each morning, and that needs hosting.
+Two things are left there. The biodata needs more languages, and each one has to be read by someone who speaks it. The job list should refresh by itself each morning, and that needs hosting.
 
 Then try every page on a real cheap Android and a real iPhone, which nobody has done yet. The next build comes from `ideas/us-startups.md`. The talks in `talks/README.md` matter more than any of this.
 
@@ -38,7 +38,7 @@ On 27 December 2026 we scored 30 ideas on 18 questions. Little money, already po
 | 4 | Job Junction, jobs straight from company sites | 77.6 | Test version works: `tools/jobs.html`, 747 real jobs from 35 companies |
 | 5 | Short videos in Hindi | 76.8 | Three scripts written |
 | 16 | Pick Up, sales practice for small teams, like Hyperbound | 66.2 | Test version works: `tools/phone.html` |
-| US list | And Then What, a parent's stories made into a book, like Storyworth | 64.4 | Goes in front of people first. Test version works: `tools/kahani.html` |
+| US list | And Then What, our answer to Storyworth. One question every Sunday, and a parent's stories made into a book | 64.4 | Goes in front of people first. Test version works: `tools/kahani.html` |
 | US list | First Chai, a one page morning letter for one city, like 6AM City | 67.6 | Works, and parked on 28 December. `PLAN.md` says why: `tools/chai.html` |
 
 ## What is where

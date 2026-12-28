@@ -6,16 +6,20 @@ Test version, 27 December 2026. File: `business/tools/kahani.html`. No login, no
 
 **Version one does this.** Pick whose trunk it is, open it, pick a thing, and get a question in Hindi, Hinglish or English. Record it in the room, send it on WhatsApp and add the voice note later, or type it. See it as a book, print it, or save the whole thing as one file. A brother and a sister can each collect stories and put them in one book. Done means a stranger gets one true story out of a parent without help.
 
-**Not in version one.** Turning voice into text by itself, a printed book sent home, a person who does the interview, logins, a copy kept online, reminders on WhatsApp.
+**Not in version one.** Turning voice into text by itself, a printed book sent home, a person who does the interview, logins, a copy kept online, questions that send themselves.
 
 **Rebuilt on 28 December.** New: a 3D trunk you pull open, one file for the family with the voices inside, five questions from an old photo, words typed while they talk where the browser allows it, and a calendar file with a question every Sunday. The gates have not moved. No stranger has used it.
+
+**The year, added on 28 December.** Prashant asked for Storyworth. We built our own answer to it inside this page, with our own name, look and questions. There is now a tear off wall calendar with one question on each Sunday, or twice a week, or every day. Twelve new questions turn up in their own month, like mangoes in April. The family can send their questions on WhatsApp, you paste them in, and the name of whoever asked goes in the book. There is a card to give as a present, a contents page in the book, and a button to write back and ask one more. That last one matters most. People who review Storyworth say parents [stop after two or three answers](https://memoirji.com/blog/storyworth-reviews/), and that having someone read along keeps them going.
+
+**What Storyworth still does that we don't.** It sends the questions by itself. It takes stories over a normal phone call and types them out. It prints a hardcover and posts it. All three need a server, a phone line or a printer, and all three cost money. Theirs is [$69 to $199](https://welcome.storyworth.com/), read on 28 December 2026. Ours reminds you through your calendar, and you press send.
 
 | Gate | State | Evidence |
 |---|---|---|
 | 1. Problem | Open | No conversations yet. Needs five people who have a parent or grandparent with stories |
 | 2. Business | Open | Rivals charge, so somebody pays. Nobody has been asked to pay us |
 | 3. Scope | Done, except the name check | This page. The name, web address and trademark are not checked |
-| 4. Build | Works in our tests, not with strangers | `tests/kahani.test.js` and `tests/kahani-family.test.js` |
+| 4. Build | Works in our tests, not with strangers | `tests/kahani.test.js`, `tests/kahani-family.test.js` and `tests/kahani-year.test.js` |
 | 5. Ready | Part done | Privacy note is on the page. No outside requests. No real phone, no iPhone and no real microphone has been tried |
 | 6. Launch | Not started | |
 | 7. Learn | Not started | |

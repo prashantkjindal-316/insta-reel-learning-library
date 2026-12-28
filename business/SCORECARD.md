@@ -139,3 +139,7 @@ That is about 7, not 10. It gave us 20 things to fix. The worst was the station 
 ## The lowest marks, and who can fix them
 
 Proof is 0 everywhere. Only Prashant can fix that, with the five talks. Say It First can't go public until there is a paid AI key behind a small server. Job Junction has 12 beginner jobs out of 747, so it is not much use to a fresher yet. The street needs one try on a real cheap Android before anyone calls it smooth.
+
+## The year in And Then What, 28 December
+
+Prashant asked for Storyworth, so And Then What got a year of questions, a tear off calendar, questions from the family, a card to give, a contents page and a way to write back. Claude built it and looked at it on a laptop and a phone. Nobody else has marked it yet, so there is no new number here. Against Storyworth it still loses on three things. Theirs sends the questions by itself, takes stories over a phone call, and posts a printed book. Ours is free and keeps the voice on your own phone.

@@ -54,4 +54,18 @@ chapters:[
 ["आपने ऐसा क्या किया जिस पर आज भी नाज़ है? उसके पीछे की कहानी सुनाइए।","Aapne aisa kya kiya jis par aaj bhi naaz hai? Uske peeche ki kahani sunaiye.","What have you done that you are still proud of? Tell me the story behind it."],
 ["घर की कौन सी रेसिपी या रिवाज हमें सँभाल कर रखना चाहिए? वो घर में कहाँ से आया?","Ghar ki kaun si recipe ya riwaaj humein sambhaal kar rakhna chahiye? Wo ghar mein kahan se aaya?","Which family recipe or custom should we never let go of? Where did it come from?"],
 ["सौ साल बाद घर का कोई बच्चा ये किताब पढ़े, तो उससे क्या कहना है?","Sau saal baad ghar ka koi bachcha ye kitaab padhe, toh usse kya kehna hai?","If a child of this family reads this book in a hundred years, what do you want to tell them?"]]}
-]};
+],
+/* twelve more, one for each month. They turn up in their own season */
+season:{id:"mausam",c:"#1f6f78",t:{hi:"साल भर",hl:"Saal bhar",en:"Through the year"},q:[
+["सबसे ज़्यादा ठंड वाली सर्दी कौन सी याद है? तब क्या पहनते थे और क्या खाते थे?", "Sabse zyada thand wali sardi kaun si yaad hai? Tab kya pehente the aur kya khaate the?", "Which was the coldest winter you remember? What did you all wear and eat?"],
+["ऐसी कौन सी चिट्ठी थी जो सँभाल कर रखनी चाहिए थी? किसने लिखी थी?", "Aisi kaun si chitthi thi jo sambhaal kar rakhni chahiye thi? Kisne likhi thi?", "Which letter do you wish you had kept? Who wrote it?"],
+["किस साल होली पर सबसे ज़्यादा शरारत हुई थी? अगर होली नहीं खेली, तो वो दिन कैसे निकलता था?", "Kis saal Holi par sabse zyada shararat hui thi? Agar Holi nahi kheli, toh wo din kaise nikalta tha?", "Which Holi had the most mischief? If you did not play, how did that day go?"],
+["बचपन में आम कहाँ से आते थे, और सबसे बड़ा आम किसे मिलता था?", "Bachpan mein aam kahan se aate the, aur sabse bada aam kise milta tha?", "Where did the mangoes come from when you were small, and who got the biggest one?"],
+["सबसे गर्म रातों में सब कैसे सोते थे? कौन कहाँ सोता था?", "Sabse garm raaton mein sab kaise sote the? Kaun kahan sota tha?", "How did everyone sleep on the hottest nights? Who slept where?"],
+["कोई एक दिन सुनाइए जब बारिश ने रास्ते में पकड़ लिया था।", "Koi ek din sunaiye jab baarish ne raste mein pakad liya tha.", "Tell me about one day when the rain caught you on the way."],
+["बारिश में घर में क्या टपका, क्या टूटा? सबने मिल कर कैसे सँभाला?", "Baarish mein ghar mein kya tapka, kya toota? Sabne mil kar kaise sambhaala?", "What leaked or broke at home in the rains? How did you all manage?"],
+["बचपन में पंद्रह अगस्त का दिन कैसा होता था?", "Bachpan mein pandrah August ka din kaisa hota tha?", "What was the fifteenth of August like when you were small?"],
+["ट्रेन या बस का कौन सा सफ़र आज भी याद आता है? उसमें क्या हुआ था?", "Train ya bus ka kaun sa safar aaj bhi yaad aata hai? Usmein kya hua tha?", "Which train or bus journey do you still think about? What happened on it?"],
+["त्योहार पर मिठाई कौन बनाता था, और सबसे पहले कौन चुराता था?", "Tyohaar par mithai kaun banata tha, aur sabse pehle kaun churata tha?", "Who made the sweets at festival time, and who stole the first one?"],
+["बिना बताए घर पर कौन आ जाता था? फिर क्या होता था?", "Bina bataye ghar par kaun aa jaata tha? Phir kya hota tha?", "Who used to turn up at your house without telling anyone? What happened then?"],
+["ये साल ख़त्म हो रहा है। इसकी कौन सी एक छोटी सी बात हमें याद रखनी चाहिए?", "Ye saal khatam ho raha hai. Iski kaun si ek chhoti si baat humein yaad rakhni chahiye?", "This year is ending. What is one small thing from it that we should remember?"]]}};
