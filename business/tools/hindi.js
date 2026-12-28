@@ -530,7 +530,7 @@ const RULES=[[/^Bengaluru \((\d+)\)$/,"बेंगलुरु ($1)"],[/^Delhi 
 "Wants solar panels, and a zero bill in writing.":"सोलर पैनल चाहिए, और बिजली का बिल ज़ीरो होगा, यह लिखकर चाहिए।",
 "Runs a sweet shop. Needs 5,000 boxes before Diwali.":"मिठाई की दुकान है। दिवाली से पहले 5,000 डिब्बे चाहिए।"};
 const hindi=t=>{if(Object.hasOwn(T,t))return T[t];for(const[r,v]of RULES)if(r.test(t))return t.replace(r,v);return Object.hasOwn(ABOUT,t)?ABOUT[t]:undefined};
-const SKIP="script,style,textarea,#cap,#opts,#paper,.pb,#pv,#log,#prompt,#rows,[data-raw]",old=new Map(),home=document.querySelector('a[href="index.html"]');
+const SKIP="script,style,textarea,#cap,#opts,#paper,.pb,#pv,#log,#prompt,#rows,[data-raw]",old=new Map(),home=document.querySelector('a[href="index.html"],a.home');
 let b=document.getElementById("hi"),on=false;try{on=localStorage.getItem("site.lang")==="hi"}catch{}
 if(!b&&home){b=document.createElement("button");b.id="hi";b.type="button";b.className="home";home.before(b)}
 const swap=r=>{const w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT),a=[];if(r.nodeType===3)a.push(r);while(w.nextNode())a.push(w.currentNode);
