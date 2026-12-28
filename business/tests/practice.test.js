@@ -9,7 +9,7 @@ sample.json=async(i,o)=>{__log.push(i);if(__mode==='badscore')return{s:{}};if(__
 window.claude={use:async n=>n==='sample'?sample:null};`;
 (async()=>{
  const b=await chromium.launch(),errs=[];
- const page=async(w,h,opt={})=>{const c=await b.newContext({viewport:{width:w,height:h},colorScheme:opt.dark?'dark':'light'}),p=await c.newPage();p.on('pageerror',e=>errs.push(e.message));if(!opt.bare)await p.addInitScript(mock);await p.goto(url);await p.waitForTimeout(300);return p};
+ const page=async(w,h,opt={})=>{const c=await b.newContext({viewport:{width:w,height:h},colorScheme:opt.dark?'dark':'light'}),p=await c.newPage();p.on('pageerror',e=>errs.push(e.message));await p.route('**/mic3d.js',r=>r.abort());if(!opt.bare)await p.addInitScript(mock);await p.goto(url);await p.waitForTimeout(300);return p};
  let p=await page(1200,900);
  if(shots)await p.screenshot({path:shots+'/practice-wide.png',fullPage:true});
  assert.match(await p.locator('#info').innerText(),/sample/);assert(await p.locator('#send').isDisabled());

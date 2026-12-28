@@ -105,11 +105,37 @@ button{transition:transform .15s}button:active{transform:scale(.96)}.home{margin
 @media(max-width:480px){.row .go{flex:1}.people label{flex-basis:150px}}
 #hi.home{margin-right:8px;cursor:pointer;border:0;font:inherit;font-weight:600}html[lang=hi] h1{margin-top:.22em}.top h1{margin-bottom:.16em}
 </style>
-<link rel="stylesheet" href="cover.css">
+<style>
+.hall{position:relative;min-height:max(100svh,700px);background:radial-gradient(circle at 72% 40%,#f0a41c,#b56a08 38%,#5b3303 78%);color:#fff6e6;overflow:clip;isolation:isolate;display:flex}
+#mic3d{position:absolute;inset:0;width:100%;height:100%;z-index:-2;opacity:0;transition:opacity .9s}.live #mic3d{opacity:1}
+.hall::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#3a1d02f2 0,#3a1d02cc 32%,#3a1d0266 48%,#0000 62%)}
+.hin{width:100%;padding:18px max(4vw,18px) 34px;display:flex;flex-direction:column}.navs{display:flex;gap:18px}
+.hall .home{background:none!important;color:#fff6e6!important;border:0;padding:8px 2px;margin:0;font:600 17px/1.2 Mukta,sans-serif;text-decoration:underline;text-decoration-color:#fff6;text-underline-offset:6px;min-height:44px}
+.lead{margin-top:auto;max-width:560px}.lead h1{font-size:clamp(60px,min(9vw,17vh),148px);line-height:.86;letter-spacing:-.02em;color:#fff6e6}.lead p{font-size:18px;margin-top:14px;max-width:46ch}
+.hall .tabs{gap:22px}.hall .tabs button{background:none;border:0;border-bottom:3px solid #0000;border-radius:0;color:#ffe9c4;padding:8px 0}.hall .tabs [aria-pressed=true]{background:none;color:#fff;border-color:#ffcf1a}
+#booth{max-width:600px;margin-top:26px;padding-top:22px;border-top:1.5px solid #fff4}#bwho{font-size:16px;color:#ffdf9c}#bq{font-size:clamp(28px,3vw,42px);line-height:1.1;margin:4px 0 16px;min-height:2.2em;text-wrap:balance}#bq:lang(hi){line-height:1.25}
+.brow{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}.big{font-size:20px;min-height:60px;padding:14px 30px;border-radius:60px;background:#ffcf1a!important;color:#1d1208!important;border:0!important}.rec .big{background:#e0160c!important;color:#fff!important}
+#clock{font:700 34px/1 Khand,sans-serif;font-variant-numeric:tabular-nums;min-width:2.1em}.plain{background:none;border:0;color:#fff6e6;padding:8px 0;min-height:44px;font:600 16.5px/1.2 Mukta,sans-serif;text-decoration:underline;text-underline-offset:5px;text-decoration-color:#fff7;display:inline-flex;align-items:center;cursor:pointer}.plain:disabled{opacity:.4}
+.hall :is(button,a,input):focus-visible{outline:3px solid #fff;outline-offset:3px}#bmsg{margin-top:12px;font-weight:600}#bmsg:empty,#lean:empty{display:none}
+#bout{margin-top:18px}#nums{display:flex;flex-wrap:wrap;gap:10px 34px}#nums b{display:block;font:700 46px/1 Khand,sans-serif;color:#ffcf1a}#nums span{font-size:15px}#tip{font-size:18px;margin-top:12px;max-width:44ch}#lean{margin-top:6px;color:#ffe9c4}
+#countrow{display:flex;gap:12px;align-items:flex-start;margin-top:18px;font-size:15px;line-height:1.4;color:#ffe9c4;max-width:52ch;cursor:pointer;padding:6px 0}#countrow input{width:22px;height:22px;flex:none;margin:0;accent-color:#ffcf1a}
+.pick{padding-top:34px}.ph{font-size:44px}.lede{max-width:60ch;margin:8px 0 16px}#postband h2,.chatband h2{font-size:clamp(34px,4vw,48px)}.chatband{padding-bottom:0}.chatband .lede{margin-bottom:0}
+#tenlist{margin:0;padding:0;list-style:none;counter-reset:n}#tenlist li{display:grid;grid-template-columns:2ch 1fr auto;gap:14px;align-items:center;padding:12px 0;border-bottom:1.5px solid var(--line);counter-increment:n}#tenlist li::before{content:counter(n);font:700 30px/1 Khand,sans-serif;color:var(--hot)}#tenlist p{font-size:18px;line-height:1.3}#tenlist small{color:var(--mute);font-size:14.5px}
+@media(max-width:820px){.hall{min-height:0}#mic3d{height:min(52svh,440px)}.hall::before{background:linear-gradient(#3a1d0288,#0000 90px,#0000 min(34svh,290px),#3a1d02 min(52svh,440px))}.lead{margin-top:min(33svh,280px)}.hall{background:#3a1d02}.lead h1{font-size:clamp(58px,19vw,88px)}.big{flex:1 1 200px}}
+</style>
 </head>
 <body>
-<header class="cover" data-air="spot" style="--room:#c78208;--shade:#5b3303"><picture aria-hidden="true"><source media="(max-width:760px)" srcset="film/cover/3_tall.webp"><img src="film/cover/3_wide.webp" width="1600" height="900" alt="" fetchpriority="high"></picture><div class="in"><div class="navs"><a class="home" href="index.html">All tools</a></div><h1>Say It First</h1><p>Say it here once before you say it for real. Pick who you will face. Claude, an AI, plays them and marks you. Your answers go to it through your own Claude account.</p><div class="tabs" role="group" aria-label="What to practise"><button type="button" id="m_job" aria-pressed="true">Job interview</button><button type="button" id="m_sell" aria-pressed="false">Admission sales call</button></div></div></header>
-<section class="band wall pick" aria-label="Who and how"><div class="in">
+<header class="hall"><canvas id="mic3d" aria-hidden="true"></canvas><div class="hin">
+<nav class="navs"><a class="home" href="index.html">All tools</a></nav>
+<div class="lead"><h1>Say It First</h1><p>Say it here once before you say it for real. Press, answer out loud, and hear yourself. No sign up, and your voice stays on this phone.</p>
+<div class="tabs" role="group" aria-label="What to practise"><button type="button" id="m_job" aria-pressed="true">Job interview</button><button type="button" id="m_sell" aria-pressed="false">Admission sales call</button></div></div>
+<section id="booth" aria-label="Say it out loud"><p id="bwho"></p><h2 id="bq"></h2>
+<div class="brow"><button type="button" class="go big" id="rec" aria-pressed="false">Start talking</button><span id="clock" role="timer">0:00</span><button type="button" class="plain" id="hear" hidden>Hear yourself</button><a class="plain" id="take" hidden>Keep the recording</a><button type="button" class="plain" id="nextq">Another question</button><button type="button" class="plain" id="bback" hidden>Back to the interviewer</button></div>
+<p id="bmsg" role="alert"></p>
+<div id="bout" role="status" hidden><div id="nums"></div><p id="tip"></p><p id="lean"></p></div>
+<label id="countrow" hidden><input type="checkbox" id="count"><span>Count my words too. Your browser does this, and some browsers send the sound to Google or Apple for it.</span></label>
+</section></div></header>
+<section class="band wall pick" aria-label="Who and how"><div class="in"><h2 class="ph">Who will you face?</h2>
 <fieldset class="people" id="people" aria-label="Who you will face"></fieldset>
 <div class="opts">
     <label for="lang">Language<select id="lang"><option value="english">English</option><option value="hinglish">Hinglish</option><option value="hindi">हिन्दी</option></select></label>
@@ -119,6 +145,9 @@ button{transition:transform .15s}button:active{transform:scale(.96)}.home{margin
 </div></section>
 
 <main>
+<section class="band" id="postband"><div class="in two"><div><h2>Have the job post? Get ten questions</h2><p class="lede">Paste it here. The page finds words it knows and picks what they are likely to ask. It is simple matching done on your phone, not magic, so use it as a start.</p>
+<label for="post" class="note">The job post</label><textarea id="post" rows="7" maxlength="12000"></textarea><div class="row" style="margin-top:12px"><button type="button" class="go" id="ten" style="margin:0">Get ten questions</button><span class="note" id="tenmsg" role="status"></span></div></div><ol id="tenlist"></ol></div></section>
+<div class="band chatband"><div class="in"><h2>Let it talk back</h2><p class="lede">Claude, an AI, plays the person you picked and marks you. Your typed answers go to it through your own Claude account.</p></div></div>
 <div class="band"><div class="in two">
   <section class="call" aria-label="The conversation">
     <div class="who"><span id="face"></span><div><h2 id="name"></h2><p id="about"></p></div></div>
@@ -162,6 +191,7 @@ button{transition:transform .15s}button:active{transform:scale(.96)}.home{margin
   <p>Leave out phone numbers, ID numbers, health matters and other people's names. If you copy the practice prompt, it carries the details you typed above, so read it before you share it.</p></details></div></section>
 </main>
 
+<script src="say-booth.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -365,7 +395,7 @@ function bar(n,v){const d=el("div","bar");d.append(el("span","",n),el("b","",v==
 function past(){let a=[];try{a=JSON.parse(localStorage.getItem("bolke.past")||"[]")}catch{}return Array.isArray(a)?a:[]}
 function drawPast(){const a=past();$("nopast").hidden=!!a.length;$("clear").hidden=!a.length;
   $("past").replaceChildren(...a.map(p=>{const li=el("li");li.append(el("b","",Number(p.t)||0),el("span","",by(p.s).name+", "+by(p.s).tag.toLowerCase()+(p.x?" (you disagreed)":"")),el("span","note",new Date(p.d).toLocaleDateString(undefined,{day:"numeric",month:"short"})));return li}))}
-const promptNow=()=>{$("prompt").textContent=chatPrompt();$("copied").textContent=""};
+Booth.now=()=>[by(S.scene),S.lang];const promptNow=()=>{Booth.face(by(S.scene),S.lang);$("prompt").textContent=chatPrompt();$("copied").textContent=""};
 
 const str=x=>typeof x==="string"?x.trim():"";
 function clean(j){const n=k=>Math.max(0,Math.min(10,Math.round(Number(j&&j.s&&j.s[k]))));const s={};for(const[k]of KINDS[now()].skills){s[k]=n(k);if(Number.isNaN(s[k]))throw{code:"invalid_json"}}
@@ -442,6 +472,5 @@ if(hot?.ready)hot.ready(start);else start(hot?.data??{});
 }
 </script>
 <script src="hindi.js"></script>
-<script src="cover.js"></script>
 </body>
 </html>
