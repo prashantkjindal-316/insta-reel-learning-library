@@ -474,7 +474,7 @@ const T={
 "Tough":"सख़्त",
 "Start":"शुरू",
 "Start again":"फिर से शुरू",
-"This is a sample, written by hand, so you can see how it works. Press Start to try your own.":"यह हाथ से लिखा नमूना है, ताकि आप देख सकें यह कैसे चलता है। अपना करने के लिए शुरू दबाइए।",
+"This is a sample, written by hand, so you can see how it works.":"यह हाथ से लिखा नमूना है, ताकि आप देख सकें यह कैसे चलता है।",
 "Claude can't be reached from this copy of the page, so the live practice won't run here. Copy the practice prompt below and paste it into any Claude chat.":"पेज की इस कॉपी से Claude तक पहुँच नहीं है, इसलिए असली प्रैक्टिस यहाँ नहीं चलेगी। नीचे का प्रॉम्प्ट कॉपी कीजिए और किसी भी Claude चैट में पेस्ट कर दीजिए।",
 "Your answer, as you would say it out loud":"आपका जवाब, जैसे आप बोलेंगे",
 "Use the mic":"माइक चलाइए",

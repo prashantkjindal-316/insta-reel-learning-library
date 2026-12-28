@@ -26,7 +26,7 @@ window.claude={use:async n=>n==='sample'?sample:null};`;
  await p.click('#odd');assert.match(await p.locator('#past li').innerText(),/you disagreed/);await p.fill('#oddwhy','Too hard on my example');
  await p.evaluate(()=>{window.__copy=[];Object.defineProperty(navigator,'clipboard',{value:{writeText:async t=>{__copy.push(t)}}})});
  await p.click('#oddcopy');await p.check('#oddtalk');await p.click('#oddcopy');const notes=await p.evaluate(()=>__copy);assert.match(notes[0],/70 of 100[^]*Too hard on my example/);assert(!notes[0].includes('Pehla jawab'));assert(notes[1].includes('Me: Pehla jawab'));
- assert.equal(await p.evaluate(()=>window.__xss),undefined);assert.equal(await p.locator('#card img').count(),0);
+ assert.equal(await p.evaluate(()=>window.__xss),undefined);assert.equal(await p.locator('#card img:not([src^="film/desk/"])').count(),0);
  // scores survive a reload, and can be cleared
  await p.reload();await p.waitForTimeout(200);assert.equal(await p.locator('#past li').count(),1);await p.click('#clear');assert.equal(await p.locator('#past li').count(),0);
  // a failure keeps the words and offers a retry

@@ -41,7 +41,7 @@ p{margin:0}a{color:inherit}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.tabs [aria-pressed=true]{background:var(--onwall);color:var(--wall);border-color:var(--onwall)}
 .people{display:flex;gap:10px;overflow-x:auto;margin:18px 0 0;padding:4px 4px 20px;border:0;scroll-snap-type:x proximity}
 .people label{flex:0 0 168px;scroll-snap-align:start;background:var(--card);color:var(--ink);border-radius:14px;padding:12px;cursor:pointer;border:3px solid transparent;position:relative;display:grid;gap:4px;align-content:start}
-.people svg{width:56px;height:56px}.people b{font:700 21px/1.05 Khand,sans-serif}.people span{font-size:14px;line-height:1.3;color:var(--mute)}
+.people b{font:700 21px/1.05 Khand,sans-serif}.people span{font-size:14px;line-height:1.3;color:var(--mute)}
 .people input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
 .people label:has(:checked){border-color:var(--hot)}
 .people label:has(:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
@@ -57,7 +57,7 @@ button:disabled{opacity:.5;cursor:default}
 @media(min-width:940px){.two{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:start}}
 .call{border:1.5px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden}
 .who{display:flex;gap:12px;align-items:center;padding:12px 16px;border-bottom:1.5px solid var(--line)}
-.who svg{width:52px;height:52px;flex:none}.who p{font-size:14px;color:var(--mute);line-height:1.3}
+.who p{font-size:14px;color:var(--mute);line-height:1.3}
 .who div{flex:1}
 #log{list-style:none;margin:0;padding:16px;display:grid;gap:10px;max-height:460px;min-height:230px;overflow-y:auto;align-content:start}
 #log li{max-width:84%;padding:9px 13px;border-radius:14px;white-space:pre-wrap;overflow-wrap:anywhere}
@@ -82,24 +82,24 @@ blockquote{margin:4px 0;padding:8px 12px;background:var(--them);border-radius:10
 #past b{font:700 30px/1 Khand,sans-serif;color:var(--hot)}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Mukta,sans-serif;background:var(--them);padding:14px;border-radius:12px;max-height:280px;overflow:auto;margin:12px 0}
 summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline}
-.people:empty{min-height:257px}.call{min-height:560px}#face{width:52px;height:52px;flex:none}
+.people:empty{min-height:257px}.call{min-height:560px}#face{flex:none}
 @media(max-width:480px){.tabs{flex-wrap:nowrap}.tabs button{padding:10px 12px}}
 .priv{border-top:1.5px solid var(--line);margin-top:30px;padding-top:6px}.priv summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline}.priv summary:focus-visible{outline:3px solid currentColor;outline-offset:2px}.priv p{max-width:68ch;margin-bottom:10px}
 @view-transition{navigation:auto}@keyframes vopen{from{clip-path:circle(0 at 50% 60%)}to{clip-path:circle(140% at 50% 60%)}}::view-transition-new(root){animation:vopen .75s cubic-bezier(.6,0,.2,1)}::view-transition-old(root){animation:none}
 .home{display:inline-flex;align-items:center;min-height:44px;padding:9px 15px;border-radius:10px;background:#16130d;color:#fff;font-weight:600;text-decoration:none;position:relative;z-index:3}.home:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .wall{position:relative;overflow:hidden}.wall .in{position:relative;z-index:1}.rays{position:absolute;left:70%;top:20%;width:180vmax;height:180vmax;margin:-90vmax;background:repeating-conic-gradient(light-dark(#ffb800,#7f151c) 0 7deg,transparent 7deg 15deg);animation:spin 90s linear infinite}@keyframes spin{to{transform:rotate(1turn)}}
 .top{margin-top:14px}.wall h1{font-size:clamp(68px,15vw,172px);line-height:.8;letter-spacing:-.02em;color:light-dark(#b8141a,#ffcf1a);text-shadow:.018em .03em 0 light-dark(#fff,#1d0a0a),.03em .055em 0 light-dark(#1d1208,#1d0a0a)}
-.people label{flex-basis:186px;transition:transform .3s cubic-bezier(.2,1.7,.4,1);padding:14px;border-radius:18px}.people svg{width:96px;height:96px}.people label:hover{transform:translateY(-6px) rotate(-1.5deg)}.people label:has(:checked){transform:translateY(-4px)}.people{padding-top:12px;margin-right:calc(-1*max(5vw,16px));scrollbar-width:thin}.people:empty{min-height:312px}
-.who{position:relative;overflow:hidden;padding:20px 20px 16px;background:light-dark(#ffcf1a,#6d1016);min-height:172px;border-bottom:0;gap:20px}.who p{font-size:16px;color:light-dark(#3b2a12,#ffe6c0)}.who h2{font-size:42px}.who::before{content:"";position:absolute;left:86px;top:50%;width:1500px;height:1500px;margin:-750px;background:repeating-conic-gradient(light-dark(#ffb800,#861a20) 0 9deg,transparent 9deg 20deg);animation:spin 60s linear infinite}.who>*{position:relative}
-#face{width:132px;height:132px;border-radius:50%;box-shadow:0 0 0 5px light-dark(#1d1208,#ffcf1a)}.who #face svg{width:132px;height:132px;display:block}
-.ey{transform-origin:32px 31px;animation:blink 4.6s infinite}@keyframes blink{0%,94%,100%{transform:none}97%{transform:scaleY(.08)}}.fc .ta{opacity:0;transform-origin:32px 41.5px}
-.talk .ta{animation:talk .26s calc(var(--n)*1) alternate both}.talk .mo{animation:hush calc(var(--n)*.26s) both}@keyframes talk{from{opacity:1;transform:scaleY(.25)}to{opacity:1;transform:scaleY(1.3)}}@keyframes hush{0%,99%{opacity:0}100%{opacity:1}}.talk #face{animation:ring .78s calc(var(--n)/3)}@keyframes ring{0%{outline:0 solid #b8141acc;outline-offset:5px}100%{outline:0 solid transparent;outline-offset:30px;outline-width:9px}}
-.think #face svg{animation:nod 1.2s ease-in-out infinite alternate}@keyframes nod{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+.people label{flex-basis:186px;transition:transform .3s cubic-bezier(.2,1.7,.4,1);padding:14px;border-radius:18px}.people img{width:calc(100% + 28px);height:auto;aspect-ratio:1.12;object-fit:cover;margin:-14px -14px 10px;border-radius:15px 15px 0 0;transition:scale .5s cubic-bezier(.16,1,.3,1)}.people label{overflow:hidden}.people label:hover img,.people label:has(:checked) img{scale:1.06}.people label:hover{transform:translateY(-6px)}.people label:has(:checked){transform:translateY(-4px)}.people{padding-top:12px;margin-right:calc(-1*max(5vw,16px));scrollbar-width:thin}.people:empty{min-height:340px}
+.who{position:relative;overflow:hidden;padding:0 20px 0 0;background:#2b1804;min-height:172px;border-bottom:0;gap:20px;align-items:center}.who p{font-size:16px;color:#ffe6c0}.who h2{font-size:42px;color:#fff6e2}
+#face{align-self:stretch;width:190px;height:auto;min-height:172px;position:relative;overflow:hidden}.who #face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+/* while they speak, the lamp on the desk breathes with the words. While they think, the camera leans in. */
+#face::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,#fff3cf,transparent 62%);opacity:0;mix-blend-mode:soft-light}.talk #face::after{animation:glow .26s calc(var(--n)*1) alternate both}@keyframes glow{to{opacity:.85}}.talk #face img{animation:lean calc(var(--n)*.26s) cubic-bezier(.16,1,.3,1)}@keyframes lean{from{transform:scale(1.12)}to{transform:none}}
+.think #face img{animation:think 2.4s ease-in-out infinite alternate}@keyframes think{to{transform:scale(1.1)}}
 #log .pop{animation:pop .4s cubic-bezier(.2,1.5,.4,1) both}#log .them.pop{transform-origin:0 100%}#log .me.pop{transform-origin:100% 100%}@keyframes pop{from{transform:scale(.4) translateY(14px);opacity:0}}
-.mark{align-items:center}.mark b{font-size:132px;line-height:.86;display:inline-block;overflow:hidden;white-space:nowrap}.mark b span{display:inline-block}.reveal .mark b span{animation:roll .7s cubic-bezier(.2,1.3,.4,1) calc(var(--i)*130ms) both}@keyframes roll{from{transform:translateY(105%)}}.mood svg{width:92px;height:92px;display:block}.reveal .mood{animation:pop .5s .35s both}.mark{flex-wrap:wrap}.mark>div{flex:1 1 170px}
+.mark{align-items:center}.mark b{font-size:132px;line-height:.86;display:inline-block;overflow:hidden;white-space:nowrap}.mark b span{display:inline-block}.reveal .mark b span{animation:roll .7s cubic-bezier(.2,1.3,.4,1) calc(var(--i)*130ms) both}@keyframes roll{from{transform:translateY(105%)}}.mood img{width:104px;height:104px;border-radius:14px;display:block}.reveal .mood{animation:pop .5s .35s both}.mark{flex-wrap:wrap}.mark>div{flex:1 1 170px}
 .bar i{height:13px;border-radius:7px}.bar i::after{border-radius:7px;transform-origin:0 0}.reveal .bar i::after{animation:grow .8s .25s cubic-bezier(.2,.9,.2,1) both}@keyframes grow{from{transform:scaleX(0)}}
 button{transition:transform .15s}button:active{transform:scale(.96)}.home{margin-bottom:4px}
-@media(max-width:480px){.people label{flex-basis:164px}.who h2{font-size:34px}#face,.who #face svg{width:104px;height:104px}.mark b{font-size:112px}}
+@media(max-width:480px){.people label{flex-basis:164px}.who h2{font-size:34px}#face{width:128px}.mark b{font-size:112px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}@view-transition{navigation:none}}
 [hidden]{display:none!important}
 @media(max-width:480px){.row .go{flex:1}.people label{flex-basis:150px}}
@@ -169,53 +169,53 @@ const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=nu
 
 /* The people you can face. "secret" is what they hide, shown only after the practice. */
 const SELLERS=[
-{id:"fees",name:"Sunita",tag:"Fees are too high",about:"Mother of a class 11 student. Another institute quoted less.",f:{skin:"#c98a5b",hair:"#2a1a14",wear:"#1f8a70",long:1,bindi:1},
+{id:"fees",name:"Sunita",tag:"Fees are too high",about:"Mother of a class 11 student. Another institute quoted less.",
  want:"You are Sunita, the mother of a class 11 student. An institute near home quoted you 80,000 rupees a year. You say the fee here is too high.",
  secret:"The fee is not the real worry. Sunita's son did badly in his last school test and she is scared he will feel lost in a fast batch, like his cousin did. She will also not decide before talking to her husband on Sunday.",
  open:{hinglish:"Haan ji, main Sunita bol rahi hoon. Aapke yahan ki fees dekhi maine. Bahut zyada hai. Ghar ke paas wala toh assi hazaar mein kara raha hai.",hindi:"हाँ जी, मैं सुनीता बोल रही हूँ। आपके यहाँ की फीस देखी मैंने। बहुत ज़्यादा है। घर के पास वाला तो अस्सी हज़ार में करा रहा है।",english:"Hello, this is Sunita. I saw your fees. It is too much. The one near our house is doing it for eighty thousand."}},
-{id:"guarantee",name:"Rakesh",tag:"Wants a guarantee",about:"Father of a class 12 student. Wants selection in writing.",f:{skin:"#b57748",hair:"#3b332e",wear:"#2c5aa0",tache:1,glasses:1},
+{id:"guarantee",name:"Rakesh",tag:"Wants a guarantee",about:"Father of a class 12 student. Wants selection in writing.",
  want:"You are Rakesh, the father of a class 12 student. You run a hardware shop. You want a guarantee of selection, in writing. You push for it at least twice.",
  secret:"Rakesh knows nobody can guarantee a rank. He is testing whether the counsellor will lie. An honest no, with what the institute does do every week, wins him over. A guarantee makes him polite and he never picks up again.",
  open:{hinglish:"Seedhi baat karta hoon. Itna paisa de raha hoon toh selection ki guarantee doge? Likh ke doge?",hindi:"सीधी बात करता हूँ। इतना पैसा दे रहा हूँ तो सिलेक्शन की गारंटी दोगे? लिख के दोगे?",english:"I will talk straight. If I am paying this much, will you guarantee selection? Will you give it in writing?"}},
-{id:"silent",name:"Aman",tag:"Went quiet after the demo",about:"Student. Came to the demo class, then stopped replying.",f:{skin:"#d39a6a",hair:"#17110e",wear:"#e0662b",spike:1},
+{id:"silent",name:"Aman",tag:"Went quiet after the demo",about:"Student. Came to the demo class, then stopped replying.",
  want:"You are Aman, a class 11 student. You came for a demo class last week and stopped answering messages. You are polite, short and vague. You keep saying you will think about it.",
  secret:"Aman liked the class but did not follow one physics topic and felt slow in front of the others. He is embarrassed to say it. He opens up only if someone asks about the class itself, gently, and does not push the fee.",
  open:{hinglish:"Hello, haan bhaiya, demo achha tha. Main sochke batata hoon.",hindi:"हेलो, हाँ, डेमो अच्छा था। मैं सोचके बताता हूँ।",english:"Hello, yes, the demo was good. I will think and tell you."}},
-{id:"burnt",name:"Farida",tag:"Lost money before",about:"Mother. Paid another institute and never got the refund.",f:{skin:"#dba678",hair:"#4a2b52",wear:"#4a2b52",scarf:1},
+{id:"burnt",name:"Farida",tag:"Lost money before",about:"Mother. Paid another institute and never got the refund.",
  want:"You are Farida, the mother of a class 10 student. Another coaching centre took 45,000 rupees, changed the teacher in the second month and never gave a refund. You are sharp and you do not trust anyone in this trade.",
  secret:"Farida wants two things: the refund rule in writing before she pays, and to meet the teacher who will really take the class. If both are offered plainly she softens. If the counsellor defends the trade, she gets angrier.",
  open:{hinglish:"Dekhiye, pehle wale ne pentalees hazaar le liye aur refund aaj tak nahi diya. Aap log sab ek jaise ho. Aap mein kya alag hai?",hindi:"देखिए, पहले वाले ने पैंतालीस हज़ार ले लिए और रिफंड आज तक नहीं दिया। आप लोग सब एक जैसे हो। आप में क्या अलग है?",english:"See, the last one took forty five thousand and never gave the refund. You people are all the same. What is different about you?"}},
-{id:"app",name:"Joseph",tag:"The app is cheaper",about:"Father. A learning app costs a few thousand a year.",f:{skin:"#9c6239",hair:"#1d1613",wear:"#7a2e5c",beard:1},
+{id:"app",name:"Joseph",tag:"The app is cheaper",about:"Father. A learning app costs a few thousand a year.",
  want:"You are Joseph, the father of a class 11 student. You found a learning app that costs 4,000 rupees for the whole year. You ask why anyone would pay for a classroom.",
  secret:"Joseph already bought an app last year. His daughter opened it for three weeks and stopped. He feels foolish about it and will say so only if asked whether they have tried an app before.",
  open:{hinglish:"Ek baat batao, app pe poora course chaar hazaar mein mil raha hai. Phir main aapko itna kyun doon?",hindi:"एक बात बताओ, ऐप पे पूरा कोर्स चार हज़ार में मिल रहा है। फिर मैं आपको इतना क्यों दूँ?",english:"Tell me one thing. The full course is four thousand on an app. Then why should I pay you so much?"}},
-{id:"job",name:"Neha",tag:"Wants a sure job",about:"Working in accounts at 26. Wants a course that leads to a job.",f:{skin:"#e0ad80",hair:"#5a2f1c",wear:"#c4342d",long:1,glasses:1},
+{id:"job",name:"Neha",tag:"Wants a sure job",about:"Working in accounts at 26. Wants a course that leads to a job.",
  want:"You are Neha, 26, working in accounts for 22,000 rupees a month. You want to change to a better job through a course. You ask for the placement rate and whether a job is one hundred percent sure.",
  secret:"Neha would pay from her own savings, about 60,000 rupees, and cannot leave her job for daytime classes. She asks about placement but timing decides it. She respects a counsellor who says what is not promised.",
  open:{hinglish:"Hi, mujhe course ke baare mein poochna tha. Placement hundred percent hai na? Matlab job pakki?",hindi:"हाय, मुझे कोर्स के बारे में पूछना था। प्लेसमेंट सौ प्रतिशत है ना? मतलब जॉब पक्की?",english:"Hi, I wanted to ask about the course. Placement is one hundred percent, right? So the job is sure?"}}
 ];
 const JOBS=[
-{id:"hr",name:"Meera",tag:"First job, HR round",about:"HR at a mid sized company. Has seven more people to meet today.",f:{skin:"#c98a5b",hair:"#2a1a14",wear:"#1f5f8a",long:1,glasses:1},
+{id:"hr",name:"Meera",tag:"First job, HR round",about:"HR at a mid sized company. Has seven more people to meet today.",
  want:"You are Meera, an HR manager interviewing a fresher. You start with tell me about yourself, then ask why this job, then ask about one thing on their record that is weak.",
  secret:"Meera has heard the same speech about being hardworking and a quick learner seven times today. One small true story with a real detail is all it takes to be remembered. She writes down only examples.",
  open:{hinglish:"Hi, aaiye, baithiye. Main Meera. Chaliye, apne baare mein bataiye.",hindi:"आइए, बैठिए। मैं मीरा। चलिए, अपने बारे में बताइए।",english:"Hi, please sit. I am Meera. So, tell me about yourself."}},
-{id:"gap",name:"Vikram",tag:"Asks about your gap",about:"Team manager. Has seen the empty year on your resume.",f:{skin:"#b57748",hair:"#17110e",wear:"#7a2e5c",beard:1},
+{id:"gap",name:"Vikram",tag:"Asks about your gap",about:"Team manager. Has seen the empty year on your resume.",
  want:"You are Vikram, a team manager. The candidate has a one year gap on the resume. You ask about it early, and once more if the answer is vague.",
  secret:"Vikram does not mind the gap. He once took a year off himself. What worries him is a person who hides things, because he was burnt by that last year. A plain one line reason and what they did with the time settles it.",
  open:{hinglish:"Resume dekha maine. Yeh ek saal ka gap kya hai? Kya kar rahe the aap?",hindi:"रिज़्यूमे देखा मैंने। यह एक साल का गैप क्या है? क्या कर रहे थे आप?",english:"I have read your resume. What is this one year gap? What were you doing?"}},
-{id:"pen",name:"Kabir",tag:"Sales job, sell me this",about:"Sales head. Puts a pen on the table and waits.",f:{skin:"#d39a6a",hair:"#17110e",wear:"#e0662b",spike:1},
+{id:"pen",name:"Kabir",tag:"Sales job, sell me this",about:"Sales head. Puts a pen on the table and waits.",
  want:"You are Kabir, a sales head hiring for a field sales job. You ask the candidate to sell you your own pen. You play a buyer who already has three pens.",
  secret:"Kabir does not care about the pen. He wants to see if the candidate asks him even one question before pitching. He signs papers all day and his hand hurts, and he will say so only if asked how he uses a pen.",
  open:{hinglish:"Sales mein aana hai na? Yeh pen lo. Mujhe becho.",hindi:"सेल्स में आना है ना? यह पेन लो। मुझे बेचो।",english:"You want to be in sales, right? Take this pen. Sell it to me."}},
-{id:"angry",name:"Anita",tag:"Call centre, angry customer",about:"Interviewer who plays an angry customer to test you.",f:{skin:"#e0ad80",hair:"#5a2f1c",wear:"#c4342d",long:1},
+{id:"angry",name:"Anita",tag:"Call centre, angry customer",about:"Interviewer who plays an angry customer to test you.",
  want:"You are Anita, an interviewer for a customer support job. You are playing an angry customer whose order has come late twice. You raise your voice a little and interrupt.",
  secret:"Anita is not listening for the perfect solution. She is watching whether the candidate says sorry once, repeats the problem back, and says what happens next with a time. Long explanations make her angrier on purpose.",
  open:{hinglish:"Doosri baar order late aaya hai! Mujhe abhi manager se baat karni hai. Bolo, kya karoge?",hindi:"दूसरी बार ऑर्डर लेट आया है! मुझे अभी मैनेजर से बात करनी है। बोलो, क्या करोगे?",english:"My order is late for the second time! I want your manager now. Tell me, what will you do?"}},
-{id:"bank",name:"Mr Rao",tag:"Bank interview panel",about:"Senior officer. Quiet, formal, gives nothing away.",f:{skin:"#9c6239",hair:"#8f8a86",wear:"#2f3a56",tache:1,glasses:1},
+{id:"bank",name:"Mr Rao",tag:"Bank interview panel",about:"Senior officer. Quiet, formal, gives nothing away.",
  want:"You are Mr Rao, a senior officer on a bank recruitment panel. You are polite and formal. You ask why banking, then a simple question on how a bank earns money, then what the candidate would do if a customer asked for a small favour against the rules.",
  secret:"Mr Rao does not want textbook lines. If the candidate does not know something, he wants to hear a calm I do not know, sir. Someone who bluffs is out. The rules question matters most to him.",
  open:{hinglish:"Good morning. Baithiye. Toh bataiye, banking hi kyun?",hindi:"नमस्कार। बैठिए। तो बताइए, बैंकिंग ही क्यों?",english:"Good morning. Please be seated. So tell us, why banking?"}},
-{id:"salary",name:"Pooja",tag:"The salary talk",about:"HR. Likes you, and wants to settle the number today.",f:{skin:"#dba678",hair:"#3b2417",wear:"#1f8a70",long:1,bindi:1},
+{id:"salary",name:"Pooja",tag:"The salary talk",about:"HR. Likes you, and wants to settle the number today.",
  want:"You are Pooja from HR. The team wants to hire this candidate. You ask what they expect, then say it is above the budget and offer a little less than their number.",
  secret:"Pooja has room to go about ten percent higher, but only if the candidate gives a reason. She can also offer a review after six months. She will not mention either unless asked. Being rude or giving up at once both lose the money.",
  open:{hinglish:"Team ko aap pasand aaye. Bas salary ki baat reh gayi. Aapki expectation kya hai?",hindi:"टीम को आप पसंद आए। बस सैलरी की बात रह गई। आपकी अपेक्षा क्या है?",english:"The team liked you. Only the salary is left to discuss. What are you expecting?"}}
@@ -257,7 +257,8 @@ const now=()=>kindOf(S.call.scene);
 const by=i=>CALLERS.find(c=>c.id===i)||CALLERS[0];
 
 /* Faces are drawn from a few flat shapes. */
-function face(f,mood){return `<svg class="fc" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#ffe9a3"/>${f.long?`<path d="M14 58V28a18 18 0 0 1 36 0v30z" fill="${f.hair}"/>`:""}${f.scarf?`<path d="M11 64V30a21 21 0 0 1 42 0v34z" fill="${f.hair}"/>`:""}<path d="M10 64c0-13 10-17 22-17s22 4 22 17z" fill="${f.wear}"/><rect x="26" y="40" width="12" height="12" rx="6" fill="${f.skin}"/><ellipse cx="32" cy="31" rx="13" ry="15" fill="${f.skin}"/>${f.beard?`<path d="M19 32c0 12 5 17 13 17s13-5 13-17c-2 6-6 6-13 6s-11 0-13-6z" fill="${f.hair}"/>`:""}${f.scarf?`<path d="M18 28c2-11 26-11 28 0 2-16-6-17-14-17s-16 1-14 17z" fill="${f.hair}"/>`:f.spike?`<path d="M18 27l-1-11 7 3 4-7 5 6 7-4 1 6 6 1-2 9c-7-7-19-7-27-3z" fill="${f.hair}"/>`:`<path d="M18 29c-2-13 6-17 14-17s16 4 14 17c-3-8-7-10-14-10s-11 2-14 10z" fill="${f.hair}"/>`}<g class="ey"><circle cx="27" cy="31" r="1.9" fill="#1d1208"/><circle cx="37" cy="31" r="1.9" fill="#1d1208"/></g>${f.glasses?`<g fill="none" stroke="#1d1208" stroke-width="1.5"><circle cx="27" cy="31" r="4.4"/><circle cx="37" cy="31" r="4.4"/></g>`:""}${f.bindi?`<circle cx="32" cy="24" r="1.7" fill="#b8141a"/>`:""}${f.tache?`<path d="M25 38c3-3 5-2 7 0 2-2 4-3 7 0-3 1-11 1-14 0z" fill="${f.hair}"/>`:""}<path class="mo" d="${mood==="up"?"M26 40.500q6 6 12 0q-6 2-12 0z":mood==="down"?"M28 42.500q4-3 8 0":f.tache?"M29 42q3 2 6 0":"M28 39.500q4 3 8 0"}" fill="${mood==="up"?"#fff":"none"}" stroke="#1d1208" stroke-width="1.5" stroke-linecap="round"/><ellipse class="ta" cx="32" cy="41.500" rx="3.4" ry="2.700" fill="#5a1414"/></svg>`}
+// What sits on their desk. No drawn faces and no invented people.
+function desk(id){const i=el("img");i.src="film/desk/"+id+".webp";i.width=i.height=400;i.alt="";i.decoding="async";return i}
 
 const offerText=k=>KINDS[k].fields.map(([i,n])=>n+": "+(S.offer[i]||"not given")).join("\n");
 const rules=c=>{const k=KINDS[kindOf(c.scene)];return `You are playing one person in a practice ${k.word} so that a real person in India can rehearse. The ${k.me}'s lines are the user turns.
@@ -321,12 +322,12 @@ const mine=()=>S.turns.filter(t=>t.r==="me").length;
 let heard=0,showed=null;
 function draw(){
   const c=by(S.call.scene),last=S.turns[S.turns.length-1];
-  const fresh=S.turns.length>heard&&last&&last.r==="them",grew=S.turns.length>heard;heard=S.turns.length;if($("face").dataset.w!==c.id){$("face").dataset.w=c.id;$("face").innerHTML=face(c.f)}if(fresh&&!S.sample){const st=document.querySelector(".who");st.classList.remove("talk");void st.offsetWidth;st.style.setProperty("--n",Math.min(26,Math.max(4,Math.round(last.t.length/9))));st.classList.add("talk")}document.querySelector(".who").classList.toggle("think",busy==="reply"||busy==="score");$("name").textContent=c.name;$("about").textContent=c.about;
+  const fresh=S.turns.length>heard&&last&&last.r==="them",grew=S.turns.length>heard;heard=S.turns.length;if($("face").dataset.w!==c.id){$("face").dataset.w=c.id;$("face").replaceChildren(desk(c.id))}if(fresh&&!S.sample){const st=document.querySelector(".who");st.classList.remove("talk");void st.offsetWidth;st.style.setProperty("--n",Math.min(26,Math.max(4,Math.round(last.t.length/9))));st.classList.add("talk")}document.querySelector(".who").classList.toggle("think",busy==="reply"||busy==="score");$("name").textContent=c.name;$("about").textContent=c.about;
   const log=$("log");log.replaceChildren(...S.turns.map(t=>{const li=el("li",t.r,t.t);if(t.r==="them"&&voice){const b=el("button","hear","Hear it");b.type="button";b.onclick=()=>voice.speak(t.t).catch(()=>{});li.append(b)}return li}));
   if(busy==="reply")log.append(el("li","them wait",c.name+" is thinking..."));
   if(grew&&!S.sample&&log.lastElementChild)log.lastElementChild.classList.add("pop");
   log.scrollTop=S.sample?0:log.scrollHeight;
-  $("info").textContent=S.sample?"This is a sample, written by hand, so you can see how it works. Press Start to try your own.":S.ended?"This one is over.":S.care?"The practice has stopped and nothing will be marked. You can keep typing. In India, Tele MANAS on 14416 is free, day and night. In an emergency call 112.":busy==="score"?"Marking you. This can take up to a minute.":busy==="hint"?"Finding you a nudge.":"";
+  $("info").textContent=S.sample?"This is a sample, written by hand, so you can see how it works.":S.ended?"This one is over.":S.care?"The practice has stopped and nothing will be marked. You can keep typing. In India, Tele MANAS on 14416 is free, day and night. In an emergency call 112.":busy==="score"?"Marking you. This can take up to a minute.":busy==="hint"?"Finding you a nudge.":"";
   const off=S.sample||S.ended,wait=!off&&last&&last.r==="me";
   $("box").disabled=off;$("send").disabled=off||!!busy||wait;$("hint").disabled=off||!!busy||wait;$("mic").disabled=off||!!busy;
   $("end").disabled=S.sample||S.care||!!busy||!!S.score||mine()<(S.ended?1:2);$("end").title=mine()<2?"Say at least two things first":"";
@@ -338,7 +339,7 @@ function drawCard(){
   const box=$("card"),r=S.score,sk=KINDS[now()].skills;box.replaceChildren();
   if(!r){box.append(el("h2","", "Your scorecard"));const p=el("p","note","Talk to "+by(S.call.scene).name+" first, then press End and score me. You need at least two answers.");p.style.marginTop="8px";box.append(p);
     const u=el("div");u.style.marginTop="14px";for(const[,n]of sk)u.append(bar(n,null));box.append(u);return}
-  const total=2*sk.reduce((a,[k])=>a+r.s[k],0),m=el("div","mark");const big=el("b","");[...String(total)].forEach((d,i)=>{const q=el("span","",d);q.style.setProperty("--i",i);big.append(q)});m.append(big);const sm=el("span","mood");sm.innerHTML=face(by(S.call.scene).f,total>=70?"up":total<45?"down":"");m.append(sm);box.classList.toggle("reveal",showed!==r);showed=r;
+  const total=2*sk.reduce((a,[k])=>a+r.s[k],0),m=el("div","mark");const big=el("b","");[...String(total)].forEach((d,i)=>{const q=el("span","",d);q.style.setProperty("--i",i);big.append(q)});m.append(big);const sm=el("span","mood");sm.append(desk(S.call.scene));m.append(sm);box.classList.toggle("reveal",showed!==r);showed=r;
   const w=el("div");w.append(el("h2","",S.sample?"Sample scorecard":"Your scorecard"),el("p","note",S.sample?"out of 100, written by hand":"out of 100, marked by an AI. Useful, not final."));m.append(w);box.append(m,el("p","",r.sum));
   const bars=el("div");bars.style.marginTop="12px";for(const[k,n]of sk)bars.append(bar(n,r.s[k]));box.append(bars);
   const sec=(h,...k)=>{const s=el("section");s.append(el("h3","",h),...k);box.append(s)};
@@ -411,7 +412,7 @@ $("mic").onclick=()=>{if(listening){hush();return}mic.start().catch(e=>{if(e&&e.
 
 function pick(){
   const k=KINDS[S.kind];for(const m in KINDS)$("m_"+m).setAttribute("aria-pressed",m===S.kind);
-  $("people").replaceChildren(...KINDS[S.kind].list.map(c=>{const l=el("label");l.innerHTML=face(c.f);const i=el("input");i.type="radio";i.name="scene";i.id="scene_"+c.id;i.checked=c.id===S.scene;i.onchange=()=>{S.scene=c.id;promptNow()};l.append(el("b","",c.tag),el("span","",c.about),i);return l}));
+  $("people").replaceChildren(...KINDS[S.kind].list.map(c=>{const l=el("label");l.append(desk(c.id));const i=el("input");i.type="radio";i.name="scene";i.id="scene_"+c.id;i.checked=c.id===S.scene;i.onchange=()=>{S.scene=c.id;promptNow()};l.append(el("b","",c.tag),el("span","",c.about),i);return l}));
   $("ftitle").textContent=k.title;$("fnote").textContent=k.note;
   $("fields").replaceChildren(...k.fields.map(([i,n])=>{const l=el("label","",n),x=el("input");x.type="text";x.id=i;x.maxLength=300;x.value=S.offer[i];x.oninput=()=>{S.offer[i]=x.value;promptNow()};l.append(x);return l}));
 }
