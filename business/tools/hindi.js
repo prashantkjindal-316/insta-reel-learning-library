@@ -2,6 +2,11 @@
    A line that is not here stays in English, so nothing can go blank. What people type, their stories and the calls are never touched. */
 {
 const T={
+"Start from an old photo":"पुरानी फ़ोटो से शुरू कीजिए",
+"Type while they talk":"वे बोलें, यह लिखे",
+"Stop typing":"लिखना बंद कीजिए",
+"Your browser does the typing. Some browsers send the sound to Google or Apple to do it. It does not keep the voice, so record that first.":"लिखने का काम आपका ब्राउज़र करता है। कुछ ब्राउज़र इसके लिए आवाज़ Google या Apple को भेजते हैं। इससे आवाज़ सेव नहीं होती, इसलिए पहले रिकॉर्ड कर लीजिए।",
+"Five questions about this photo. Show it to them and ask.":"इस फ़ोटो पर पाँच सवाल। उन्हें दिखाइए और पूछिए।",
 "Your photo, signature, thumb print or declaration, at the exact size the form asks for. The stamp only falls when it fits. Nothing is uploaded.":"आपकी फ़ोटो, साइन, अँगूठे का निशान या घोषणा, ठीक उतने साइज़ में जितना फ़ॉर्म माँगता है। मुहर तभी लगती है जब साइज़ सही हो। कुछ भी अपलोड नहीं होता।",
 "What do you need?":"क्या बनाना है?",
 "Thumb print":"अँगूठे का निशान",
