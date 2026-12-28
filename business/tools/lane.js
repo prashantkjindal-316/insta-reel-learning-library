@@ -14,7 +14,7 @@ addEventListener("scroll",aim,{passive:true});new ResizeObserver(size).observe(e
 document.addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;const h=a.getAttribute("href");if(h&&h.startsWith("#s-")){e.preventDefault();goTo(segs.findIndex(s=>"#"+s.id===h));return}
  if(a.target==="_blank"||!a.classList.contains("go")||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();enter(a)});
 /* keys. Tab to a tool and you are standing at it */
-$("#strip").addEventListener("focusin",e=>{if(!e.target.matches(":focus-visible"))return;const i=segs.indexOf(e.target.closest(".seg"));if(i>=0&&Math.abs(S.to-i)>.3){gone++;scrollTo({top:stop(i),behavior:"instant"})}});
+$("#strip").addEventListener("focusin",e=>{if(!e.target.matches(":focus-visible"))return;const i=segs.indexOf(e.target.closest(".seg"));if(i>=0&&Math.abs(S.to-i)>.3){gone++;scrollTo({top:stop(i),behavior:"instant"});aim()}});
 addEventListener("keydown",e=>{if(e.altKey||e.ctrlKey||e.metaKey||!seen)return;const d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(d){e.preventDefault();goTo(Math.min(N-1,Math.max(0,Math.round(S.to)+d)))}});
 /* swipe sideways on a phone also walks */
 let sx=0,sy=0;eye.addEventListener("touchstart",e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});eye.addEventListener("touchend",e=>{const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>46&&Math.abs(dx)>Math.abs(dy)*1.6)goTo(Math.min(N-1,Math.max(0,Math.round(S.to)+(dx<0?1:-1))))},{passive:true});
