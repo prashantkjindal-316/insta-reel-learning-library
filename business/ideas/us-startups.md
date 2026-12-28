@@ -9,7 +9,7 @@ This is the list Prashant asked for. Top US startups first, then how well each o
 | 74.2 | Zola, The Knot | Wedding invites and guest lists | Weddingkart, Inviqo, InviteInstant and many more, from about ₹249 to ₹4,999 | Crowded | No |
 | 73.0 | Skool, Whop | Paid communities | TagMango, Learnyst | Crowded | No. Run one, don't build one |
 | 69.0 | ELSA | AI spoken English tutor | SpeakX, Stimuler, Enguru | Crowded | No |
-| 67.6 | 6AM City | A morning letter for one city | Lokal is the nearest | Some room | No |
+| 67.6 | 6AM City | A morning letter for one city | Lokal is the nearest | Some room | Yes, `tools/chai.html` |
 | 67.2 | Cal AI | Calories from a photo | HealthifyMe | Crowded | No |
 | 66.2 | Hyperbound | Sales people practise calls with an AI | Awarathon, Trovex, both sell to big companies | Some room | Yes, `tools/phone.html`, and a second tab in `tools/practice.html` |
 | 65.2 | MagicSchool | AI helper for teachers | DeepGrade, Pariksha Studio | Crowded | No |

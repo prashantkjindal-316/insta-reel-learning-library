@@ -128,8 +128,25 @@ def t6():
     e=E0(.42,.02,.36,.026,.12)
     for o in KEEP:
         if o.name in bpy.data.objects and o.parent is None:o.parent=e
+def clear(m):
+    # light goes through the glass, so the chai inside is lit
+    n,l=m.node_tree.nodes,m.node_tree.links;b=n['Principled BSDF'];o=[q for q in n if q.type=='OUTPUT_MATERIAL'][0];t=n.new('ShaderNodeBsdfTransparent');p=n.new('ShaderNodeLightPath');x=n.new('ShaderNodeMixShader');a=n.new('ShaderNodeMath');a.operation='MAXIMUM';l.new(p.outputs['Is Shadow Ray'],a.inputs[0]);l.new(p.outputs['Is Diffuse Ray'],a.inputs[1]);l.new(a.outputs[0],x.inputs[0]);l.new(b.outputs[0],x.inputs[1]);l.new(t.outputs[0],x.inputs[2]);l.new(x.outputs[0],o.inputs[0])
+clear(M['glass'])
+def chai(g,x,y,k=1.25):
+    ch=E(par=g,loc=(x,y,0),s=k);L([(0,.0),(.15,.0),(.24,.03),(.245,.036),(.15,.012),(0,.012)],M['steel'],ch);gl=[]
+    for k in range(26):
+        z=.015+k/25*.36;r=.088+.040*(k/25)**1.3;q=[]
+        for a in range(96):
+            an=a/96*2*math.pi;rr=r*(1+.030*(1 if .10<k/25<.62 else 0)*abs(math.cos(an*5)));q.append((rr*math.cos(an),rr*math.sin(an),z))
+        gl.append(q)
+    o=loft('glass',gl+[[(x*.86,y*.86,max(.045,z)) for x,y,z in r] for r in gl][::-1],cap=True);setmat(o,M['glass']);o.parent=ch
+    o=loft('tea',[[(x*.875,y*.875,z+.034) for x,y,z in r] for r in gl[2:21]]);setmat(o,mat('tea',color=(.72,.36,.14),rough=.25,emit=(.55,.22,.06),es=.10));o.parent=ch;L([(0,.0),(.088,.0),(.095,.004),(.094,.008),(0,.004)],mat('foam',color=(.62,.36,.16),rough=.4),ch,(0,0,.338))
+def t7():
+    g=E0(1.);k=E(par=g,loc=(-.10,.13,.385),rot=(math.radians(77),0,-.05));w=1.02
+    for i in range(5):pic('g_half',w,w*980/1500,k,(.004*i-.01,-.004*i,-.007*i),(0,0,.006*(i%2)),.95,bend=.012)
+    chai(g,.40,-.17,1.12);ru=noise_rough(mat('rusk',color=(.52,.27,.09),rough=.9),.8,1.,14,10,.6,bump=.9,bscale=22);q=E(par=g,loc=(-.40,-.20,0),rot=(0,0,.35));box(.40,.16,.065,ru,q,(0,0,0),r=.03);box(.40,.16,.065,ru,q,(.04,.03,.065),(0,0,.32),r=.03)
 mark(wall,mkwall)
-if I:mark(inn,mkin);mark(thing,[None,t1,t2,t3,t4,t5,t6][I])
+if I:mark(inn,mkin);mark(thing,[None,t1,t2,t3,t4,t5,t6,t7][I])
 if I==6:thing+=KEEP
 # light: what is left of the sky, and the lamp
 area((cx-5,-6,5.5),(cx,0,1.4),4,120,(.42,.58,1.));area((cx+5,-7,2.2),(cx,0,1.2),3,22,(1,.55,.45))

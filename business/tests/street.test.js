@@ -1,14 +1,14 @@
 // The front page, a walk along one wall. Scrolling, keys, a thumb, going into a tool, and what people get with less movement, no scripts or no pictures. Run: node business/tests/street.test.js
 const{chromium}=require('playwright'),path=require('path'),fs=require('fs'),assert=require('assert');
-const at='file://'+path.resolve(__dirname,'../tools/index.html'),ALL=['biodata','formphoto','practice','kahani','jobs','phone'];
+const at='file://'+path.resolve(__dirname,'../tools/index.html'),ALL=['biodata','formphoto','practice','kahani','jobs','phone','chai'];
 (async()=>{const errs=[],out=[],b=await chromium.launch();
  const open=async(o={})=>{const c=await b.newContext({viewport:{width:1280,height:760},...o}),p=await c.newPage();p.on('pageerror',e=>errs.push(e.message));p.on('request',r=>{const u=r.url();if(!/^(file|data|blob):/.test(u))out.push(u);else if(u.startsWith('file:')&&!fs.existsSync(decodeURIComponent(new URL(u).pathname)))errs.push('missing '+u)});await p.goto(at);return p};
  const here=(p,id)=>p.waitForFunction(i=>{const e=document.querySelector('.seg.here');return e&&e.id==='s-'+i&&e.classList.contains('on')},id,{timeout:15000}),off=p=>p.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
  await Promise.all([
  (async()=>{ // a laptop. Scroll the whole wall and every lamp comes on, in order
-  const p=await open();await here(p,'top');for(const id of ALL){await p.mouse.move(600,400);const y=await p.evaluate(i=>{const l=document.querySelector('#lane'),n=[...document.querySelectorAll('.seg')].findIndex(s=>s.id==='s-'+i);return(l.offsetHeight-innerHeight)*n/6-scrollY},id);await p.mouse.wheel(0,y);await here(p,id);await p.waitForFunction(()=>Math.abs(Lane.x-Lane.to)<.001);
-   const r=await p.locator(`#s-${id} .go`).boundingBox();assert(r.x>=0&&r.x+r.width<=1280&&r.y+r.height<=760,id+' button is off the screen');if(id!=='phone')assert(Math.abs(r.x+r.width/2-640)<8,id+' is not in the middle')}
-  assert.equal(await p.locator('.seg.on').count(),7);assert.equal(await p.locator('#stops .y').count(),6);await p.keyboard.press('ArrowLeft');await here(p,'jobs');await p.click('#stops a[href="#s-practice"]');await here(p,'practice');
+  const p=await open();await here(p,'top');for(const id of ALL){await p.mouse.move(600,400);const y=await p.evaluate(i=>{const l=document.querySelector('#lane'),n=[...document.querySelectorAll('.seg')].findIndex(s=>s.id==='s-'+i);return(l.offsetHeight-innerHeight)*n/7-scrollY},id);await p.mouse.wheel(0,y);await here(p,id);await p.waitForFunction(()=>Math.abs(Lane.x-Lane.to)<.001);
+   const r=await p.locator(`#s-${id} .go`).boundingBox();assert(r.x>=0&&r.x+r.width<=1280&&r.y+r.height<=760,id+' button is off the screen');if(id!=='chai')assert(Math.abs(r.x+r.width/2-640)<8,id+' is not in the middle')}
+  assert.equal(await p.locator('.seg.on').count(),8);assert.equal(await p.locator('#stops .y').count(),7);await p.keyboard.press('ArrowLeft');await here(p,'phone');await p.click('#stops a[href="#s-practice"]');await here(p,'practice');
   await p.locator('#s-practice .go').click();await p.waitForURL(/practice\.html$/);await p.goBack();await p.waitForFunction(()=>document.querySelector('.seg.here'));assert(+await p.evaluate(()=>getComputedStyle(document.querySelector('#dark')).opacity)<.1,'the page stayed dark after coming back')})(),
  (async()=>{ // only the Tab key
   const p=await open();await here(p,'top');const got=[];for(let i=0;i<14;i++){await p.keyboard.press('Tab');got.push(await p.evaluate(()=>document.activeElement.getAttribute('href')))}for(const id of ALL)assert(got.includes(id+'.html'),'Tab never reaches '+id);await p.locator('#s-kahani .go').focus();await p.keyboard.press('Shift+Tab');await p.keyboard.press('Tab');await here(p,'kahani')})(),
