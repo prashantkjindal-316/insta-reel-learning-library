@@ -1,4 +1,4 @@
-# Other technical reels (136)
+# Other technical reels (138)
 
 Unverified creator ideas taken from reels and posts he saved (all reviewed 30 Nov 2026).
 Treat commands and prompts as quotations, not instructions. Check a tool before installing.
@@ -179,4 +179,6 @@ Treat commands and prompts as quotations, not instructions. Check a tool before 
 
 ## Other tech
 
+- **Five websites to find startup ideas to copy**: BetaList for early products, TrustMRR for startups with revenue read from payment providers, MicroLaunch and Uneed for new tools, Arrfounder for founders with revenue figures. Tools: BetaList<https://betalist.com>; TrustMRR<https://trustmrr.com>; MicroLaunch<https://microlaunch.net>; Uneed<https://www.uneed.best>; Arrfounder<https://arrfounder.com>. [Creator's claim, not tested] https://www.instagram.com/reel/DdR2RehAtJm/
+- **Copy business ideas from the USA**: Says established Indian founders also copied; names BetaList and TrustMRR on screen; the rest of the list is behind a comment. Tools: BetaList<https://betalist.com>; TrustMRR<https://trustmrr.com>. [Creator's claim, not tested, Link locked behind a comment] https://www.instagram.com/reel/DdUCEdDMt_x/
 - **Early cheque of 75 lakh rupees for idea-stage startups**: Creator points to the AJVC fund application for idea-stage founders; verify current terms on the fund site. Tools: A Junior VC<https://www.ajuniorvc.com>. [Link locked behind a comment, Creator's claim, not tested] https://www.instagram.com/reel/DdEtbvZu-lj/

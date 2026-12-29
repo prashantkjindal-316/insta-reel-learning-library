@@ -19,7 +19,7 @@ Start here when you want to do something, not just look something up. Each guide
 
 ## How sure is all this
 
-Not very, and you should know that before you use it. The library holds 346 reels and posts about tools, business and work. Only 70 show the thing working on screen. 204 carry a claim nobody has tested, 217 hide a link behind a comment, and 96 are partly or fully an advert. One reel can be in more than one of these groups.
+Not very, and you should know that before you use it. The library holds 348 reels and posts about tools, business and work. Only 70 show the thing working on screen. 206 carry a claim nobody has tested, 218 hide a link behind a comment, and 96 are partly or fully an advert. One reel can be in more than one of these groups.
 
 So the guides keep the method and drop the income figures. Where a step comes from a reel there is a link to it. Where a step is our own advice it says so.
 

@@ -75,3 +75,13 @@
   before rendering, director-style notes, then save the approved result as a reusable style.
 - invideo has a Claude connector that returns an editable timeline (own account; may need a paid plan). Not connected.
 - Video Use and FFmpeg Skill are other open-source chat editors. Not reviewed or installed.
+
+## Editing reels batch (26 Dec 2026)
+
+Lessons from the editing reels found on Instagram are in `~/.claude/skills/edit-my-reels/references/editing-lessons.md` (cuts, speed ramps, sound, colour, filming, openings, Claude set-ups, tools). Search it by keyword. The strongest ones:
+- Choose the song first, cut on its beat, and cut in the middle of a movement.
+- Keep the subject in the same place across a cut.
+- One riser, whoosh and hit for the biggest cut only; other sounds need a job.
+- Gym order: detail, detail, wide, medium.
+- Lower highlights before touching exposure or saturation.
+Downloaded projects (read only, never run): `~/Downloads/Editing Tools 26 Dec 2026/`.
