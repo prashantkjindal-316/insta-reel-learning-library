@@ -188,4 +188,4 @@ Careful with
 ## 29 Dec 2026
 
 - Added 32 reels/posts and 14 link and repository records (26-29 Dec). Summary: `NEW-FINDS-2026-12-29.md`.
-- 14 repositories and 79 documents saved on the Mac only; none installed or switched on.
+- 14 repositories and 79 documents saved on the Mac only. Later the same day 98 skills from ten of those repositories were added to the Mac skill library.
