@@ -1,0 +1,432 @@
+kind,topic,name,source
+app-installer,mac,anything-llm v1.21.0,https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.21.0/AnythingLLMDesktop-Silicon.dmg
+app-installer,mac,auto-editor 31.13.0,https://github.com/WyattBlue/auto-editor/releases/download/31.13.0/auto-editor-macos-arm64
+app-installer,mac,lossless-cut v3.70.2,https://github.com/mifi/lossless-cut/releases/download/v3.70.2/LosslessCut-mac-arm64.dmg
+app-installer,mac,ollama v0.40.26,https://github.com/ollama/ollama/releases/download/v0.40.26/Ollama.dmg
+app-installer,mac,pinokio v8.4.1,https://github.com/pinokiocomputer/pinokio/releases/download/v8.4.1/Pinokio-8.4.1-arm64.dmg
+app-installer,mac,voicebox v0.7.3,https://github.com/jamiepine/voicebox/releases/download/v0.7.3/Voicebox_0.7.3_aarch64.dmg
+repository,agent-frameworks-and-evals,autogen,https://github.com/microsoft/autogen
+repository,agent-frameworks-and-evals,deepeval,https://github.com/confident-ai/deepeval
+repository,agent-frameworks-and-evals,harness2,https://github.com/google-research/harness2
+repository,agent-frameworks-and-evals,langgraph,https://github.com/langchain-ai/langgraph
+repository,agent-frameworks-and-evals,mem0,https://github.com/mem0ai/mem0
+repository,agent-frameworks-and-evals,ragas,https://github.com/explodinggradients/ragas
+repository,agent-frameworks-and-evals,rea,https://github.com/morluto/rea
+repository,agent-frameworks-and-evals,security-audit-skill,https://github.com/cloudflare/security-audit-skill
+repository,agent-frameworks-and-evals,skillspector,https://github.com/nvidia/skillspector
+repository,agent-frameworks-and-evals,trulens,https://github.com/truera/trulens
+repository,ai-apps-and-models,chroma,https://github.com/chroma-core/chroma
+repository,ai-apps-and-models,core,https://github.com/home-assistant/core
+repository,ai-apps-and-models,headroom,https://github.com/headroomlabs-ai/headroom
+repository,ai-apps-and-models,jarvis,https://github.com/adewaskar/jarvis
+repository,ai-apps-and-models,mark-xxxix-or,https://github.com/fatihmakes/mark-xxxix-or
+repository,ai-apps-and-models,omniroute,https://github.com/diegosouzapw/omniroute
+repository,ai-apps-and-models,openjarvis,https://github.com/open-jarvis/openjarvis
+repository,ai-apps-and-models,pinokio,https://github.com/pinokiocomputer/pinokio
+repository,ai-apps-and-models,twenty,https://github.com/twentyhq/twenty
+repository,automation-and-connectors,activepieces,https://github.com/activepieces/activepieces
+repository,automation-and-connectors,agent-browser,https://github.com/vercel-labs/agent-browser
+repository,automation-and-connectors,Agent-Reach,https://github.com/Panniantong/Agent-Reach
+repository,automation-and-connectors,blender-mcp,https://github.com/ahujasid/blender-mcp
+repository,automation-and-connectors,browser-use,https://github.com/browser-use/browser-use
+repository,automation-and-connectors,firecrawl-mcp-server,https://github.com/firecrawl/firecrawl-mcp-server
+repository,automation-and-connectors,iphone-mirroir-mcp,https://github.com/jfarcand/iphone-mirroir-mcp
+repository,automation-and-connectors,macsai,https://github.com/iliyami/macsai
+repository,automation-and-connectors,mcp,https://github.com/phone-harness/mcp
+repository,automation-and-connectors,n8n-mcp,https://github.com/czlonkowski/n8n-mcp
+repository,automation-and-connectors,obscura,https://github.com/h4ckf0r0day/obscura
+repository,automation-and-connectors,phone-harness,https://github.com/phone-harness/phone-harness
+repository,automation-and-connectors,playwright-mcp,https://github.com/microsoft/playwright-mcp
+repository,automation-and-connectors,public-apis,https://github.com/public-apis/public-apis
+repository,automation-and-connectors,Scrapling,https://github.com/D4Vinci/Scrapling
+repository,automation-and-connectors,wifi-optimizer,https://github.com/zemul/wifi-optimizer
+repository,claude-skills-and-agents,agency-agents,https://github.com/msitarzewski/agency-agents
+repository,claude-skills-and-agents,agentic-awesome-skills,https://github.com/sickn33/agentic-awesome-skills
+repository,claude-skills-and-agents,antialgorithm,https://github.com/mankidev/antialgorithm
+repository,claude-skills-and-agents,awesome-claude-code-subagents,https://github.com/VoltAgent/awesome-claude-code-subagents
+repository,claude-skills-and-agents,book-to-skill,https://github.com/virgiliojr94/book-to-skill
+repository,claude-skills-and-agents,caveman-claude-skill,https://github.com/amanattar/caveman-claude-skill
+repository,claude-skills-and-agents,cicada,https://github.com/wquguru/cicada
+repository,claude-skills-and-agents,claude-content-skills,https://github.com/Ootto-AI/claude-content-skills
+repository,claude-skills-and-agents,claude-plugins-official,https://github.com/anthropics/claude-plugins-official
+repository,claude-skills-and-agents,context7,https://github.com/upstash/context7
+repository,claude-skills-and-agents,diagram-design,https://github.com/cathrynlavery/diagram-design
+repository,claude-skills-and-agents,gsap-skills,https://github.com/greensock/gsap-skills
+repository,claude-skills-and-agents,hallmark,https://github.com/nutlope/hallmark
+repository,claude-skills-and-agents,happy-skills,https://github.com/notedit/happy-skills
+repository,claude-skills-and-agents,hermes-agent,https://github.com/nousresearch/hermes-agent
+repository,claude-skills-and-agents,icon-design,https://github.com/jaksenc/icon-design
+repository,claude-skills-and-agents,impeccable,https://github.com/pbakaus/impeccable
+repository,claude-skills-and-agents,llm-council,https://github.com/karpathy/llm-council
+repository,claude-skills-and-agents,next16-claude-starter,https://github.com/textura-agency/next16-claude-starter
+repository,claude-skills-and-agents,one-skill-to-rule-them-all,https://github.com/rebelytics/one-skill-to-rule-them-all
+repository,claude-skills-and-agents,ponytail,https://github.com/DietrichGebert/ponytail
+repository,finance-and-data,backtesting.py,https://github.com/kernc/backtesting.py
+repository,finance-and-data,harvey,https://github.com/ethanplusai/harvey
+repository,finance-and-data,nautilus_trader,https://github.com/nautechsystems/nautilus_trader
+repository,finance-and-data,openbb,https://github.com/openbb-finance/openbb
+repository,learning-and-career,ai-job-search,https://github.com/ai-job-search-dev/ai-job-search
+repository,learning-and-career,data-engineer-handbook,https://github.com/dataexpert-io/data-engineer-handbook
+repository,learning-and-career,data-engineering-zoomcamp,https://github.com/datatalksclub/data-engineering-zoomcamp
+repository,learning-and-career,fashion-mnist,https://github.com/zalandoresearch/fashion-mnist
+repository,learning-and-career,generative-ai-for-beginners,https://github.com/microsoft/generative-ai-for-beginners
+repository,learning-and-career,mlops-zoomcamp,https://github.com/datatalksclub/mlops-zoomcamp
+repository,marketing-seo-content,ai-marketing-claude,https://github.com/zubair-trabzada/ai-marketing-claude
+repository,marketing-seo-content,ai-marketing-skills,https://github.com/ericosiu/ai-marketing-skills
+repository,marketing-seo-content,arena-skill,https://github.com/jakeschincariol/arena-skill
+repository,marketing-seo-content,claude-marketing,https://github.com/thatrebeccarae/claude-marketing
+repository,marketing-seo-content,founder-skill,https://github.com/jakeschincariol/founder-skill
+repository,marketing-seo-content,google-ads-mcp,https://github.com/googleads/google-ads-mcp
+repository,marketing-seo-content,google-analytics-mcp,https://github.com/googleanalytics/google-analytics-mcp
+repository,marketing-seo-content,instagram-agent-skill,https://github.com/Jakeschincariol/instagram-agent-skill
+repository,marketing-seo-content,last30days-skill,https://github.com/mvanhorn/last30days-skill
+repository,marketing-seo-content,mcp-gsc,https://github.com/AminForou/mcp-gsc
+repository,marketing-seo-content,mcp-server-typescript,https://github.com/dataforseo/mcp-server-typescript
+repository,marketing-seo-content,meta-ads-mcp,https://github.com/pipeboard-co/meta-ads-mcp
+repository,marketing-seo-content,open-seo-mcp-claude-skills,https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills
+repository,marketing-seo-content,postiz-app,https://github.com/gitroomhq/postiz-app
+repository,marketing-seo-content,resend-mcp,https://github.com/resend/resend-mcp
+repository,marketing-seo-content,sellbird,https://github.com/ethanplusai/sellbird
+repository,marketing-seo-content,social-media-skills,https://github.com/charlie947/social-media-skills
+repository,marketing-seo-content,treg,https://github.com/superdesigndev/treg
+repository,marketing-seo-content,unslop,https://github.com/heydamir/unslop
+repository,marketing-seo-content,youtube-agent-skill,https://github.com/Jakeschincariol/youtube-agent-skill
+repository,other,claude-bughunter,https://github.com/elementalsouls/claude-bughunter
+repository,video-image-voice,ai-design-vault,https://github.com/textura-agency/ai-design-vault
+repository,video-image-voice,cinetic,https://github.com/Leonxlnx/cinetic
+repository,video-image-voice,claude-copy-style,https://github.com/jasonc00person/claude-copy-style
+repository,video-image-voice,claude-gif,https://github.com/AgriciDaniel/claude-gif
+repository,video-image-voice,claude-remotion-skill,https://github.com/haidrrrry/claude-remotion-skill
+repository,video-image-voice,clips-studio,https://github.com/colingpt9/clips-studio
+repository,video-image-voice,ffmpeg,https://github.com/ffmpeg/ffmpeg
+repository,video-image-voice,kokoro,https://github.com/hexgrad/kokoro
+repository,video-image-voice,liquidgl,https://github.com/naughtyduk/liquidgl
+repository,video-image-voice,make-the-film,https://github.com/jamesdimachkie/make-the-film
+repository,video-image-voice,motion,https://github.com/motiondivision/motion
+repository,video-image-voice,motion-design-skill,https://github.com/LottieFiles/motion-design-skill
+repository,video-image-voice,motion-graphics-skills,https://github.com/charlie947/motion-graphics-skills
+repository,video-image-voice,open-generative-ai,https://github.com/anil-matcha/open-generative-ai
+repository,video-image-voice,openmontage,https://github.com/openmontageinc/openmontage
+repository,video-image-voice,piper1-gpl,https://github.com/OHF-Voice/piper1-gpl
+repository,video-image-voice,Real-ESRGAN,https://github.com/xinntao/Real-ESRGAN
+repository,video-image-voice,recordly,https://github.com/webadderall/recordly
+repository,video-image-voice,remotion,https://github.com/remotion-dev/remotion
+repository,video-image-voice,silero-vad,https://github.com/snakers4/silero-vad
+repository,video-image-voice,video-shotcraft,https://github.com/Vincentwei1021/video-shotcraft
+repository,video-image-voice,video-use,https://github.com/browser-use/video-use
+repository,video-image-voice,whisper.cpp,https://github.com/ggml-org/whisper.cpp
+repository,video-image-voice,yt-dlp,https://github.com/yt-dlp/yt-dlp
+document,ai-learning,01_30_ChatGPT Codes,https://drive.google.com/file/d/19DNea7DPlzfBtBNVhVnj2QMVlgbPFmXa/view
+document,ai-learning,1/ Bike Riding Prompt,https://docs.google.com/document/d/1FC4O1B7kIv0dvihfKfaHY-tisqWfmxm8vF_KiIQUkSU/edit
+document,ai-learning,10 Free AI Tools that feel illegal to know,https://docs.google.com/document/d/1MvwIz8nseg7qm8i6yD4vjazqTOw2pnh65QcfCdnqmjc/edit
+document,ai-learning,10 portfolio projects that get you noticed - Project Building Guide,https://drive.google.com/file/d/1Dxg-OyaukLWsScQxCurFSIo42XpfNoRe/view
+document,ai-learning,100 ChatGPT Codes,https://drive.google.com/file/d/1KGESIzQGMOLdPSaKb942hBilHnc5lCXF/view
+document,ai-learning,11 Paper Every AI Builder Should Read,https://drive.google.com/file/d/1nohBZrk58y4pLyKQTZHuaSOWZlYrgcI9/view
+document,ai-learning,15 Free Google AI Tools (Guide),https://drive.google.com/file/d/111WVbfQs7sGoEsgAEQwkmkbCt6uGNi5Y/view
+document,ai-learning,1800+ Talent Acquisition Database,https://docs.google.com/spreadsheets/d/1b0lwGT1BAwAoB2tG-iMa7kpxtprODR6I8iO9kkchqmE/htmlview
+document,ai-learning,2/ Making Popcorn in Active Volcanic Lava Lake Prompt,https://docs.google.com/document/d/1F2RDwU1vuPQ6Mw4inuurU4c5wrEr1iGyyBN8U4XX8P0/edit
+document,ai-learning,21 Sites that Make AI Apps Look Pro,https://drive.google.com/file/d/1TG67fjx6n9U7dzLlyjhBnGVw2hmzH60M/view
+document,ai-learning,30 AI Project Ideas,https://drive.google.com/file/d/1y8ftOKGwt9w_OyYFueF0T469hglW3RKD/view
+document,ai-learning,4/ Fighting Scene Seedance 2.5 Runway Prompt,https://docs.google.com/document/d/1J8rE3nUGwZrZ1VSvDVbBjtJyPsH45NVCDWKCADzA60w/edit
+document,ai-learning,5 AI Courses Every Student Needs in 2027,https://drive.google.com/file/d/1fIav2s_5EMZVuBMOmZYPdofvPRkdHort/view
+document,ai-learning,5 AI Projects You Should Build to Get Hired!,https://drive.google.com/file/d/15C9npBp8SJuTwYulKbM019JQXxLWCtK_/view
+document,ai-learning,5 Best Prompt Enhancer Tools,https://docs.google.com/document/d/1IdIaoClvCMmsn3SrsAr__gngoJWIADU4twEWZu4H7dk/edit
+document,ai-learning,5 ML Projects Build Guide,https://drive.google.com/file/d/1Fhfinkrlg0DB9TcQZRhOLJY0YEZXEJ7c/view
+document,ai-learning,5 ML Projects you Can Finish this Weekend,https://drive.google.com/file/d/1Go02l0c3Q6dw1g4pG_BbVgBovI51EeDy/view
+document,ai-learning,5/ Captain America Helicopter Scene Prompt,https://docs.google.com/document/d/1yMSG-K1tVtyf--P9NQvw3jH4Mp97ZBvCQdGiIKz07kM/edit
+document,ai-learning,6/ Captain America in College Scene Seedance 2.5 Runway Prompt,https://docs.google.com/document/d/1Yl-6bwhJZrXVdEX4y6RPDbt41k28oga51n_nmzy8rRU/edit
+document,ai-learning,7 AI ML Project Guides,https://drive.google.com/file/d/1HtYpeOO19A0Y7q3fooDLQuj2L3vwK8_v/view
+document,ai-learning,7 AI Tools for Automation,https://docs.google.com/document/d/1OcDE5eE50U0W4nR_ysHvsmLWZtWOiWsYRIp5e97kmOo/edit
+document,ai-learning,7 AI Tools That Feel Illegal to Know,https://docs.google.com/document/d/1KHtMzn3rZHw1HEMzgaH86mnYWK-rAoOOghAuIg3QrLY/edit
+document,ai-learning,7 Free Games that Will Teach you AI,https://docs.google.com/document/d/1YItUn3bVEhA0J_Cc0DHtGCNC8bgnHDJftDCb19Buxkg/edit
+document,ai-learning,7 LLM Projects To Build This Week Guide,https://drive.google.com/file/d/1RutAiIJAu6RGHE6DIcT5xTIgaji2sVs7/view
+document,ai-learning,7/ Flying Over Buildings Scene Seedance 2.5 Runway Prompt,https://docs.google.com/document/d/15ChBM2uEyekPt5nRC5sSCZm_HbVPHCS25CqWwI-9TsA/edit
+document,ai-learning,8 ChatGPT prompts to unlock its real potential,https://docs.google.com/document/d/1wK6h24pGUZ90UujZPYRnjVVQkoQ1Li6vVdKkTGTBnIU/edit
+document,ai-learning,8/ Cat Running in Nature Scene Prompt,https://docs.google.com/document/d/1sOp1f5wPuB2LebX6Rjys5rWWERa-TG8WLKu5YZdheSA/edit
+document,ai-learning,90 Days ML Engineer Roadmap,https://drive.google.com/file/d/1ESdDaoR-yQB9j7mldHoY7NYqRULv_WPg/view
+document,ai-learning,Agentic AI Roadmap with Resources,https://drive.google.com/file/d/12DmpWWcvtkbwNBuathHPTGLxY935RmUB/view
+document,ai-learning,AI Agents Beginners Guide,https://drive.google.com/file/d/1e94aYscivCkBkUX9cGmZ8as54m6oUS78/view
+document,ai-learning,AI Engineer Roadmap with Free Resources,https://drive.google.com/file/d/1N7tQDLMpjoPs7fp0PrhDWPYTyje-chkK/view
+document,ai-learning,AI prompt enhancer tool links,https://docs.google.com/document/d/1lD3t81t_SzJ5dL11rXopSDr4_tQGln4gSR84QilcWaU/edit
+document,ai-learning,AI tools smart people are secretly using to get ahead,https://docs.google.com/document/d/1GKWpphbynie5SXWkuB9LFH_b-WwCY2YDZnby1pS7Eq0/edit
+document,ai-learning,AI/ML Projects To Build Instead of Doom Scrolling,https://drive.google.com/file/d/1uIeP9_TLPS0Z_ZvropU7Ay-iGhXbwWMp/view
+document,ai-learning,Build 5 AI Agents To Get Hired in 2026,https://drive.google.com/file/d/1mZD37HPgxP8VaSJe0JGQMp44Q11JW3_e/view
+document,ai-learning,Build WhatsApp AI Agent Guide,https://drive.google.com/file/d/1Zuxz35z-A-n7pzWKAba-VyM6DDXJnnOG/view
+document,ai-learning,Build Your Own ChatGPT Clone Guide,https://drive.google.com/file/d/1_kCg0AtJMQdSPCP9z0RcfAUB2_zyKB_F/view
+document,ai-learning,ChatGPT has a hidden mode called “Personal Tutor,https://docs.google.com/document/d/1QqtdxJmhD0Ohs3e9MoHKcsCHGKhl0hknzwGdFwWnJV8/edit
+document,ai-learning,Cloud Engineer Roadmap Resource,https://drive.google.com/file/d/1JS_3wIeysByK7WzLEwGxElXQFpMvhltJ/view
+document,ai-learning,Cloud Engineer Roadmap With Free Resources,https://drive.google.com/file/d/1deyRQoZMeNiQev2wYRDJ6FHom9qmey_G/view
+document,ai-learning,COLOR GRADING PROMPT,https://docs.google.com/document/d/1GgQ6ZopsxGKkKi78zNjqM_8a2LSkj1smkFEpDqekuP0/edit
+document,ai-learning,Data Analyst Roadmap Resources,https://drive.google.com/file/d/1Wd8UIYCieHjOy86RkP4akT3f_w8skJDm/view
+document,ai-learning,Data Engineer Roadmap with Free Resources,https://drive.google.com/file/d/1-4sSoPKQSCRudwSi_Ehmry0rkb-9QNjp/view
+document,ai-learning,Full Stack Developer Roadmap Free Resources,https://drive.google.com/file/d/13wlXHIj337S98QrHjDxnuSUSrXBS4CwW/view
+document,ai-learning,Full-Stack Roadmap AI Era Free Resources,https://drive.google.com/file/d/1Cp7h_KX3mJzH3CjVaTXrl6NfBSyiZF37/view
+document,ai-learning,MLOps Engineer Roadmap Resources,https://drive.google.com/file/d/1pi9wcAzbqWRZgrySQvF8NYxbPeprUUao/view
+document,ai-learning,No Code AI Agents Building Guide,https://drive.google.com/file/d/1zwTruuhoj1rlB6z4drc5JXXjfR7o38qa/view
+document,ai-learning,Prompt Engineer Roadmap & Free Resources,https://drive.google.com/file/d/1ABx8fOiEWM4lYvFDMgKgS-CQvomCyCbR/view
+document,ai-learning,Prompt Engineering 30 Days Guide,https://docs.google.com/document/d/13Gzota6MxG5FAB37PLiVwZkhGl4FPz-1/edit
+document,ai-learning,Prompts so powerful that Google might become your second choice,https://docs.google.com/document/d/1zH72G1xZXfGPiDPeyGl20rsCNijS6fHr_ASdzBgMfl4/edit
+document,ai-learning,Prompts to Activate ChatGPT's Secret Mode,https://docs.google.com/document/d/1bVBHGcVOezEkALU834-Finh0PBwFCfxUijATOpBmUYM/edit
+document,ai-learning,RAG vs Fine Tuning,https://drive.google.com/file/d/1pU9gyYd6b-ngAxH7dRLHhafzb8yk7NUa/view
+document,ai-learning,RIP PowerPoint - Create Presentations Using ChatGPT,https://docs.google.com/document/d/102YoclWfeWDZMc33GIz11U8QYB4sKPdBgzJpVslaN7g/edit
+document,ai-learning,Sanskaar & Natasha Seedance Prompt,https://docs.google.com/document/d/1vX7AYC2BGozIjPSzezbMC1h93HOpyERLxdb97upTbFU/edit
+document,ai-learning,"Stop giving ChatGPT basic instructions like ""explain this,"" ""summarize this,"" or ""give me ideas",https://docs.google.com/document/d/1NFezUIT-ptgMWWpnYkjaaQUZDeJHUaDyxilxjbvG4rQ/edit
+document,ai-learning,These 5 courses with certificates will blow your carrier in 2027,https://docs.google.com/document/d/1Xs4GP7EcQVAUAnomZgaRGjU2iLqocg_kPUhY3tEituc/edit
+document,ai-learning,Your portfolio needs these 4 AI projects,https://drive.google.com/file/d/1odIPt_SqBYlh5jtYFGhut4D6LWGjcFnU/view
+document,claude,10 Claude Courses finish in one day,https://docs.google.com/document/d/1KSdZ0tOg1nuYvAFxlzjyCh7frL0cj486CduqKoGsQBk/edit
+document,claude,10 Claude Skills for Content Creators,https://drive.google.com/file/d/1iIMSImDitAbkAX7CE6elcRdGZnL09iIx/view
+document,claude,100 Claude Prompts,https://docs.google.com/document/d/1-WWfN-ayQuufOKOc-27SmaHV8EJA3xCnctEzmNzPFtQ/edit
+document,claude,12 best YouTube channels to learn [Skills],https://docs.google.com/document/d/1DXIBAqHgwnEb0hJHWWotfiEHq4PViJh7Yd-xq0bsP2A/edit
+document,claude,15 Things to Install in Claude,https://drive.google.com/file/d/1lyAXOH3jS3wmpq3bNy4GNRxOo6N3dmfZ/view
+document,claude,15 Things You Wish You Installed in Claude Early,https://drive.google.com/file/d/1ilw-4wYrX_BkNjBtkhTsOP2JCf1WrVL1/view
+document,claude,20 Claude Skills Install Guide,https://drive.google.com/file/d/1o84rmfpu6HhBnDwwSEN3HHJOxORzafAk/view
+document,claude,30 Claude Prompts PDF,https://drive.google.com/file/d/1CdOIY_Q-DIhhKWsEUwQ10b5o7aVetM_1/view
+document,claude,325 Claude Prompts for Founders,https://drive.google.com/file/d/1WK2zg5Iszh0rrGQZXkEYH_ufZa4X0GoC/view
+document,claude,40 Claude Commands Guide,https://drive.google.com/file/d/1UmmOMbIarNaIqjJfAc_BhUpGjeCEg9_A/view
+document,claude,5 Claude prompts for vibe coding,https://docs.google.com/document/d/10PhHtW5uYnUChMD8V4tSClLVkHaL3QJETWO0H6RBxHM/edit
+document,claude,5 Claude prompts that make you a better programmer,https://docs.google.com/document/d/1lxlVZIowm7UQsGjWHeXtDjXHWCeOBqUv9F8nGtIpqUA/edit
+document,claude,5 Claude Prompts to Improve Your GitHub Profile,https://drive.google.com/file/d/1KNpmIvHDKcVQ4uoof01W7O2q-HShALGo/view
+document,claude,5 Claude prompts to learn anything,https://docs.google.com/document/d/1lku83vcOQ1Ch4IalcZGyUK9WrKS8auZuAq05gs2mhbA/edit
+document,claude,5 Claude prompts to learn anything for free,https://docs.google.com/document/d/1QnsjqYw7fiybwhcQr9zD3iY-lWxHPjNu2q7Ahew-0oo/edit
+document,claude,5 ML Skills too Focus on in 2027 -  Learning Free Resources,https://docs.google.com/document/d/1CzqtH8YWApvYxKz-E9MfXIh601WkiiRqAcABOBkEmPU/edit
+document,claude,5 Prompts to Create Presentation using Claude,https://drive.google.com/file/d/1U8A8ftqHoF42wRCpXE00txGqk0hijaeA/view
+document,claude,5 Prompts to make Claude work as a senior software engineer,https://docs.google.com/document/d/1jN5fApoC-u2tVN3wezNhtYXp4U3u_PdqaI55csPXQ1k/edit
+document,claude,50 Claude Commands,https://drive.google.com/file/d/1DVkJXBT0yW-SHYCOpoi7i7W_oJF5QmiC/view
+document,claude,50 Claude Prompts for Beginners,https://drive.google.com/file/d/1LW2f9IrYoUI4Dev-kzO0inO5EpXPdqWc/view
+document,claude,6 Claude skills that turn into a senior developer,https://drive.google.com/file/d/1Kn7BADHR63KZ5SownmBz413E7EPaDQ4Y/view
+document,claude,7 Claude Connectors for Vibe Coding,https://drive.google.com/file/d/1zAVFkGd4ELpBEN3hGm9Io-nFTEcrz2h6/view
+document,claude,7 Claude MCP Tools Install Guide,https://drive.google.com/file/d/1jt_vkYG4Cx_2OcUbX-sgIGgeJGcvp-D3/view
+document,claude,7 Claude Prompts for Vibe Coding,https://drive.google.com/file/d/15zehscjTE7fLVJ03dyZFFrXOcd2slaC0/view
+document,claude,7 Claude Prompts to Improve Your GitHub,https://drive.google.com/file/d/1bynw1wN4fBHc_tD-ZWCtlcFtgZG3jims/view
+document,claude,7 Claude Prompts to Learn Anything Faster,https://drive.google.com/file/d/1Hk0A8zUXVusZMKXdBSZ2LOp_PQBpG944/view
+document,claude,7 Claude Skills Setup for Content Team,https://drive.google.com/file/d/13EOFGFlOZo1zE10ZNeo5vafzUXlwgZpx/view
+document,claude,7 Claude Skills that Run My Content,https://drive.google.com/file/d/177ej3Htn4PbjHbHOacuEr3fd3rJ7atir/view
+document,claude,7 Claude Skills to Create Animations,https://drive.google.com/file/d/10F0Zwd1zvrN1n-ShCJKeRMraVsYSoGj-/view
+document,claude,"7 free courses, that teach you Claude & AI from scratch",https://docs.google.com/document/d/1DZ_RofBclS9TdzT3_HPnRNcex_2bOvoo8Q-xKg7vKZI/edit
+document,claude,7 Prompts to Learn Any Skill,https://drive.google.com/file/d/1Y0WwSZj4laPAW08GSh1waXVxvZfU3Mtm/view
+document,claude,7 Things Claude do that People Pay for,https://drive.google.com/file/d/1bbl8YHB-CS0ZE772JwZZ3wK9HA8YbLQZ/view
+document,claude,8 Claude Prompts for Motion Graphics,https://drive.google.com/file/d/1MyelJdgKW5e2Cus1iykS68EizgRQgO5h/view
+document,claude,8 Claude Skills to Automate Tasks,https://drive.google.com/file/d/1qcmYgPk5BvKUhZXDylnkal9SjZgdUVEV/view
+document,claude,AI-Engineer-Skills Resources 2026,https://drive.google.com/file/d/1VtO0PCOZZ2wppM7FQjvu6t2YLDoKXCmq/view
+document,claude,Automate Your Carousels using Claude,https://drive.google.com/file/d/1kM3Q4jhjC_8ooMDtj3mCt21crbvYR0UN/view
+document,claude,Build Mascot using Claude,https://drive.google.com/file/d/1e_SNMZ8gAUCKLZ0GaWV406WeErGfMxeT/view
+document,claude,Build Your First AI Agent with Claude,https://drive.google.com/file/d/1VaeEcCQY6m2E2m8zDrujOTZad331lEjj/view
+document,claude,Build Your First App with Claude,https://drive.google.com/file/d/1iBV4WvJwjmLZxNas0y39z_SSmzJiC0GS/view
+document,claude,Claude 7 Days Roadmap,https://drive.google.com/file/d/10oRTC5gPW5bnXnX3D157p3Nd-Q1ENlh7/view
+document,claude,Claude Content Team Brands,https://drive.google.com/file/d/11r0i600m-qkkAQxRdCio71Un7Vs01svW/view
+document,claude,Claude is Now Your Content Team,https://drive.google.com/file/d/11r0i600m-qkkAQxRdCio71Un7Vs01svW/view
+document,claude,Claude Made My Reel Graphics,https://drive.google.com/file/d/1caDnSWH1ZTWZmcdVPMtv00N5Ohi_7aar/view
+document,claude,Claude Motion Graphics Prompts,https://drive.google.com/file/d/1qYf6R9WUF5cR54_1n0BJsyJ7r67Xgjt3/view
+document,claude,Claude Motion Pack,https://drive.google.com/file/d/17ZgUBZ14uVsNfFbP9Y9YCq-QyJsRza2n/view
+document,claude,Claude Motion Pack,https://drive.google.com/file/d/1IkuPD5zTiqdklCpeHRUcCLjEaaNkyLN2/view
+document,claude,Claude On WhatsApp (Setup Guide),https://drive.google.com/file/d/1rRQolW_Rn7ix6MEZ_634ji_FB_i7l_E5/view
+document,claude,Claude Plugins Install Guide,https://drive.google.com/file/d/1Tpfjl0MCgVAJqyCbI-d8JV_aS-f9ya69/view
+document,claude,Claude Prompts for Cheap Hotel Booking,https://docs.google.com/document/d/1pIN_9WzHJ8Qk89K3aV2pCjcWNcRyBiqKwLcEltIWisE/edit
+document,claude,Claude Prompts to Learn Anything Faster,https://docs.google.com/document/d/1gVmK0IOeeGrBygXmGRabcLl_C9uuU7c1JI0Oohef5aY/edit
+document,claude,CLAUDE PROMPTS: To clean your entire Gmail inbox in one go,https://docs.google.com/document/d/13POLjM7-iFaM9VFocFYkV6WdTZHxn-kiO5Ymv0sSsOg/edit
+document,claude,Claude Token Saving Guide PDF,https://drive.google.com/file/d/1z_oZYYqdAuhhCM4E-O_qcE9j3zB3YUqW/view
+document,claude,Clip GTA 6 With Claude Code (Guide),https://drive.google.com/file/d/1RC1bQndQn_vkLSSbHDE1RO5sHxH9-YYG/view
+document,claude,Hire Claude As Your CMO,https://drive.google.com/file/d/1SJwFaZ2fm9cC601HH9eKBKxMlkrLnKjA/view
+document,claude,I activated “second brain” in Claude,https://docs.google.com/document/d/1SreXQep464xAli1spmDd4Hvli-Td6poqtBLyigRg8JY/edit
+document,claude,"I stopped saying ""summarize this"" to ChatGPT and Claude",https://docs.google.com/document/d/13g5yTtJFOeJPSviqJZxnQQNuK7Y9fWKjxxb_5JllTyU/edit
+document,claude,I TRIED 150+CLAUDE CODE SKILLS. ONLY 7 ARE WORTH USING.,https://drive.google.com/file/d/15TU30KPel66nsuVFxzN2qN_4OJ4UIdER/view
+document,claude,Improve Github Profile (Claude Prompts),https://docs.google.com/document/d/1stLA2qixqJRtAt6BM_0QK3j6OyzPZS3VRlBxfMDLO2o/edit
+document,claude,Instagram Agent Skill (Guide),https://drive.google.com/file/d/1LriQmIzHGaHv62cKRAE5CzCVUBd-2xdN/view
+document,claude,Instagram Growth Claude Prompts,https://docs.google.com/document/d/1mHWJj223CTaAyrIRiuJvquphyFoT8-Zh3A0YnTsLG1w/edit
+document,claude,Let Claude Make Your Reel Graphics,https://drive.google.com/file/d/1Z7S6nMhhYDI21m6Cp5UTazo96ogcI6fF/view
+document,claude,Let Claude Run Your Instagram,https://drive.google.com/file/d/12M4APoK_hSAQoxSdLVAXvCB-d2GnTrVv/view
+document,claude,Let Claude Run YouTube Channel to Make $11k in 26 Days,https://drive.google.com/file/d/1NXI4bYySecUS6-0_lcwXAc9P5ck7EQcX/view
+document,claude,Make Claude Animate Like a Motion Pro,https://drive.google.com/file/d/1rCUXzyjc4aMJLKN1UpPq1fE11mkglNzu/view
+document,claude,Open Claude. Connect Instagram Account (Instagram Growth Prompts),https://docs.google.com/document/d/1swHxx6FlLlDOaDojLWWYLa795DnZENB5JNXl_FegcU8/edit
+document,claude,Organise Your Gmail using Claude,https://docs.google.com/document/d/1XOEyP8AIy8knYT4NQ4okgyzyj-ADCE89-jA_NeaSvSI/edit
+document,claude,Prompt to Prevent Claude From Giving False Information,https://docs.google.com/document/d/1NIySLfHSZ4UfzaE7suCk0vvTGVsGhTh9ueN0JF1oTIE/edit
+document,claude,Prompts to Create Designs using Claude,https://docs.google.com/document/d/1EJbdvYCFu7awAT_IwTtBJhq8TQZNnGuv1ZwoSVOQaes/edit
+document,claude,Prompts to learn any programming language for free using Claude,https://docs.google.com/document/d/1YboLP4o4_CiqmQjwpz7BHHK2MfZrXIVsFZPGryFQcQQ/edit
+document,claude,Prompts to Put Claude in First Principles Mode,https://drive.google.com/file/d/1jhcFJdTXDzoiOYDrneHfYYDjCUvZfrCh/view
+document,claude,"Prompts: If Claude always agrees with you and says ""You're absolutely right"" - Google Docs",https://docs.google.com/document/d/107D6pKJFeBint0hTpXyuNbZ5yKN6EfFpcIMZId4H26E/edit
+document,claude,Put Claude into Elon Musk Thinking Mode (Prompts),https://drive.google.com/file/d/1DXfQ-pHJ-y0rgwlkpGWjvTiv7eluuoQt/view
+document,claude,Put Claude On WhatsApp (Guide),https://drive.google.com/file/d/1Q6k1jHsCoQRR0vUvEWX9faSKVQvzaVC2/view
+document,claude,Run Claude Code for Free (Guide),https://drive.google.com/file/d/1P3rf-WInaIqtbPI2lcA_cvUYqu-MotE7/view
+document,claude,Setup Claude in One Day,https://drive.google.com/file/d/1rXUXMIpkVv9wlWfGL_dZ1mu-mldCgrpD/view
+document,claude,Skills to Turn Claude into Design Team,https://drive.google.com/file/d/10TDTy7eHyw3VgzfAGAAI_xVSLQgiBYhe/view
+document,claude,Turn Claude into Design Team,https://drive.google.com/file/d/1boqfzBLNfeyZSIXa79sWpAI6yXjZPKZa/view
+document,claude,Turn Claude into Full Dev Team - 5 MCP Servers Guide,https://drive.google.com/file/d/1ikL6gFeQsos7436EzSyZJru4NKtDw24m/view
+document,claude,VERSION 1: 24 things to install in Claude,https://drive.google.com/file/d/1F5c-shPv_-RmooEUUxdzF8Xrgy8aThnS/view
+document,claude,VERSION 2: 24 things to install in Claude,https://drive.google.com/file/d/16PKcDm1Qslonp3D45j-UqR19j4bhokgu/view
+document,claude,Viral Radar Skills,https://drive.google.com/file/d/15OOrdJ8zOzvdOEqGQlo9j2lbAy4xbDoh/view
+document,claude,Your Claude is Missing these 27 Installs,https://drive.google.com/file/d/1GaJ_7fmBXoBfAylpubCpXbt9NU7TYe4Q/view
+document,claude,YouTube Agent Skill (Guide),https://drive.google.com/file/d/13ZLD3K7M_JN4Ho9suH6i8Gtm1IMJoMy8/view
+document,coding-and-interview,12 DSA Patterns Guide,https://drive.google.com/file/d/1LR89mCLAFownHN3q003j4SfTOdejABHw/view
+document,coding-and-interview,7 Videos every Programmer should watch,https://docs.google.com/document/d/1sXUnyzX-hBCdBYKXVJKESZTt3SAfkEGOs5SlI6Im6PE/edit
+document,coding-and-interview,AI Agents Handwritten Notes 📝,https://drive.google.com/file/d/1G9JWr_e6F0qUX_xp6SbJb5OrlGUJ8_sk/view
+document,coding-and-interview,AI Model Architecture Notes,https://drive.google.com/file/d/1oxfdw2z4YTpCyg4jSX9pAvijgdPO38Y2/view
+document,coding-and-interview,Angular.js Handwritten Notes,https://drive.google.com/file/d/10DtAO8WnTuzmSF6GLNnvDHhVXSLec9NG/view
+document,coding-and-interview,C++ Handwritten Notes,https://drive.google.com/file/d/1EAY-FqJNaoxRid6Arc-FSiv9YJd6-MQo/view
+document,coding-and-interview,Deep Learning Notes,https://drive.google.com/file/d/1jtGpQMIKXHa5BHJRmlygaxJcA2t9eIZT/view
+document,coding-and-interview,DevOps Roadmap 2026,https://drive.google.com/file/d/1MROZuxQQQhfJHH9_Kvl8cE4edZ6vZzUx/view
+document,coding-and-interview,Don't use claude without these 5 github repos,https://docs.google.com/document/d/1iKlFveO3ZCI2bl571ZliDQLeWkJkBr3vrgugfBdd7xs/edit
+document,coding-and-interview,Express.js Notes,https://drive.google.com/file/d/1OHCtD77Ktly8w6Wcu8zDJpqXl1-Ft3ux/view
+document,coding-and-interview,Interview Questions Based on JD,https://docs.google.com/document/d/1zPmQlEDqe8cBgqbvifIMeASrqyD-VgZyjxTAusQSElQ/edit
+document,coding-and-interview,Java Handwritten Notes,https://drive.google.com/file/d/14FPTu7TvT5a40FtxEDFDklYBY17sbZOZ/view
+document,coding-and-interview,LLM Handwritten Notes,https://drive.google.com/file/d/1VAY9j4HNbecyVlYolNUxFYh2tqbX94qR/view
+document,coding-and-interview,Machine Learning Notes,https://drive.google.com/file/d/1oO4LyvCjkBTA8Q4axQhoFBwn0KQxlbNd/view
+document,coding-and-interview,Multi-Agent Systems Notes,https://drive.google.com/file/d/1oMl2kjgRnyBW9IEVA6K5sRsKkEMcPtQ4/view
+document,coding-and-interview,Neural Networks Handwritten Notes,https://drive.google.com/file/d/13RZErQ2RSCGubhWm8nohqqovZAuUu76s/view
+document,coding-and-interview,Node.js Handwritten Notes,https://drive.google.com/file/d/1Q1qfWfpVQhw58tC2zmHmFg0z7HQRywgi/view
+document,coding-and-interview,Prompt Engineering  Notes,https://drive.google.com/file/d/15sp94BWM_Vcv0QdZdurgIJwPWvOsEhw6/view
+document,coding-and-interview,Python Handwritten Notes,https://drive.google.com/file/d/1_HSfAh3VK0zyfa2ZwbHjzmO0UcGIvoae/view
+document,coding-and-interview,RAG Handwritten Notes 📝,https://drive.google.com/file/d/1Aoy4-yMDd70-wHk68LJlTfeRtfUrmEn7/view
+document,coding-and-interview,ReactJS Handwritten Notes,https://drive.google.com/file/d/1n_KcVco85dq8P-EHco_9SoHRayaJYvg4/view
+document,coding-and-interview,Supervised Learning & Unsupervised Learning Handwritten Notes,https://drive.google.com/file/d/1llkeqIvIWIHSM2FnE90SgLKHzxlyEN1t/view
+document,coding-and-interview,Token Notes,https://drive.google.com/file/d/1ZU_zypOZwce3nRl8J_S5muZYGCnVl0v3/view
+document,coding-and-interview,Turn Any Chapter Into Visual Notes using Claude,https://drive.google.com/file/d/1sef-b3akGE6djyJHH3x8OcDwNOr1xbJv/view
+document,coding-and-interview,Types of AI - AI Notes (PDF),https://drive.google.com/file/d/1nJ1WGDCdfLJ6DcBct6HXrbh3W1rUywM9/view
+document,coding-and-interview,Version 1: 5 Claude Prompts that Got Me 3 Interview Calls in a Week,https://docs.google.com/document/d/1KRhtbuNz7vSEvcMsw4WHc_mH297jB_MnFNJL9IJ-Amw/edit
+document,coding-and-interview,Version 2: 5 Claude Prompts that got me 3 Interview Calls in a Week,https://drive.google.com/file/d/19v1cT41X7JazQ_y8ODoXkFPcInYpsGmj/view
+document,content-and-video,"10 Websites so Good, You'll Forget to Check Instagram",https://docs.google.com/document/d/1vfvIT3zlRpAZWRmAlMwa8kxbsrlTKJo4EG8rsEkSHBU/edit
+document,content-and-video,100 VIRAL IMAGE PROMPTS FOR CHATGPT,https://docs.google.com/document/d/1ZC7jymTUiaIVrDnIW92KmhK4vwYicq4kLslgGULfasM/edit
+document,content-and-video,21 Design Sites for Vibe Coders,https://drive.google.com/file/d/1TKN5_r6ds8G4t244sd4yaLqPBYbnh15g/view
+document,content-and-video,50 Viral ChatGPT Image Prompts,https://drive.google.com/file/d/1luV0yNK8Jjymd71dtpnXxJv9APWMuDEt/view
+document,content-and-video,7 YOUTUBERS WHO TEACH AI BETTER THAN ANY PAID COURSES,https://docs.google.com/document/d/15EePs9s8U5QW8RFNarSMbaW-_uuVgjzjKrCbuk-y7nw/edit
+document,content-and-video,AI Projects and YouTube tutorials to build them,https://docs.google.com/document/d/1v0mAygBNQMiUlEbUnffaeKidb1OF2AHNPNDvufglSYQ/edit
+document,content-and-video,Faceless YouTube Channel Guide,https://drive.google.com/file/d/1V1Y0XsoUullD-gzD6gPq5Upn1U8r8JG0/view
+document,content-and-video,Google Omni Video Editing Prompts,https://docs.google.com/document/d/1r34-K_hSQS7n38QvFxD9DL8pa0mmdwVXyR8axEJeLIk/edit
+document,content-and-video,Say goodbye to expensive interior designers,https://docs.google.com/document/d/1jFb4zcprCIlNr8iLKBdtbxQUv_qGSxc96xV6utdnIY4/edit
+document,content-and-video,The AI stack I use to run my content channel,https://docs.google.com/document/d/17pmhEh5wUn7mgioCyu-lq7fXAme3RTUWgtLRbxrtY5I/edit
+document,job-search,10 free virtual internships (Anyone Can Apply),https://docs.google.com/document/d/1qkT5-Yk64bjnJojnBcAMTWsIquHJKZmrtTANkqRykrM/edit
+document,job-search,12 AI tools for job hunting,https://docs.google.com/document/d/1fNubDdpxkIEFvnOn26-aTYgoMXiYg1vG-Bj-HVfwLsM/edit
+document,job-search,3 Claude prompts for your resume,https://docs.google.com/document/d/1cukMZvR4M3nElVXc1TUx5YdU_pkWUYou4e9WG5uUAHs/edit
+document,job-search,30-Day Data Science Acceleration & High-Ticket Placement Strategy,https://docs.google.com/document/d/1bdIcMm9VpXpu6bk4Wy-W7ycWKE5eR4jJ/edit
+document,job-search,5 AI tools that can take over a video editor's job,https://docs.google.com/document/d/1QwW3IZBjmYUFk5jK4q-gapGZ2eCHoARS9KC5dVQB1YE/edit
+document,job-search,5 Claude Prompts to Apply for Jobs,https://docs.google.com/document/d/1Labq2GK5fbe-luG2Qbuz7OF47ktPhtKJxTJ-3g1yzNc/edit
+document,job-search,"6 ChatGPT prompts to find jobs, internships, and scholarships",https://docs.google.com/document/d/1bsJML8Jw-s1VLfWPXVoUfNmdgNIu6Fpt0WBaXLGHzYo/edit
+document,job-search,8 Claude Prompts for Job Search,https://drive.google.com/file/d/1JqaiC8D70_4VaCTFW0aaeYcMs0P_OVZA/view
+document,job-search,Claude Prompts to optimise your LinkedIn profile,https://docs.google.com/document/d/16PfvKR4vTySYcQKTEble8yJqKRd2j013MCNOTmkQc0M/edit
+document,job-search,Email Templates that got me Internships,https://docs.google.com/document/d/1uPRAa6-RuP345n-lzFR_oekMuW17zkQrxWpaKhmINDI/edit
+document,job-search,I just cancelled my LinkedIn premium,https://docs.google.com/document/d/12AI0li21MRQ9Fh2yWWTp0bnE9LS0Jkf4_84evO8KlfA/edit
+document,job-search,"I shared my salary, skills, and work experience with ChatGPT",https://docs.google.com/document/d/1TEasVQi1eGO_z58c2VBe_HdHZEVU53jb9Yhu5YIt3p8/edit
+document,job-search,I used Claude to prepare for a salary negotiation,https://docs.google.com/document/d/1GHI7QesjiO4V9zLJcMcUYnayAaCKgbTz5sDgrWMH4gw/edit
+document,job-search,Increase your resume ATS Score,https://drive.google.com/file/d/185aQywjRwRf2MB75FhMPma4aibRpXu1D/view
+document,job-search,LinkedIn Growth Claude AI Prompts,https://docs.google.com/document/d/1vvxnF_CyqKI3XzQYE6jmtZs2bNc2I5kmfKWtVbAOtKA/edit
+document,job-search,My resume got rejected 20 times - Resume Improvement Prompts,https://docs.google.com/document/d/1m_UUfSZ_GAIN2v2EJ6VfSa1liXpgJkAC2w24a0etcjU/edit
+document,job-search,Prompts: Claude reviewed my resume and scored it 90%,https://docs.google.com/spreadsheets/d/1uVJjKxkXiN0dOCnv6q0eIKc_mrZ6tLDJwu_4gj4tqmY/edit
+document,job-search,Remote Jobs Websites,https://docs.google.com/document/d/1A-dowhccwnW9xTdbsGm7UNFZXlqlD5AAaT3Yd4BFQI4/edit
+document,job-search,Top 5 Genuine Job Agencies that Offer you Job 100% Free,https://docs.google.com/document/d/1C8jubOhkXj3D7If9Lyp9kbrS8IX-rjDeFsfeNnxDDkA/edit
+document,job-search,Turn LinkedIn Into Your Sales Team.,https://drive.google.com/file/d/1zj44jbmVc-66FriZFK3fmuCct8hy_vTB/view
+document,job-search,"Use these tools to find jobs, create resumes, prepare for interviews, build your portfolio",https://docs.google.com/document/d/1weTRzBmAV34NKxq8wUngk_EJ7o_ryB3ZyL1NacbJRqQ/edit
+document,job-search,Websites that help you to land you a job,https://docs.google.com/document/d/1ZpoZkJdlEM4NiQ_ZqlZWAGEDzKCE9mTuSQ4whLrLJrY/edit
+document,job-search,Zero To First Tech Job 6 Month Roadmap,https://drive.google.com/file/d/1HDSqYrfhy6UvM44IKXgZfyGh6XOP8GrK/view
+document,money-and-business,10 AI Tools To Build Your Startup,https://docs.google.com/document/d/1gcc5h2Ay1hodSNSmeqlk73GRfDB5ay5ckurW4qUoSwc/edit
+document,money-and-business,Best Free Apps to Learn coding in 2026,https://docs.google.com/document/d/1b-jvrhnsOnm5OjmFc04cGNNYfwIZ10oI8dzJiuSypug/edit
+document,money-and-business,How I would learn to code if i forgot everything,https://drive.google.com/file/d/1hGV_ciiI4Stl-UWPkJqrXKFef2ZVwM2S/view
+document,other,10 Hidden VS Code Extensions,https://docs.google.com/document/d/1pDgrVYC1EuEazcdYwfVMgmO_RBflfjvdq8zod9AvX6Q/edit
+document,other,100 Websites for Everything,https://drive.google.com/file/d/1ewkJvSNUOZ326-MZ6QWYvElU5Mdta_bz/view
+document,other,12 IMP Tools,https://docs.google.com/document/d/1H0vzlds71MlLNAPEYEhKsogMDW5E1wCQFXiUVVxiOwE/edit
+document,other,25+ Free Tech Certifications 2026,https://drive.google.com/file/d/1tKT19YH1JkravfgAcCsnFeWJ0hSd_CLX/view
+document,other,3/ Create Ad using Google Flow,https://docs.google.com/document/d/1aNYi1IXf2DgbfzSHMpd4IVqJqdcx2Ux-cAI5UglMO4k/edit
+document,other,40 Tools for Students,https://docs.google.com/document/d/1yoRVFimfSGcR-JzX6ffOEy4SXioZ6N_TcUz4naH5ZzE/edit
+document,other,5 App Ideas People Are Paying For (Guide),https://drive.google.com/file/d/1hdCrBtSIx6pBccpYV0bPSbS11sfMl0Xi/view
+document,other,5 Apps to Use Instead of Doomscrolling in 2027,https://docs.google.com/document/d/1IQdHv-cs833oXYWMCWabhJelk3Cmr5MSboPIID75yMI/edit
+document,other,5 Medium Blogs Everyone Should Read,https://docs.google.com/document/d/10jzkEwAbrIkcEacK0t3R-6jty00y-Dl_R3R8m5xun5E/edit
+document,other,5 must visit sites for every developer,https://docs.google.com/document/d/1dbLDdEcsZe34gMY8pROOvvc-upk9hH11Z-EABK3hbZs/edit
+document,other,5 websites every student needs before graduating,https://docs.google.com/document/d/1H_T99OWtNNnTEGQQlNWZkguMrQYUxE88EJ4ouQ476Lg/edit
+document,other,6 Certifications That Actually Matter,https://docs.google.com/document/d/1aG4lXjlFFuYNMt5z5t5ulwmpgoux1uWMgSWexiJ61zA/edit
+document,other,6 study websites that I regret using as a student,https://docs.google.com/document/d/1xQpD7b1l61iwH2ce7rZEjDHGJ5mGJMEB6gIfD5pujkI/edit
+document,other,7 Vibe Coding Toolkit Setup Guide,https://drive.google.com/file/d/1n2_Q3RGeJH2rj4EcJsSY4NIwReGTJDfp/view
+document,other,7 Websites for Beginner Coders,https://docs.google.com/document/d/16UvMJwTHylNgn1B1_t-w5DMscRvhnbAXyrdaOkSL-pk/edit
+document,other,8 Free Certifications by Nvidia,https://docs.google.com/document/d/1Iv_FacdlonY3LfB4ScDIg1FrqbZifVBaBW4jnaloPuw/edit
+document,other,8 Sites for Developers,https://docs.google.com/document/d/1Hy3T11NoQRphiF4IBt6QQL_3GoL00UnvQRG6GxAlesU/edit
+document,other,API Websites You Wish You Knew Earlier,https://docs.google.com/document/d/1vhHO3E_oDZkv-S5fIZ8wY40ZcrTxtP9vPDS-YnC7GpY/edit
+document,other,Automation Tools Setup Guide,https://drive.google.com/file/d/1fP9JMFgLUVTG7JhJGxacA8MeT5909HyI/view
+document,other,Build Portfolio that Get you Hired,https://drive.google.com/file/d/1rFgwIEqIin1uA19VqJZBPaa-p-s1vjk9/view
+document,other,Gender in Tech 20 Years Report,https://drive.google.com/file/d/1SKlahhmuQu8V1jf4W0o9EOmJw6hh-6re/view
+document,other,Most candidates fail simple HR questions,https://docs.google.com/document/d/1MrYkgg4GLXIJozSHeS-VMRb1YetAexMLKd8HT0AhPeo/edit
+document,other,Natural Language Processing,https://drive.google.com/file/d/1mcz5KSQOcGl4Kvyy34Rv8FvJuV2da8zN/view
+document,other,NotebookLM can work as your personal research assistant - Google Docs,https://docs.google.com/document/d/1iR_l1m013PB8qDZ-73Ml-urUrZVpyTnfte41WpX4dlE/edit
+document,other,Post Once Show up on 16 Apps,https://drive.google.com/file/d/1ay7rcY8yGTxCSYnb8zBhvChLrpVHpiK8/view
+document,other,The internet is hiding some crazy useful websites,https://docs.google.com/document/d/1x5UJiIosCIodL-G80-waNCWkCTZpWnns6DG7M2jQ6cc/edit
+document,other,VS Code Extensions You Need to Know,https://docs.google.com/document/d/1wSBb0_pqbfltU2gyf5wOe8HJmKoAo1y6SAonUbMAlHo/edit
+document,other,Websites I wish someone told me about before my graduation,https://docs.google.com/document/d/1vEvJHVndMYnf1d2x4vAeZFYIGOya9aVGunUEFlOPtqs/edit
+document,other,Websites that almost feel illegal to know,https://docs.google.com/document/d/1yDK51NKz9NbxrrXinGAtwoQFF2hjJV6nRh13-XaRvhY/edit
+prompts-and-slides,post-slides,Da5p9xDMHyG,https://www.instagram.com/p/Da5p9xDMHyG/
+prompts-and-slides,post-slides,DaxbksRgPnE,https://www.instagram.com/p/DaxbksRgPnE/
+prompts-and-slides,post-slides,Db3gfMzkbgX,https://www.instagram.com/p/Db3gfMzkbgX/
+prompts-and-slides,post-slides,DbKa8dzkRv4,https://www.instagram.com/p/DbKa8dzkRv4/
+prompts-and-slides,post-slides,Dcby6TBM5ee,https://www.instagram.com/p/Dcby6TBM5ee/
+prompts-and-slides,post-slides,DcE6WafAExe,https://www.instagram.com/p/DcE6WafAExe/
+prompts-and-slides,post-slides,Dd1_HLCsOqX,https://www.instagram.com/p/Dd1_HLCsOqX/
+prompts-and-slides,post-slides,Ddq9hQIgO4T,https://www.instagram.com/p/Ddq9hQIgO4T/
+prompts-and-slides,post-slides,De9aLi3gwV5,https://www.instagram.com/p/De9aLi3gwV5/
+prompts-and-slides,post-slides,DeAyc1PCV8Z,https://www.instagram.com/p/DeAyc1PCV8Z/
+prompts-and-slides,post-slides,DeG5wEzEpfR,https://www.instagram.com/p/DeG5wEzEpfR/
+prompts-and-slides,post-slides,DehZdxYgN0Q,https://www.instagram.com/p/DehZdxYgN0Q/
+prompts-and-slides,post-slides,Del5BF3s_uj,https://www.instagram.com/p/Del5BF3s_uj/
+prompts-and-slides,post-slides,Del78kFM1Rq,https://www.instagram.com/p/Del78kFM1Rq/
+prompts-and-slides,post-slides,DeUch85mXeA,https://www.instagram.com/p/DeUch85mXeA/
+prompts-and-slides,post-slides,Df3j4nqj4JS,https://www.instagram.com/p/Df3j4nqj4JS/
+prompts-and-slides,post-slides,Df8oe2UEd4e,https://www.instagram.com/p/Df8oe2UEd4e/
+prompts-and-slides,post-slides,Dfj9kN6js39,https://www.instagram.com/p/Dfj9kN6js39/
+prompts-and-slides,post-slides,DfJgfpACBm1,https://www.instagram.com/p/DfJgfpACBm1/
+prompts-and-slides,post-slides,DfjM_0On1qa,https://www.instagram.com/p/DfjM_0On1qa/
+prompts-and-slides,post-slides,DfmwuiumbRx,https://www.instagram.com/p/DfmwuiumbRx/
+prompts-and-slides,post-slides,DfPd5znsd2t,https://www.instagram.com/p/DfPd5znsd2t/
+prompts-and-slides,post-slides,Dfq5fr6AdBu,https://www.instagram.com/p/Dfq5fr6AdBu/
+prompts-and-slides,post-slides,DfrhCqQAK_I,https://www.instagram.com/p/DfrhCqQAK_I/
+prompts-and-slides,post-slides,Dfsg1TLCRT0,https://www.instagram.com/p/Dfsg1TLCRT0/
+prompts-and-slides,post-slides,DftKkuIjiJn,https://www.instagram.com/p/DftKkuIjiJn/
+prompts-and-slides,post-slides,Dfw8XovDWZf,https://www.instagram.com/p/Dfw8XovDWZf/
+prompts-and-slides,post-slides,DfWR5BWiGct,https://www.instagram.com/p/DfWR5BWiGct/
+prompts-and-slides,post-slides,Dfy_DHQjEfh,https://www.instagram.com/p/Dfy_DHQjEfh/
+prompts-and-slides,post-slides,DfyCpo9Cict,https://www.instagram.com/p/DfyCpo9Cict/
+prompts-and-slides,post-slides,DfzHVqcn48H,https://www.instagram.com/p/DfzHVqcn48H/
+prompts-and-slides,post-slides,DfZYDUaAHon,https://www.instagram.com/p/DfZYDUaAHon/
+prompts-and-slides,post-slides,Dg1PPCZCj1r,https://www.instagram.com/p/Dg1PPCZCj1r/
+prompts-and-slides,post-slides,Dg3jve_Dftn,https://www.instagram.com/p/Dg3jve_Dftn/
+prompts-and-slides,post-slides,Dg775GJF2FN,https://www.instagram.com/p/Dg775GJF2FN/
+prompts-and-slides,post-slides,Dg7Kd3TMusv,https://www.instagram.com/p/Dg7Kd3TMusv/
+prompts-and-slides,post-slides,DgE9KdpI6v0,https://www.instagram.com/p/DgE9KdpI6v0/
+prompts-and-slides,post-slides,DgEQswEH_Co,https://www.instagram.com/p/DgEQswEH_Co/
+prompts-and-slides,post-slides,DgHJEnslIvE,https://www.instagram.com/p/DgHJEnslIvE/
+prompts-and-slides,post-slides,DgI5VDWsyDL,https://www.instagram.com/p/DgI5VDWsyDL/
+prompts-and-slides,post-slides,DgLEe3sM_ou,https://www.instagram.com/p/DgLEe3sM_ou/
+prompts-and-slides,post-slides,DgM13K7kg-Y,https://www.instagram.com/p/DgM13K7kg-Y/
+prompts-and-slides,post-slides,DgNby2LoSk1,https://www.instagram.com/p/DgNby2LoSk1/
+prompts-and-slides,post-slides,DgqVRGWgOIz,https://www.instagram.com/p/DgqVRGWgOIz/
+prompts-and-slides,post-slides,DgS7qTbo0RE,https://www.instagram.com/p/DgS7qTbo0RE/
+prompts-and-slides,post-slides,DguI1fnkaZ-,https://www.instagram.com/p/DguI1fnkaZ-/
+prompts-and-slides,post-slides,DgxNgjYE0lJ,https://www.instagram.com/p/DgxNgjYE0lJ/
+prompts-and-slides,post-slides,DgxueNkk_qa,https://www.instagram.com/p/DgxueNkk_qa/
+prompts-and-slides,post-slides,DgYG0E6gMWb,https://www.instagram.com/p/DgYG0E6gMWb/
+prompts-and-slides,post-slides,DgzApr1GPX-,https://www.instagram.com/p/DgzApr1GPX-/
+prompts-and-slides,post-slides,DhFgbJVRV-9,https://www.instagram.com/p/DhFgbJVRV-9/
+prompts-and-slides,post-slides,DhFIGpFIHIA,https://www.instagram.com/p/DhFIGpFIHIA/
+prompts-and-slides,post-slides,DhImxvKjTkI,https://www.instagram.com/p/DhImxvKjTkI/
+prompts-and-slides,post-slides,DhIU9sLS_ou,https://www.instagram.com/p/DhIU9sLS_ou/
+prompts-and-slides,post-slides,DhJBFrwiPRh,https://www.instagram.com/p/DhJBFrwiPRh/
+prompts-and-slides,post-slides,DhK3ecFk30C,https://www.instagram.com/p/DhK3ecFk30C/
+prompts-and-slides,post-slides,DhKNkXYPGmM,https://www.instagram.com/p/DhKNkXYPGmM/
+prompts-and-slides,post-slides,DhLK3A0yZFO,https://www.instagram.com/p/DhLK3A0yZFO/
+prompts-and-slides,post-slides,DhLRWEvTwf9,https://www.instagram.com/p/DhLRWEvTwf9/
+prompts-and-slides,post-slides,DhPVbxZHw83,https://www.instagram.com/p/DhPVbxZHw83/
+prompts-and-slides,post-slides,DhQjhsYGDNr,https://www.instagram.com/p/DhQjhsYGDNr/
+prompts-and-slides,post-slides,DhTCUruGM4Z,https://www.instagram.com/p/DhTCUruGM4Z/
+prompts-and-slides,post-slides,DhVnuYfswOr,https://www.instagram.com/p/DhVnuYfswOr/
+prompts-and-slides,post-slides,DP4pbhIDIHY,https://www.instagram.com/p/DP4pbhIDIHY/
+prompts-and-slides,post-slides,DRFyIqriXsV,https://www.instagram.com/p/DRFyIqriXsV/
+prompts-and-slides,post-slides,DTBIjUcATEX,https://www.instagram.com/p/DTBIjUcATEX/
+prompts-and-slides,post-slides,DV803D9EaRj,https://www.instagram.com/p/DV803D9EaRj/
+prompts-and-slides,post-slides,DV_uvqeCDI2,https://www.instagram.com/p/DV_uvqeCDI2/
+prompts-and-slides,post-slides,DVuArztCUKE,https://www.instagram.com/p/DVuArztCUKE/
+prompts-and-slides,post-slides,DW9NZ1_AgXn,https://www.instagram.com/p/DW9NZ1_AgXn/
+prompts-and-slides,post-slides,DWGzTZikm3l,https://www.instagram.com/p/DWGzTZikm3l/
+prompts-and-slides,post-slides,DWjB1Zllpun,https://www.instagram.com/p/DWjB1Zllpun/
+prompts-and-slides,post-slides,DWmChlJCAeh,https://www.instagram.com/p/DWmChlJCAeh/
+prompts-and-slides,post-slides,DX65tvKjNyN,https://www.instagram.com/p/DX65tvKjNyN/
+prompts-and-slides,post-slides,DXgYWteD5XS,https://www.instagram.com/p/DXgYWteD5XS/
+prompts-and-slides,post-slides,DXpQRh6jX8f,https://www.instagram.com/p/DXpQRh6jX8f/
+prompts-and-slides,post-slides,DXyDnzeDJhN,https://www.instagram.com/p/DXyDnzeDJhN/
+prompts-and-slides,post-slides,DY7bJr5DJfR,https://www.instagram.com/p/DY7bJr5DJfR/
+prompts-and-slides,post-slides,DYGS6-pDWer,https://www.instagram.com/p/DYGS6-pDWer/
+prompts-and-slides,post-slides,DZ2s8EiDI_j,https://www.instagram.com/p/DZ2s8EiDI_j/
+prompts-and-slides,post-slides,DZDR6Cpjqxo,https://www.instagram.com/p/DZDR6Cpjqxo/
+prompts-and-slides,post-slides,DZH_FmBDW9U,https://www.instagram.com/p/DZH_FmBDW9U/

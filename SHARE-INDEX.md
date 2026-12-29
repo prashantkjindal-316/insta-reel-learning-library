@@ -19,6 +19,7 @@ Updated 29 December 2026. If you want to do something, open `guides/README.md`. 
 | notes/learnings.md | The diary of each update |
 | tools/ | The scripts that collect, build and check. Tests are in tools/tests |
 | memory/ | Notes for a Claude project memory |
+| DOWNLOADS.md | Every downloaded repository, document and app, sorted by topic, with source links |
 | NEW-FINDS-2026-12-29.md | Reels, links and repositories added 26 to 29 December |
 | NEW-FINDS-2026-12-24.md | 30 projects found that day, with licences |
 | google-recruiter-format.md, resume-judge-agent.md | Resume methods from earlier work |
