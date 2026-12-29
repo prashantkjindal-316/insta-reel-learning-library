@@ -6,7 +6,7 @@ Updated 29 December 2026. If you want to do something, open `guides/README.md`. 
 |---|---|
 | guides/ | One short guide per job, ready prompts, a list of traps, and how to add new reels |
 | business/ | 30 ideas scored, three working test tools, the plan and the launch records |
-| library/AI-Tech-Library.xlsx | Everything in one workbook: 346 reels, 127 prompts,  and links |
+| library/AI-Tech-Library.xlsx | Everything in one workbook: 346 reels, 127 prompts, 108 repos, 474 tools, 116 guides and links |
 | library/*.csv | The same sheets as separate files. Search these first |
 | data/reel_notes.txt | One line per reel, 613 of them. 346 are technical and 267 were skipped, with the reason |
 | data/self_reel_codes.txt | Reel code, reel or post, date, and where it came from |
