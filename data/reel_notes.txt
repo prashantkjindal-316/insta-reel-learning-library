@@ -579,3 +579,35 @@ Dg775GJF2FN|mkt|Five places to sell a startup or online business|TrustMRR (verif
 DgxueNkk_qa|ag|Three open-source layers for testing a trading strategy|OpenBB for data, backtesting.py to test on history, nautilus_trader to run the same code. Paper trading first; educational only.|OpenBB<https://github.com/OpenBB-finance/OpenBB>; backtesting.py<https://github.com/kernc/backtesting.py>; nautilus_trader<https://github.com/nautechsystems/nautilus_trader>|claim,gated|Data, then backtest, then paper trade
 DX_wiCgjKOS|skip|Shark Tank magnesium brand advert
 DcjL5h1qxlj|skip|Celebrity and film clip
+DhFwdqOE-wA|learn|Seven AI projects in build order, each with a YouTube tutorial|Tool-using agent, image classifier, chat with your documents, MCP server, LLM fine-tune, GPT from scratch; meant as portfolio pieces.||claim,gated|Build the tool-using agent first
+DhdIA_uT3hw|cc|Five most installed Claude skills (install counts as claimed)|frontend-design, grill-me, hyperframes, agent-browser and find-skills from skills.sh; PlugKit pitched for posting to Instagram.|skills.sh<https://skills.sh>; hyperframes<https://github.com/heygen-com/hyperframes>; agent-browser<https://github.com/vercel-labs/agent-browser>|claim,promo,gated|npx skills add heygen-com/hyperframes
+DhX5rfWvpZR|cc|Agentic Awesome Skills: a free library of about 4,000 skills|One GitHub repo of skills for marketing, writing, web, testing, video and security; picks a skill from your task.|antigravity-awesome-skills<https://github.com/sickn33/antigravity-awesome-skills>|claim,gated|
+DhPKF1Ozikp|learn|Three free YouTube courses on AI agents|Nick Saraev two-hour course, Liam Ottley on building and selling agents, Jeff Su's explainer.||claim|
+Dha2YIJhMzB|learn|Free YouTube route from zero: automation, voice agents, SaaS, Claude Code|A 27-hour course by @kamranaiinsights, five Indian AI channels and a six-month engineer roadmap video.||claim|
+DhcyswlyTKJ|llm|IndiaAI Mission subsidised GPUs for startups and researchers|Government compute portal for eligible startups, researchers and innovators. Check eligibility on the portal itself.|IndiaAI compute<https://compute.indiaai.gov.in>|claim|
+DcJsaewAckk|mkt|The Gap: open a loop the viewer wants closed|Desire, not only how-to, drives comments and downloads; the creator compares two posts with similar views. Five example frameworks behind a comment.||claim,gated,promo|Name where they are and where they want to be, then offer the bridge
+Dfm7yvkKUNO|media|Instagram Edits desktop app lets an AI client edit your reel|Turn on the automation server in Edits, paste the command into Claude Code or Codex, talk to camera, let the agent cut and caption.|Edits<https://edits.instagram.app>|ok,gated|Edits > Settings > Automation > Enable Automation Server
+DfeqVDfRVSu|media|Copy another reel's editing style with Edits and an agent|Give a reference video and your own; the agent applies the same style in Edits. Copy the style, never the footage or words.|Edits<https://edits.instagram.app>|claim,gated|
+DeUrI1_RGhr|auto|Ootto connector: Claude makes and posts a week of reels|A paid third-party MCP connector with publish access to your Instagram, plus a master prompt behind a comment.|Ootto|promo,claim,gated|Do not give a third party publish access without checking it
+DfX2jqyh4K6|media|Connect Claude Code to Edits on the desktop|Shows the automation setting and the local endpoint; keep the access token private.|Edits<https://edits.instagram.app>|ok,gated|Edits > Settings > Automation > copy the Claude Code command
+DhcHgu3hG4F|app|Find US ideas early and build the Indian version|BetaList for early startups and TrustMRR for revenue-tracked ones; three more sites behind a comment.|BetaList<https://betalist.com>; TrustMRR<https://trustmrr.com>|claim,gated|
+DgLLa72yGrS|mkt|Put search keywords in captions, not only hashtags|Compares reels with hashtags only and with SEO keywords; keyword bank behind a comment.||claim,gated|Write the words people search into the caption
+DeqWvNez0Ji|media|CapCut: subject-in-front background transition|Speed clip to 10x, duplicate, export, overlay and remove background to get the mask transition.|CapCut|ok|Remove background on the overlay copy
+DedrexDzpks|media|CapCut: jumping-note text animation on black|Black background, text, Jumping Note animation at about three seconds, then easing.|CapCut|ok|
+DgkkwLISYhR|skip|Shadow-ban settings tips and a paste-this-caption trick with no basis shown
+DhfE-B7ztmi|skip|Money and retail brand clip
+DhcN2sktEWz|skip|Film character meme
+Dg_8QT6Oqkx|skip|Studio intro tribute clip
+Db4uvhqTot2|media|Camera movements that make simple shots cinematic|Short demonstration of camera moves set to music.||caption|
+DhcgU4fCUjE|media|Edit-style series: power lessons over film scenes|Film-scene reel with commentary captions; useful as a format reference only.||caption|
+Deqcz_4RPcP|media|CapCut: smooth photo slide animation|Short tutorial on sliding photo transitions, about half a second each.|CapCut|ok|
+DhXv5pWSFf5|llm|IndiaAI Mission subsidised GPU computing|Same news as the other GPU reel: eligible startups and researchers apply on the government compute portal.|IndiaAI compute<https://compute.indiaai.gov.in>|claim,duplicate|
+DfZuo-pMvFu|media|Claude Code video editing pipeline from raw footage|Intake, rough cut that removes dead space, graphics, captions, music, export; the full system is sold through a paid community.|Leverage Lab<https://skool.com/leveragelab>|promo,claim|Transcribe, cut filler, add graphics and captions, export
+Dg2pUaIoEaB|mkt|Carousel: prompts for Claude to build an Amazon business|First slide claims Claude can build a money-making Amazon business from scratch; prompts inside, guide behind a comment.||caption,claim,gated|
+DgLGWI-MeIA|ag|Poster: build an AI agent with Claude in ten minutes|No-code steps in claude.ai: project, instructions, knowledge, connectors, test, improve.||caption,claim,gated|
+DgtrnT5iLej|cc|100 Claude prompts guide|Carousel advertising a collection of prompts for content, marketing, freelancing and automation.||caption,promo,gated|
+Dhc6LUTEWIh|mkt|Carousel: five prompts for a faceless Instagram page|Claims a six-figure faceless brand; prompts on the slides.||caption,claim,gated|
+DhauZw4jPU6|cc|Carousel: ten prompts that make Claude push back|Prompts meant to stop Claude agreeing too easily before you commit to a decision.||caption,claim,gated|Ask Claude to argue against your plan first
+DhY4E8bkp1C|skip|Film villains carousel
+Dg5RH7ylBuh|mkt|Carousel: six prompts that used Claude as a content second brain|Creator claims large follower growth in four months; prompts on the slides.||caption,claim|
+Dg7gwz8hAFk|media|Claude editing inside the Instagram Edits app|Creator sets up the automation server, then asks for vertical video, hook on screen, word captions and a check that text clears the face.|Edits<https://edits.instagram.app>|caption,gated|Ask for one-word captions and a frame check that the face stays clear

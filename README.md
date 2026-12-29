@@ -1,15 +1,17 @@
 # Prashant's AI learning library (Instagram reels, links, repos)
 
-Everything collected and made from saved Instagram reels and links, 26 Nov to 25 Dec 2026.
+Everything collected and made from saved Instagram reels and links, 26 Nov to 29 Dec 2026.
 
 ## For Claude: how to use this repo
 0. Start with `guides/README.md`. It has one short guide for each job: test an idea, get a client, start a channel, make reels, build a website, build an agent, set up Claude, look for a job, learn AI.
-1. `SHARE-INDEX.md` says what every folder holds. `weekly-plan.md` is the ranked plan from 19 December (269 items). The 50 reels added after that are in the library and the guides, not in the plan.
+1. `SHARE-INDEX.md` says what every folder holds. `weekly-plan.md` is the ranked plan from 19 December (269 items). The 77 reels added after that are in the library and the guides, not in the plan.
 2. Install the skills: copy every folder in `skills/` into `~/.claude/skills/`.
-   - `saved-learnings`: distilled techniques from 319 reels; use alongside the specialist skill for any web, app, agent, automation or video build.
+   - `saved-learnings`: distilled techniques from 346 reels; use alongside the specialist skill for any web, app, agent, automation or video build.
    - `resume-judge-panel`, `gsap-*`, `animate`, `animation-performance`, `review-animations`, `choreograph`: installed from public sources.
 3. Optional: copy `memory/*.md` into the project's Claude memory folder for earlier context.
 4. Data: `library/AI-Tech-Library.xlsx` and `library/*.csv` (reels, prompts, repos, tools, guides), `data/reel_notes.txt` (one line per reel), `files/web/` (saved guide texts), `tools/` (pipeline scripts).
+
+Latest additions: `NEW-FINDS-2026-12-29.md`.
 
 5. `NEW-FINDS-2026-12-24.md`: 30 projects found on 24 Dec 2026, what each does, its licence and what was skipped.
 6. `business/README.md`: 30 business ideas scored, three working test tools, the plan and a launch record for each. Start here for anything about business.

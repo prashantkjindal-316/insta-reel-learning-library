@@ -1,9 +1,13 @@
-# Index: Claude, skills, plugins and animation reels (142)
+# Index: Claude, skills, plugins and animation reels (157)
 
 One line per reel. Details: search the title in reels-claude-skills-animation.md.
 
 ## Claude Code & skills
 
+- Five most installed Claude skills (install counts as claimed) (https://www.instagram.com/reel/DhdIA_uT3hw/)
+- Agentic Awesome Skills: a free library of about 4,000 skills (https://www.instagram.com/reel/DhX5rfWvpZR/)
+- 100 Claude prompts guide (https://www.instagram.com/reel/DgtrnT5iLej/)
+- Carousel: ten prompts that make Claude push back (https://www.instagram.com/reel/DhauZw4jPU6/)
 - Claude edits a talking-head video in invideo through its connector (https://www.instagram.com/reel/DeSCLmcBJVT/)
 - Edit a reel by describing it, with a storyboard before rendering (https://www.instagram.com/reel/DeUUFJQu8cw/)
 - Four steps to your own AI video editor (millee.md) (https://www.instagram.com/reel/De2SEI7JP8r/)
@@ -64,6 +68,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 
 ## AI agents
 
+- Poster: build an AI agent with Claude in ten minutes (https://www.instagram.com/reel/DgLGWI-MeIA/)
 - Eight-agent memecoin trading desk with Claude Code (paper trading only) (https://www.instagram.com/reel/DhXTJRgvgYY/)
 - Twelve free Hermes Agent plugins to try (https://www.instagram.com/p/DhImxvKjTkI/)
 - Build an agent with Claude in 10 steps (https://www.instagram.com/p/Ddq9kIgIk2x/)
@@ -119,6 +124,12 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 
 ## Video, image & voice
 
+- CapCut: smooth photo slide animation (https://www.instagram.com/reel/Deqcz_4RPcP/)
+- Instagram Edits desktop app lets an AI client edit your reel (https://www.instagram.com/reel/Dfm7yvkKUNO/)
+- Connect Claude Code to Edits on the desktop (https://www.instagram.com/reel/DfX2jqyh4K6/)
+- Claude editing inside the Instagram Edits app (https://www.instagram.com/reel/Dg7gwz8hAFk/)
+- CapCut: jumping-note text animation on black (https://www.instagram.com/reel/DedrexDzpks/)
+- Claude Code video editing pipeline from raw footage (https://www.instagram.com/reel/DfZuo-pMvFu/)
 - OpenArt connector in Claude for videos (https://www.instagram.com/reel/DcMtTRBpC0V/)
 - Make story Shorts from Claude with the OpenArt connector (https://www.instagram.com/reel/DgTx63uh2gb/)
 - Four GitHub repos that let Claude make motion videos (https://www.instagram.com/reel/Dfzd8TCsJaV/)
@@ -140,10 +151,13 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 
 ## Automation & workflows
 
+- Ootto connector: Claude makes and posts a week of reels (https://www.instagram.com/reel/DeUrI1_RGhr/)
 - YouTube studio run by eight Claude agents (https://www.instagram.com/reel/DgWo9-lFEW1/)
 
 ## Marketing & content
 
+- Carousel: prompts for Claude to build an Amazon business (https://www.instagram.com/reel/Dg2pUaIoEaB/)
+- Carousel: six prompts that used Claude as a content second brain (https://www.instagram.com/reel/Dg5RH7ylBuh/)
 - Five sales skills with free YouTube videos (skillspowers) (https://www.instagram.com/p/DhK3ecFk30C/)
 - One-person business with Claude: 90-day path from setup to monthly clients (https://www.instagram.com/p/DgqVRGWgOIz/)
 - Claude plus the Raised Hand MCP to find LinkedIn people already asking for what you sell (https://www.instagram.com/reel/Dg29Sg_sWhZ/)
@@ -156,6 +170,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 
 ## Courses & learning
 
+- Free YouTube route from zero: automation, voice agents, SaaS, Claude Code (https://www.instagram.com/reel/Dha2YIJhMzB/)
 - Free YouTube resources to learn Claude (rajsonakash) (https://www.instagram.com/p/DhLRWEvTwf9/)
 - Anthropic Claude learning path for Forward Deployed Engineers (about 9.5 hours, free) (https://www.instagram.com/reel/Dgzsjl9ybxQ/)
 - AI Agency for Non-Coders (Skool community): build and sell AI agents with Claude Code (https://www.instagram.com/p/DgI5VDWsyDL/)

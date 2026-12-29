@@ -184,3 +184,8 @@ Careful with
 - New guide: `guides/build-a-channel.md`.
 - Filled in licence, last update and contents for 44 repos that were blank or thin. Read from each repo, nothing was installed.
 - New `plugin/`: picks the guide, skills and reels for each request.
+
+## 29 Dec 2026
+
+- Added 32 reels/posts and 14 link and repository records (26-29 Dec). Summary: `NEW-FINDS-2026-12-29.md`.
+- 14 repositories and 79 documents saved on the Mac only; none installed or switched on.
