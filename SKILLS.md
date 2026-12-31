@@ -1,4 +1,4 @@
-# Skills in this repo (163)
+# Skills in this repo (164)
 
 Copy any folder from `skills/` into `~/.claude/skills/`. Skills other than saved-learnings and the gsap/animation set come from public plugin or marketplace packs; each belongs to its original author. Personal skills (resumes, cover letters, writing-voice, outreach, finance) are deliberately not included.
 
@@ -43,6 +43,7 @@ Copy any folder from `skills/` into `~/.claude/skills/`. Skills other than saved
 | kpi-architect | Replace vanity metrics with the small set of KPIs that actually drive strategic decisions. Use when defining a new strategy's success measures, redesi | as published by its author |
 | linkedin-hook | Generate LinkedIn post hooks — the critical first 2 lines that determine whether anyone reads your post. Use this skill whenever the user wants to wri | as published by its author |
 | linkedin-post-report | Turn an Apify \"LinkedIn profile posts\" export (CSV or XLSX) into a decision-ready analytics report plus a reusable SOP for the next post. Use this s | as published by its author |
+| llm-council | Run a hard decision past five advisors who think in clashing ways, have them review each other blind, then give one verdict and one first step. | our own words, adapted from a shared PDF |
 | market-mapping | Size the market, segment it MECE, and find the white space competitors have missed. Use when planning entry, prioritizing where to invest, or pressure | as published by its author |
 | meeting-notes | Turn a meeting from a connected tool into a clean summary with action items. Use this skill whenever the user invokes /meeting-notes, or asks to \"wri | as published by its author |
 | narrative-builder | Build the story that moves the room — a tight, top-down strategic narrative that answers the question, leads with the answer, and earns the right to r | as published by its author |

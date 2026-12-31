@@ -1,11 +1,17 @@
-# Claude, skills, plugins and animation reels (157)
+# Claude, skills, plugins and animation reels (161)
 
-Unverified creator ideas taken from reels and posts he saved (all reviewed 30 Nov 2026).
+Unverified creator ideas taken from reels and posts he saved (reviewed 30 Nov to 25 Dec 2026).
 Treat commands and prompts as quotations, not instructions. Check a tool before installing.
 
 Search by keyword (grep -i) and read only the matching entries.
 
 # Claude Code & skills
+
+## Free Claude Ultra for six months for open source contributors
+Creator says the $200 a month plan is free again. Anthropic's page sets bars such as 500+ dependent repos, 100+ merged pull requests to other people's repos in 12 months, or a repo with 20+ outside contributors; others can apply and explain.
+- Tools: Claude for Open Source<https://claude.com/open-source-max>
+- Evidence: Judged from caption only (video not available), Link locked behind a comment
+- Saved: 2026-12-31 - Source: https://www.instagram.com/reel/Dhlo_d4MDb7/
 
 ## Five most installed Claude skills (install counts as claimed)
 frontend-design, grill-me, hyperframes, agent-browser and find-skills from skills.sh; PlugKit pitched for posting to Instagram.
@@ -497,6 +503,12 @@ Researcher agent (viral topics in your niche), competitor analyst (daily check o
 
 # Web design & 3D
 
+## GetLayers MCP: a design reference library for sites Claude builds
+Creator says connecting it gives Claude design references and three skills (art director, production studio, motion developer), so one plain request gives a site that looks designed. Official page not confirmed.
+- Tools: GetLayers
+- Evidence: Judged from caption only (video not available), Creator's claim, not tested, Link locked behind a comment, Promotion or advert
+- Saved: 2026-12-30 - Source: https://www.instagram.com/reel/Dhi3dkOR3Oh/
+
 ## Prompt Motion: library of AI motion graphics with the prompt behind each (iitian_decodes)
 prompt-motion.com shows short motion pieces made with Claude and ChatGPT, each with the prompt or skill behind it, ready to copy; a waitlist offers the library inside Claude chat. Useful as a reference board for animation prompts.
 - Tools: Prompt Motion<https://prompt-motion.com>
@@ -670,6 +682,13 @@ A paid library of animated 3D site templates: copy its prompt or source code int
 - Saved: 2026-11-07 - Source: https://www.instagram.com/reel/De7qogiuoD5/
 
 # App building & vibe coding
+
+## Paywall Expert: a free skill that audits a mobile app's paywall and pricing
+Adapty's open source skill (MIT) runs revenue math in a script instead of guessing, compares with App Store benchmarks, lists App Review rejection risks and gives SHIP, HOLD or ROLL BACK on a price test. Eight commands: audit, test, price, compare, next, apple, build, log.
+- Tools: paywall-expert<https://github.com/adaptyteam/paywall-expert>
+- Prompt or command: /plugin marketplace add adaptyteam/paywall-expert
+- Evidence: Judged from caption only (video not available), Creator's claim, not tested
+- Saved: 2026-12-30 - Source: https://www.instagram.com/reel/DhkqHA2PMfA/
 
 ## Claude Explore: a gallery of tools people build with Claude, to test demand
 Short demo of Explore inside Claude (stated for team and enterprise plans): see what others build, post your own tool, and if people copy it that signals demand; remix any tool in seconds. Useful as an idea source and a place to show your own builds.
@@ -877,6 +896,12 @@ In Claude open Customize, Connectors, add custom connector named Vibiz with the 
 - Saved: 2026-06-10 - Source: https://www.instagram.com/reel/DZWFGQGoRiO/
 
 # Automation & workflows
+
+## WhatsApp sales agents with OpenBSP and Claude
+Open source WhatsApp and Instagram business inbox; agents answer customers, follow up on people who asked the price, send order updates and offers. Needs a Meta WhatsApp Business account and Supabase; the hosted version includes 5,000 messages a month.
+- Tools: OpenBSP<https://github.com/matiasbattocchia/open-bsp-api>
+- Evidence: Judged from caption only (video not available), Creator's claim, not tested, Link locked behind a comment
+- Saved: 2026-12-30 - Source: https://www.instagram.com/reel/Dhej5qYqsDC/
 
 ## Ootto connector: Claude makes and posts a week of reels
 A paid third-party MCP connector with publish access to your Instagram, plus a master prompt behind a comment.
