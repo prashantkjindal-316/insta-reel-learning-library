@@ -20,7 +20,7 @@ In the second half of the day, build the hardest part badly. If the main step do
 
 Get 30 real complaints, copied word for word. The 2 and 3 star reviews are the useful ones, because 1 star is mostly crashes. Reddit works too.
 
-A quick way in is to take the top app in a category, copy its description and reviews, and ask Claude who it serves and what they still want ([reel](https://www.instagram.com/reel/DYKZJO1JPl3/)). [TrustMRR](https://trustmrr.com) lists small products with their revenue, and it is a good place to see how plain the winners are ([reel](https://www.instagram.com/reel/Dezcr5ZPUAI/)).
+A quick way in is to take the top app in a category, copy its description and reviews, and ask Claude who it serves and what they still want ([reel](https://www.instagram.com/reel/DYKZJO1JPl3/)). [TrustMRR](https://trustmrr.com) lists small products with their revenue, and it is a good place to see how plain the winners are ([reel](https://www.instagram.com/reel/Dezcr5ZPUAI/)). More places to look: [BetaList](https://betalist.com) for brand new products, Y Combinator's Request for Startups for what investors want built, [Product Hunt](https://www.producthunt.com) and [Indie Hackers](https://www.indiehackers.com) ([reel](https://www.instagram.com/reel/DhUc5JcyKJ4/)).
 
 If there are no competitors, take that as a warning. It usually means nobody pays.
 

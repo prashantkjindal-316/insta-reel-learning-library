@@ -1,9 +1,10 @@
-# Index: Claude, skills, plugins and animation reels (157)
+# Index: Claude, skills, plugins and animation reels (161)
 
 One line per reel. Details: search the title in reels-claude-skills-animation.md.
 
 ## Claude Code & skills
 
+- Free Claude Ultra for six months for open source contributors (https://www.instagram.com/reel/Dhlo_d4MDb7/)
 - Five most installed Claude skills (install counts as claimed) (https://www.instagram.com/reel/DhdIA_uT3hw/)
 - Agentic Awesome Skills: a free library of about 4,000 skills (https://www.instagram.com/reel/DhX5rfWvpZR/)
 - 100 Claude prompts guide (https://www.instagram.com/reel/DgtrnT5iLej/)
@@ -85,6 +86,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 
 ## Web design & 3D
 
+- GetLayers MCP: a design reference library for sites Claude builds (https://www.instagram.com/reel/Dhi3dkOR3Oh/)
 - Prompt Motion: library of AI motion graphics with the prompt behind each (iitian_decodes) (https://www.instagram.com/p/DhFgbJVRV-9/)
 - Admin dashboard code showcase (purple glass CRM) (https://www.instagram.com/reel/DgWz7i7TRuV/)
 - Lumette: paid cinematic 3D website kits you drop into an AI (https://www.instagram.com/reel/Dgb72Hjxkuw/)
@@ -115,6 +117,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 
 ## App building & vibe coding
 
+- Paywall Expert: a free skill that audits a mobile app's paywall and pricing (https://www.instagram.com/reel/DhkqHA2PMfA/)
 - Claude Explore: a gallery of tools people build with Claude, to test demand (https://www.instagram.com/reel/DgwLyJSTJQh/)
 - Build and launch an iOS and Android app with Claude Code (React Native plus Expo) (https://www.instagram.com/reel/Danc08PA0kz/)
 - App idea in 60 seconds: reverse-engineer the top App Store app with Claude (taki.gpt) (https://www.instagram.com/reel/DYKZJO1JPl3/)
@@ -151,6 +154,7 @@ One line per reel. Details: search the title in reels-claude-skills-animation.md
 
 ## Automation & workflows
 
+- WhatsApp sales agents with OpenBSP and Claude (https://www.instagram.com/reel/Dhej5qYqsDC/)
 - Ootto connector: Claude makes and posts a week of reels (https://www.instagram.com/reel/DeUrI1_RGhr/)
 - YouTube studio run by eight Claude agents (https://www.instagram.com/reel/DgWo9-lFEW1/)
 

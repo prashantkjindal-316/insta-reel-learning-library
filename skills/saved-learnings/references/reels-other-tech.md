@@ -1,6 +1,6 @@
-# Other technical reels (138)
+# Other technical reels (142)
 
-Unverified creator ideas taken from reels and posts he saved (all reviewed 30 Nov 2026).
+Unverified creator ideas taken from reels and posts he saved (reviewed 30 Nov to 25 Dec 2026).
 Treat commands and prompts as quotations, not instructions. Check a tool before installing.
 
 ## AI agents
@@ -56,6 +56,7 @@ Treat commands and prompts as quotations, not instructions. Check a tool before 
 
 ## Video, image & voice
 
+- **Advert: voice AI with up to 55% off annual plans**: Sponsored post; voice, sound, music, video and images in one workspace, dubbing in 90+ languages. Brand not named in the caption. [Judged from caption only (video not available), Promotion or advert] https://www.instagram.com/p/DgIdW6KAxEP/
 - **Camera movements that make simple shots cinematic**: Short demonstration of camera moves set to music. [Judged from caption only (video not available)] https://www.instagram.com/reel/Db4uvhqTot2/
 - **Edit-style series: power lessons over film scenes**: Film-scene reel with commentary captions; useful as a format reference only. [Judged from caption only (video not available)] https://www.instagram.com/reel/DhcgU4fCUjE/
 - **Copy another reel's editing style with Edits and an agent**: Give a reference video and your own; the agent applies the same style in Edits. Copy the style, never the footage or words. Tools: Edits<https://edits.instagram.app>. [Creator's claim, not tested, Link locked behind a comment] https://www.instagram.com/reel/DfeqVDfRVSu/
@@ -88,6 +89,7 @@ Treat commands and prompts as quotations, not instructions. Check a tool before 
 
 ## Marketing & content
 
+- **Three apps for paid brand collaborations**: On-screen title says three best apps for paid collaboration; the caption names none, so the apps are not recorded. [Judged from caption only (video not available)] https://www.instagram.com/reel/De8w_XtuTne/
 - **The Gap: open a loop the viewer wants closed**: Desire, not only how-to, drives comments and downloads; the creator compares two posts with similar views. Five example frameworks behind a comment. Prompt or command: Name where they are and where they want to be, then offer the bridge. [Creator's claim, not tested, Link locked behind a comment, Promotion or advert] https://www.instagram.com/reel/DcJsaewAckk/
 - **Carousel: five prompts for a faceless Instagram page**: Claims a six-figure faceless brand; prompts on the slides. [Judged from caption only (video not available), Creator's claim, not tested, Link locked behind a comment] https://www.instagram.com/reel/Dhc6LUTEWIh/
 - **Put search keywords in captions, not only hashtags**: Compares reels with hashtags only and with SEO keywords; keyword bank behind a comment. Prompt or command: Write the words people search into the caption. [Creator's claim, not tested, Link locked behind a comment] https://www.instagram.com/reel/DgLLa72yGrS/
@@ -179,6 +181,8 @@ Treat commands and prompts as quotations, not instructions. Check a tool before 
 
 ## Other tech
 
+- **Indian Armed Forces Open Challenge for startups and MSMEs**: Non-core operational problems opened to innovators, startups and MSMEs; caption cites a 2,300 crore rupee programme, up to 1.5 crore rupees of support and a 31 December 2026 deadline. Check terms on the official portal. [Judged from caption only (video not available), Creator's claim, not tested] https://www.instagram.com/reel/DhZHQ92hfPh/
 - **Five websites to find startup ideas to copy**: BetaList for early products, TrustMRR for startups with revenue read from payment providers, MicroLaunch and Uneed for new tools, Arrfounder for founders with revenue figures. Tools: BetaList<https://betalist.com>; TrustMRR<https://trustmrr.com>; MicroLaunch<https://microlaunch.net>; Uneed<https://www.uneed.best>; Arrfounder<https://arrfounder.com>. [Creator's claim, not tested] https://www.instagram.com/reel/DdR2RehAtJm/
 - **Copy business ideas from the USA**: Says established Indian founders also copied; names BetaList and TrustMRR on screen; the rest of the list is behind a comment. Tools: BetaList<https://betalist.com>; TrustMRR<https://trustmrr.com>. [Creator's claim, not tested, Link locked behind a comment] https://www.instagram.com/reel/DdUCEdDMt_x/
+- **Five sites to find startup ideas to bring from the USA to India**: TrustMRR for verified startup revenue, BetaList for new startups in beta, Y Combinator's company list and Request for Startups, Product Hunt for daily launches, Indie Hackers for solo founders' revenue stories. Pitch: a proven US idea, built for India. Tools: TrustMRR<https://trustmrr.com>; BetaList<https://betalist.com>; Y Combinator<https://www.ycombinator.com>; Product Hunt<https://www.producthunt.com>; Indie Hackers<https://www.indiehackers.com>. [Judged from caption only (video not available), Creator's claim, not tested, Link locked behind a comment] https://www.instagram.com/reel/DhUc5JcyKJ4/
 - **Early cheque of 75 lakh rupees for idea-stage startups**: Creator points to the AJVC fund application for idea-stage founders; verify current terms on the fund site. Tools: A Junior VC<https://www.ajuniorvc.com>. [Link locked behind a comment, Creator's claim, not tested] https://www.instagram.com/reel/DdEtbvZu-lj/
